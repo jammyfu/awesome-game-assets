@@ -12,11 +12,11 @@
 
 **[에셋 표 둘러보기](#3d-모델과-2d-스프라이트)** · [기여하기](../CONTRIBUTING.md)
 
-분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-11-21까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](discovery.md).
+분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-03까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](discovery.md).
 
 휴대폰에서는 표를 좌우로 밀어 프로젝트, 사용 조건, 용도를 비교하세요.
 
-- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (35)
+- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (36)
 - [UI·아이콘·HUD](#ui아이콘hud) (23)
 - [텍스처와 머티리얼](#텍스처와-머티리얼) (9)
 - [효과음과 오디오](#효과음과-오디오) (22)
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 장비와 의상을 갖춘 16x16 픽셀 로그라이크 캐릭터 스프라이트입니다. |
 
 <details>
-<summary>나머지 20개 펼치기</summary>
+<summary>나머지 21개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -86,6 +86,7 @@
 | [KayKit Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDc4LnBuZw==/original/ZtGJzA.png" alt="KayKit Dungeon Pack" width="160"><br><sub>이미지 출처: 프로젝트 [KayKit Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-dungeon-pack))</sub> | Kay Lousberg의 모듈형 로우폴리 던전입니다. 벽, 바닥, 계단, 문, 소품 200개 이상을 FBX/glTF/OBJ로 제공합니다. Extra/소스 단계는 유료입니다. |
 | [KayKit Adventurers](https://kaylousberg.itch.io/kaykit-adventurers)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDU1LnBuZw==/original/bTqYqb.png" alt="KayKit Adventurers" width="160"><br><sub>이미지 출처: 프로젝트 [KayKit Adventurers](https://kaylousberg.itch.io/kaykit-adventurers)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-adventurers))</sub> | 리깅된 KayKit 로우폴리 모험가(기사, 도적, 마법사 등)로 FBX/glTF이며 3인칭이나 던전 프로토타입에 맞습니다. |
 | [Kenney Nature Kit](https://kenney.nl/assets/nature-kit)<br><img src="https://kenney.nl/media/pages/assets/nature-kit/2d81fc716e-1677698893/preview.png" alt="Kenney Nature Kit" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Nature Kit](https://kenney.nl/assets/nature-kit)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 야외 3D 장면용 로우폴리 나무, 바위, 식생 부품 330개입니다. |
+| [Mint Free 3D Models](https://mint.gg/free-3d-models)<br><img src="https://mint.gg/free-3d-models/aerial-refueling-tanker-plane.webp" alt="Mint Free 3D Models" width="160"><br><sub>이미지 출처: 프로젝트 [Mint Free 3D Models](https://mint.gg/free-3d-models)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://mint.gg/free-3d-models))</sub> | 소품, 가구, 동물, 탈것 등 38개 카테고리의 CC0 GLB 모델 약 3,900개입니다. JSON 카탈로그가 있으며 계정 없이 내려받을 수 있습니다. |
 
 </details>
 

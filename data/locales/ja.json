@@ -375,7 +375,8 @@
     "ravenmore-fantasy-ui": "Ravenmore のファンタジー UI 案（ボタン、枠、バー）。元は ADOM 試作用。クレジット必須。",
     "kenney-smoke-particles": "2D パーティクル向けの煙、噴煙、爆発スプライト 70 枚。Kenney Particle Pack とは別セット。",
     "oga-2d-explosion": "Sinestesia のコマ撮り 2D 爆発シート。4 種のアニメ、512px フレーム、透明 PNG アトラス。",
-    "kaykit-character-animations": "現行の KayKit ヒューマノイドアニメ（待機、歩行、走行、ジャンプ、攻撃）。FBX／glTF。収録済みの旧版パックとは別。"
+    "kaykit-character-animations": "現行の KayKit ヒューマノイドアニメ（待機、歩行、走行、ジャンプ、攻撃）。FBX／glTF。収録済みの旧版パックとは別。",
+    "mint-free-3d-models": "小物、家具、動物、乗り物など 38 カテゴリ・約 3,900 点の CC0 GLB モデル。JSON カタログ付きで、アカウント不要でダウンロードできます。"
   },
   "license_summaries": {
     "CC0-1.0": "商用利用・改変可。クレジット不要",
@@ -442,5 +443,5 @@
     "pixabay-sfx": "自動チェックではサイトが 403 を返します。ライセンスは手動で確認済み",
     "blender": "自動チェックでは公式サイトが 403 を返します。ライセンスは手動で確認済み"
   },
-  "source_sha256": "a57171f33adc6d059ced1f3e4ef9906dff2949c550f158a0a8b7160c9ac41ec0"
+  "source_sha256": "44797503bbf0e36791e24ddc16792d47562996a9c22561288f245e9ae4ddf6eb"
 }

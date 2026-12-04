@@ -6,11 +6,11 @@
 
 原創頭圖：開局一把木劍，素材全靠撿。
 
-**320 項資源 · 15 個分類 · 5 種語言。** 為獨立遊戲開發者整理原專案預覽、實際使用條件與來源。內容包含素材包、工具及程式碼範例，並非每項都可直接下載或免費商用。
+**321 項資源 · 15 個分類 · 5 種語言。** 為獨立遊戲開發者整理原專案預覽、實際使用條件與來源。內容包含素材包、工具及程式碼範例，並非每項都可直接下載或免費商用。
 
 ## 依開發需求找素材
 
-[2D 精靈圖、像素美術與 3D 模型 (35)](#3d-模型與-2d-精靈圖) · [遊戲 UI、圖示與 HUD (23)](#ui圖示與-hud) · [PBR 紋理與材質 (9)](#貼圖與材質) · [音效與遊戲音訊 (22)](#音效與音訊) · [VFX、粒子與著色器 (21)](#視覺特效粒子與著色器) · [骨架綁定、動畫與動作捕捉 (27)](#動畫與動作擷取)
+[2D 精靈圖、像素美術與 3D 模型 (36)](#3d-模型與-2d-精靈圖) · [遊戲 UI、圖示與 HUD (23)](#ui圖示與-hud) · [PBR 紋理與材質 (9)](#貼圖與材質) · [音效與遊戲音訊 (22)](#音效與音訊) · [VFX、粒子與著色器 (21)](#視覺特效粒子與著色器) · [骨架綁定、動畫與動作捕捉 (27)](#動畫與動作擷取)
 
 > ⚠️ 疑似盜版、破解、付費素材違規轉散布、灌星或含惡意軟體的儲存庫，另列於 [WARNING.md](WARNING.md)，協助辨識風險，請勿使用。
 
@@ -18,11 +18,11 @@
 
 **[瀏覽素材表格](#3d-模型與-2d-精靈圖)** · [參與貢獻](CONTRIBUTING.md)
 
-每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-11-21 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](docs/discovery.md)。
+每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-12-03 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](docs/discovery.md)。
 
 使用手機時可左右滑動表格，比較專案、授權與用途。
 
-- [3D 模型與 2D 精靈圖](#3d-模型與-2d-精靈圖) (35)
+- [3D 模型與 2D 精靈圖](#3d-模型與-2d-精靈圖) (36)
 - [UI、圖示與 HUD](#ui圖示與-hud) (23)
 - [貼圖與材質](#貼圖與材質) (9)
 - [音效與音訊](#音效與音訊) (22)
@@ -68,7 +68,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>圖片出處：專案 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16×16 像素 Roguelike 角色精靈圖，附裝備與服裝。 |
 
 <details>
-<summary>展開其餘 20 項</summary>
+<summary>展開其餘 21 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
@@ -92,6 +92,7 @@
 | [KayKit Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDc4LnBuZw==/original/ZtGJzA.png" alt="KayKit Dungeon Pack" width="160"><br><sub>圖片出處：專案 [KayKit Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-dungeon-pack))</sub> | Kay Lousberg 的模組化低多邊形地城：200+ 面牆、地板、樓梯、門與道具，FBX／glTF／OBJ。額外與原始檔方案需付費。 |
 | [KayKit Adventurers](https://kaylousberg.itch.io/kaykit-adventurers)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDU1LnBuZw==/original/bTqYqb.png" alt="KayKit Adventurers" width="160"><br><sub>圖片出處：專案 [KayKit Adventurers](https://kaylousberg.itch.io/kaykit-adventurers)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-adventurers))</sub> | 已綁定的 KayKit 低多邊形冒險者（騎士、盜賊、法師等），FBX／glTF，適合第三人稱或地城原型。 |
 | [Kenney Nature Kit](https://kenney.nl/assets/nature-kit)<br><img src="https://kenney.nl/media/pages/assets/nature-kit/2d81fc716e-1677698893/preview.png" alt="Kenney Nature Kit" width="160"><br><sub>圖片出處：專案 [Kenney Nature Kit](https://kenney.nl/assets/nature-kit)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 330 個低多邊形樹木、岩石與植栽部件，適合搭室外 3D 場景。 |
+| [Mint Free 3D Models](https://mint.gg/free-3d-models)<br><img src="https://mint.gg/free-3d-models/aerial-refueling-tanker-plane.webp" alt="Mint Free 3D Models" width="160"><br><sub>圖片出處：專案 [Mint Free 3D Models](https://mint.gg/free-3d-models)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://mint.gg/free-3d-models))</sub> | 約 3,900 個 CC0 GLB 模型，分 38 類（道具、家具、動物、載具），附 JSON 目錄；不需帳號即可下載。 |
 
 </details>
 

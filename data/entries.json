@@ -8068,6 +8068,33 @@
       "license_zh": "CC0-1.0"
     },
     {
+      "id": "mint-free-3d-models",
+      "category": "models",
+      "name": "Mint Free 3D Models",
+      "url": "https://mint.gg/free-3d-models",
+      "license": "CC0-1.0",
+      "license_source": "https://mint.gg/free-3d-models",
+      "en": "About 3,900 CC0 GLB models in 38 categories (props, furniture, animals, vehicles), with a JSON catalog; download without an account.",
+      "zh": "约 3,900 个 CC0 GLB 模型，分 38 类（道具、家具、动物、载具），附 JSON 目录；无需账号即可下载。",
+      "image": {
+        "type": "original",
+        "src": "https://mint.gg/free-3d-models/aerial-refueling-tanker-plane.webp",
+        "source": "https://mint.gg/free-3d-models",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-03",
+        "provenance": "Official project preview image (page og:image); URL and image bytes reviewed 2026-12-03. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-03",
+        "status": "no_comparable_metric",
+        "source": "https://mint.gg/free-3d-models"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
       "id": "kenney-interface-sounds",
       "category": "audio",
       "name": "Kenney Interface Sounds",

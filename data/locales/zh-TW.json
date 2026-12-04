@@ -375,7 +375,8 @@
     "ravenmore-fantasy-ui": "Ravenmore 的奇幻介面稿（按鈕、邊框、條）最初給 ADOM 做原型；使用須署名。",
     "kenney-smoke-particles": "70 張煙霧、氣團與爆炸精靈圖，給 2D 粒子系統使用；與 Kenney Particle Pack 是另一套。",
     "oga-2d-explosion": "Sinestesia 的逐幀 2D 爆炸圖集：4 組動畫，512px 幀，含透明通道的 PNG 圖集。",
-    "kaykit-character-animations": "現行 KayKit 人形動畫集（待機、走、跑、跳、攻擊），FBX／glTF；不是已收錄的舊版動畫包。"
+    "kaykit-character-animations": "現行 KayKit 人形動畫集（待機、走、跑、跳、攻擊），FBX／glTF；不是已收錄的舊版動畫包。",
+    "mint-free-3d-models": "約 3,900 個 CC0 GLB 模型，分 38 類（道具、家具、動物、載具），附 JSON 目錄；不需帳號即可下載。"
   },
   "license_summaries": {
     "CC0-1.0": "可商用、可修改，免署名",
@@ -442,5 +443,5 @@
     "pixabay-sfx": "網站對自動檢查回傳 403；授權已人工核對",
     "blender": "官方網站對自動檢查回傳 403；授權已人工核對"
   },
-  "source_sha256": "a57171f33adc6d059ced1f3e4ef9906dff2949c550f158a0a8b7160c9ac41ec0"
+  "source_sha256": "44797503bbf0e36791e24ddc16792d47562996a9c22561288f245e9ae4ddf6eb"
 }

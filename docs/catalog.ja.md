@@ -12,11 +12,11 @@
 
 **[素材の表を見る](#3d-モデル2d-スプライト)** · [貢献する](../CONTRIBUTING.md)
 
-各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-11-21 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
+各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-03 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
 
 スマートフォンでは表を左右にスワイプして、プロジェクト・利用条件・用途を比較できます。
 
-- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (35)
+- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (36)
 - [UI・アイコン・HUD](#uiアイコンhud) (23)
 - [テクスチャ・マテリアル](#テクスチャマテリアル) (9)
 - [効果音・オーディオ](#効果音オーディオ) (22)
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>画像の出典： [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 装備や衣装を含む、16x16 ピクセルのローグライク用キャラクタースプライト。 |
 
 <details>
-<summary>残り 20 件を表示</summary>
+<summary>残り 21 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -86,6 +86,7 @@
 | [KayKit Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDc4LnBuZw==/original/ZtGJzA.png" alt="KayKit Dungeon Pack" width="160"><br><sub>画像の出典： [KayKit Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-dungeon-pack))</sub> | Kay Lousberg のモジュール式ローポリダンジョン。壁、床、階段、扉、小物 200 点以上を FBX／glTF／OBJ で提供。追加・ソース版は有料。 |
 | [KayKit Adventurers](https://kaylousberg.itch.io/kaykit-adventurers)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDU1LnBuZw==/original/bTqYqb.png" alt="KayKit Adventurers" width="160"><br><sub>画像の出典： [KayKit Adventurers](https://kaylousberg.itch.io/kaykit-adventurers)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-adventurers))</sub> | リギング済みの KayKit ローポリ冒険者（騎士、盗賊、魔術師など）。FBX／glTF。三人称やダンジョン試作向け。 |
 | [Kenney Nature Kit](https://kenney.nl/assets/nature-kit)<br><img src="https://kenney.nl/media/pages/assets/nature-kit/2d81fc716e-1677698893/preview.png" alt="Kenney Nature Kit" width="160"><br><sub>画像の出典： [Kenney Nature Kit](https://kenney.nl/assets/nature-kit)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 屋外 3D シーン向けのローポリ樹木、岩、植生パーツ 330 点。 |
+| [Mint Free 3D Models](https://mint.gg/free-3d-models)<br><img src="https://mint.gg/free-3d-models/aerial-refueling-tanker-plane.webp" alt="Mint Free 3D Models" width="160"><br><sub>画像の出典： [Mint Free 3D Models](https://mint.gg/free-3d-models)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://mint.gg/free-3d-models))</sub> | 小物、家具、動物、乗り物など 38 カテゴリ・約 3,900 点の CC0 GLB モデル。JSON カタログ付きで、アカウント不要でダウンロードできます。 |
 
 </details>
 

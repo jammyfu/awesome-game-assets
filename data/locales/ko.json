@@ -375,7 +375,8 @@
     "ravenmore-fantasy-ui": "Ravenmore의 판타지 UI 시안(버튼, 프레임, 바)으로 원래 ADOM 프로토타입용이며 출처 표기가 필요합니다.",
     "kenney-smoke-particles": "2D 파티클용 연기, 분출, 폭발 스프라이트 70장입니다. Kenney Particle Pack과는 다른 세트입니다.",
     "oga-2d-explosion": "Sinestesia의 프레임별 2D 폭발 시트입니다. 애니메이션 4종, 512px 프레임, 투명 PNG 아틀라스입니다.",
-    "kaykit-character-animations": "현재 KayKit 휴머노이드 애니메이션(대기, 걷기, 달리기, 점프, 공격)으로 FBX/glTF입니다. 이미 수록된 구버전 팩이 아닙니다."
+    "kaykit-character-animations": "현재 KayKit 휴머노이드 애니메이션(대기, 걷기, 달리기, 점프, 공격)으로 FBX/glTF입니다. 이미 수록된 구버전 팩이 아닙니다.",
+    "mint-free-3d-models": "소품, 가구, 동물, 탈것 등 38개 카테고리의 CC0 GLB 모델 약 3,900개입니다. JSON 카탈로그가 있으며 계정 없이 내려받을 수 있습니다."
   },
   "license_summaries": {
     "CC0-1.0": "상업적 이용·수정 가능, 출처 표기 불필요",
@@ -442,5 +443,5 @@
     "pixabay-sfx": "자동 검사에 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다.",
     "blender": "자동 검사에 공식 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다."
   },
-  "source_sha256": "a57171f33adc6d059ced1f3e4ef9906dff2949c550f158a0a8b7160c9ac41ec0"
+  "source_sha256": "44797503bbf0e36791e24ddc16792d47562996a9c22561288f245e9ae4ddf6eb"
 }

@@ -12,11 +12,11 @@ A curated directory of game assets and tools with license notes, including restr
 
 **[Browse the asset tables](#3d-models--2d-sprites)** · [Contribute](../CONTRIBUTING.md)
 
-First 15 resources per category; expand for the rest. GitHub repos sort by total stars (dated snapshots; most from 2026-11-12, later additions keep their own date through 2026-11-21); sites without comparable data follow. This is not recent growth. [Ordering notes](discovery.md).
+First 15 resources per category; expand for the rest. GitHub repos sort by total stars (dated snapshots; most from 2026-11-12, later additions keep their own date through 2026-12-03); sites without comparable data follow. This is not recent growth. [Ordering notes](discovery.md).
 
 On phones, swipe tables sideways to compare projects, licenses and uses.
 
-- [3D Models & 2D Sprites](#3d-models--2d-sprites) (35)
+- [3D Models & 2D Sprites](#3d-models--2d-sprites) (36)
 - [UI, Icons & HUD](#ui-icons--hud) (23)
 - [Textures & Materials](#textures--materials) (9)
 - [Sound Effects & Audio](#sound-effects--audio) (22)
@@ -62,7 +62,7 @@ On phones, swipe tables sideways to compare projects, licenses and uses.
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>image: project [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16x16 pixel roguelike character sprites with gear and outfits. |
 
 <details>
-<summary>Show remaining 20 resources</summary>
+<summary>Show remaining 21 resources</summary>
 
 | Project / Preview | License | Good for |
 | --- | --- | --- |
@@ -86,6 +86,7 @@ On phones, swipe tables sideways to compare projects, licenses and uses.
 | [KayKit Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDc4LnBuZw==/original/ZtGJzA.png" alt="KayKit Dungeon Pack" width="160"><br><sub>image: project [KayKit Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-dungeon-pack))</sub> | Kay Lousberg modular low-poly dungeon: 200+ walls, floors, stairs, doors and props in FBX/glTF/OBJ. Extra/source tiers are paid. |
 | [KayKit Adventurers](https://kaylousberg.itch.io/kaykit-adventurers)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDU1LnBuZw==/original/bTqYqb.png" alt="KayKit Adventurers" width="160"><br><sub>image: project [KayKit Adventurers](https://kaylousberg.itch.io/kaykit-adventurers)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-adventurers))</sub> | Rigged KayKit low-poly adventurers (knight, rogue, mage and more) in FBX/glTF for third-person or dungeon prototypes. |
 | [Kenney Nature Kit](https://kenney.nl/assets/nature-kit)<br><img src="https://kenney.nl/media/pages/assets/nature-kit/2d81fc716e-1677698893/preview.png" alt="Kenney Nature Kit" width="160"><br><sub>image: project [Kenney Nature Kit](https://kenney.nl/assets/nature-kit)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 330 low-poly trees, rocks and foliage pieces for outdoor 3D scenes. |
+| [Mint Free 3D Models](https://mint.gg/free-3d-models)<br><img src="https://mint.gg/free-3d-models/aerial-refueling-tanker-plane.webp" alt="Mint Free 3D Models" width="160"><br><sub>image: project [Mint Free 3D Models](https://mint.gg/free-3d-models)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://mint.gg/free-3d-models))</sub> | About 3,900 CC0 GLB models in 38 categories (props, furniture, animals, vehicles), with a JSON catalog; download without an account. |
 
 </details>
 

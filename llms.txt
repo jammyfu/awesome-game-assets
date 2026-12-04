@@ -1,6 +1,6 @@
 # Awesome Game Assets
 
-> A curated directory of 320 game-development resources in 15 categories, with complete English, Simplified Chinese, Traditional Chinese (Taiwan), Japanese and Korean catalogs. Includes asset packs, tools and code examples, not 320 interchangeable downloads.
+> A curated directory of 321 game-development resources in 15 categories, with complete English, Simplified Chinese, Traditional Chinese (Taiwan), Japanese and Korean catalogs. Includes asset packs, tools and code examples, not 321 interchangeable downloads.
 
 ## Scope and use rights
 
@@ -21,7 +21,7 @@ Resources include 2D sprites, pixel art, 3D models, PBR textures, UI, audio, VFX
 
 ## Categories
 
-- 3D Models & 2D Sprites: 35
+- 3D Models & 2D Sprites: 36
 - UI, Icons & HUD: 23
 - Textures & Materials: 9
 - Sound Effects & Audio: 22
