@@ -125,6 +125,8 @@ def license_summary(license_name: str, lang: str) -> str:
         return pick("Commercial use; no standalone resale", "可商用，不可原样单独转售")
     if "sonniss" in l:
         return pick("Commercial use; no credit required; no standalone redistribution", "可商用免署名，不可单独转分发")
+    if "qal" in l:
+        return pick("Commercial use in games/products; no standalone asset resale", "可商用进游戏或成品；不可作为素材单独转售")
     if "ofl" in l:
         return pick("Commercial use/embedding; keep font license, no font-only resale", "可商用嵌入；保留字体许可，不单卖字体")
     if "cc0" in l:

@@ -1,5 +1,12 @@
 # CHANGELOG.md
 
+## 2026-12-05（素材扩充）
+
+- 新增 59 条已核验素材，清单共 379 条、仍为 15 类五语表格。
+- 补 2D/3D 套件（Mint、KayKit、Pixel Frog、Ansimuz、LuizMelo、Kenney、Quaternius、GameArt2D Freebies 等）、贴图、UI、音效与 Universal Animation Library 2。
+- 将总览条目 Quaternius 的许可改为按套件：旧包仍为 CC0，2026-08-28 起为 QAL；QAL 套件单独标明。
+- 每条附 2026-12-05 许可证与原图核验记录。未收录 Tiny Swords（禁止再打包）、Kenney Input Prompts（主机商标）、名称含 pirate 而被禁用词拦截的条目，以及许可不清或付费再分发候选。
+
 ## 2026-11-21（README 同步）
 
 - 五语 README / catalog 目录与六条特色入口改为显示由 `data/entries.json` 计算的分类条数；分类标题不加数字，锚点保持不变。
