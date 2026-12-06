@@ -1,5 +1,11 @@
 # CHANGELOG.md
 
+## 2026-12-06（日更目录采集）
+
+- 新增 13 条已核验素材，清单共 333 条、仍为 15 类五语表格。
+- 修正 Kenney Animated Characters 官方页为 Protagonists（旧 animated-characters-1 跳转），不另增条目。
+- Kenney 新包与三条 itch CC0 来源均热链官方预览；Vuena 仅收录免费入门包。
+
 ## 2026-11-21（README 同步）
 
 - 五语 README / catalog 目录与六条特色入口改为显示由 `data/entries.json` 计算的分类条数；分类标题不加数字，锚点保持不变。

@@ -108,7 +108,7 @@
     "gasshooter": "무기, 스킬, 예측 기능이 있는 멀티플레이 FPS/TPS용 고급 Unreal GAS 샘플입니다.",
     "narxim-gas": "속성과 스킬이 설정된 깔끔한 Unreal Gameplay Ability System 템플릿 프로젝트입니다.",
     "quaternius-ual": "이동, 전투, 감정 표현 등 휴머노이드 애니메이션 120개 이상을 공통 리그로 제공합니다. Unity, Unreal, Godot에서 리타기팅할 수 있습니다.",
-    "kenney-animated-characters": "빠른 3D 프로토타입 제작을 위한 리깅·애니메이션 완료 로우 폴리 캐릭터입니다.",
+    "kenney-animated-characters": "Animated Characters Protagonists입니다. 체형 4종, 스킨 5종, 애니메이션 10종을 FBX와 GLB로 제공합니다. 1.2 업데이트는 2026-11-30이며, 이전 주소 animated-characters-1과 같은 팩입니다.",
     "synfig": "컷신과 캐릭터 애니메이션용 2D 벡터·본 애니메이션 소프트웨어입니다.",
     "piskel": "프레임별 픽셀 애니메이션을 만드는 웹 스프라이트 에디터로 GIF와 스프라이트 시트를 내보냅니다.",
     "bandai-namco-motion": "다양한 걷기, 전투, 몸짓을 담은 모션 캡처 데이터셋입니다. 비상업적 용도로만 사용할 수 있습니다.",
@@ -375,7 +375,20 @@
     "ravenmore-fantasy-ui": "Ravenmore의 판타지 UI 시안(버튼, 프레임, 바)으로 원래 ADOM 프로토타입용이며 출처 표기가 필요합니다.",
     "kenney-smoke-particles": "2D 파티클용 연기, 분출, 폭발 스프라이트 70장입니다. Kenney Particle Pack과는 다른 세트입니다.",
     "oga-2d-explosion": "Sinestesia의 프레임별 2D 폭발 시트입니다. 애니메이션 4종, 512px 프레임, 투명 PNG 아틀라스입니다.",
-    "kaykit-character-animations": "현재 KayKit 휴머노이드 애니메이션(대기, 걷기, 달리기, 점프, 공격)으로 FBX/glTF입니다. 이미 수록된 구버전 팩이 아닙니다."
+    "kaykit-character-animations": "현재 KayKit 휴머노이드 애니메이션(대기, 걷기, 달리기, 점프, 공격)으로 FBX/glTF입니다. 이미 수록된 구버전 팩이 아닙니다.",
+    "kenney-scribble-planes": "탑다운/슈팅용 낙서풍 64x64 항공기 스프라이트 110개입니다. 2026-11-15 공개.",
+    "kenney-retro-textures-liminal": "PS1 풍 실내 텍스처 100장 이상(벽지, 타일, 문, 천장. backrooms 풍)입니다. 2026-11-22 공개, 1.1 업데이트는 2026-12-01.",
+    "kenney-retro-textures-fantasy": "레트로 판타지 마을용 텍스처 115장입니다. 2026-01-15 공개.",
+    "kenney-animated-characters-survivors": "애니메이션이 있는 로우폴리 생존자·좀비 캐릭터 8개로 3D 프로토타입에 맞습니다. 2019-11-05 공개.",
+    "kenney-scribble-platformer": "낙서풍 64x64 플랫포머 스프라이트 100개입니다. 2020-03-10 공개.",
+    "kenney-scribble-platformer-expansion": "낙서풍 플랫포머용 추가 64x64 스프라이트 70개입니다. 2026-08-24 공개.",
+    "kenney-cube-pets": "애니메이션이 있는 큐브풍 반려동물 24개(개, 고양이 등)입니다. 2026-03-13 공개, 2.0 업데이트는 2026-03-26.",
+    "kenney-pattern-pack-extra": "VFX와 머티리얼용 심리스 256x256 패턴 텍스처 80장입니다. 2026-08-10 공개, 1.1 업데이트는 2026-08-13.",
+    "kenney-tiny-factory": "공장·컨베이어·창고용 16x16 픽셀 타일 130개입니다. 2026-09-08 공개.",
+    "kenney-tiny-city": "도시·건물용 16x16 픽셀 타일 130개입니다. 2026-10-19 공개.",
+    "pvfx-foundry": "JSON 메타데이터와 Godot/Unity 임포터가 있는 무료 픽셀아트 VFX 353개(v1.3)입니다. 스프라이트 시트와 메타데이터는 CC0 1.0이며 상업·비상업 게임에 쓸 수 있고 출처 표기는 필요 없습니다.",
+    "rg-poly-medieval-megapack": "로우폴리 중세 프리팹 1,304개(건물, 자연, 부두, 음식, 방책, 도구, 무기 등)입니다. Godot 프로젝트와 FBX, Unity FBX를 제공합니다. 페이지는 생성형 AI를 쓰지 않았다고 명시합니다.",
+    "vuena-free-mega-starter": "무료 76모델 스타터(GLB/FBX)로 소품, 탈것, 리깅된 캐릭터 샘플을 담습니다. 이 항목은 무료 스타터만 해당하며, 유료 Vuena All-in-1/전체 팩은 별도 라이선스입니다. 오크·월넛 텍스처는 Poly Haven CC0입니다."
   },
   "license_summaries": {
     "CC0-1.0": "상업적 이용·수정 가능, 출처 표기 불필요",
@@ -442,5 +455,5 @@
     "pixabay-sfx": "자동 검사에 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다.",
     "blender": "자동 검사에 공식 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다."
   },
-  "source_sha256": "a57171f33adc6d059ced1f3e4ef9906dff2949c550f158a0a8b7160c9ac41ec0"
+  "source_sha256": "71f44e9c0e20f370b90004ecd08153a15e8160e40e455a44762b1062114f0622"
 }

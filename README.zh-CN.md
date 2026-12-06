@@ -6,11 +6,11 @@
 
 原创头图：开局一把木剑，素材全靠捡。
 
-**320 项资源 · 15 个分类 · 5 种语言。** 面向独立游戏开发，对比原项目预览、实际使用条件和来源。收录素材包、工具及代码示例，并非每项都可直接下载或免费商用。
+**333 项资源 · 15 个分类 · 5 种语言。** 面向独立游戏开发，对比原项目预览、实际使用条件和来源。收录素材包、工具及代码示例，并非每项都可直接下载或免费商用。
 
 ## 按开发需求找素材
 
-[2D 精灵、像素画与 3D 模型 (35)](#3d-模型与-2d-素材) · [游戏 UI、图标与 HUD (23)](#ui图标与-hud) · [PBR 纹理与材质 (9)](#贴图与材质) · [音效与游戏音频 (22)](#音效与音频) · [VFX、粒子与着色器 (21)](#特效粒子与着色器) · [绑定、动画与动作捕捉 (27)](#动画与动捕)
+[2D 精灵、像素画与 3D 模型 (42)](#3d-模型与-2d-素材) · [游戏 UI、图标与 HUD (23)](#ui图标与-hud) · [PBR 纹理与材质 (12)](#贴图与材质) · [音效与游戏音频 (22)](#音效与音频) · [VFX、粒子与着色器 (22)](#特效粒子与着色器) · [绑定、动画与动作捕捉 (29)](#动画与动捕)
 
 > ⚠️ 搜到的疑似盗版、破解、付费素材二次分发、刷星或恶意软件仓库单独列在 [WARNING.zh-CN.md](WARNING.zh-CN.md)，用于避坑，请勿使用。
 
@@ -18,18 +18,18 @@
 
 **[开始浏览素材](#3d-模型与-2d-素材)** · [参与贡献](CONTRIBUTING.md)
 
-每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-11-21 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](docs/discovery.md)。
+每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-06 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](docs/discovery.md)。
 
 手机浏览：表格可左右滑动，保留项目、许可与用途对照。
 
-- [3D 模型与 2D 素材](#3d-模型与-2d-素材) (35)
+- [3D 模型与 2D 素材](#3d-模型与-2d-素材) (42)
 - [UI、图标与 HUD](#ui图标与-hud) (23)
-- [贴图与材质](#贴图与材质) (9)
+- [贴图与材质](#贴图与材质) (12)
 - [音效与音频](#音效与音频) (22)
 - [字体](#字体) (15)
-- [特效、粒子与着色器](#特效粒子与着色器) (21)
+- [特效、粒子与着色器](#特效粒子与着色器) (22)
 - [技能 / 施法 / 战斗演示](#技能--施法--战斗演示) (15)
-- [动画与动捕](#动画与动捕) (27)
+- [动画与动捕](#动画与动捕) (29)
 - [物理](#物理) (21)
 - [游戏 AI 与寻路](#游戏-ai-与寻路) (13)
 - [程序化生成](#程序化生成) (21)
@@ -43,7 +43,7 @@
 - 只收在项目或官网上写清许可证的来源。按素材单独授权的会标明，使用前请逐个确认。
 - 不收盗版、破解或刷星的仓库（看过 star、fork 和活跃度），不收已归档且不可用的仓库。
 - 自动检查报告失效、被拦截或超时的来源；警告不等于已验证可达。
-- 许可证按清单快照 2026-11-12 核实；后续新增至 2026-11-21。较旧条目未在该较晚日期重新核验。GitHub 仓库看 API 的 `license` 字段，网站看每行链接的官方许可页。
+- 许可证按清单快照 2026-11-12 核实；后续新增至 2026-12-06。较旧条目未在该较晚日期重新核验。GitHub 仓库看 API 的 `license` 字段，网站看每行链接的官方许可页。
 - 预览优先引用原项目图片并署名。这里展示不等于授予再使用权，请按原始素材条款使用。头图和分类插画为生成图；缺少真实预览会明确说明，不用虚构效果替代。
 
 ## 3D 模型与 2D 素材
@@ -68,7 +68,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>图片来源：项目 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16x16 像素 Roguelike 角色精灵，含装备和服饰。 |
 
 <details>
-<summary>展开其余 20 项</summary>
+<summary>展开其余 27 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -92,6 +92,13 @@
 | [KayKit Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDc4LnBuZw==/original/ZtGJzA.png" alt="KayKit Dungeon Pack" width="160"><br><sub>图片来源：项目 [KayKit Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-dungeon-pack))</sub> | Kay Lousberg 的模块化低多边形地城：200+ 面墙、地板、楼梯、门和道具，FBX/glTF/OBJ。额外与源文件档收费。 |
 | [KayKit Adventurers](https://kaylousberg.itch.io/kaykit-adventurers)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDU1LnBuZw==/original/bTqYqb.png" alt="KayKit Adventurers" width="160"><br><sub>图片来源：项目 [KayKit Adventurers](https://kaylousberg.itch.io/kaykit-adventurers)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-adventurers))</sub> | 已绑定的 KayKit 低多边形冒险者（骑士、盗贼、法师等），FBX/glTF，适合第三人称或地城原型。 |
 | [Kenney Nature Kit](https://kenney.nl/assets/nature-kit)<br><img src="https://kenney.nl/media/pages/assets/nature-kit/2d81fc716e-1677698893/preview.png" alt="Kenney Nature Kit" width="160"><br><sub>图片来源：项目 [Kenney Nature Kit](https://kenney.nl/assets/nature-kit)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 330 个低多边形树木、岩石和植被部件，适合搭室外 3D 场景。 |
+| [Kenney Scribble Planes](https://kenney.nl/assets/scribble-planes)<br><img src="https://kenney.nl/media/pages/assets/scribble-planes/a56cad99c7-1794782043/sample.png" alt="Kenney Scribble Planes" width="160"><br><sub>图片来源：项目 [Kenney Scribble Planes](https://kenney.nl/assets/scribble-planes)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/scribble-planes))</sub> | 110 张涂鸦风 64x64 俯视飞机/弹幕射击精灵图，2026-11-15 发布。 |
+| [Kenney Scribble Platformer](https://kenney.nl/assets/scribble-platformer)<br><img src="https://kenney.nl/media/pages/assets/scribble-platformer/d6a0e3a9ac-1674932930/sample.png" alt="Kenney Scribble Platformer" width="160"><br><sub>图片来源：项目 [Kenney Scribble Platformer](https://kenney.nl/assets/scribble-platformer)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/scribble-platformer))</sub> | 100 张涂鸦风 64x64 平台跳跃精灵图，2020-03-10 发布。 |
+| [Kenney Scribble Platformer Expansion](https://kenney.nl/assets/scribble-platformer-expansion)<br><img src="https://kenney.nl/media/pages/assets/scribble-platformer-expansion/d99897f3c7-1787574403/sample.png" alt="Kenney Scribble Platformer Expansion" width="160"><br><sub>图片来源：项目 [Kenney Scribble Platformer Expansion](https://kenney.nl/assets/scribble-platformer-expansion)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/scribble-platformer-expansion))</sub> | 70 张额外的涂鸦风 64x64 平台跳跃精灵图，2026-08-24 发布。 |
+| [Kenney Tiny Factory](https://kenney.nl/assets/tiny-factory)<br><img src="https://kenney.nl/media/pages/assets/tiny-factory/367deb9f42-1788860854/sample.png" alt="Kenney Tiny Factory" width="160"><br><sub>图片来源：项目 [Kenney Tiny Factory](https://kenney.nl/assets/tiny-factory)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-factory))</sub> | 130 张 16x16 像素工厂、传送带与仓库图块，2026-09-08 发布。 |
+| [Kenney Tiny City](https://kenney.nl/assets/tiny-city)<br><img src="https://kenney.nl/media/pages/assets/tiny-city/75846f7f9d-1791720761/sample.png" alt="Kenney Tiny City" width="160"><br><sub>图片来源：项目 [Kenney Tiny City](https://kenney.nl/assets/tiny-city)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-city))</sub> | 130 张 16x16 像素城市与建筑图块，2026-10-19 发布。 |
+| [Medieval Megapack - Low Poly](https://rg-poly.itch.io/medieval-megapack-low-poly)<br><img src="https://img.itch.zone/aW1nLzIwOTYwMjIyLmpwZw==/original/yY1I8X.jpg" alt="Medieval Megapack - Low Poly" width="160"><br><sub>图片来源：项目 [Medieval Megapack - Low Poly](https://rg-poly.itch.io/medieval-megapack-low-poly)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://rg-poly.itch.io/medieval-megapack-low-poly))</sub> | 1,304 个低多边形中世纪预制件（建筑、自然、码头、食物、栅栏、工具、武器等），提供 Godot 项目以及 FBX 与 Unity FBX。页面写明未使用生成式 AI。 |
+| [Vuena Free Mega Starter](https://vuena.itch.io/vuena-free-mega-starter)<br><img src="https://img.itch.zone/aW1nLzMyMTMzMjM5LnBuZw==/original/DVlbQZ.png" alt="Vuena Free Mega Starter" width="160"><br><sub>图片来源：项目 [Vuena Free Mega Starter](https://vuena.itch.io/vuena-free-mega-starter)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://vuena.itch.io/vuena-free-mega-starter))</sub> | 免费 76 模型入门包（GLB/FBX），含道具、载具与绑定角色样例。本条只收录该免费入门包；付费 Vuena All-in-1 / 完整包另有授权。橡木与胡桃木贴图来自 Poly Haven CC0。 |
 
 </details>
 
@@ -148,6 +155,9 @@
 | [TextureCan](https://www.texturecan.com/)<br><img src="https://www.texturecan.com/img/textures/bricks_0001/bricks_0001_1200.jpg" alt="TextureCan" width="160"><br><sub>图片来源：项目 [TextureCan](https://www.texturecan.com/details/1/)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://www.texturecan.com/terms/))</sub> | 650+ 套免费 PBR 贴图（砖墙、金属、木材、织物、地面等）并附预览图；条款页写明贴图为 CC0 1.0。 |
 | [3DTextures.me](https://3dtextures.me/)<br><img src="https://i0.wp.com/3dtextures.me/wp-content/uploads/2026/11/Material_2005.png" alt="3DTextures.me" width="160"><br><sub>图片来源：项目 [3DTextures.me](https://3dtextures.me/)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://3dtextures.me/about/))</sub> | Katsukagi 的无缝 PBR 材质，面向 Blender、Unreal、Unity 与 Godot；关于页写明站内贴图均为 CC0。 |
 | [Kenney Prototype Textures](https://kenney.nl/assets/prototype-textures)<br><img src="https://kenney.nl/media/pages/assets/prototype-textures/25b7a81022-1677578300/preview.png" alt="Kenney Prototype Textures" width="160"><br><sub>图片来源：项目 [Kenney Prototype Textures](https://kenney.nl/assets/prototype-textures)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 75 张原型网格与色块贴图，适合在定稿美术前做白盒关卡。 |
+| [Kenney Retro Textures Liminal](https://kenney.nl/assets/retro-textures-liminal)<br><img src="https://kenney.nl/media/pages/assets/retro-textures-liminal/f86b83356b-1796158179/sample.png" alt="Kenney Retro Textures Liminal" width="160"><br><sub>图片来源：项目 [Kenney Retro Textures Liminal](https://kenney.nl/assets/retro-textures-liminal)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/retro-textures-liminal))</sub> | 100 多张 PS1 风格室内贴图（墙纸、地砖、门、天花板；类似 backrooms）；2026-11-22 发布，1.1 更新于 2026-12-01。 |
+| [Kenney Retro Textures Fantasy](https://kenney.nl/assets/retro-textures-fantasy)<br><img src="https://kenney.nl/media/pages/assets/retro-textures-fantasy/1ac0cad8d6-1768475452/sample.png" alt="Kenney Retro Textures Fantasy" width="160"><br><sub>图片来源：项目 [Kenney Retro Textures Fantasy](https://kenney.nl/assets/retro-textures-fantasy)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/retro-textures-fantasy))</sub> | 115 张复古奇幻城镇贴图，适合室内与街道，2026-01-15 发布。 |
+| [Kenney Pattern Pack Extra](https://kenney.nl/assets/pattern-pack-extra)<br><img src="https://kenney.nl/media/pages/assets/pattern-pack-extra/f17ae7862d-1786358091/preview.png" alt="Kenney Pattern Pack Extra" width="160"><br><sub>图片来源：项目 [Kenney Pattern Pack Extra](https://kenney.nl/assets/pattern-pack-extra)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/pattern-pack-extra))</sub> | 80 张无缝 256x256 图案贴图，适合特效与材质；2026-08-10 发布，1.1 更新于 2026-08-13。 |
 
 ## 音效与音频
 
@@ -229,7 +239,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>图片来源：项目 [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>项目标识，非素材效果</sub><br><sub>GitHub ★ 311</sub> | 所列内容/权重仅限非商用，须署名；改编沿用同许可<br><sub>([MIT（代码）/ CC-BY-NC-SA-4.0（美术）](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | Godot 4 开源风格化天空着色器，含太阳、月亮、云和星空。 |
 
 <details>
-<summary>展开其余 6 项</summary>
+<summary>展开其余 7 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -239,6 +249,7 @@
 | [Godot Shaders](https://godotshaders.com/)<br><img src="https://godotshaders.com/wp-content/uploads/2026/11/shine_cover-1024x576.png" alt="Godot Shaders" width="160"><br><sub>图片来源：项目 [Godot Shaders](https://godotshaders.com/)</sub><br><sub>热度暂无可比数据</sub> | 逐项查素材或组件条件后使用<br><sub>([按着色器单独授权（CC0 / MIT / GPL-3.0）；配图不在授权内](https://godotshaders.com/license/))</sub> | Godot 着色器社区库；每个帖子标明许可证，只覆盖代码。 |
 | [Kenney Smoke Particles](https://kenney.nl/assets/smoke-particles)<br><img src="https://kenney.nl/media/pages/assets/smoke-particles/0e73ec90dd-1677695164/preview.png" alt="Kenney Smoke Particles" width="160"><br><sub>图片来源：项目 [Kenney Smoke Particles](https://kenney.nl/assets/smoke-particles)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 70 张烟雾、气团和爆炸精灵，给 2D 粒子系统用；与 Kenney Particle Pack 是另一套。 |
 | [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)<br><img src="https://opengameart.org/sites/default/files/i1kMVZ.png" alt="2D Explosion Animations" width="160"><br><sub>图片来源：项目 [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://opengameart.org/content/2d-explosion-animations-frame-by-frame))</sub> | Sinestesia 的逐帧 2D 爆炸图集：4 组动画，512px 帧，带透明通道的 PNG 图集。 |
+| [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)<br><img src="https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png" alt="PVFX Foundry" width="160"><br><sub>图片来源：项目 [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://nerijs.itch.io/pvfx-foundry))</sub> | 353 套免费像素风特效，附 JSON 元数据及 Godot/Unity 导入器（v1.3）。图集与元数据为 CC0 1.0，可用于商业与非商业游戏，免署名。 |
 
 </details>
 
@@ -286,7 +297,7 @@
 | [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)<br><img src="https://dragonbones.github.io/demo/demos.jpg" alt="DragonBones/DragonBonesJS" width="160"><br><sub>图片来源：项目 [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)</sub><br><sub>GitHub ★ 862</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/DragonBones/DragonBonesJS))</sub> | DragonBones 2D 骨骼动画的 JavaScript 运行时（支持 Pixi、Phaser、Egret 等）。 |
 
 <details>
-<summary>展开其余 12 项</summary>
+<summary>展开其余 14 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -296,12 +307,14 @@
 | [Rokoko/rokoko-studio-live-blender](https://github.com/Rokoko/rokoko-studio-live-blender)<br><img src="https://i.imgur.com/p4uVZBx.png" alt="Rokoko/rokoko-studio-live-blender" width="160"><br><sub>图片来源：项目 [Rokoko/rokoko-studio-live-blender](https://github.com/Rokoko/rokoko-studio-live-blender)</sub><br><sub>GitHub ★ 516</sub> | 可商用；分发时履行库源码及替换义务<br><sub>([LGPL-3.0](https://github.com/Rokoko/rokoko-studio-live-blender))</sub> | Blender 插件：从 Rokoko Studio 实时接收动捕并重定向到你的骨架上。 |
 | [Wasserwecken/bvhio](https://github.com/Wasserwecken/bvhio)<br>[未找到可用原图 · 查看项目](https://github.com/Wasserwecken/bvhio)<br><sub>GitHub ★ 70</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/Wasserwecken/bvhio))</sub> | Python 库，读写、编辑和创建 BVH 动作文件，支持层级变换。 |
 | [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html)<br><img src="https://quaternius.com/assets/images/fullres/universalanimationlibrary.jpg" alt="Quaternius Universal Animation Library" width="160"><br><sub>图片来源：项目 [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/universalanimationlibrary.html))</sub> | 120+ 人形动画（移动、战斗、表情动作），通用骨骼，可在 Unity、Unreal、Godot 里重定向。 |
-| [Kenney Animated Characters](https://kenney.nl/assets/animated-characters-1)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-protagonists/98921ae406-1674931821/preview.png" alt="Kenney Animated Characters" width="160"><br><sub>图片来源：项目 [Kenney Animated Characters](https://kenney.nl/assets/animated-characters-1)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-1))</sub> | 带骨骼和动画的低多边形角色，适合快速做 3D 原型。 |
+| [Kenney Animated Characters Protagonists](https://kenney.nl/assets/animated-characters-protagonists)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-protagonists/fca55ae0ec-1796037483/sample.png" alt="Kenney Animated Characters Protagonists" width="160"><br><sub>图片来源：项目 [Kenney Animated Characters Protagonists](https://kenney.nl/assets/animated-characters-protagonists)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-protagonists))</sub> | Animated Characters Protagonists：4 种体型、5 套皮肤、10 组动画，提供 FBX 与 GLB；1.2 更新于 2026-11-30。与旧地址 animated-characters-1 为同一包。 |
 | [KayKit Character Animations (legacy)](https://kaylousberg.itch.io/kaykit-animations)<br><img src="https://img.itch.zone/aW1nLzUwNjY5NTMuZ2lm/original/Ce42Z1.gif" alt="KayKit Character Animations (legacy)" width="160"><br><sub>图片来源：项目 [KayKit Character Animations (legacy)](https://kaylousberg.itch.io/kaykit-animations)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-animations))</sub> | 旧版 KayKit 低多边形角色的动画集：待机、走、跑、跳、攀爬、攻击等；已不再更新。 |
 | [Blender Studio — Rain rig](https://studio.blender.org/characters/rain/v3/)<br><img src="https://studio.blender.org/files/public/thumbnail/ee/a7/eea73e55dba1cea31c09848df6a794b2-4_m.webp" alt="Blender Studio — Rain rig" width="160"><br><sub>图片来源：项目 [Blender Studio — Rain rig](https://studio.blender.org/characters/rain/v3/)</sub><br><sub>热度暂无可比数据</sub> | 可商用，须署名<br><sub>([CC-BY（需署名）](https://studio.blender.org/characters/rain/v3/))</sub> | Rain：Blender Studio 免费角色绑定，用来学习和练习动画。 |
 | [Blender Studio — Snow rig](https://studio.blender.org/characters/snow/v4/)<br><img src="https://studio.blender.org/files/public/thumbnail/ba/0f/ba0fe6d810333b1d73c1c359e4dc03cb-6_m.webp" alt="Blender Studio — Snow rig" width="160"><br><sub>图片来源：项目 [Blender Studio — Snow rig](https://studio.blender.org/characters/snow/v4/)</sub><br><sub>热度暂无可比数据</sub> | 可商用，须署名<br><sub>([CC-BY（需署名）](https://studio.blender.org/characters/snow/v4/))</sub> | Snow：Blender Studio 免费角色绑定，用来学习和练习动画。 |
 | [Blender Studio — Vincent rig](https://studio.blender.org/characters/vincent/v2/)<br><img src="https://studio.blender.org/files/public/thumbnail/de/dc/dedc9ffd643bbcbf15b6b540c44e1895_m.webp" alt="Blender Studio — Vincent rig" width="160"><br><sub>图片来源：项目 [Blender Studio — Vincent rig](https://studio.blender.org/characters/vincent/v2/)</sub><br><sub>热度暂无可比数据</sub> | 可商用，须署名<br><sub>([CC-BY（需署名）](https://studio.blender.org/characters/vincent/v2/))</sub> | Vincent：Blender Studio 卡通角色绑定，用来练动画。 |
 | [KayKit Character Animations](https://kaylousberg.itch.io/kaykit-character-animations)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDY4LnBuZw==/original/o9MdWs.png" alt="KayKit Character Animations" width="160"><br><sub>图片来源：项目 [KayKit Character Animations](https://kaylousberg.itch.io/kaykit-character-animations)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-character-animations))</sub> | 现行 KayKit 人形动画集（待机、走、跑、跳、攻击），FBX/glTF；不是已收录的旧版动画包。 |
+| [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-survivors/de34934a09-1674931680/preview.png" alt="Kenney Animated Characters Survivors" width="160"><br><sub>图片来源：项目 [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-survivors))</sub> | 8 个带动画的低多边形幸存者与丧尸角色，适合 3D 原型，2019-11-05 发布。 |
+| [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)<br><img src="https://kenney.nl/media/pages/assets/cube-pets/c97e02d815-1774520248/preview.png" alt="Kenney Cube Pets" width="160"><br><sub>图片来源：项目 [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/cube-pets))</sub> | 24 个带动画的方块风宠物（狗、猫等）；2026-03-13 发布，2.0 更新于 2026-03-26。 |
 
 </details>
 

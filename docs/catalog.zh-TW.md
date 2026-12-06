@@ -12,18 +12,18 @@
 
 **[瀏覽素材表格](#3d-模型與-2d-精靈圖)** · [參與貢獻](../CONTRIBUTING.md)
 
-每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-11-21 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](discovery.md)。
+每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-12-06 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](discovery.md)。
 
 使用手機時可左右滑動表格，比較專案、授權與用途。
 
-- [3D 模型與 2D 精靈圖](#3d-模型與-2d-精靈圖) (35)
+- [3D 模型與 2D 精靈圖](#3d-模型與-2d-精靈圖) (42)
 - [UI、圖示與 HUD](#ui圖示與-hud) (23)
-- [貼圖與材質](#貼圖與材質) (9)
+- [貼圖與材質](#貼圖與材質) (12)
 - [音效與音訊](#音效與音訊) (22)
 - [字型](#字型) (15)
-- [視覺特效、粒子與著色器](#視覺特效粒子與著色器) (21)
+- [視覺特效、粒子與著色器](#視覺特效粒子與著色器) (22)
 - [技能、施法與戰鬥範例](#技能施法與戰鬥範例) (15)
-- [動畫與動作擷取](#動畫與動作擷取) (27)
+- [動畫與動作擷取](#動畫與動作擷取) (29)
 - [物理模擬](#物理模擬) (21)
 - [遊戲 AI 與路徑搜尋](#遊戲-ai-與路徑搜尋) (13)
 - [程序生成](#程序生成) (21)
@@ -37,7 +37,7 @@
 - 只收錄在專案或官方網站明確標示授權的來源。逐項授權的素材會特別註明，使用前請逐一確認。
 - 不收錄盜版、破解或灌星儲存庫；已檢查星標、Fork 與活動情形，也排除已封存或無法使用的來源。
 - 自動檢查會回報失效連結、阻擋機器人或逾時的來源；警告不代表來源已確認可正常存取。
-- 授權依清單快照 2026-11-12 核對；後續新增至 2026-11-21。較舊項目未在該較晚日期重新核驗。GitHub 專案看 API 的 `license` 欄位，網站看各列連結的官方授權頁。
+- 授權依清單快照 2026-11-12 核對；後續新增至 2026-12-06。較舊項目未在該較晚日期重新核驗。GitHub 專案看 API 的 `license` 欄位，網站看各列連結的官方授權頁。
 - 預覽圖連結至原專案並標示出處。此處展示不代表授予再利用權，請確認連結中的素材條款。頭圖與分類插畫為生成圖；缺少原始預覽時會明確標示，不以虛構效果替代。
 
 ## 3D 模型與 2D 精靈圖
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>圖片出處：專案 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16×16 像素 Roguelike 角色精靈圖，附裝備與服裝。 |
 
 <details>
-<summary>展開其餘 20 項</summary>
+<summary>展開其餘 27 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
@@ -86,6 +86,13 @@
 | [KayKit Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDc4LnBuZw==/original/ZtGJzA.png" alt="KayKit Dungeon Pack" width="160"><br><sub>圖片出處：專案 [KayKit Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-dungeon-pack))</sub> | Kay Lousberg 的模組化低多邊形地城：200+ 面牆、地板、樓梯、門與道具，FBX／glTF／OBJ。額外與原始檔方案需付費。 |
 | [KayKit Adventurers](https://kaylousberg.itch.io/kaykit-adventurers)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDU1LnBuZw==/original/bTqYqb.png" alt="KayKit Adventurers" width="160"><br><sub>圖片出處：專案 [KayKit Adventurers](https://kaylousberg.itch.io/kaykit-adventurers)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-adventurers))</sub> | 已綁定的 KayKit 低多邊形冒險者（騎士、盜賊、法師等），FBX／glTF，適合第三人稱或地城原型。 |
 | [Kenney Nature Kit](https://kenney.nl/assets/nature-kit)<br><img src="https://kenney.nl/media/pages/assets/nature-kit/2d81fc716e-1677698893/preview.png" alt="Kenney Nature Kit" width="160"><br><sub>圖片出處：專案 [Kenney Nature Kit](https://kenney.nl/assets/nature-kit)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 330 個低多邊形樹木、岩石與植栽部件，適合搭室外 3D 場景。 |
+| [Kenney Scribble Planes](https://kenney.nl/assets/scribble-planes)<br><img src="https://kenney.nl/media/pages/assets/scribble-planes/a56cad99c7-1794782043/sample.png" alt="Kenney Scribble Planes" width="160"><br><sub>圖片出處：專案 [Kenney Scribble Planes](https://kenney.nl/assets/scribble-planes)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/scribble-planes))</sub> | 110 張塗鴉風 64x64 俯視飛機／彈幕射擊精靈圖，2026-11-15 發布。 |
+| [Kenney Scribble Platformer](https://kenney.nl/assets/scribble-platformer)<br><img src="https://kenney.nl/media/pages/assets/scribble-platformer/d6a0e3a9ac-1674932930/sample.png" alt="Kenney Scribble Platformer" width="160"><br><sub>圖片出處：專案 [Kenney Scribble Platformer](https://kenney.nl/assets/scribble-platformer)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/scribble-platformer))</sub> | 100 張塗鴉風 64x64 平台跳躍精靈圖，2020-03-10 發布。 |
+| [Kenney Scribble Platformer Expansion](https://kenney.nl/assets/scribble-platformer-expansion)<br><img src="https://kenney.nl/media/pages/assets/scribble-platformer-expansion/d99897f3c7-1787574403/sample.png" alt="Kenney Scribble Platformer Expansion" width="160"><br><sub>圖片出處：專案 [Kenney Scribble Platformer Expansion](https://kenney.nl/assets/scribble-platformer-expansion)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/scribble-platformer-expansion))</sub> | 70 張額外的塗鴉風 64x64 平台跳躍精靈圖，2026-08-24 發布。 |
+| [Kenney Tiny Factory](https://kenney.nl/assets/tiny-factory)<br><img src="https://kenney.nl/media/pages/assets/tiny-factory/367deb9f42-1788860854/sample.png" alt="Kenney Tiny Factory" width="160"><br><sub>圖片出處：專案 [Kenney Tiny Factory](https://kenney.nl/assets/tiny-factory)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-factory))</sub> | 130 張 16x16 像素工廠、輸送帶與倉庫圖塊，2026-09-08 發布。 |
+| [Kenney Tiny City](https://kenney.nl/assets/tiny-city)<br><img src="https://kenney.nl/media/pages/assets/tiny-city/75846f7f9d-1791720761/sample.png" alt="Kenney Tiny City" width="160"><br><sub>圖片出處：專案 [Kenney Tiny City](https://kenney.nl/assets/tiny-city)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-city))</sub> | 130 張 16x16 像素城市與建築圖塊，2026-10-19 發布。 |
+| [Medieval Megapack - Low Poly](https://rg-poly.itch.io/medieval-megapack-low-poly)<br><img src="https://img.itch.zone/aW1nLzIwOTYwMjIyLmpwZw==/original/yY1I8X.jpg" alt="Medieval Megapack - Low Poly" width="160"><br><sub>圖片出處：專案 [Medieval Megapack - Low Poly](https://rg-poly.itch.io/medieval-megapack-low-poly)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://rg-poly.itch.io/medieval-megapack-low-poly))</sub> | 1,304 個低多邊形中世紀預製件（建築、自然、碼頭、食物、柵欄、工具、武器等），提供 Godot 專案以及 FBX 與 Unity FBX。頁面寫明未使用生成式 AI。 |
+| [Vuena Free Mega Starter](https://vuena.itch.io/vuena-free-mega-starter)<br><img src="https://img.itch.zone/aW1nLzMyMTMzMjM5LnBuZw==/original/DVlbQZ.png" alt="Vuena Free Mega Starter" width="160"><br><sub>圖片出處：專案 [Vuena Free Mega Starter](https://vuena.itch.io/vuena-free-mega-starter)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://vuena.itch.io/vuena-free-mega-starter))</sub> | 免費 76 模型入門包（GLB／FBX），含道具、載具與綁定角色樣例。本條只收錄該免費入門包；付費 Vuena All-in-1／完整包另有授權。橡木與胡桃木貼圖來自 Poly Haven CC0。 |
 
 </details>
 
@@ -142,6 +149,9 @@
 | [TextureCan](https://www.texturecan.com/)<br><img src="https://www.texturecan.com/img/textures/bricks_0001/bricks_0001_1200.jpg" alt="TextureCan" width="160"><br><sub>圖片出處：專案 [TextureCan](https://www.texturecan.com/details/1/)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://www.texturecan.com/terms/))</sub> | 650+ 套免費 PBR 貼圖（磚牆、金屬、木材、織物、地面等）並附預覽圖；條款頁寫明貼圖為 CC0 1.0。 |
 | [3DTextures.me](https://3dtextures.me/)<br><img src="https://i0.wp.com/3dtextures.me/wp-content/uploads/2026/11/Material_2005.png" alt="3DTextures.me" width="160"><br><sub>圖片出處：專案 [3DTextures.me](https://3dtextures.me/)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://3dtextures.me/about/))</sub> | Katsukagi 的無縫 PBR 材質，適用 Blender、Unreal、Unity 與 Godot；關於頁寫明站內貼圖均為 CC0。 |
 | [Kenney Prototype Textures](https://kenney.nl/assets/prototype-textures)<br><img src="https://kenney.nl/media/pages/assets/prototype-textures/25b7a81022-1677578300/preview.png" alt="Kenney Prototype Textures" width="160"><br><sub>圖片出處：專案 [Kenney Prototype Textures](https://kenney.nl/assets/prototype-textures)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 75 張原型網格與色塊貼圖，適合在定稿美術前做白盒關卡。 |
+| [Kenney Retro Textures Liminal](https://kenney.nl/assets/retro-textures-liminal)<br><img src="https://kenney.nl/media/pages/assets/retro-textures-liminal/f86b83356b-1796158179/sample.png" alt="Kenney Retro Textures Liminal" width="160"><br><sub>圖片出處：專案 [Kenney Retro Textures Liminal](https://kenney.nl/assets/retro-textures-liminal)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/retro-textures-liminal))</sub> | 100 多張 PS1 風格室內貼圖（壁紙、磁磚、門、天花板；類似 backrooms）；2026-11-22 發布，1.1 更新於 2026-12-01。 |
+| [Kenney Retro Textures Fantasy](https://kenney.nl/assets/retro-textures-fantasy)<br><img src="https://kenney.nl/media/pages/assets/retro-textures-fantasy/1ac0cad8d6-1768475452/sample.png" alt="Kenney Retro Textures Fantasy" width="160"><br><sub>圖片出處：專案 [Kenney Retro Textures Fantasy](https://kenney.nl/assets/retro-textures-fantasy)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/retro-textures-fantasy))</sub> | 115 張復古奇幻城鎮貼圖，適合室內與街道，2026-01-15 發布。 |
+| [Kenney Pattern Pack Extra](https://kenney.nl/assets/pattern-pack-extra)<br><img src="https://kenney.nl/media/pages/assets/pattern-pack-extra/f17ae7862d-1786358091/preview.png" alt="Kenney Pattern Pack Extra" width="160"><br><sub>圖片出處：專案 [Kenney Pattern Pack Extra](https://kenney.nl/assets/pattern-pack-extra)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/pattern-pack-extra))</sub> | 80 張無縫 256x256 圖案貼圖，適合視覺特效與材質；2026-08-10 發布，1.1 更新於 2026-08-13。 |
 
 ## 音效與音訊
 
@@ -223,7 +233,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>圖片出處：專案 [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 311</sub> | 所列內容／權重僅限非商用，須署名；改作須沿用相同授權<br><sub>([MIT (code) / CC-BY-NC-SA-4.0 (art)](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | 開放原始碼的 Godot 4 風格化天空著色器，含太陽、月亮、雲層與星星。 |
 
 <details>
-<summary>展開其餘 6 項</summary>
+<summary>展開其餘 7 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
@@ -233,6 +243,7 @@
 | [Godot Shaders](https://godotshaders.com/)<br><img src="https://godotshaders.com/wp-content/uploads/2026/11/shine_cover-1024x576.png" alt="Godot Shaders" width="160"><br><sub>圖片出處：專案 [Godot Shaders](https://godotshaders.com/)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 使用前逐項確認素材或元件的授權條件<br><sub>([Per shader (CC0 / MIT / GPL-3.0); images not covered](https://godotshaders.com/license/))</sub> | Godot 著色器社群資料庫；每篇貼文會標示授權，僅涵蓋程式碼，不含圖片。 |
 | [Kenney Smoke Particles](https://kenney.nl/assets/smoke-particles)<br><img src="https://kenney.nl/media/pages/assets/smoke-particles/0e73ec90dd-1677695164/preview.png" alt="Kenney Smoke Particles" width="160"><br><sub>圖片出處：專案 [Kenney Smoke Particles](https://kenney.nl/assets/smoke-particles)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 70 張煙霧、氣團與爆炸精靈圖，給 2D 粒子系統使用；與 Kenney Particle Pack 是另一套。 |
 | [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)<br><img src="https://opengameart.org/sites/default/files/i1kMVZ.png" alt="2D Explosion Animations" width="160"><br><sub>圖片出處：專案 [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://opengameart.org/content/2d-explosion-animations-frame-by-frame))</sub> | Sinestesia 的逐幀 2D 爆炸圖集：4 組動畫，512px 幀，含透明通道的 PNG 圖集。 |
+| [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)<br><img src="https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png" alt="PVFX Foundry" width="160"><br><sub>圖片出處：專案 [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://nerijs.itch.io/pvfx-foundry))</sub> | 353 套免費像素風特效，附 JSON 中繼資料及 Godot／Unity 匯入器（v1.3）。圖集與中繼資料為 CC0 1.0，可用於商業與非商業遊戲，免署名。 |
 
 </details>
 
@@ -280,7 +291,7 @@
 | [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)<br><img src="https://dragonbones.github.io/demo/demos.jpg" alt="DragonBones/DragonBonesJS" width="160"><br><sub>圖片出處：專案 [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)</sub><br><sub>GitHub ★ 862</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/DragonBones/DragonBonesJS))</sub> | DragonBones 2D 骨骼動畫的 JavaScript 執行環境，支援 Pixi、Phaser、Egret 等。 |
 
 <details>
-<summary>展開其餘 12 項</summary>
+<summary>展開其餘 14 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
@@ -290,12 +301,14 @@
 | [Rokoko/rokoko-studio-live-blender](https://github.com/Rokoko/rokoko-studio-live-blender)<br><img src="https://i.imgur.com/p4uVZBx.png" alt="Rokoko/rokoko-studio-live-blender" width="160"><br><sub>圖片出處：專案 [Rokoko/rokoko-studio-live-blender](https://github.com/Rokoko/rokoko-studio-live-blender)</sub><br><sub>GitHub ★ 516</sub> | 可商用；散布時須依規定提供函式庫修改內容與原始碼<br><sub>([LGPL-3.0](https://github.com/Rokoko/rokoko-studio-live-blender))</sub> | Blender 擴充套件，可接收 Rokoko Studio 即時動作擷取串流，並重定向至你的骨架。 |
 | [Wasserwecken/bvhio](https://github.com/Wasserwecken/bvhio)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/Wasserwecken/bvhio)<br><sub>GitHub ★ 70</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/Wasserwecken/bvhio))</sub> | Python 函式庫，可透過階層式變換讀寫、編輯及建立 BVH 動作檔案。 |
 | [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html)<br><img src="https://quaternius.com/assets/images/fullres/universalanimationlibrary.jpg" alt="Quaternius Universal Animation Library" width="160"><br><sub>圖片出處：專案 [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/universalanimationlibrary.html))</sub> | 超過 120 組共用骨架的人形動畫，含移動、戰鬥與情緒動作，可在 Unity、Unreal 與 Godot 中重定向。 |
-| [Kenney Animated Characters](https://kenney.nl/assets/animated-characters-1)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-protagonists/98921ae406-1674931821/preview.png" alt="Kenney Animated Characters" width="160"><br><sub>圖片出處：專案 [Kenney Animated Characters](https://kenney.nl/assets/animated-characters-1)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-1))</sub> | 已綁定骨架並附動畫的低多邊形角色，適合快速製作 3D 原型。 |
+| [Kenney Animated Characters Protagonists](https://kenney.nl/assets/animated-characters-protagonists)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-protagonists/fca55ae0ec-1796037483/sample.png" alt="Kenney Animated Characters Protagonists" width="160"><br><sub>圖片出處：專案 [Kenney Animated Characters Protagonists](https://kenney.nl/assets/animated-characters-protagonists)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-protagonists))</sub> | Animated Characters Protagonists：4 種體型、5 套皮膚、10 組動畫，提供 FBX 與 GLB；1.2 更新於 2026-11-30。與舊網址 animated-characters-1 為同一包。 |
 | [KayKit Character Animations (legacy)](https://kaylousberg.itch.io/kaykit-animations)<br><img src="https://img.itch.zone/aW1nLzUwNjY5NTMuZ2lm/original/Ce42Z1.gif" alt="KayKit Character Animations (legacy)" width="160"><br><sub>圖片出處：專案 [KayKit Character Animations (legacy)](https://kaylousberg.itch.io/kaykit-animations)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-animations))</sub> | 舊版 KayKit 低多邊形角色動畫集，含待機、走路、跑步、跳躍、攀爬與攻擊等；已停止更新。 |
 | [Blender Studio — Rain rig](https://studio.blender.org/characters/rain/v3/)<br><img src="https://studio.blender.org/files/public/thumbnail/ee/a7/eea73e55dba1cea31c09848df6a794b2-4_m.webp" alt="Blender Studio — Rain rig" width="160"><br><sub>圖片出處：專案 [Blender Studio — Rain rig](https://studio.blender.org/characters/rain/v3/)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用，須署名<br><sub>([CC-BY (credit required)](https://studio.blender.org/characters/rain/v3/))</sub> | Rain：Blender Studio 免費角色骨架，適合學習與練習動畫。 |
 | [Blender Studio — Snow rig](https://studio.blender.org/characters/snow/v4/)<br><img src="https://studio.blender.org/files/public/thumbnail/ba/0f/ba0fe6d810333b1d73c1c359e4dc03cb-6_m.webp" alt="Blender Studio — Snow rig" width="160"><br><sub>圖片出處：專案 [Blender Studio — Snow rig](https://studio.blender.org/characters/snow/v4/)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用，須署名<br><sub>([CC-BY (credit required)](https://studio.blender.org/characters/snow/v4/))</sub> | Snow：Blender Studio 免費角色骨架，適合學習與練習動畫。 |
 | [Blender Studio — Vincent rig](https://studio.blender.org/characters/vincent/v2/)<br><img src="https://studio.blender.org/files/public/thumbnail/de/dc/dedc9ffd643bbcbf15b6b540c44e1895_m.webp" alt="Blender Studio — Vincent rig" width="160"><br><sub>圖片出處：專案 [Blender Studio — Vincent rig](https://studio.blender.org/characters/vincent/v2/)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用，須署名<br><sub>([CC-BY (credit required)](https://studio.blender.org/characters/vincent/v2/))</sub> | Vincent：Blender Studio 卡通角色骨架，供動畫練習使用。 |
 | [KayKit Character Animations](https://kaylousberg.itch.io/kaykit-character-animations)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDY4LnBuZw==/original/o9MdWs.png" alt="KayKit Character Animations" width="160"><br><sub>圖片出處：專案 [KayKit Character Animations](https://kaylousberg.itch.io/kaykit-character-animations)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-character-animations))</sub> | 現行 KayKit 人形動畫集（待機、走、跑、跳、攻擊），FBX／glTF；不是已收錄的舊版動畫包。 |
+| [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-survivors/de34934a09-1674931680/preview.png" alt="Kenney Animated Characters Survivors" width="160"><br><sub>圖片出處：專案 [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-survivors))</sub> | 8 個帶動畫的低多邊形倖存者與喪屍角色，適合 3D 原型，2019-11-05 發布。 |
+| [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)<br><img src="https://kenney.nl/media/pages/assets/cube-pets/c97e02d815-1774520248/preview.png" alt="Kenney Cube Pets" width="160"><br><sub>圖片出處：專案 [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/cube-pets))</sub> | 24 個帶動畫的方塊風寵物（狗、貓等）；2026-03-13 發布，2.0 更新於 2026-03-26。 |
 
 </details>
 

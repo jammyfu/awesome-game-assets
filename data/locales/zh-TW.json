@@ -108,7 +108,7 @@
     "gasshooter": "進階 Unreal GAS 範例：多人 FPS／TPS，含武器、技能與預測機制。",
     "narxim-gas": "結構清楚的 Unreal Gameplay Ability System 範本，已設定屬性與技能。",
     "quaternius-ual": "超過 120 組共用骨架的人形動畫，含移動、戰鬥與情緒動作，可在 Unity、Unreal 與 Godot 中重定向。",
-    "kenney-animated-characters": "已綁定骨架並附動畫的低多邊形角色，適合快速製作 3D 原型。",
+    "kenney-animated-characters": "Animated Characters Protagonists：4 種體型、5 套皮膚、10 組動畫，提供 FBX 與 GLB；1.2 更新於 2026-11-30。與舊網址 animated-characters-1 為同一包。",
     "synfig": "2D 向量與骨骼動畫軟體，適合過場動畫及角色動畫。",
     "piskel": "網頁版精靈圖編輯器，可製作逐格像素動畫並匯出 GIF 與圖集。",
     "bandai-namco-motion": "包含多種行走、格鬥與手勢風格的動作擷取資料集，僅限非商業用途。",
@@ -375,7 +375,20 @@
     "ravenmore-fantasy-ui": "Ravenmore 的奇幻介面稿（按鈕、邊框、條）最初給 ADOM 做原型；使用須署名。",
     "kenney-smoke-particles": "70 張煙霧、氣團與爆炸精靈圖，給 2D 粒子系統使用；與 Kenney Particle Pack 是另一套。",
     "oga-2d-explosion": "Sinestesia 的逐幀 2D 爆炸圖集：4 組動畫，512px 幀，含透明通道的 PNG 圖集。",
-    "kaykit-character-animations": "現行 KayKit 人形動畫集（待機、走、跑、跳、攻擊），FBX／glTF；不是已收錄的舊版動畫包。"
+    "kaykit-character-animations": "現行 KayKit 人形動畫集（待機、走、跑、跳、攻擊），FBX／glTF；不是已收錄的舊版動畫包。",
+    "kenney-scribble-planes": "110 張塗鴉風 64x64 俯視飛機／彈幕射擊精靈圖，2026-11-15 發布。",
+    "kenney-retro-textures-liminal": "100 多張 PS1 風格室內貼圖（壁紙、磁磚、門、天花板；類似 backrooms）；2026-11-22 發布，1.1 更新於 2026-12-01。",
+    "kenney-retro-textures-fantasy": "115 張復古奇幻城鎮貼圖，適合室內與街道，2026-01-15 發布。",
+    "kenney-animated-characters-survivors": "8 個帶動畫的低多邊形倖存者與喪屍角色，適合 3D 原型，2019-11-05 發布。",
+    "kenney-scribble-platformer": "100 張塗鴉風 64x64 平台跳躍精靈圖，2020-03-10 發布。",
+    "kenney-scribble-platformer-expansion": "70 張額外的塗鴉風 64x64 平台跳躍精靈圖，2026-08-24 發布。",
+    "kenney-cube-pets": "24 個帶動畫的方塊風寵物（狗、貓等）；2026-03-13 發布，2.0 更新於 2026-03-26。",
+    "kenney-pattern-pack-extra": "80 張無縫 256x256 圖案貼圖，適合視覺特效與材質；2026-08-10 發布，1.1 更新於 2026-08-13。",
+    "kenney-tiny-factory": "130 張 16x16 像素工廠、輸送帶與倉庫圖塊，2026-09-08 發布。",
+    "kenney-tiny-city": "130 張 16x16 像素城市與建築圖塊，2026-10-19 發布。",
+    "pvfx-foundry": "353 套免費像素風特效，附 JSON 中繼資料及 Godot／Unity 匯入器（v1.3）。圖集與中繼資料為 CC0 1.0，可用於商業與非商業遊戲，免署名。",
+    "rg-poly-medieval-megapack": "1,304 個低多邊形中世紀預製件（建築、自然、碼頭、食物、柵欄、工具、武器等），提供 Godot 專案以及 FBX 與 Unity FBX。頁面寫明未使用生成式 AI。",
+    "vuena-free-mega-starter": "免費 76 模型入門包（GLB／FBX），含道具、載具與綁定角色樣例。本條只收錄該免費入門包；付費 Vuena All-in-1／完整包另有授權。橡木與胡桃木貼圖來自 Poly Haven CC0。"
   },
   "license_summaries": {
     "CC0-1.0": "可商用、可修改，免署名",
@@ -442,5 +455,5 @@
     "pixabay-sfx": "網站對自動檢查回傳 403；授權已人工核對",
     "blender": "官方網站對自動檢查回傳 403；授權已人工核對"
   },
-  "source_sha256": "a57171f33adc6d059ced1f3e4ef9906dff2949c550f158a0a8b7160c9ac41ec0"
+  "source_sha256": "71f44e9c0e20f370b90004ecd08153a15e8160e40e455a44762b1062114f0622"
 }

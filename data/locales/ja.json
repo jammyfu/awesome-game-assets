@@ -108,7 +108,7 @@
     "gasshooter": "武器、アビリティ、予測処理を備えたマルチプレイヤー FPS/TPS。Unreal GAS の高度なサンプル。",
     "narxim-gas": "属性とアビリティを設定済みの、すっきりした Unreal Gameplay Ability System テンプレート。",
     "quaternius-ual": "共通リグ用の人型アニメーションを 120 種以上収録。移動、戦闘、エモートを Unity、Unreal、Godot でリターゲット可能。",
-    "kenney-animated-characters": "リグとアニメーションを備えたローポリキャラクター。3D ゲームの素早い試作に。",
+    "kenney-animated-characters": "Animated Characters Protagonists。体型 4 種、スキン 5 種、アニメ 10 種を FBX と GLB で提供。1.2 更新は 2026-11-30。旧 URL animated-characters-1 と同一パック。",
     "synfig": "カットシーンやキャラクター向けの 2D ベクター・ボーンアニメーションソフト。",
     "piskel": "コマ送りのピクセルアニメーションを作る Web スプライトエディター。GIF とスプライトシートを書き出せる。",
     "bandai-namco-motion": "多様な歩行、戦闘、ジェスチャーを収録したモーションキャプチャーデータセット。非商用限定。",
@@ -375,7 +375,20 @@
     "ravenmore-fantasy-ui": "Ravenmore のファンタジー UI 案（ボタン、枠、バー）。元は ADOM 試作用。クレジット必須。",
     "kenney-smoke-particles": "2D パーティクル向けの煙、噴煙、爆発スプライト 70 枚。Kenney Particle Pack とは別セット。",
     "oga-2d-explosion": "Sinestesia のコマ撮り 2D 爆発シート。4 種のアニメ、512px フレーム、透明 PNG アトラス。",
-    "kaykit-character-animations": "現行の KayKit ヒューマノイドアニメ（待機、歩行、走行、ジャンプ、攻撃）。FBX／glTF。収録済みの旧版パックとは別。"
+    "kaykit-character-animations": "現行の KayKit ヒューマノイドアニメ（待機、歩行、走行、ジャンプ、攻撃）。FBX／glTF。収録済みの旧版パックとは別。",
+    "kenney-scribble-planes": "俯視／シューティング向けの落書き風 64x64 航空機スプライト 110 点。2026-11-15 公開。",
+    "kenney-retro-textures-liminal": "PS1 風の室内テクスチャ 100 点以上（壁紙、タイル、扉、天井。backrooms 風）。2026-11-22 公開、1.1 更新は 2026-12-01。",
+    "kenney-retro-textures-fantasy": "レトロなファンタジー街向けテクスチャ 115 点。2026-01-15 公開。",
+    "kenney-animated-characters-survivors": "アニメ付きローポリの生存者・ゾンビキャラクター 8 体。3D 試作向け。2019-11-05 公開。",
+    "kenney-scribble-platformer": "落書き風 64x64 プラットフォーマー用スプライト 100 点。2020-03-10 公開。",
+    "kenney-scribble-platformer-expansion": "落書き風プラットフォーマー用の追加 64x64 スプライト 70 点。2026-08-24 公開。",
+    "kenney-cube-pets": "アニメ付きのキューブ風ペット 24 体（犬、猫など）。2026-03-13 公開、2.0 更新は 2026-03-26。",
+    "kenney-pattern-pack-extra": "VFX やマテリアル向けのシームレス 256x256 パターンテクスチャ 80 枚。2026-08-10 公開、1.1 更新は 2026-08-13。",
+    "kenney-tiny-factory": "工場・コンベヤ・倉庫向け 16x16 ピクセルタイル 130 点。2026-09-08 公開。",
+    "kenney-tiny-city": "都市・建物向け 16x16 ピクセルタイル 130 点。2026-10-19 公開。",
+    "pvfx-foundry": "JSON メタデータと Godot／Unity インポーター付きの無料ピクセルアート VFX 353 点（v1.3）。スプライトシートとメタデータは CC0 1.0 で、商用・非商用ゲームに利用でき、クレジット不要。",
+    "rg-poly-medieval-megapack": "低ポリ中世プレハブ 1,304 点（建物、自然、波止場、食料、柵、道具、武器など）。Godot プロジェクト、FBX、Unity FBX を収録。ページは生成 AI 未使用と明記。",
+    "vuena-free-mega-starter": "無料の 76 モデル入門パック（GLB／FBX）。小物、乗り物、リギング済みキャラのサンプル。本項目は無料スターターのみ。有料の Vuena All-in-1／フルパックは別ライセンス。オークとウォールナットのテクスチャは Poly Haven の CC0。"
   },
   "license_summaries": {
     "CC0-1.0": "商用利用・改変可。クレジット不要",
@@ -442,5 +455,5 @@
     "pixabay-sfx": "自動チェックではサイトが 403 を返します。ライセンスは手動で確認済み",
     "blender": "自動チェックでは公式サイトが 403 を返します。ライセンスは手動で確認済み"
   },
-  "source_sha256": "a57171f33adc6d059ced1f3e4ef9906dff2949c550f158a0a8b7160c9ac41ec0"
+  "source_sha256": "71f44e9c0e20f370b90004ecd08153a15e8160e40e455a44762b1062114f0622"
 }
