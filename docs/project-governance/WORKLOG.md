@@ -1,5 +1,17 @@
 # WORKLOG.md
 
+## 2026-12-06（日更目录采集）
+
+- 基线：main `a103063`（320 条）。不改、不关、不合 PR #10（外部）与 PR #11（320→379）。对本轮 13 条与 PR #11 的 59 条去重，无重叠。
+- 新增 13 条（核验日 2026-12-06）：Kenney Scribble Planes / Retro Textures Liminal / Retro Textures Fantasy / Animated Characters Survivors / Scribble Platformer / Scribble Platformer Expansion / Cube Pets / Pattern Pack Extra / Tiny Factory / Tiny City；PVFX Foundry；Medieval Megapack - Low Poly；Vuena Free Mega Starter。清单 **333** 条、仍 15 类。
+- Cube Pets 归入 animation（与 Kenney 已绑定动画角色行一致，非纯静态精灵）。Vuena 只写免费 76 模型入门包，明确付费 All-in-1／完整包另有授权；文案避开 `pirat*`。
+- 既有行修正：`kenney-animated-characters` 的 URL／license_source／预览改为官方 Animated Characters Protagonists 页（旧 `animated-characters-1` 会跳转），不另开第二条。
+- 许可证：Kenney 各包页可见 CC0 License，与 support FAQ 一致，记 `CC0-1.0`；itch 三条用各自页面原文（PVFX 仅图集与元数据 CC0；RG Poly 为 Creative Commons Zero v1.0 Universal；Vuena 免费入门包 CC0，完整包另计）。
+- 配图：全部热链官方预览（kenney.nl/media、itch.zone），HTTP 200 且 PNG/JPEG 魔数已核；不复制进仓。展示不等于再分发授权。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。
+- 未收：PR #11 已列 59 条；Kenney Input Prompts；Tiny Swords 等 PR #11 已跳过项。未另搜 itch 镜像或付费包。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）687 URLs、**0 errors**、13 warnings（既有 pixabay/blender 403、三条旧 KayKit itch.zone 403、GitHub NOASSERTION 许可证条目）。本轮新增链接无错误。未推 main、未合并。
+
 ## 2026-11-21（PLAN-008 README 同步）
 
 - 基线：main `2b08ede`（已合 PR #8），无开放 PR。不复用已合分支，新开 `cursor/readme-sync-counts-3603`。

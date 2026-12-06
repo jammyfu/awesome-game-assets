@@ -12,18 +12,18 @@
 
 **[에셋 표 둘러보기](#3d-모델과-2d-스프라이트)** · [기여하기](../CONTRIBUTING.md)
 
-분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-11-21까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](discovery.md).
+분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-06까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](discovery.md).
 
 휴대폰에서는 표를 좌우로 밀어 프로젝트, 사용 조건, 용도를 비교하세요.
 
-- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (35)
+- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (42)
 - [UI·아이콘·HUD](#ui아이콘hud) (23)
-- [텍스처와 머티리얼](#텍스처와-머티리얼) (9)
+- [텍스처와 머티리얼](#텍스처와-머티리얼) (12)
 - [효과음과 오디오](#효과음과-오디오) (22)
 - [글꼴](#글꼴) (15)
-- [VFX·파티클·셰이더](#vfx파티클셰이더) (21)
+- [VFX·파티클·셰이더](#vfx파티클셰이더) (22)
 - [스킬·시전·전투 예제](#스킬시전전투-예제) (15)
-- [애니메이션과 모션 캡처](#애니메이션과-모션-캡처) (27)
+- [애니메이션과 모션 캡처](#애니메이션과-모션-캡처) (29)
 - [물리](#물리) (21)
 - [게임 AI와 경로 탐색](#게임-ai와-경로-탐색) (13)
 - [절차적 생성](#절차적-생성) (21)
@@ -37,7 +37,7 @@
 - 프로젝트나 공식 사이트에 라이선스가 명확히 기재된 자료만 수록합니다. 에셋별 라이선스는 따로 표시하므로 사용 전에 개별 조건을 확인하세요.
 - 불법 복제, 크랙, 스타 조작 저장소는 제외합니다. 스타, 포크, 활동 내역을 확인하며 보관 처리되었거나 사용할 수 없는 저장소도 제외합니다.
 - 자동 검사는 끊어진 링크, 봇 차단, 시간 초과를 보고합니다. 경고가 있다고 해서 해당 자료에 정상적으로 접속할 수 있음이 확인된 것은 아닙니다.
-- 라이선스는 목록 스냅샷 2026-11-12에 확인했으며, 이후 추가는 2026-11-21까지입니다. 기존 항목을 그 이후 날짜에 다시 확인한 것은 아닙니다. GitHub API의 `license` 필드 또는 각 행에 연결된 공식 라이선스 페이지에서 확인했습니다.
+- 라이선스는 목록 스냅샷 2026-11-12에 확인했으며, 이후 추가는 2026-12-06까지입니다. 기존 항목을 그 이후 날짜에 다시 확인한 것은 아닙니다. GitHub API의 `license` 필드 또는 각 행에 연결된 공식 라이선스 페이지에서 확인했습니다.
 - 미리보기는 원본 프로젝트의 이미지를 링크하고 출처를 표기합니다. 여기서의 전시는 재사용 권한을 부여하지 않으므로 원본 에셋의 조건을 확인하세요. 대표·분류 이미지는 생성 이미지이며, 원본 미리보기가 없는 경우 이를 명시하고 가상의 결과물로 대체하지 않습니다.
 
 ## 3D 모델과 2D 스프라이트
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 장비와 의상을 갖춘 16x16 픽셀 로그라이크 캐릭터 스프라이트입니다. |
 
 <details>
-<summary>나머지 20개 펼치기</summary>
+<summary>나머지 27개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -86,6 +86,13 @@
 | [KayKit Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDc4LnBuZw==/original/ZtGJzA.png" alt="KayKit Dungeon Pack" width="160"><br><sub>이미지 출처: 프로젝트 [KayKit Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-dungeon-pack))</sub> | Kay Lousberg의 모듈형 로우폴리 던전입니다. 벽, 바닥, 계단, 문, 소품 200개 이상을 FBX/glTF/OBJ로 제공합니다. Extra/소스 단계는 유료입니다. |
 | [KayKit Adventurers](https://kaylousberg.itch.io/kaykit-adventurers)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDU1LnBuZw==/original/bTqYqb.png" alt="KayKit Adventurers" width="160"><br><sub>이미지 출처: 프로젝트 [KayKit Adventurers](https://kaylousberg.itch.io/kaykit-adventurers)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-adventurers))</sub> | 리깅된 KayKit 로우폴리 모험가(기사, 도적, 마법사 등)로 FBX/glTF이며 3인칭이나 던전 프로토타입에 맞습니다. |
 | [Kenney Nature Kit](https://kenney.nl/assets/nature-kit)<br><img src="https://kenney.nl/media/pages/assets/nature-kit/2d81fc716e-1677698893/preview.png" alt="Kenney Nature Kit" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Nature Kit](https://kenney.nl/assets/nature-kit)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 야외 3D 장면용 로우폴리 나무, 바위, 식생 부품 330개입니다. |
+| [Kenney Scribble Planes](https://kenney.nl/assets/scribble-planes)<br><img src="https://kenney.nl/media/pages/assets/scribble-planes/a56cad99c7-1794782043/sample.png" alt="Kenney Scribble Planes" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Scribble Planes](https://kenney.nl/assets/scribble-planes)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/scribble-planes))</sub> | 탑다운/슈팅용 낙서풍 64x64 항공기 스프라이트 110개입니다. 2026-11-15 공개. |
+| [Kenney Scribble Platformer](https://kenney.nl/assets/scribble-platformer)<br><img src="https://kenney.nl/media/pages/assets/scribble-platformer/d6a0e3a9ac-1674932930/sample.png" alt="Kenney Scribble Platformer" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Scribble Platformer](https://kenney.nl/assets/scribble-platformer)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/scribble-platformer))</sub> | 낙서풍 64x64 플랫포머 스프라이트 100개입니다. 2020-03-10 공개. |
+| [Kenney Scribble Platformer Expansion](https://kenney.nl/assets/scribble-platformer-expansion)<br><img src="https://kenney.nl/media/pages/assets/scribble-platformer-expansion/d99897f3c7-1787574403/sample.png" alt="Kenney Scribble Platformer Expansion" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Scribble Platformer Expansion](https://kenney.nl/assets/scribble-platformer-expansion)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/scribble-platformer-expansion))</sub> | 낙서풍 플랫포머용 추가 64x64 스프라이트 70개입니다. 2026-08-24 공개. |
+| [Kenney Tiny Factory](https://kenney.nl/assets/tiny-factory)<br><img src="https://kenney.nl/media/pages/assets/tiny-factory/367deb9f42-1788860854/sample.png" alt="Kenney Tiny Factory" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Tiny Factory](https://kenney.nl/assets/tiny-factory)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-factory))</sub> | 공장·컨베이어·창고용 16x16 픽셀 타일 130개입니다. 2026-09-08 공개. |
+| [Kenney Tiny City](https://kenney.nl/assets/tiny-city)<br><img src="https://kenney.nl/media/pages/assets/tiny-city/75846f7f9d-1791720761/sample.png" alt="Kenney Tiny City" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Tiny City](https://kenney.nl/assets/tiny-city)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-city))</sub> | 도시·건물용 16x16 픽셀 타일 130개입니다. 2026-10-19 공개. |
+| [Medieval Megapack - Low Poly](https://rg-poly.itch.io/medieval-megapack-low-poly)<br><img src="https://img.itch.zone/aW1nLzIwOTYwMjIyLmpwZw==/original/yY1I8X.jpg" alt="Medieval Megapack - Low Poly" width="160"><br><sub>이미지 출처: 프로젝트 [Medieval Megapack - Low Poly](https://rg-poly.itch.io/medieval-megapack-low-poly)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://rg-poly.itch.io/medieval-megapack-low-poly))</sub> | 로우폴리 중세 프리팹 1,304개(건물, 자연, 부두, 음식, 방책, 도구, 무기 등)입니다. Godot 프로젝트와 FBX, Unity FBX를 제공합니다. 페이지는 생성형 AI를 쓰지 않았다고 명시합니다. |
+| [Vuena Free Mega Starter](https://vuena.itch.io/vuena-free-mega-starter)<br><img src="https://img.itch.zone/aW1nLzMyMTMzMjM5LnBuZw==/original/DVlbQZ.png" alt="Vuena Free Mega Starter" width="160"><br><sub>이미지 출처: 프로젝트 [Vuena Free Mega Starter](https://vuena.itch.io/vuena-free-mega-starter)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://vuena.itch.io/vuena-free-mega-starter))</sub> | 무료 76모델 스타터(GLB/FBX)로 소품, 탈것, 리깅된 캐릭터 샘플을 담습니다. 이 항목은 무료 스타터만 해당하며, 유료 Vuena All-in-1/전체 팩은 별도 라이선스입니다. 오크·월넛 텍스처는 Poly Haven CC0입니다. |
 
 </details>
 
@@ -142,6 +149,9 @@
 | [TextureCan](https://www.texturecan.com/)<br><img src="https://www.texturecan.com/img/textures/bricks_0001/bricks_0001_1200.jpg" alt="TextureCan" width="160"><br><sub>이미지 출처: 프로젝트 [TextureCan](https://www.texturecan.com/details/1/)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://www.texturecan.com/terms/))</sub> | 벽돌, 금속, 나무, 직물, 지면 등 무료 PBR 텍스처 650세트 이상과 미리보기. 약관 페이지에서 텍스처를 CC0 1.0으로 명시합니다. |
 | [3DTextures.me](https://3dtextures.me/)<br><img src="https://i0.wp.com/3dtextures.me/wp-content/uploads/2026/11/Material_2005.png" alt="3DTextures.me" width="160"><br><sub>이미지 출처: 프로젝트 [3DTextures.me](https://3dtextures.me/)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://3dtextures.me/about/))</sub> | Katsukagi의 심리스 PBR 머티리얼로 Blender, Unreal, Unity, Godot용입니다. 소개 페이지에서 사이트 텍스처를 CC0로 명시합니다. |
 | [Kenney Prototype Textures](https://kenney.nl/assets/prototype-textures)<br><img src="https://kenney.nl/media/pages/assets/prototype-textures/25b7a81022-1677578300/preview.png" alt="Kenney Prototype Textures" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Prototype Textures](https://kenney.nl/assets/prototype-textures)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 최종 아트 전 그레이박싱용 격자·색상 텍스처 75장입니다. |
+| [Kenney Retro Textures Liminal](https://kenney.nl/assets/retro-textures-liminal)<br><img src="https://kenney.nl/media/pages/assets/retro-textures-liminal/f86b83356b-1796158179/sample.png" alt="Kenney Retro Textures Liminal" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Retro Textures Liminal](https://kenney.nl/assets/retro-textures-liminal)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/retro-textures-liminal))</sub> | PS1 풍 실내 텍스처 100장 이상(벽지, 타일, 문, 천장. backrooms 풍)입니다. 2026-11-22 공개, 1.1 업데이트는 2026-12-01. |
+| [Kenney Retro Textures Fantasy](https://kenney.nl/assets/retro-textures-fantasy)<br><img src="https://kenney.nl/media/pages/assets/retro-textures-fantasy/1ac0cad8d6-1768475452/sample.png" alt="Kenney Retro Textures Fantasy" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Retro Textures Fantasy](https://kenney.nl/assets/retro-textures-fantasy)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/retro-textures-fantasy))</sub> | 레트로 판타지 마을용 텍스처 115장입니다. 2026-01-15 공개. |
+| [Kenney Pattern Pack Extra](https://kenney.nl/assets/pattern-pack-extra)<br><img src="https://kenney.nl/media/pages/assets/pattern-pack-extra/f17ae7862d-1786358091/preview.png" alt="Kenney Pattern Pack Extra" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Pattern Pack Extra](https://kenney.nl/assets/pattern-pack-extra)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/pattern-pack-extra))</sub> | VFX와 머티리얼용 심리스 256x256 패턴 텍스처 80장입니다. 2026-08-10 공개, 1.1 업데이트는 2026-08-13. |
 
 ## 효과음과 오디오
 
@@ -223,7 +233,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>이미지 출처: 프로젝트 [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>프로젝트 식별 이미지이며 에셋 결과 미리보기가 아닙니다</sub><br><sub>GitHub ★ 311</sub> | 해당 콘텐츠·가중치는 비상업적 이용만 가능; 출처 표기, 변경물은 동일 조건 적용<br><sub>([MIT (code) / CC-BY-NC-SA-4.0 (art)](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | 해, 달, 구름, 별을 표현하는 Godot 4용 오픈 소스 스타일화 하늘 셰이더입니다. |
 
 <details>
-<summary>나머지 6개 펼치기</summary>
+<summary>나머지 7개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -233,6 +243,7 @@
 | [Godot Shaders](https://godotshaders.com/)<br><img src="https://godotshaders.com/wp-content/uploads/2026/11/shine_cover-1024x576.png" alt="Godot Shaders" width="160"><br><sub>이미지 출처: 프로젝트 [Godot Shaders](https://godotshaders.com/)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 사용할 에셋·구성 요소의 조건을 개별 확인<br><sub>([Per shader (CC0 / MIT / GPL-3.0); images not covered](https://godotshaders.com/license/))</sub> | Godot 셰이더 커뮤니티 라이브러리입니다. 게시물별 라이선스가 명시되며 해당 라이선스는 코드에만 적용됩니다. |
 | [Kenney Smoke Particles](https://kenney.nl/assets/smoke-particles)<br><img src="https://kenney.nl/media/pages/assets/smoke-particles/0e73ec90dd-1677695164/preview.png" alt="Kenney Smoke Particles" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Smoke Particles](https://kenney.nl/assets/smoke-particles)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 2D 파티클용 연기, 분출, 폭발 스프라이트 70장입니다. Kenney Particle Pack과는 다른 세트입니다. |
 | [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)<br><img src="https://opengameart.org/sites/default/files/i1kMVZ.png" alt="2D Explosion Animations" width="160"><br><sub>이미지 출처: 프로젝트 [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://opengameart.org/content/2d-explosion-animations-frame-by-frame))</sub> | Sinestesia의 프레임별 2D 폭발 시트입니다. 애니메이션 4종, 512px 프레임, 투명 PNG 아틀라스입니다. |
+| [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)<br><img src="https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png" alt="PVFX Foundry" width="160"><br><sub>이미지 출처: 프로젝트 [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://nerijs.itch.io/pvfx-foundry))</sub> | JSON 메타데이터와 Godot/Unity 임포터가 있는 무료 픽셀아트 VFX 353개(v1.3)입니다. 스프라이트 시트와 메타데이터는 CC0 1.0이며 상업·비상업 게임에 쓸 수 있고 출처 표기는 필요 없습니다. |
 
 </details>
 
@@ -280,7 +291,7 @@
 | [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)<br><img src="https://dragonbones.github.io/demo/demos.jpg" alt="DragonBones/DragonBonesJS" width="160"><br><sub>이미지 출처: 프로젝트 [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)</sub><br><sub>GitHub ★ 862</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/DragonBones/DragonBonesJS))</sub> | Pixi, Phaser, Egret 등을 지원하는 DragonBones 2D 스켈레탈 애니메이션용 JavaScript 런타임입니다. |
 
 <details>
-<summary>나머지 12개 펼치기</summary>
+<summary>나머지 14개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -290,12 +301,14 @@
 | [Rokoko/rokoko-studio-live-blender](https://github.com/Rokoko/rokoko-studio-live-blender)<br><img src="https://i.imgur.com/p4uVZBx.png" alt="Rokoko/rokoko-studio-live-blender" width="160"><br><sub>이미지 출처: 프로젝트 [Rokoko/rokoko-studio-live-blender](https://github.com/Rokoko/rokoko-studio-live-blender)</sub><br><sub>GitHub ★ 516</sub> | 상업적 이용 가능; 라이브러리 수정·소스 배포 의무 준수<br><sub>([LGPL-3.0](https://github.com/Rokoko/rokoko-studio-live-blender))</sub> | Rokoko Studio의 실시간 모션 캡처를 스트리밍하고 사용자 리그에 리타기팅하는 Blender 애드온입니다. |
 | [Wasserwecken/bvhio](https://github.com/Wasserwecken/bvhio)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://github.com/Wasserwecken/bvhio)<br><sub>GitHub ★ 70</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/Wasserwecken/bvhio))</sub> | 계층적 변환을 지원하며 BVH 모션 파일을 읽고 쓰고 편집·생성하는 Python 라이브러리입니다. |
 | [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html)<br><img src="https://quaternius.com/assets/images/fullres/universalanimationlibrary.jpg" alt="Quaternius Universal Animation Library" width="160"><br><sub>이미지 출처: 프로젝트 [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://quaternius.com/packs/universalanimationlibrary.html))</sub> | 이동, 전투, 감정 표현 등 휴머노이드 애니메이션 120개 이상을 공통 리그로 제공합니다. Unity, Unreal, Godot에서 리타기팅할 수 있습니다. |
-| [Kenney Animated Characters](https://kenney.nl/assets/animated-characters-1)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-protagonists/98921ae406-1674931821/preview.png" alt="Kenney Animated Characters" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Animated Characters](https://kenney.nl/assets/animated-characters-1)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-1))</sub> | 빠른 3D 프로토타입 제작을 위한 리깅·애니메이션 완료 로우 폴리 캐릭터입니다. |
+| [Kenney Animated Characters Protagonists](https://kenney.nl/assets/animated-characters-protagonists)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-protagonists/fca55ae0ec-1796037483/sample.png" alt="Kenney Animated Characters Protagonists" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Animated Characters Protagonists](https://kenney.nl/assets/animated-characters-protagonists)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-protagonists))</sub> | Animated Characters Protagonists입니다. 체형 4종, 스킨 5종, 애니메이션 10종을 FBX와 GLB로 제공합니다. 1.2 업데이트는 2026-11-30이며, 이전 주소 animated-characters-1과 같은 팩입니다. |
 | [KayKit Character Animations (legacy)](https://kaylousberg.itch.io/kaykit-animations)<br><img src="https://img.itch.zone/aW1nLzUwNjY5NTMuZ2lm/original/Ce42Z1.gif" alt="KayKit Character Animations (legacy)" width="160"><br><sub>이미지 출처: 프로젝트 [KayKit Character Animations (legacy)](https://kaylousberg.itch.io/kaykit-animations)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-animations))</sub> | 이전 KayKit 로우 폴리 캐릭터용 구형 애니메이션 세트입니다. 대기, 걷기, 달리기, 점프, 오르기, 공격 등을 포함하며 더 이상 업데이트되지 않습니다. |
 | [Blender Studio — Rain rig](https://studio.blender.org/characters/rain/v3/)<br><img src="https://studio.blender.org/files/public/thumbnail/ee/a7/eea73e55dba1cea31c09848df6a794b2-4_m.webp" alt="Blender Studio — Rain rig" width="160"><br><sub>이미지 출처: 프로젝트 [Blender Studio — Rain rig](https://studio.blender.org/characters/rain/v3/)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용 가능, 출처 표기 필요<br><sub>([CC-BY (credit required)](https://studio.blender.org/characters/rain/v3/))</sub> | Rain은 애니메이션 학습·연습용 Blender Studio 무료 캐릭터 리그입니다. |
 | [Blender Studio — Snow rig](https://studio.blender.org/characters/snow/v4/)<br><img src="https://studio.blender.org/files/public/thumbnail/ba/0f/ba0fe6d810333b1d73c1c359e4dc03cb-6_m.webp" alt="Blender Studio — Snow rig" width="160"><br><sub>이미지 출처: 프로젝트 [Blender Studio — Snow rig](https://studio.blender.org/characters/snow/v4/)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용 가능, 출처 표기 필요<br><sub>([CC-BY (credit required)](https://studio.blender.org/characters/snow/v4/))</sub> | Snow는 애니메이션 학습·연습용 Blender Studio 무료 캐릭터 리그입니다. |
 | [Blender Studio — Vincent rig](https://studio.blender.org/characters/vincent/v2/)<br><img src="https://studio.blender.org/files/public/thumbnail/de/dc/dedc9ffd643bbcbf15b6b540c44e1895_m.webp" alt="Blender Studio — Vincent rig" width="160"><br><sub>이미지 출처: 프로젝트 [Blender Studio — Vincent rig](https://studio.blender.org/characters/vincent/v2/)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용 가능, 출처 표기 필요<br><sub>([CC-BY (credit required)](https://studio.blender.org/characters/vincent/v2/))</sub> | Vincent는 애니메이션 연습용 Blender Studio 만화풍 캐릭터 리그입니다. |
 | [KayKit Character Animations](https://kaylousberg.itch.io/kaykit-character-animations)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDY4LnBuZw==/original/o9MdWs.png" alt="KayKit Character Animations" width="160"><br><sub>이미지 출처: 프로젝트 [KayKit Character Animations](https://kaylousberg.itch.io/kaykit-character-animations)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-character-animations))</sub> | 현재 KayKit 휴머노이드 애니메이션(대기, 걷기, 달리기, 점프, 공격)으로 FBX/glTF입니다. 이미 수록된 구버전 팩이 아닙니다. |
+| [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-survivors/de34934a09-1674931680/preview.png" alt="Kenney Animated Characters Survivors" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-survivors))</sub> | 애니메이션이 있는 로우폴리 생존자·좀비 캐릭터 8개로 3D 프로토타입에 맞습니다. 2019-11-05 공개. |
+| [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)<br><img src="https://kenney.nl/media/pages/assets/cube-pets/c97e02d815-1774520248/preview.png" alt="Kenney Cube Pets" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/cube-pets))</sub> | 애니메이션이 있는 큐브풍 반려동물 24개(개, 고양이 등)입니다. 2026-03-13 공개, 2.0 업데이트는 2026-03-26. |
 
 </details>
 

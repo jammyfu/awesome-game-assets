@@ -1,6 +1,6 @@
 {
   "verified_on": "2026-11-12",
-  "additions_verified_on": "2026-11-21",
+  "additions_verified_on": "2026-12-06",
   "categories": [
     {
       "id": "models",
@@ -1475,27 +1475,27 @@
     {
       "id": "kenney-animated-characters",
       "category": "animation",
-      "name": "Kenney Animated Characters",
-      "url": "https://kenney.nl/assets/animated-characters-1",
+      "name": "Kenney Animated Characters Protagonists",
+      "url": "https://kenney.nl/assets/animated-characters-protagonists",
       "license": "CC0-1.0",
-      "license_source": "https://kenney.nl/assets/animated-characters-1",
-      "en": "Rigged, animated low-poly characters for quick 3D prototypes.",
-      "zh": "带骨骼和动画的低多边形角色，适合快速做 3D 原型。",
+      "license_source": "https://kenney.nl/assets/animated-characters-protagonists",
+      "en": "Animated Characters Protagonists: 4 body types, 5 skins and 10 animations in FBX and GLB; update 1.2 on 2026-11-30. Same pack as the old animated-characters-1 URL.",
+      "zh": "Animated Characters Protagonists：4 种体型、5 套皮肤、10 组动画，提供 FBX 与 GLB；1.2 更新于 2026-11-30。与旧地址 animated-characters-1 为同一包。",
       "image": {
         "type": "original",
-        "src": "https://kenney.nl/media/pages/assets/animated-characters-protagonists/98921ae406-1674931821/preview.png",
-        "source": "https://kenney.nl/assets/animated-characters-1",
-        "checked_on": "2026-11-12",
+        "src": "https://kenney.nl/media/pages/assets/animated-characters-protagonists/fca55ae0ec-1796037483/sample.png",
+        "source": "https://kenney.nl/assets/animated-characters-protagonists",
+        "checked_on": "2026-12-06",
         "display_status": "verified",
         "kind": "preview",
-        "provenance": "Existing official project README/site reference; URL and image pixels reviewed 2026-11-12. Display is a hotlinked reference, not a license grant."
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-06. Display is a hotlinked reference, not a license grant."
       },
       "license_zh": "CC0-1.0",
       "popularity": {
         "metric": null,
         "value": null,
-        "source": "https://kenney.nl/assets/animated-characters-1",
-        "observed_at": "2026-11-12",
+        "source": "https://kenney.nl/assets/animated-characters-protagonists",
+        "observed_at": "2026-12-06",
         "status": "no_comparable_metric"
       }
     },
@@ -8362,6 +8362,357 @@
         "source": "https://kaylousberg.itch.io/kaykit-character-animations"
       },
       "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-scribble-planes",
+      "category": "models",
+      "name": "Kenney Scribble Planes",
+      "url": "https://kenney.nl/assets/scribble-planes",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/scribble-planes",
+      "en": "110 scribble-style 64x64 top-down aircraft and shmup sprites, released 2026-11-15.",
+      "zh": "110 张涂鸦风 64x64 俯视飞机/弹幕射击精灵图，2026-11-15 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/scribble-planes/a56cad99c7-1794782043/sample.png",
+        "source": "https://kenney.nl/assets/scribble-planes",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-06",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-06. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-06",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/scribble-planes"
+      }
+    },
+    {
+      "id": "kenney-retro-textures-liminal",
+      "category": "textures",
+      "name": "Kenney Retro Textures Liminal",
+      "url": "https://kenney.nl/assets/retro-textures-liminal",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/retro-textures-liminal",
+      "en": "100+ PS1-style interior textures (wallpaper, tiles, doors, ceilings; backrooms-like); released 2026-11-22, update 1.1 on 2026-12-01.",
+      "zh": "100 多张 PS1 风格室内贴图（墙纸、地砖、门、天花板；类似 backrooms）；2026-11-22 发布，1.1 更新于 2026-12-01。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/retro-textures-liminal/f86b83356b-1796158179/sample.png",
+        "source": "https://kenney.nl/assets/retro-textures-liminal",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-06",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-06. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-06",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/retro-textures-liminal"
+      }
+    },
+    {
+      "id": "kenney-retro-textures-fantasy",
+      "category": "textures",
+      "name": "Kenney Retro Textures Fantasy",
+      "url": "https://kenney.nl/assets/retro-textures-fantasy",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/retro-textures-fantasy",
+      "en": "115 retro fantasy-town textures for interiors and streets, released 2026-01-15.",
+      "zh": "115 张复古奇幻城镇贴图，适合室内与街道，2026-01-15 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/retro-textures-fantasy/1ac0cad8d6-1768475452/sample.png",
+        "source": "https://kenney.nl/assets/retro-textures-fantasy",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-06",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-06. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-06",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/retro-textures-fantasy"
+      }
+    },
+    {
+      "id": "kenney-animated-characters-survivors",
+      "category": "animation",
+      "name": "Kenney Animated Characters Survivors",
+      "url": "https://kenney.nl/assets/animated-characters-survivors",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/animated-characters-survivors",
+      "en": "8 animated low-poly survivor and zombie characters for 3D prototypes, released 2019-11-05.",
+      "zh": "8 个带动画的低多边形幸存者与丧尸角色，适合 3D 原型，2019-11-05 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/animated-characters-survivors/de34934a09-1674931680/preview.png",
+        "source": "https://kenney.nl/assets/animated-characters-survivors",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-06",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-06. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-06",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/animated-characters-survivors"
+      }
+    },
+    {
+      "id": "kenney-scribble-platformer",
+      "category": "models",
+      "name": "Kenney Scribble Platformer",
+      "url": "https://kenney.nl/assets/scribble-platformer",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/scribble-platformer",
+      "en": "100 scribble-style 64x64 platformer sprites, released 2020-03-10.",
+      "zh": "100 张涂鸦风 64x64 平台跳跃精灵图，2020-03-10 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/scribble-platformer/d6a0e3a9ac-1674932930/sample.png",
+        "source": "https://kenney.nl/assets/scribble-platformer",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-06",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-06. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-06",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/scribble-platformer"
+      }
+    },
+    {
+      "id": "kenney-scribble-platformer-expansion",
+      "category": "models",
+      "name": "Kenney Scribble Platformer Expansion",
+      "url": "https://kenney.nl/assets/scribble-platformer-expansion",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/scribble-platformer-expansion",
+      "en": "70 extra 64x64 scribble platformer sprites, released 2026-08-24.",
+      "zh": "70 张额外的涂鸦风 64x64 平台跳跃精灵图，2026-08-24 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/scribble-platformer-expansion/d99897f3c7-1787574403/sample.png",
+        "source": "https://kenney.nl/assets/scribble-platformer-expansion",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-06",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-06. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-06",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/scribble-platformer-expansion"
+      }
+    },
+    {
+      "id": "kenney-cube-pets",
+      "category": "animation",
+      "name": "Kenney Cube Pets",
+      "url": "https://kenney.nl/assets/cube-pets",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/cube-pets",
+      "en": "24 animated cube-style pets (dog, cat and others); released 2026-03-13, update 2.0 on 2026-03-26.",
+      "zh": "24 个带动画的方块风宠物（狗、猫等）；2026-03-13 发布，2.0 更新于 2026-03-26。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/cube-pets/c97e02d815-1774520248/preview.png",
+        "source": "https://kenney.nl/assets/cube-pets",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-06",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-06. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-06",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/cube-pets"
+      }
+    },
+    {
+      "id": "kenney-pattern-pack-extra",
+      "category": "textures",
+      "name": "Kenney Pattern Pack Extra",
+      "url": "https://kenney.nl/assets/pattern-pack-extra",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/pattern-pack-extra",
+      "en": "80 seamless 256x256 pattern textures for VFX and materials; released 2026-08-10, update 1.1 on 2026-08-13.",
+      "zh": "80 张无缝 256x256 图案贴图，适合特效与材质；2026-08-10 发布，1.1 更新于 2026-08-13。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/pattern-pack-extra/f17ae7862d-1786358091/preview.png",
+        "source": "https://kenney.nl/assets/pattern-pack-extra",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-06",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-06. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-06",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/pattern-pack-extra"
+      }
+    },
+    {
+      "id": "kenney-tiny-factory",
+      "category": "models",
+      "name": "Kenney Tiny Factory",
+      "url": "https://kenney.nl/assets/tiny-factory",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/tiny-factory",
+      "en": "130 16x16 pixel factory, conveyor and warehouse tiles, released 2026-09-08.",
+      "zh": "130 张 16x16 像素工厂、传送带与仓库图块，2026-09-08 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/tiny-factory/367deb9f42-1788860854/sample.png",
+        "source": "https://kenney.nl/assets/tiny-factory",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-06",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-06. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-06",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/tiny-factory"
+      }
+    },
+    {
+      "id": "kenney-tiny-city",
+      "category": "models",
+      "name": "Kenney Tiny City",
+      "url": "https://kenney.nl/assets/tiny-city",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/tiny-city",
+      "en": "130 16x16 pixel city and building tiles, released 2026-10-19.",
+      "zh": "130 张 16x16 像素城市与建筑图块，2026-10-19 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/tiny-city/75846f7f9d-1791720761/sample.png",
+        "source": "https://kenney.nl/assets/tiny-city",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-06",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-06. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-06",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/tiny-city"
+      }
+    },
+    {
+      "id": "pvfx-foundry",
+      "category": "vfx",
+      "name": "PVFX Foundry",
+      "url": "https://nerijs.itch.io/pvfx-foundry",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://nerijs.itch.io/pvfx-foundry",
+      "en": "353 free pixel-art VFX with JSON metadata and Godot/Unity importers (v1.3). Sprite sheets and metadata are CC0 1.0 for commercial and non-commercial games; no attribution required.",
+      "zh": "353 套免费像素风特效，附 JSON 元数据及 Godot/Unity 导入器（v1.3）。图集与元数据为 CC0 1.0，可用于商业与非商业游戏，免署名。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png",
+        "source": "https://nerijs.itch.io/pvfx-foundry",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-06",
+        "provenance": "Official-site preview hotlink from the itch pack page; URL and image bytes reviewed 2026-12-06. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-06",
+        "status": "no_comparable_metric",
+        "source": "https://nerijs.itch.io/pvfx-foundry"
+      }
+    },
+    {
+      "id": "rg-poly-medieval-megapack",
+      "category": "models",
+      "name": "Medieval Megapack - Low Poly",
+      "url": "https://rg-poly.itch.io/medieval-megapack-low-poly",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://rg-poly.itch.io/medieval-megapack-low-poly",
+      "en": "1,304 low-poly medieval prefabs (buildings, nature, docks, food, palisade, tools, weapons and more) as a Godot project plus FBX and Unity FBX. Page states no generative AI was used.",
+      "zh": "1,304 个低多边形中世纪预制件（建筑、自然、码头、食物、栅栏、工具、武器等），提供 Godot 项目以及 FBX 与 Unity FBX。页面写明未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzIwOTYwMjIyLmpwZw==/original/yY1I8X.jpg",
+        "source": "https://rg-poly.itch.io/medieval-megapack-low-poly",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-06",
+        "provenance": "Official-site preview hotlink from the itch pack page; URL and image bytes reviewed 2026-12-06. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-06",
+        "status": "no_comparable_metric",
+        "source": "https://rg-poly.itch.io/medieval-megapack-low-poly"
+      }
+    },
+    {
+      "id": "vuena-free-mega-starter",
+      "category": "models",
+      "name": "Vuena Free Mega Starter",
+      "url": "https://vuena.itch.io/vuena-free-mega-starter",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://vuena.itch.io/vuena-free-mega-starter",
+      "en": "Free 76-model starter (GLB/FBX) with sample props, vehicles and rigged characters. This row covers only the free starter; paid Vuena All-in-1 / full packs have their own license. Oak and walnut textures are Poly Haven CC0.",
+      "zh": "免费 76 模型入门包（GLB/FBX），含道具、载具与绑定角色样例。本条只收录该免费入门包；付费 Vuena All-in-1 / 完整包另有授权。橡木与胡桃木贴图来自 Poly Haven CC0。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMyMTMzMjM5LnBuZw==/original/DVlbQZ.png",
+        "source": "https://vuena.itch.io/vuena-free-mega-starter",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-06",
+        "provenance": "Official-site preview hotlink from the itch pack page; URL and image bytes reviewed 2026-12-06. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-06",
+        "status": "no_comparable_metric",
+        "source": "https://vuena.itch.io/vuena-free-mega-starter"
+      }
     }
   ],
   "credits": [

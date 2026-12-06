@@ -6,11 +6,11 @@
 
 オリジナルイラスト：最初の剣を装備。素材のお宝をアンロック。
 
-**320 件のリソース · 15 カテゴリ · 5 言語。** インディーゲーム開発向けに、元プロジェクトのプレビュー、利用条件、出典を比較できます。素材パック、ツール、コード例を含み、すべてが直接ダウンロード可能または無料で商用利用可能とは限りません。
+**333 件のリソース · 15 カテゴリ · 5 言語。** インディーゲーム開発向けに、元プロジェクトのプレビュー、利用条件、出典を比較できます。素材パック、ツール、コード例を含み、すべてが直接ダウンロード可能または無料で商用利用可能とは限りません。
 
 ## 作りたいものから素材を探す
 
-[2Dスプライト・ピクセルアート・3Dモデル (35)](#3d-モデル2d-スプライト) · [ゲームUI・アイコン・HUD (23)](#uiアイコンhud) · [PBRテクスチャ・マテリアル (9)](#テクスチャマテリアル) · [効果音・ゲームオーディオ (22)](#効果音オーディオ) · [VFX・パーティクル・シェーダー (21)](#vfxパーティクルシェーダー) · [リギング・アニメーション・モーションキャプチャ (27)](#アニメーションモーションキャプチャー)
+[2Dスプライト・ピクセルアート・3Dモデル (42)](#3d-モデル2d-スプライト) · [ゲームUI・アイコン・HUD (23)](#uiアイコンhud) · [PBRテクスチャ・マテリアル (12)](#テクスチャマテリアル) · [効果音・ゲームオーディオ (22)](#効果音オーディオ) · [VFX・パーティクル・シェーダー (22)](#vfxパーティクルシェーダー) · [リギング・アニメーション・モーションキャプチャ (29)](#アニメーションモーションキャプチャー)
 
 > ⚠️ 海賊版、クラック、有料素材の無断再配布、スターの不正獲得、マルウェアが疑われるリポジトリは、回避のため [警告一覧（英語）](WARNING.md) に分けて掲載しています。利用しないでください。
 
@@ -18,18 +18,18 @@
 
 **[素材の表を見る](#3d-モデル2d-スプライト)** · [貢献する](CONTRIBUTING.md)
 
-各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-11-21 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](docs/discovery.md)。
+各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-06 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](docs/discovery.md)。
 
 スマートフォンでは表を左右にスワイプして、プロジェクト・利用条件・用途を比較できます。
 
-- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (35)
+- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (42)
 - [UI・アイコン・HUD](#uiアイコンhud) (23)
-- [テクスチャ・マテリアル](#テクスチャマテリアル) (9)
+- [テクスチャ・マテリアル](#テクスチャマテリアル) (12)
 - [効果音・オーディオ](#効果音オーディオ) (22)
 - [フォント](#フォント) (15)
-- [VFX・パーティクル・シェーダー](#vfxパーティクルシェーダー) (21)
+- [VFX・パーティクル・シェーダー](#vfxパーティクルシェーダー) (22)
 - [アビリティ・詠唱・戦闘デモ](#アビリティ詠唱戦闘デモ) (15)
-- [アニメーション・モーションキャプチャー](#アニメーションモーションキャプチャー) (27)
+- [アニメーション・モーションキャプチャー](#アニメーションモーションキャプチャー) (29)
 - [物理](#物理) (21)
 - [ゲーム AI・経路探索](#ゲーム-ai経路探索) (13)
 - [プロシージャル生成](#プロシージャル生成) (21)
@@ -43,7 +43,7 @@
 - プロジェクトまたは公式サイトにライセンスが明記された公開元のみ掲載します。素材ごとのライセンスはその旨を表示しているため、使用前に個別に確認してください。
 - 海賊版、クラック、スターの不正獲得が見られるリポジトリは掲載しません。スター、フォーク、活動状況を確認し、アーカイブ済みまたは利用不能なものも除外します。
 - 自動チェックではリンク切れ、ボット対策による遮断、タイムアウトを報告します。警告があることは、アクセスできると確認済みであることを意味しません。
-- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-11-21 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
+- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-06 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
 - プレビューは元のプロジェクトの画像を出典付きで参照しています。ここでの表示は再利用の許諾ではありません。リンク先の素材利用条件を確認してください。ヘッダー・分類用イラストは生成画像です。原画像が見つからない場合は明記し、架空の成果画像で代用しません。
 
 ## 3D モデル・2D スプライト
@@ -68,7 +68,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>画像の出典： [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 装備や衣装を含む、16x16 ピクセルのローグライク用キャラクタースプライト。 |
 
 <details>
-<summary>残り 20 件を表示</summary>
+<summary>残り 27 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -92,6 +92,13 @@
 | [KayKit Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDc4LnBuZw==/original/ZtGJzA.png" alt="KayKit Dungeon Pack" width="160"><br><sub>画像の出典： [KayKit Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-dungeon-pack))</sub> | Kay Lousberg のモジュール式ローポリダンジョン。壁、床、階段、扉、小物 200 点以上を FBX／glTF／OBJ で提供。追加・ソース版は有料。 |
 | [KayKit Adventurers](https://kaylousberg.itch.io/kaykit-adventurers)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDU1LnBuZw==/original/bTqYqb.png" alt="KayKit Adventurers" width="160"><br><sub>画像の出典： [KayKit Adventurers](https://kaylousberg.itch.io/kaykit-adventurers)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-adventurers))</sub> | リギング済みの KayKit ローポリ冒険者（騎士、盗賊、魔術師など）。FBX／glTF。三人称やダンジョン試作向け。 |
 | [Kenney Nature Kit](https://kenney.nl/assets/nature-kit)<br><img src="https://kenney.nl/media/pages/assets/nature-kit/2d81fc716e-1677698893/preview.png" alt="Kenney Nature Kit" width="160"><br><sub>画像の出典： [Kenney Nature Kit](https://kenney.nl/assets/nature-kit)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 屋外 3D シーン向けのローポリ樹木、岩、植生パーツ 330 点。 |
+| [Kenney Scribble Planes](https://kenney.nl/assets/scribble-planes)<br><img src="https://kenney.nl/media/pages/assets/scribble-planes/a56cad99c7-1794782043/sample.png" alt="Kenney Scribble Planes" width="160"><br><sub>画像の出典： [Kenney Scribble Planes](https://kenney.nl/assets/scribble-planes)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/scribble-planes))</sub> | 俯視／シューティング向けの落書き風 64x64 航空機スプライト 110 点。2026-11-15 公開。 |
+| [Kenney Scribble Platformer](https://kenney.nl/assets/scribble-platformer)<br><img src="https://kenney.nl/media/pages/assets/scribble-platformer/d6a0e3a9ac-1674932930/sample.png" alt="Kenney Scribble Platformer" width="160"><br><sub>画像の出典： [Kenney Scribble Platformer](https://kenney.nl/assets/scribble-platformer)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/scribble-platformer))</sub> | 落書き風 64x64 プラットフォーマー用スプライト 100 点。2020-03-10 公開。 |
+| [Kenney Scribble Platformer Expansion](https://kenney.nl/assets/scribble-platformer-expansion)<br><img src="https://kenney.nl/media/pages/assets/scribble-platformer-expansion/d99897f3c7-1787574403/sample.png" alt="Kenney Scribble Platformer Expansion" width="160"><br><sub>画像の出典： [Kenney Scribble Platformer Expansion](https://kenney.nl/assets/scribble-platformer-expansion)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/scribble-platformer-expansion))</sub> | 落書き風プラットフォーマー用の追加 64x64 スプライト 70 点。2026-08-24 公開。 |
+| [Kenney Tiny Factory](https://kenney.nl/assets/tiny-factory)<br><img src="https://kenney.nl/media/pages/assets/tiny-factory/367deb9f42-1788860854/sample.png" alt="Kenney Tiny Factory" width="160"><br><sub>画像の出典： [Kenney Tiny Factory](https://kenney.nl/assets/tiny-factory)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-factory))</sub> | 工場・コンベヤ・倉庫向け 16x16 ピクセルタイル 130 点。2026-09-08 公開。 |
+| [Kenney Tiny City](https://kenney.nl/assets/tiny-city)<br><img src="https://kenney.nl/media/pages/assets/tiny-city/75846f7f9d-1791720761/sample.png" alt="Kenney Tiny City" width="160"><br><sub>画像の出典： [Kenney Tiny City](https://kenney.nl/assets/tiny-city)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-city))</sub> | 都市・建物向け 16x16 ピクセルタイル 130 点。2026-10-19 公開。 |
+| [Medieval Megapack - Low Poly](https://rg-poly.itch.io/medieval-megapack-low-poly)<br><img src="https://img.itch.zone/aW1nLzIwOTYwMjIyLmpwZw==/original/yY1I8X.jpg" alt="Medieval Megapack - Low Poly" width="160"><br><sub>画像の出典： [Medieval Megapack - Low Poly](https://rg-poly.itch.io/medieval-megapack-low-poly)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://rg-poly.itch.io/medieval-megapack-low-poly))</sub> | 低ポリ中世プレハブ 1,304 点（建物、自然、波止場、食料、柵、道具、武器など）。Godot プロジェクト、FBX、Unity FBX を収録。ページは生成 AI 未使用と明記。 |
+| [Vuena Free Mega Starter](https://vuena.itch.io/vuena-free-mega-starter)<br><img src="https://img.itch.zone/aW1nLzMyMTMzMjM5LnBuZw==/original/DVlbQZ.png" alt="Vuena Free Mega Starter" width="160"><br><sub>画像の出典： [Vuena Free Mega Starter](https://vuena.itch.io/vuena-free-mega-starter)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://vuena.itch.io/vuena-free-mega-starter))</sub> | 無料の 76 モデル入門パック（GLB／FBX）。小物、乗り物、リギング済みキャラのサンプル。本項目は無料スターターのみ。有料の Vuena All-in-1／フルパックは別ライセンス。オークとウォールナットのテクスチャは Poly Haven の CC0。 |
 
 </details>
 
@@ -148,6 +155,9 @@
 | [TextureCan](https://www.texturecan.com/)<br><img src="https://www.texturecan.com/img/textures/bricks_0001/bricks_0001_1200.jpg" alt="TextureCan" width="160"><br><sub>画像の出典： [TextureCan](https://www.texturecan.com/details/1/)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://www.texturecan.com/terms/))</sub> | 650 以上の無料 PBR テクスチャセット（レンガ、金属、木材、布、地面など）とプレビュー。利用規約ページでテクスチャを CC0 1.0 と明記。 |
 | [3DTextures.me](https://3dtextures.me/)<br><img src="https://i0.wp.com/3dtextures.me/wp-content/uploads/2026/11/Material_2005.png" alt="3DTextures.me" width="160"><br><sub>画像の出典： [3DTextures.me](https://3dtextures.me/)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://3dtextures.me/about/))</sub> | Katsukagi によるシームレス PBR マテリアル。Blender、Unreal、Unity、Godot 向け。About ページでサイト内テクスチャを CC0 と明記。 |
 | [Kenney Prototype Textures](https://kenney.nl/assets/prototype-textures)<br><img src="https://kenney.nl/media/pages/assets/prototype-textures/25b7a81022-1677578300/preview.png" alt="Kenney Prototype Textures" width="160"><br><sub>画像の出典： [Kenney Prototype Textures](https://kenney.nl/assets/prototype-textures)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 最終アート前のグレーボックス用グリッドと色分けテクスチャ 75 枚。 |
+| [Kenney Retro Textures Liminal](https://kenney.nl/assets/retro-textures-liminal)<br><img src="https://kenney.nl/media/pages/assets/retro-textures-liminal/f86b83356b-1796158179/sample.png" alt="Kenney Retro Textures Liminal" width="160"><br><sub>画像の出典： [Kenney Retro Textures Liminal](https://kenney.nl/assets/retro-textures-liminal)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/retro-textures-liminal))</sub> | PS1 風の室内テクスチャ 100 点以上（壁紙、タイル、扉、天井。backrooms 風）。2026-11-22 公開、1.1 更新は 2026-12-01。 |
+| [Kenney Retro Textures Fantasy](https://kenney.nl/assets/retro-textures-fantasy)<br><img src="https://kenney.nl/media/pages/assets/retro-textures-fantasy/1ac0cad8d6-1768475452/sample.png" alt="Kenney Retro Textures Fantasy" width="160"><br><sub>画像の出典： [Kenney Retro Textures Fantasy](https://kenney.nl/assets/retro-textures-fantasy)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/retro-textures-fantasy))</sub> | レトロなファンタジー街向けテクスチャ 115 点。2026-01-15 公開。 |
+| [Kenney Pattern Pack Extra](https://kenney.nl/assets/pattern-pack-extra)<br><img src="https://kenney.nl/media/pages/assets/pattern-pack-extra/f17ae7862d-1786358091/preview.png" alt="Kenney Pattern Pack Extra" width="160"><br><sub>画像の出典： [Kenney Pattern Pack Extra](https://kenney.nl/assets/pattern-pack-extra)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/pattern-pack-extra))</sub> | VFX やマテリアル向けのシームレス 256x256 パターンテクスチャ 80 枚。2026-08-10 公開、1.1 更新は 2026-08-13。 |
 
 ## 効果音・オーディオ
 
@@ -229,7 +239,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>画像の出典： [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>プロジェクトのロゴ等であり、素材の完成例ではありません</sub><br><sub>GitHub ★ 311</sub> | 対象コンテンツ・重みは非商用限定。クレジット必須、改変物も同条件<br><sub>([MIT (code) / CC-BY-NC-SA-4.0 (art)](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | 太陽、月、雲、星を備えた Godot 4 用のオープンソースなスタイライズド空シェーダー。 |
 
 <details>
-<summary>残り 6 件を表示</summary>
+<summary>残り 7 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -239,6 +249,7 @@
 | [Godot Shaders](https://godotshaders.com/)<br><img src="https://godotshaders.com/wp-content/uploads/2026/11/shine_cover-1024x576.png" alt="Godot Shaders" width="160"><br><sub>画像の出典： [Godot Shaders](https://godotshaders.com/)</sub><br><sub>比較可能な人気指標なし</sub> | 素材・部品ごとに利用条件を確認<br><sub>([Per shader (CC0 / MIT / GPL-3.0); images not covered](https://godotshaders.com/license/))</sub> | Godot シェーダーのコミュニティライブラリ。各投稿にライセンスを表示し、適用範囲はコードのみ。 |
 | [Kenney Smoke Particles](https://kenney.nl/assets/smoke-particles)<br><img src="https://kenney.nl/media/pages/assets/smoke-particles/0e73ec90dd-1677695164/preview.png" alt="Kenney Smoke Particles" width="160"><br><sub>画像の出典： [Kenney Smoke Particles](https://kenney.nl/assets/smoke-particles)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 2D パーティクル向けの煙、噴煙、爆発スプライト 70 枚。Kenney Particle Pack とは別セット。 |
 | [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)<br><img src="https://opengameart.org/sites/default/files/i1kMVZ.png" alt="2D Explosion Animations" width="160"><br><sub>画像の出典： [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://opengameart.org/content/2d-explosion-animations-frame-by-frame))</sub> | Sinestesia のコマ撮り 2D 爆発シート。4 種のアニメ、512px フレーム、透明 PNG アトラス。 |
+| [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)<br><img src="https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png" alt="PVFX Foundry" width="160"><br><sub>画像の出典： [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://nerijs.itch.io/pvfx-foundry))</sub> | JSON メタデータと Godot／Unity インポーター付きの無料ピクセルアート VFX 353 点（v1.3）。スプライトシートとメタデータは CC0 1.0 で、商用・非商用ゲームに利用でき、クレジット不要。 |
 
 </details>
 
@@ -286,7 +297,7 @@
 | [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)<br><img src="https://dragonbones.github.io/demo/demos.jpg" alt="DragonBones/DragonBonesJS" width="160"><br><sub>画像の出典： [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)</sub><br><sub>GitHub ★ 862</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/DragonBones/DragonBonesJS))</sub> | DragonBones の 2D スケルタルアニメーション向け JavaScript ランタイム。Pixi、Phaser、Egret などに対応。 |
 
 <details>
-<summary>残り 12 件を表示</summary>
+<summary>残り 14 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -296,12 +307,14 @@
 | [Rokoko/rokoko-studio-live-blender](https://github.com/Rokoko/rokoko-studio-live-blender)<br><img src="https://i.imgur.com/p4uVZBx.png" alt="Rokoko/rokoko-studio-live-blender" width="160"><br><sub>画像の出典： [Rokoko/rokoko-studio-live-blender](https://github.com/Rokoko/rokoko-studio-live-blender)</sub><br><sub>GitHub ★ 516</sub> | 商用利用可。配布時はライブラリの変更・ソース提供等の条件を守る<br><sub>([LGPL-3.0](https://github.com/Rokoko/rokoko-studio-live-blender))</sub> | Rokoko Studio のライブモーションキャプチャーを受信し、自分のリグへリターゲットする Blender アドオン。 |
 | [Wasserwecken/bvhio](https://github.com/Wasserwecken/bvhio)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/Wasserwecken/bvhio)<br><sub>GitHub ★ 70</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/Wasserwecken/bvhio))</sub> | 階層変換を扱いながら BVH モーションファイルを読み書き・編集・作成する Python ライブラリ。 |
 | [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html)<br><img src="https://quaternius.com/assets/images/fullres/universalanimationlibrary.jpg" alt="Quaternius Universal Animation Library" width="160"><br><sub>画像の出典： [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://quaternius.com/packs/universalanimationlibrary.html))</sub> | 共通リグ用の人型アニメーションを 120 種以上収録。移動、戦闘、エモートを Unity、Unreal、Godot でリターゲット可能。 |
-| [Kenney Animated Characters](https://kenney.nl/assets/animated-characters-1)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-protagonists/98921ae406-1674931821/preview.png" alt="Kenney Animated Characters" width="160"><br><sub>画像の出典： [Kenney Animated Characters](https://kenney.nl/assets/animated-characters-1)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-1))</sub> | リグとアニメーションを備えたローポリキャラクター。3D ゲームの素早い試作に。 |
+| [Kenney Animated Characters Protagonists](https://kenney.nl/assets/animated-characters-protagonists)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-protagonists/fca55ae0ec-1796037483/sample.png" alt="Kenney Animated Characters Protagonists" width="160"><br><sub>画像の出典： [Kenney Animated Characters Protagonists](https://kenney.nl/assets/animated-characters-protagonists)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-protagonists))</sub> | Animated Characters Protagonists。体型 4 種、スキン 5 種、アニメ 10 種を FBX と GLB で提供。1.2 更新は 2026-11-30。旧 URL animated-characters-1 と同一パック。 |
 | [KayKit Character Animations (legacy)](https://kaylousberg.itch.io/kaykit-animations)<br><img src="https://img.itch.zone/aW1nLzUwNjY5NTMuZ2lm/original/Ce42Z1.gif" alt="KayKit Character Animations (legacy)" width="160"><br><sub>画像の出典： [KayKit Character Animations (legacy)](https://kaylousberg.itch.io/kaykit-animations)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-animations))</sub> | 旧 KayKit ローポリキャラクター向けの旧版アニメーション集。待機、歩行、走行、ジャンプ、登攀、攻撃などを収録。更新終了。 |
 | [Blender Studio — Rain rig](https://studio.blender.org/characters/rain/v3/)<br><img src="https://studio.blender.org/files/public/thumbnail/ee/a7/eea73e55dba1cea31c09848df6a794b2-4_m.webp" alt="Blender Studio — Rain rig" width="160"><br><sub>画像の出典： [Blender Studio — Rain rig](https://studio.blender.org/characters/rain/v3/)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用可。クレジット表記が必要<br><sub>([CC-BY (credit required)](https://studio.blender.org/characters/rain/v3/))</sub> | アニメーションの学習・練習用に Blender Studio が無料提供するキャラクターリグ Rain。 |
 | [Blender Studio — Snow rig](https://studio.blender.org/characters/snow/v4/)<br><img src="https://studio.blender.org/files/public/thumbnail/ba/0f/ba0fe6d810333b1d73c1c359e4dc03cb-6_m.webp" alt="Blender Studio — Snow rig" width="160"><br><sub>画像の出典： [Blender Studio — Snow rig](https://studio.blender.org/characters/snow/v4/)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用可。クレジット表記が必要<br><sub>([CC-BY (credit required)](https://studio.blender.org/characters/snow/v4/))</sub> | アニメーションの学習・練習用に Blender Studio が無料提供するキャラクターリグ Snow。 |
 | [Blender Studio — Vincent rig](https://studio.blender.org/characters/vincent/v2/)<br><img src="https://studio.blender.org/files/public/thumbnail/de/dc/dedc9ffd643bbcbf15b6b540c44e1895_m.webp" alt="Blender Studio — Vincent rig" width="160"><br><sub>画像の出典： [Blender Studio — Vincent rig](https://studio.blender.org/characters/vincent/v2/)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用可。クレジット表記が必要<br><sub>([CC-BY (credit required)](https://studio.blender.org/characters/vincent/v2/))</sub> | Blender Studio のアニメーション練習用カートゥーンキャラクターリグ Vincent。 |
 | [KayKit Character Animations](https://kaylousberg.itch.io/kaykit-character-animations)<br><img src="https://img.itch.zone/aW1nLzMxOTg2MDY4LnBuZw==/original/o9MdWs.png" alt="KayKit Character Animations" width="160"><br><sub>画像の出典： [KayKit Character Animations](https://kaylousberg.itch.io/kaykit-character-animations)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kaylousberg.itch.io/kaykit-character-animations))</sub> | 現行の KayKit ヒューマノイドアニメ（待機、歩行、走行、ジャンプ、攻撃）。FBX／glTF。収録済みの旧版パックとは別。 |
+| [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-survivors/de34934a09-1674931680/preview.png" alt="Kenney Animated Characters Survivors" width="160"><br><sub>画像の出典： [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-survivors))</sub> | アニメ付きローポリの生存者・ゾンビキャラクター 8 体。3D 試作向け。2019-11-05 公開。 |
+| [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)<br><img src="https://kenney.nl/media/pages/assets/cube-pets/c97e02d815-1774520248/preview.png" alt="Kenney Cube Pets" width="160"><br><sub>画像の出典： [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/cube-pets))</sub> | アニメ付きのキューブ風ペット 24 体（犬、猫など）。2026-03-13 公開、2.0 更新は 2026-03-26。 |
 
 </details>
 
