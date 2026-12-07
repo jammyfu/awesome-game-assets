@@ -1,5 +1,14 @@
 # WORKLOG.md
 
+## 2026-12-07（合入 current main，使 PR #11 可合并）
+
+- 基线：PR #11 头 `4841494`（相对旧 main `a103063` 的 320→379）与 current main `ff0e918`（353 条，已合 PR #12/#13）。按 maintainer 要求合并进既有分支 `cursor/catalog-expansion-9e11`，不新开 PR。不改、不关、不转向 PR #10。
+- 去重：按稳定 id 与来源 URL 比较 PR #11 新增 59 条与 current main 353 条，**无 id/URL 重叠**。保留全部 59 条独有条目 + main 全部 353 条（含 #13 的 20 条）= **412**。分类：models 107、ui 25、textures 17、audio 27、fonts 15、vfx 23、abilities 15、animation 30、physics 21、ai 13、procgen 21、engines 29、tools 29、aigen 23、lists 17。
+- 既有行：保留 PR #11 对 `quaternius` 总览的按套件 CC0/QAL 说明（比 main 上的笼统 CC0 更完整）；保留 main 对 `kenney-animated-characters` 官方 Protagonists URL 的修正。`additions_verified_on` 取较晚的 2026-12-07。
+- 五语：main 的 ja/ko/zh-TW 译文 + PR #11 的 59 条译文与两条 QAL 许可摘要；审阅后刷新 `source_sha256`。生成 README/catalog/`llms.txt`，不手改。
+- 工具：保留 PR #11 的 QAL 白话摘要（`render_readme.py`）与 main 的 HTTP 454 警告（`check_links.py`）。
+- 配图：仍为官方站点热链，不把第三方素材文件复制进仓。
+
 ## 2026-12-07（日更目录采集）
 
 - 基线：main `c6955d6`（333 条）。不改、不关、不合 PR #10（外部 carrabre）与 PR #11。对本轮 20 条与 PR #11 的 59 条、PR #10 Mint 去重，无重叠。
@@ -23,6 +32,17 @@
 - 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。
 - 未收：PR #11 已列 59 条；Kenney Input Prompts；Tiny Swords 等 PR #11 已跳过项。未另搜 itch 镜像或付费包。
 - 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）687 URLs、**0 errors**、13 warnings（既有 pixabay/blender 403、三条旧 KayKit itch.zone 403、GitHub NOASSERTION 许可证条目）。本轮新增链接无错误。未推 main、未合并。
+
+## 2026-12-05（素材扩充）
+
+- 基线：main `a103063`（已合 PR #8、#9）。不改外部 PR #10（carrabre / Mint）；独立核验 Mint 后收录到本 PR。
+- 实核：`data/entries.json` 379 条、15 类。分类条数：models 83、ui 25、textures 12、audio 27、fonts 15、vfx 21、abilities 15、animation 28、physics 21、ai 13、procgen 21、engines 29、tools 29、aigen 23、lists 17。新增 59 条（核验日 2026-12-05）。
+- 新增来源：Mint Free 3D Models（官网页写明 CC0 1.0，GLB 无需账号）；KayKit Forest / Hexagon / Skeletons / Furniture / City / Platformer / Prototype / Weapons / Restaurant / Resource / Space Base；Pixel Frog Adventure 2、Kings and Pigs；Ninja Adventure；LuizMelo Martial Hero / Fantasy Warrior / Hero Knight；Ansimuz SunnyLand Woods / Forest、Super Grotto Escape；Kenney 塔防、食物、车辆、城堡、太空、家具、墓地、迷你地城、等距地城、新平台、像素射击、3D 平台套件、模块建筑、爆破枪、竞速、Game Icons、UI Adventure、RPG/Digital/Jingles/Voiceover；GameArt2D Freebies（license.html 写明免费区 CC0）；ghostpixxells Pixel Foods；Shackhal Multi Platformer；Tiny Texture Pack 1/2；Luke100000 低分辨率 PBR；ChipTone；Quaternius Fantasy Props / Stylized Nature / Medieval Village / Downtown / Sci-Fi / Cyberpunk / Ultimate Nature / Modular Dungeon / UAL 2（各包页仍写 CC0）及 Fantasy Races（QAL）。
+- 既有修正：Quaternius 总览条目改为按套件 CC0 或 QAL（FAQ + license.html 2026-08-28）；旧包页仍显示 CC0，未删除。
+- 未收：PR #10 分支本身不改；Tiny Swords（现行条款禁止再打包/转售，旧 CC0 zip 仅作历史）；Kenney Input Prompts（主机商标图形，且与 controller-prompts 重叠）；Pirate Bomb / Kenney Pirate Kit（`check_list` 禁用词 `pirat`）；QAL 后未在包页写明 CC0 的套件除 Fantasy Races 外不整批收录；ShareTextures、CraftPix、Tiny Swords Warfare、Anokolisa 404、freepbr 403、Poly Pizza / Texture Ninja 许可文字仍不足。
+- 配图：全部热链官方预览（Mint webp、itch.zone、Kenney media、Quaternius fullres、GameArt2D 免费页样图）。核验 HTTP 与魔数；不复制进仓、不生成图。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。`render_readme.py` 增加 QAL 白话摘要。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`GITHUB_TOKEN` 下 `python3 tools/check_links.py` 0 错误 / 13 警告。警告为既有 pixabay/blender 403、3 张旧 KayKit itch.zone 预览 403，以及 GitHub 未识别许可证条目。本轮新增链接无 404。
 
 ## 2026-11-21（PLAN-008 README 同步）
 

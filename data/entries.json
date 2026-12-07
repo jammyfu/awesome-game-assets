@@ -126,10 +126,10 @@
       "category": "models",
       "name": "Quaternius",
       "url": "https://quaternius.com/",
-      "license": "CC0-1.0",
+      "license": "Per kit (CC0-1.0 or QAL v1.0; QAL forbids standalone asset resale)",
       "license_source": "https://quaternius.com/faq.html",
-      "en": "Low-poly 3D packs (characters, nature, buildings, weapons) in FBX/OBJ/glTF; free packs are CC0.",
-      "zh": "低多边形 3D 素材包（角色、自然、建筑、武器），FBX/OBJ/glTF 格式，免费包为 CC0。",
+      "en": "Low-poly 3D packs (characters, nature, buildings, weapons) in FBX/OBJ/glTF. Older kits remain CC0; kits from 2026-08-28 use QAL (commercial products OK, no standalone asset resale).",
+      "zh": "低多边形 3D 素材包（角色、自然、建筑、武器），FBX/OBJ/glTF。较早套件仍为 CC0；2026-08-28 起的套件改用 QAL（可商用进成品，不可作为素材单独转售）。",
       "image": {
         "type": "original",
         "src": "https://quaternius.com/assets/images/fullres/metadata.jpg",
@@ -139,7 +139,7 @@
         "kind": "preview",
         "provenance": "Existing official project README/site reference; URL and image pixels reviewed 2026-11-12. Display is a hotlinked reference, not a license grant."
       },
-      "license_zh": "CC0-1.0",
+      "license_zh": "Per kit (CC0-1.0 or QAL v1.0; QAL forbids standalone asset resale)",
       "popularity": {
         "metric": null,
         "value": null,
@@ -7885,8 +7885,8 @@
       "url": "https://pixelfrog-assets.itch.io/treasure-hunters",
       "license": "CC0-1.0",
       "license_source": "https://pixelfrog-assets.itch.io/treasure-hunters",
-        "en": "Pixel Frog treasure-hunting 2D kit with characters, tiles and props for side-scroll adventures.",
-        "zh": "Pixel Frog 的寻宝横版 2D 套件，含角色、图块与道具，适合冒险关卡。",
+      "en": "Pixel Frog treasure-hunting 2D kit with characters, tiles and props for side-scroll adventures.",
+      "zh": "Pixel Frog 的寻宝横版 2D 套件，含角色、图块与道具，适合冒险关卡。",
       "image": {
         "type": "original",
         "src": "https://img.itch.zone/aW1nLzQyMDM2MTMuZ2lm/original/ZD9Se3.gif",
@@ -9254,6 +9254,1599 @@
         "status": "no_comparable_metric",
         "source": "https://theseusinteractivestudio.itch.io/memoryblock-galactic-pack-first-release"
       }
+    },
+    {
+      "id": "mint-free-3d",
+      "category": "models",
+      "name": "Mint Free 3D Models",
+      "url": "https://mint.gg/free-3d-models",
+      "license": "CC0-1.0",
+      "license_source": "https://mint.gg/free-3d-models",
+      "en": "4,000+ downloadable GLB models (props, vehicles, animals, buildings) with no account; Mint originals plus Kenney Car Kit vehicles, all stated CC0.",
+      "zh": "4000 余个可直接下载的 GLB 模型（道具、载具、动物、建筑），无需账号；含 Mint 原创及 Kenney Car Kit 载具，页面写明 CC0。",
+      "image": {
+        "type": "original",
+        "src": "https://mint.gg/free-3d-models/aerial-refueling-tanker-plane.webp",
+        "source": "https://mint.gg/free-3d-models",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://mint.gg/free-3d-models"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kaykit-forest",
+      "category": "models",
+      "name": "KayKit Forest Nature Pack",
+      "url": "https://kaylousberg.itch.io/kaykit-forest",
+      "license": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/kaykit-forest",
+      "en": "Kay Lousberg stylized low-poly forest: 100+ free trees, rocks, bushes and grass in FBX/glTF/OBJ; extra/source tiers are paid.",
+      "zh": "Kay Lousberg 风格化低多边形森林：免费 100+ 树木、岩石、灌木与草地，FBX/glTF/OBJ；额外与源文件档需付费。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzA2NzY1LnBuZw==/original/rPZRb4.png",
+        "source": "https://kaylousberg.itch.io/kaykit-forest",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/kaykit-forest"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kaykit-medieval-hexagon",
+      "category": "models",
+      "name": "KayKit Medieval Hexagon Pack",
+      "url": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+      "license": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+      "en": "200+ stylized low-poly medieval hexagonal tiles, buildings and props in FBX/glTF/OBJ for hex-grid towns.",
+      "zh": "200+ 风格化低多边形中世纪六边形地块、建筑与道具，FBX/glTF/OBJ，适合六角格城镇。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzA2NzcyLmpwZw==/original/icn9Hb.jpg",
+        "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kaykit-skeletons",
+      "category": "models",
+      "name": "KayKit Character Pack: Skeletons",
+      "url": "https://kaylousberg.itch.io/kaykit-skeletons",
+      "license": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/kaykit-skeletons",
+      "en": "Rigged low-poly skeleton characters with animations in FBX/glTF, made to work with KayKit humanoid clips.",
+      "zh": "已绑定的低多边形骷髅角色（含动画），FBX/glTF，可与 KayKit 人形动画搭配。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzA2ODAwLmpwZw==/original/XRkZrL.jpg",
+        "source": "https://kaylousberg.itch.io/kaykit-skeletons",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/kaykit-skeletons"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kaykit-furniture",
+      "category": "models",
+      "name": "KayKit Furniture Bits",
+      "url": "https://kaylousberg.itch.io/furniture-bits",
+      "license": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/furniture-bits",
+      "en": "50+ free low-poly furniture pieces for interiors and life-sim rooms in FBX/glTF/OBJ; extra/source tiers are paid.",
+      "zh": "50+ 件免费低多边形家具，适合室内与生活模拟，FBX/glTF/OBJ；额外与源文件档需付费。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzA2NzY2LmpwZw==/original/OPbTow.jpg",
+        "source": "https://kaylousberg.itch.io/furniture-bits",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/furniture-bits"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kaykit-city-builder",
+      "category": "models",
+      "name": "KayKit City Builder Bits",
+      "url": "https://kaylousberg.itch.io/city-builder-bits",
+      "license": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/city-builder-bits",
+      "en": "32+ free low-poly city-builder buildings and street pieces in FBX/glTF/OBJ for RTS or sim prototypes.",
+      "zh": "32+ 件免费低多边形城市建造建筑与街道部件，FBX/glTF/OBJ，适合 RTS 或模拟原型。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzA2NzU5LmpwZw==/original/5iq73l.jpg",
+        "source": "https://kaylousberg.itch.io/city-builder-bits",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/city-builder-bits"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kaykit-platformer",
+      "category": "models",
+      "name": "KayKit Platformer Pack",
+      "url": "https://kaylousberg.itch.io/kaykit-platformer",
+      "license": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/kaykit-platformer",
+      "en": "120+ free stylized 3D platformer blocks, pickups, switches and obstacles in FBX/glTF/OBJ; extra traps are paid.",
+      "zh": "120+ 件免费风格化 3D 平台地块、拾取物、开关与障碍，FBX/glTF/OBJ；额外陷阱档需付费。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzA2Nzg5LmpwZw==/original/Ztv%2FJC.jpg",
+        "source": "https://kaylousberg.itch.io/kaykit-platformer",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/kaykit-platformer"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kaykit-prototype",
+      "category": "models",
+      "name": "KayKit Prototype Bits",
+      "url": "https://kaylousberg.itch.io/prototype-bits",
+      "license": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/prototype-bits",
+      "en": "64+ low-poly greybox pieces plus a humanoid compatible with KayKit Character Animations, in FBX/glTF/OBJ.",
+      "zh": "64+ 件低多边形灰盒部件，并含可搭配 KayKit 角色动画的人形，FBX/glTF/OBJ。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzA2Nzk0LmpwZw==/original/coDRsu.jpg",
+        "source": "https://kaylousberg.itch.io/prototype-bits",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/prototype-bits"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kaykit-fantasy-weapons",
+      "category": "models",
+      "name": "KayKit Fantasy Weapons Bits",
+      "url": "https://kaylousberg.itch.io/fantasy-weapons-bits",
+      "license": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/fantasy-weapons-bits",
+      "en": "25+ free low-poly swords, axes, bows, shields and staves in FBX/glTF/OBJ; elemental extras are paid.",
+      "zh": "25+ 件免费低多边形剑、斧、弓、盾与法杖，FBX/glTF/OBJ；元素武器额外档需付费。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzA2NzYzLnBuZw==/original/qIDAAe.png",
+        "source": "https://kaylousberg.itch.io/fantasy-weapons-bits",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/fantasy-weapons-bits"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kaykit-restaurant",
+      "category": "models",
+      "name": "KayKit Restaurant Bits",
+      "url": "https://kaylousberg.itch.io/kaykit-restaurant-bits",
+      "license": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/kaykit-restaurant-bits",
+      "en": "Low-poly kitchen and restaurant props (food, counters, appliances) in FBX/glTF/OBJ for cooking or sim games.",
+      "zh": "低多边形厨房与餐厅道具（食物、柜台、电器），FBX/glTF/OBJ，适合烹饪或模拟游戏。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzA2Nzk3LmpwZw==/original/Mn2MjH.jpg",
+        "source": "https://kaylousberg.itch.io/kaykit-restaurant-bits",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/kaykit-restaurant-bits"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kaykit-resource",
+      "category": "models",
+      "name": "KayKit Resource Bits",
+      "url": "https://kaylousberg.itch.io/resource-bits",
+      "license": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/resource-bits",
+      "en": "Low-poly crafting resources and materials (ores, woods, crystals) in FBX/glTF/OBJ for inventory and gathering games.",
+      "zh": "低多边形采集资源与材料（矿石、木材、水晶），FBX/glTF/OBJ，适合背包与采集玩法。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzA2Nzk2LmpwZw==/original/lMTwaN.jpg",
+        "source": "https://kaylousberg.itch.io/resource-bits",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/resource-bits"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kaykit-space-base",
+      "category": "models",
+      "name": "KayKit Space Base Bits",
+      "url": "https://kaylousberg.itch.io/space-base-bits",
+      "license": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/space-base-bits",
+      "en": "Low-poly modular space-base walls, props and modules in FBX/glTF/OBJ for sci-fi interiors.",
+      "zh": "低多边形模块化太空基地墙体、道具与舱段，FBX/glTF/OBJ，适合科幻室内。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzA2ODA4LmpwZw==/original/2yLh3I.jpg",
+        "source": "https://kaylousberg.itch.io/space-base-bits",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/space-base-bits"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "pixel-adventure-2",
+      "category": "models",
+      "name": "Pixel Adventure 2",
+      "url": "https://pixelfrog-assets.itch.io/pixel-adventure-2",
+      "license": "CC0-1.0",
+      "license_source": "https://pixelfrog-assets.itch.io/pixel-adventure-2",
+      "en": "Pixel Frog follow-up: 20 animated enemy sprite sheets at 20 FPS PNG, made to pair with Pixel Adventure 1.",
+      "zh": "Pixel Frog 续包：20 套 20 FPS PNG 敌人动画图集，可与已收录的 Pixel Adventure 1 搭配。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI1NTQ1MjUucG5n/original/Y680V6.png",
+        "source": "https://pixelfrog-assets.itch.io/pixel-adventure-2",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://pixelfrog-assets.itch.io/pixel-adventure-2"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kings-and-pigs",
+      "category": "models",
+      "name": "Kings and Pigs",
+      "url": "https://pixelfrog-assets.itch.io/kings-and-pigs",
+      "license": "CC0-1.0",
+      "license_source": "https://pixelfrog-assets.itch.io/kings-and-pigs",
+      "en": "Pixel Frog king-versus-pigs 2D kit: player, pig enemies, tiles and props as PNG sprite sheets.",
+      "zh": "Pixel Frog 国王对小猪 2D 套件：玩家、猪怪、图块与道具，PNG 精灵图集。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI1ODc0NzQuZ2lm/original/HIOAQy.gif",
+        "source": "https://pixelfrog-assets.itch.io/kings-and-pigs",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://pixelfrog-assets.itch.io/kings-and-pigs"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "ninja-adventure",
+      "category": "models",
+      "name": "Ninja Adventure Asset Pack",
+      "url": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+      "license": "CC0-1.0",
+      "license_source": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+      "en": "Pixel-Boy 16x16 top-down ninja kit: 50+ characters, monsters, bosses, autotiles, UI, VFX, SFX, music and a Godot sample.",
+      "zh": "Pixel-Boy 的 16x16 俯视忍者套件：50+ 角色、怪物、Boss、自动图块、UI、特效、音效、音乐及 Godot 示例。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI1MDI5NTg3LmdpZg==/original/ISTIYS.gif",
+        "source": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://pixel-boy.itch.io/ninja-adventure-asset-pack"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "luizmelo-martial-hero",
+      "category": "models",
+      "name": "Martial Hero",
+      "url": "https://luizmelo.itch.io/martial-hero",
+      "license": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/martial-hero",
+      "en": "LuizMelo 2D martial-hero sprites with idle, run, jump, two attacks, hit and death frames.",
+      "zh": "LuizMelo 的 2D 武侠英雄精灵图，含待机、跑、跳、两套攻击、受击与死亡帧。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzM1NDY4MjMuZ2lm/original/rHDxl7.gif",
+        "source": "https://luizmelo.itch.io/martial-hero",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/martial-hero"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "luizmelo-fantasy-warrior",
+      "category": "models",
+      "name": "Fantasy Warrior",
+      "url": "https://luizmelo.itch.io/fantasy-warrior",
+      "license": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/fantasy-warrior",
+      "en": "LuizMelo 27x45 pixel warrior with nine sheets including three attack chains, jump and death.",
+      "zh": "LuizMelo 的 27x45 像素战士，九张图集，含三连击、跳跃与死亡。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzQ4NjI3NjMuZ2lm/original/eMG%2BZf.gif",
+        "source": "https://luizmelo.itch.io/fantasy-warrior",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/fantasy-warrior"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "luizmelo-hero-knight",
+      "category": "models",
+      "name": "Hero Knight",
+      "url": "https://luizmelo.itch.io/hero-knight",
+      "license": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/hero-knight",
+      "en": "LuizMelo 2D hero-knight sprite pack with idle, run, attack, jump, hit and death animations.",
+      "zh": "LuizMelo 的 2D 英雄骑士精灵包，含待机、跑、攻击、跳、受击与死亡动画。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMwNzY5MjkuZ2lm/original/ahXF4I.gif",
+        "source": "https://luizmelo.itch.io/hero-knight",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/hero-knight"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "sunnyland-woods",
+      "category": "models",
+      "name": "SunnyLand Woods",
+      "url": "https://ansimuz.itch.io/sunnyland-woods",
+      "license": "CC0-1.0",
+      "license_source": "https://ansimuz.itch.io/sunnyland-woods",
+      "en": "Ansimuz forest platformer kit: 16x16 tiles, parallax, squirrel hero, three enemies and props. Music by Pascal Belisle needs credit.",
+      "zh": "Ansimuz 森林平台套件：16x16 图块、视差背景、松鼠主角、三只敌人与道具。音乐为 Pascal Belisle 作品，使用须署名。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI1NTAxMDE4LnBuZw==/original/FJCGas.png",
+        "source": "https://ansimuz.itch.io/sunnyland-woods",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://ansimuz.itch.io/sunnyland-woods"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "sunnyland-forest",
+      "category": "models",
+      "name": "SunnyLand Forest",
+      "url": "https://ansimuz.itch.io/sunnyland-forest",
+      "license": "CC0-1.0",
+      "license_source": "https://ansimuz.itch.io/sunnyland-forest",
+      "en": "Ansimuz 16x16 forest platformer tiles, hero, three enemies, props and a Godot 4 starter; house expansion is paid.",
+      "zh": "Ansimuz 的 16x16 森林平台图块、主角、三只敌人、道具及 Godot 4 起始项目；房屋扩展包需付费。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI2MjEwMjI2LnBuZw==/original/VGbQMn.png",
+        "source": "https://ansimuz.itch.io/sunnyland-forest",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://ansimuz.itch.io/sunnyland-forest"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "super-grotto-escape",
+      "category": "models",
+      "name": "Super Grotto Escape",
+      "url": "https://ansimuz.itch.io/super-grotto-escape-pack",
+      "license": "CC0-1.0",
+      "license_source": "https://ansimuz.itch.io/super-grotto-escape-pack",
+      "en": "Ansimuz 16-bit metroidvania cave kit: tiles, parallax, explorer, nine enemies, VFX, chiptune and a Godot 4 demo.",
+      "zh": "Ansimuz 的 16-bit 类银河城洞穴套件：图块、视差、探险者、九只敌人、特效、芯片音乐及 Godot 4 演示。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI2NTY5MzQ5LnBuZw==/original/Qz%2F3DG.png",
+        "source": "https://ansimuz.itch.io/super-grotto-escape-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://ansimuz.itch.io/super-grotto-escape-pack"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-tower-defense-kit",
+      "category": "models",
+      "name": "Kenney Tower Defense Kit",
+      "url": "https://kenney.nl/assets/tower-defense-kit",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/tower-defense-kit",
+      "en": "160 low-poly medieval castle, path and tower pieces for 3D tower-defense layouts in glTF/FBX/OBJ.",
+      "zh": "160 个低多边形中世纪城堡、道路与塔楼部件，适合 3D 塔防关卡，glTF/FBX/OBJ。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/tower-defense-kit/1f419ba88f-1726042030/sample.png",
+        "source": "https://kenney.nl/assets/tower-defense-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/tower-defense-kit"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-food-kit",
+      "category": "models",
+      "name": "Kenney Food Kit",
+      "url": "https://kenney.nl/assets/food-kit",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/food-kit",
+      "en": "200 low-poly food, drink and kitchen props for cooking, restaurant or inventory games.",
+      "zh": "200 个低多边形食物、饮料与厨房道具，适合烹饪、餐厅或背包游戏。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/food-kit/7a37477a9c-1719418523/preview.png",
+        "source": "https://kenney.nl/assets/food-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/food-kit"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-car-kit",
+      "category": "models",
+      "name": "Kenney Car Kit",
+      "url": "https://kenney.nl/assets/car-kit",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/car-kit",
+      "en": "45 low-poly cars, trucks and vans in OBJ/FBX/glTF for racing, city or traffic prototypes.",
+      "zh": "45 辆低多边形轿车、卡车与面包车，OBJ/FBX/glTF，适合竞速、城市或交通原型。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/car-kit/81f9d77bc7-1775131953/preview.png",
+        "source": "https://kenney.nl/assets/car-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/car-kit"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-castle-kit",
+      "category": "models",
+      "name": "Kenney Castle Kit",
+      "url": "https://kenney.nl/assets/castle-kit",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/castle-kit",
+      "en": "Modular low-poly castle walls, towers and interiors for medieval 3D levels.",
+      "zh": "模块化低多边形城堡墙、塔楼与室内件，适合中世纪 3D 关卡。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/castle-kit/b047abca12-1711543631/sample.png",
+        "source": "https://kenney.nl/assets/castle-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/castle-kit"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-space-kit",
+      "category": "models",
+      "name": "Kenney Space Kit",
+      "url": "https://kenney.nl/assets/space-kit",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/space-kit",
+      "en": "Low-poly spaceships, stations and sci-fi props for 3D space or shooter prototypes.",
+      "zh": "低多边形飞船、空间站与科幻道具，适合 3D 太空或射击原型。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/space-kit/28e67de6d9-1677698968/sample.png",
+        "source": "https://kenney.nl/assets/space-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/space-kit"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-furniture-kit",
+      "category": "models",
+      "name": "Kenney Furniture Kit",
+      "url": "https://kenney.nl/assets/furniture-kit",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/furniture-kit",
+      "en": "Low-poly chairs, tables and household furniture for 3D interiors and dioramas.",
+      "zh": "低多边形椅、桌与家居家具，适合 3D 室内与微缩场景。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/furniture-kit/4573c6a40b-1677580842/sample.png",
+        "source": "https://kenney.nl/assets/furniture-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/furniture-kit"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-graveyard-kit",
+      "category": "models",
+      "name": "Kenney Graveyard Kit",
+      "url": "https://kenney.nl/assets/graveyard-kit",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/graveyard-kit",
+      "en": "Low-poly tombstones, fences and spooky cemetery props for Halloween or undead levels.",
+      "zh": "低多边形墓碑、围栏与墓地道具，适合万圣节或亡灵关卡。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/graveyard-kit/9f3be82eb6-1760691801/sample.png",
+        "source": "https://kenney.nl/assets/graveyard-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/graveyard-kit"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-mini-dungeon",
+      "category": "models",
+      "name": "Kenney Mini Dungeon",
+      "url": "https://kenney.nl/assets/mini-dungeon",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/mini-dungeon",
+      "en": "Tiny 2D dungeon sprites distinct from Tiny Dungeon: compact walls, heroes and monsters for mini crawlers.",
+      "zh": "小型 2D 地城精灵，有别于已收录的 Tiny Dungeon：紧凑墙体、英雄与怪物，适合迷你爬行游戏。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/mini-dungeon/5b23e91c6e-1785314288/sample.png",
+        "source": "https://kenney.nl/assets/mini-dungeon",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/mini-dungeon"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-isometric-dungeon",
+      "category": "models",
+      "name": "Kenney Isometric Miniature Dungeon",
+      "url": "https://kenney.nl/assets/isometric-miniature-dungeon",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/isometric-miniature-dungeon",
+      "en": "288 isometric miniature dungeon tiles, characters and props for tabletop-style 2D maps.",
+      "zh": "288 个等距微缩地城图块、角色与道具，适合桌面风 2D 地图。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/isometric-miniature-dungeon/025d0440b8-1674932240/sample.png",
+        "source": "https://kenney.nl/assets/isometric-miniature-dungeon",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/isometric-miniature-dungeon"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-new-platformer",
+      "category": "models",
+      "name": "Kenney New Platformer Pack",
+      "url": "https://kenney.nl/assets/new-platformer-pack",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/new-platformer-pack",
+      "en": "Newer Kenney 2D platformer tiles, characters and items, distinct from the Pixel Platformer pack.",
+      "zh": "Kenney 较新的 2D 平台图块、角色与道具，有别于已收录的 Pixel Platformer。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/new-platformer-pack/85e6d78737-1746559490/sample-a.png",
+        "source": "https://kenney.nl/assets/new-platformer-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/new-platformer-pack"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-pixel-shmup",
+      "category": "models",
+      "name": "Kenney Pixel Shmup",
+      "url": "https://kenney.nl/assets/pixel-shmup",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/pixel-shmup",
+      "en": "Pixel art spaceships, enemies, bullets and backgrounds for 2D shoot-em-ups.",
+      "zh": "像素飞船、敌人、子弹与背景，适合 2D 射击卷轴。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/pixel-shmup/43204e8358-1677495743/sample.png",
+        "source": "https://kenney.nl/assets/pixel-shmup",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/pixel-shmup"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-platformer-kit",
+      "category": "models",
+      "name": "Kenney Platformer Kit",
+      "url": "https://kenney.nl/assets/platformer-kit",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/platformer-kit",
+      "en": "Low-poly 3D platformer blocks, coins and obstacles, distinct from Kenney's 2D platformer character packs.",
+      "zh": "低多边形 3D 平台地块、金币与障碍，有别于 Kenney 的 2D 平台角色包。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/platformer-kit/12fa6cafde-1775122247/sample.png",
+        "source": "https://kenney.nl/assets/platformer-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/platformer-kit"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-modular-buildings",
+      "category": "models",
+      "name": "Kenney Modular Buildings",
+      "url": "https://kenney.nl/assets/modular-buildings",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/modular-buildings",
+      "en": "Snap-together low-poly city building modules for streets, roofs and facades.",
+      "zh": "可拼接的低多边形城市建筑模块，用于街道、屋顶与立面。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/modular-buildings/cbda060603-1707397438/sample.png",
+        "source": "https://kenney.nl/assets/modular-buildings",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/modular-buildings"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-blaster-kit",
+      "category": "models",
+      "name": "Kenney Blaster Kit",
+      "url": "https://kenney.nl/assets/blaster-kit",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/blaster-kit",
+      "en": "Low-poly sci-fi blasters and weapon props for FPS or character loadouts.",
+      "zh": "低多边形科幻爆破枪与武器道具，适合第一人称或角色配装。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/blaster-kit/7f0e90a313-1753959516/preview.png",
+        "source": "https://kenney.nl/assets/blaster-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/blaster-kit"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-racing-kit",
+      "category": "models",
+      "name": "Kenney Racing Kit",
+      "url": "https://kenney.nl/assets/racing-kit",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/racing-kit",
+      "en": "Low-poly race-track pieces, barriers and vehicles for 3D racing prototypes.",
+      "zh": "低多边形赛道、护栏与载具部件，适合 3D 竞速原型。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/racing-kit/fbc58ae3cd-1677580945/sample.png",
+        "source": "https://kenney.nl/assets/racing-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/racing-kit"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "gameart2d-freebies",
+      "category": "models",
+      "name": "GameArt2D Freebies",
+      "url": "https://www.gameart2d.com/freebies.html",
+      "license": "CC0-1.0",
+      "license_source": "https://www.gameart2d.com/license.html",
+      "en": "Official free 2D character, tileset and platformer kits; the Freebies section is CC0, while paid packs use a separate no-resale licence.",
+      "zh": "官方免费 2D 角色、图块与平台套件；Freebies 分区为 CC0，付费包另有禁止单独转售的条款。",
+      "image": {
+        "type": "original",
+        "src": "https://www.gameart2d.com/uploads/3/0/9/1/30917885/nature-tileset-bundle-2_orig.png",
+        "source": "https://www.gameart2d.com/freebies.html",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://www.gameart2d.com/freebies.html"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "ghostpixxells-pixel-foods",
+      "category": "models",
+      "name": "Free Pixel Foods",
+      "url": "https://ghostpixxells.itch.io/pixelfood",
+      "license": "CC0-1.0",
+      "license_source": "https://ghostpixxells.itch.io/pixelfood",
+      "en": "ghostpixxells 32x32 pixel food icons for inventories, shops and cooking UI.",
+      "zh": "ghostpixxells 的 32x32 像素食物图标，适合背包、商店与烹饪界面。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzUwMDIzNDMucG5n/original/pzoneM.png",
+        "source": "https://ghostpixxells.itch.io/pixelfood",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://ghostpixxells.itch.io/pixelfood"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "shackhal-multi-platformer",
+      "category": "models",
+      "name": "Multi Platformer Tileset",
+      "url": "https://shackhal.itch.io/multi-platformer-tileset",
+      "license": "CC0-1.0",
+      "license_source": "https://shackhal.itch.io/multi-platformer-tileset",
+      "en": "Shackhal 16x16 retro platformer tilesets with 1,300+ tiles, characters and props.",
+      "zh": "Shackhal 的 16x16 复古平台图块集，含 1300+ 图块、角色与道具。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI4NzYyMjQxLnBuZw==/original/s9Llmh.png",
+        "source": "https://shackhal.itch.io/multi-platformer-tileset",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://shackhal.itch.io/multi-platformer-tileset"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "quaternius-fantasy-props",
+      "category": "models",
+      "name": "Quaternius Fantasy Props MegaKit",
+      "url": "https://quaternius.com/packs/fantasypropsmegakit.html",
+      "license": "CC0-1.0",
+      "license_source": "https://quaternius.com/packs/fantasypropsmegakit.html",
+      "en": "200+ textured medieval props (weapons, furniture, potions, stalls) sharing a few atlas textures; free portion is CC0, extras are paid.",
+      "zh": "200+ 带贴图的中世纪道具（武器、家具、药剂、摊位），共用少量图集；免费部分为 CC0，完整档需付费。",
+      "image": {
+        "type": "original",
+        "src": "https://quaternius.com/assets/images/fullres/fantasypropsmegakit.jpg",
+        "source": "https://quaternius.com/packs/fantasypropsmegakit.html",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://quaternius.com/packs/fantasypropsmegakit.html"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "quaternius-stylized-nature",
+      "category": "models",
+      "name": "Quaternius Stylized Nature MegaKit",
+      "url": "https://quaternius.com/packs/stylizednaturemegakit.html",
+      "license": "CC0-1.0",
+      "license_source": "https://quaternius.com/packs/stylizednaturemegakit.html",
+      "en": "110+ stylized nature models for Ghibli-like forests, with engine sample projects; free portion is CC0.",
+      "zh": "110+ 个风格化自然模型，适合吉卜力式森林，附引擎示例项目；免费部分为 CC0。",
+      "image": {
+        "type": "original",
+        "src": "https://quaternius.com/assets/images/fullres/stylizednaturemegakit.jpg",
+        "source": "https://quaternius.com/packs/stylizednaturemegakit.html",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://quaternius.com/packs/stylizednaturemegakit.html"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "quaternius-medieval-village",
+      "category": "models",
+      "name": "Quaternius Medieval Village MegaKit",
+      "url": "https://quaternius.com/packs/medievalvillagemegakit.html",
+      "license": "CC0-1.0",
+      "license_source": "https://quaternius.com/packs/medievalvillagemegakit.html",
+      "en": "300+ textured medieval town modules for mix-and-match streets and houses; free portion is CC0.",
+      "zh": "300+ 个带贴图的中世纪城镇模块，可拼接街道与房屋；免费部分为 CC0。",
+      "image": {
+        "type": "original",
+        "src": "https://quaternius.com/assets/images/fullres/medievalvillagemegakit.jpg",
+        "source": "https://quaternius.com/packs/medievalvillagemegakit.html",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://quaternius.com/packs/medievalvillagemegakit.html"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "quaternius-downtown",
+      "category": "models",
+      "name": "Quaternius Downtown City MegaKit",
+      "url": "https://quaternius.com/packs/downtowncitymegakit.html",
+      "license": "CC0-1.0",
+      "license_source": "https://quaternius.com/packs/downtowncitymegakit.html",
+      "en": "300+ modular city-block pieces for Boston/NYC-style streets; pack page still states CC0.",
+      "zh": "300+ 个模块化街区部件，适合波士顿／纽约风格街道；素材页仍写明 CC0。",
+      "image": {
+        "type": "original",
+        "src": "https://quaternius.com/assets/images/fullres/downtowncitymegakit.jpg",
+        "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "quaternius-scifi-megakit",
+      "category": "models",
+      "name": "Quaternius Modular Sci-Fi MegaKit",
+      "url": "https://quaternius.com/packs/modularscifimegakit.html",
+      "license": "CC0-1.0",
+      "license_source": "https://quaternius.com/packs/modularscifimegakit.html",
+      "en": "270+ modular sci-fi environment pieces in FBX/OBJ/glTF; pack page still states CC0.",
+      "zh": "270+ 个模块化科幻场景部件，FBX/OBJ/glTF；素材页仍写明 CC0。",
+      "image": {
+        "type": "original",
+        "src": "https://quaternius.com/assets/images/fullres/modularscifimegakit.jpg",
+        "source": "https://quaternius.com/packs/modularscifimegakit.html",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://quaternius.com/packs/modularscifimegakit.html"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "quaternius-cyberpunk",
+      "category": "models",
+      "name": "Quaternius Cyberpunk Game Kit",
+      "url": "https://quaternius.com/packs/cyberpunkgamekit.html",
+      "license": "CC0-1.0",
+      "license_source": "https://quaternius.com/packs/cyberpunkgamekit.html",
+      "en": "Low-poly cyberpunk streets, props and kit pieces in FBX/OBJ/glTF; pack page still states CC0.",
+      "zh": "低多边形赛博朋克街道、道具与套件部件，FBX/OBJ/glTF；素材页仍写明 CC0。",
+      "image": {
+        "type": "original",
+        "src": "https://quaternius.com/assets/images/fullres/cyberpunkgamekit.jpg",
+        "source": "https://quaternius.com/packs/cyberpunkgamekit.html",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://quaternius.com/packs/cyberpunkgamekit.html"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "quaternius-ultimate-nature",
+      "category": "models",
+      "name": "Quaternius Ultimate Nature Pack",
+      "url": "https://quaternius.com/packs/ultimatenature.html",
+      "license": "CC0-1.0",
+      "license_source": "https://quaternius.com/packs/ultimatenature.html",
+      "en": "Large low-poly nature set (trees, rocks, foliage) in FBX/OBJ/glTF; pack page still states CC0.",
+      "zh": "大型低多边形自然套装（树木、岩石、植被），FBX/OBJ/glTF；素材页仍写明 CC0。",
+      "image": {
+        "type": "original",
+        "src": "https://quaternius.com/assets/images/fullres/ultimatenature.jpg",
+        "source": "https://quaternius.com/packs/ultimatenature.html",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://quaternius.com/packs/ultimatenature.html"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "quaternius-modular-dungeon",
+      "category": "models",
+      "name": "Quaternius Modular Dungeon Pack",
+      "url": "https://quaternius.com/packs/modulardungeon.html",
+      "license": "CC0-1.0",
+      "license_source": "https://quaternius.com/packs/modulardungeon.html",
+      "en": "Modular dungeon walls, floors and props for 3D crawlers; pack page still states CC0.",
+      "zh": "模块化地城墙、地板与道具，适合 3D 爬行游戏；素材页仍写明 CC0。",
+      "image": {
+        "type": "original",
+        "src": "https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg",
+        "source": "https://quaternius.com/packs/modulardungeon.html",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://quaternius.com/packs/modulardungeon.html"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "quaternius-fantasy-races",
+      "category": "models",
+      "name": "Quaternius Characters: Fantasy Races",
+      "url": "https://quaternius.com/packs/charactersfantasyraces.html",
+      "license": "QAL v1.0 (commercial use in products; no standalone asset resale)",
+      "license_source": "https://quaternius.com/license.html",
+      "en": "12 rigged humanoid fantasy-race player models with colour variants, compatible with the Universal Animation Library. Released under QAL (commercial products OK, no standalone asset resale).",
+      "zh": "12 个已绑定的人形奇幻种族玩家模型，含配色变体，可搭配通用动画库。采用 QAL（可商用进成品，不可作为素材单独转售）。",
+      "image": {
+        "type": "original",
+        "src": "https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg",
+        "source": "https://quaternius.com/packs/charactersfantasyraces.html",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://quaternius.com/packs/charactersfantasyraces.html"
+      },
+      "license_zh": "QAL v1.0 (commercial use in products; no standalone asset resale)"
+    },
+    {
+      "id": "kenney-game-icons",
+      "category": "ui",
+      "name": "Kenney Game Icons",
+      "url": "https://kenney.nl/assets/game-icons",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/game-icons",
+      "en": "Kenney game-style icons for items, actions and HUD markers, distinct from Game-icons.net.",
+      "zh": "Kenney 的游戏风格图标，用于道具、行动与 HUD 标记，有别于已收录的 Game-icons.net。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/game-icons/349f36a54d-1677661575/preview.png",
+        "source": "https://kenney.nl/assets/game-icons",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/game-icons"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-ui-pack-adventure",
+      "category": "ui",
+      "name": "Kenney UI Pack Adventure",
+      "url": "https://kenney.nl/assets/ui-pack-adventure",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/ui-pack-adventure",
+      "en": "Adventure-themed panels, bars and buttons, separate from the original Kenney UI Pack and RPG expansion.",
+      "zh": "冒险风格面板、条与按钮，有别于已收录的 Kenney UI Pack 及 RPG 扩展。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/ui-pack-adventure/6ee19514ca-1723597272/sample.png",
+        "source": "https://kenney.nl/assets/ui-pack-adventure",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/ui-pack-adventure"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "tiny-texture-pack-1",
+      "category": "textures",
+      "name": "Tiny Texture Pack 1",
+      "url": "https://screamingbrainstudios.itch.io/tiny-texture-pack",
+      "license": "CC0-1.0",
+      "license_source": "https://screamingbrainstudios.itch.io/tiny-texture-pack",
+      "en": "Screaming Brain Studios tiny low-res seamless textures for retro 3D and pixel-style materials, CC0/public domain.",
+      "zh": "Screaming Brain Studios 的微型低分辨率无缝贴图，适合复古 3D 与像素风材质，CC0／公有领域。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzU4OTc4NDMucG5n/original/N5PRcr.png",
+        "source": "https://screamingbrainstudios.itch.io/tiny-texture-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://screamingbrainstudios.itch.io/tiny-texture-pack"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "tiny-texture-pack-2",
+      "category": "textures",
+      "name": "Tiny Texture Pack 2",
+      "url": "https://screamingbrainstudios.itch.io/tiny-texture-pack-2",
+      "license": "CC0-1.0",
+      "license_source": "https://screamingbrainstudios.itch.io/tiny-texture-pack-2",
+      "en": "480 additional tiny low-res game textures from Screaming Brain Studios, released CC0/public domain.",
+      "zh": "Screaming Brain Studios 另 480 张微型低分辨率游戏贴图，以 CC0／公有领域发布。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzc4NjgyMDcucG5n/original/D8nZsP.png",
+        "source": "https://screamingbrainstudios.itch.io/tiny-texture-pack-2",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://screamingbrainstudios.itch.io/tiny-texture-pack-2"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "luke-lowres-pbr",
+      "category": "textures",
+      "name": "300+ CC0 Low-Res Textures",
+      "url": "https://luke100000.itch.io/textures",
+      "license": "CC0-1.0",
+      "license_source": "https://luke100000.itch.io/textures",
+      "en": "Luke100000 pixel-art PBR sets (32/64px) derived from ambientCG, Poly Haven and cgbookcase, with albedo, normals, AO, roughness and metallic maps.",
+      "zh": "Luke100000 的像素风 PBR 贴图（32/64px），源自 ambientCG、Poly Haven 与 cgbookcase，含反照率、法线、AO、粗糙度与金属度。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI4NDI3NTU1LnBuZw==/original/nyCdUT.png",
+        "source": "https://luke100000.itch.io/textures",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://luke100000.itch.io/textures"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-rpg-audio",
+      "category": "audio",
+      "name": "Kenney RPG Audio",
+      "url": "https://kenney.nl/assets/rpg-audio",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/rpg-audio",
+      "en": "Kenney RPG-style music and sound cues for menus, battles and exploration.",
+      "zh": "Kenney 的 RPG 风格音乐与提示音，适合菜单、战斗与探索。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/rpg-audio/ce8569f2f8-1677590326/preview-4.png",
+        "source": "https://kenney.nl/assets/rpg-audio",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/rpg-audio"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-digital-audio",
+      "category": "audio",
+      "name": "Kenney Digital Audio",
+      "url": "https://kenney.nl/assets/digital-audio",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/digital-audio",
+      "en": "Kenney electronic/digital music and stingers for sci-fi or arcade menus.",
+      "zh": "Kenney 的电子／数字风音乐与短句，适合科幻或街机菜单。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/digital-audio/f240714ae3-1677590256/preview-3.png",
+        "source": "https://kenney.nl/assets/digital-audio",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/digital-audio"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-music-jingles",
+      "category": "audio",
+      "name": "Kenney Music Jingles",
+      "url": "https://kenney.nl/assets/music-jingles",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/music-jingles",
+      "en": "Short Kenney jingles for level clear, game over, victory and title stings.",
+      "zh": "Kenney 的短过场音乐，适合过关、失败、胜利与标题提示。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/music-jingles/ef8668e122-1677590390/preview-5.png",
+        "source": "https://kenney.nl/assets/music-jingles",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/music-jingles"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-voiceover-fighter",
+      "category": "audio",
+      "name": "Kenney Voiceover Pack (Fighter)",
+      "url": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "license": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "en": "Kenney fighter-announcer voice lines for round start, KO and combo callouts.",
+      "zh": "Kenney 的格斗解说语音，适合回合开始、KO 与连招提示。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/voiceover-pack-fighter/3ba8f3be6e-1677589824/preview.png",
+        "source": "https://kenney.nl/assets/voiceover-pack-fighter",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/voiceover-pack-fighter"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "chiptone",
+      "category": "audio",
+      "name": "ChipTone",
+      "url": "https://sfbgames.itch.io/chiptone",
+      "license": "CC0-1.0",
+      "license_source": "https://sfbgames.itch.io/chiptone",
+      "en": "SFBGames HTML5/desktop 8-bit sound-effect generator; sounds created with it are CC0 for any use including commercial games.",
+      "zh": "SFBGames 的 HTML5／桌面 8-bit 音效生成器；用它做出的声音按 CC0，可用于包括商业游戏在内的任意用途。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzM3NzY1NDIucG5n/original/yFTn8t.png",
+        "source": "https://sfbgames.itch.io/chiptone",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://sfbgames.itch.io/chiptone"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "quaternius-ual-2",
+      "category": "animation",
+      "name": "Quaternius Universal Animation Library 2",
+      "url": "https://quaternius.com/packs/universalanimationlibrary2.html",
+      "license": "CC0-1.0",
+      "license_source": "https://quaternius.com/packs/universalanimationlibrary2.html",
+      "en": "130+ extra humanoid clips (melee combos, parkour, farming, fishing, zombie locomotion) for Unity, Unreal and Godot; free subset is CC0, full set is paid.",
+      "zh": "130+ 段额外人形动画（近战连击、跑酷、农作、钓鱼、僵尸步态），可用于 Unity、Unreal 与 Godot；免费子集为 CC0，完整集需付费。",
+      "image": {
+        "type": "original",
+        "src": "https://quaternius.com/assets/images/fullres/universalanimationlibrary2.jpg",
+        "source": "https://quaternius.com/packs/universalanimationlibrary2.html",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-05",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-05. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-05",
+        "status": "no_comparable_metric",
+        "source": "https://quaternius.com/packs/universalanimationlibrary2.html"
+      },
+      "license_zh": "CC0-1.0"
     }
   ],
   "credits": [
