@@ -1,6 +1,6 @@
 {
   "verified_on": "2026-11-12",
-  "additions_verified_on": "2026-12-06",
+  "additions_verified_on": "2026-12-07",
   "categories": [
     {
       "id": "models",
@@ -8712,6 +8712,547 @@
         "observed_at": "2026-12-06",
         "status": "no_comparable_metric",
         "source": "https://vuena.itch.io/vuena-free-mega-starter"
+      }
+    },
+    {
+      "id": "kenney-tiny-farm",
+      "category": "models",
+      "name": "Kenney Tiny Farm",
+      "url": "https://kenney.nl/assets/tiny-farm",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/tiny-farm",
+      "en": "130 16x16 farm, RPG and roguelike map tiles, released 2026-07-01. Combines with other Kenney Tiny packs.",
+      "zh": "130 张 16x16 农场、RPG 与 roguelike 地图图块，2026-07-01 发布。可与其他 Kenney Tiny 包搭配。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/tiny-farm/6a39809886-1782913585/sample.png",
+        "source": "https://kenney.nl/assets/tiny-farm",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/tiny-farm"
+      }
+    },
+    {
+      "id": "kenney-skyboxes",
+      "category": "textures",
+      "name": "Kenney Skyboxes",
+      "url": "https://kenney.nl/assets/skyboxes",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/skyboxes",
+      "en": "5 skybox textures (sky, clouds, space, stars), released 2026-07-15.",
+      "zh": "5 套天空盒贴图（天空、云、太空、星空），2026-07-15 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/skyboxes/d32d55b81b-1784123468/sample-day.png",
+        "source": "https://kenney.nl/assets/skyboxes",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/skyboxes"
+      }
+    },
+    {
+      "id": "kenney-skyboxes-space",
+      "category": "textures",
+      "name": "Kenney Skyboxes Space",
+      "url": "https://kenney.nl/assets/skyboxes-space",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/skyboxes-space",
+      "en": "5 space, galaxy and nebula skyboxes, released 2026-10-01. Distinct from Kenney Skyboxes.",
+      "zh": "5 套太空、星系与星云天空盒，2026-10-01 发布。与 Kenney Skyboxes 不是同一包。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/skyboxes-space/ca125d51be-1790850365/sample-galaxy.png",
+        "source": "https://kenney.nl/assets/skyboxes-space",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/skyboxes-space"
+      }
+    },
+    {
+      "id": "kenney-mini-forest",
+      "category": "models",
+      "name": "Kenney Mini Forest",
+      "url": "https://kenney.nl/assets/mini-forest",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/mini-forest",
+      "en": "20-asset animated 3D Mini-series forest pack (forest, archer, tent, base), released 2026-07-14.",
+      "zh": "20 件带动画的 3D Mini 系列森林包（森林、弓箭手、帐篷、营地），2026-07-14 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/mini-forest/cb98284e11-1784024076/sample.png",
+        "source": "https://kenney.nl/assets/mini-forest",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/mini-forest"
+      }
+    },
+    {
+      "id": "kenney-mini-characters",
+      "category": "models",
+      "name": "Kenney Mini Characters",
+      "url": "https://kenney.nl/assets/mini-characters",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/mini-characters",
+      "en": "40-asset animated 3D Mini-series characters (people, including disability representation). Released 2024-07-17, last update 2.0 on 2026-11-07.",
+      "zh": "40 件带动画的 3D Mini 系列角色（人物，含残障形象）。2024-07-17 发布，2.0 更新于 2026-11-07。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/mini-characters/357d1a9452-1794046878/preview.png",
+        "source": "https://kenney.nl/assets/mini-characters",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/mini-characters"
+      }
+    },
+    {
+      "id": "kenney-mini-shop",
+      "category": "models",
+      "name": "Kenney Mini Shop",
+      "url": "https://kenney.nl/assets/mini-shop",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/mini-shop",
+      "en": "30-asset animated 3D Mini-series shop and market pack with variations. Released 2024-10-25, last update 2.1 on 2026-11-03.",
+      "zh": "30 件带动画的 3D Mini 系列商店与市集包，含变体。2024-10-25 发布，2.1 更新于 2026-11-03。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/mini-shop/dd6950b1df-1793700392/sample.png",
+        "source": "https://kenney.nl/assets/mini-shop",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/mini-shop"
+      }
+    },
+    {
+      "id": "kenney-mini-skate",
+      "category": "models",
+      "name": "Kenney Mini Skate",
+      "url": "https://kenney.nl/assets/mini-skate",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/mini-skate",
+      "en": "40-asset animated 3D Mini-series skate park pack with variations. Released 2023-08-27, last update 2.0 on 2026-10-12.",
+      "zh": "40 件带动画的 3D Mini 系列滑板场包，含变体。2023-08-27 发布，2.0 更新于 2026-10-12。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/mini-skate/f6068b9ce8-1791798662/sample.png",
+        "source": "https://kenney.nl/assets/mini-skate",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/mini-skate"
+      }
+    },
+    {
+      "id": "kenney-modular-cave-kit",
+      "category": "models",
+      "name": "Kenney Modular Cave Kit",
+      "url": "https://kenney.nl/assets/modular-cave-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/modular-cave-kit",
+      "en": "40-asset modular 3D cave tile kit with variations, released 2026-07-10.",
+      "zh": "40 件模块化 3D 洞穴地块套件，含变体，2026-07-10 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/modular-cave-kit/ced1b74dc1-1783667089/sample.png",
+        "source": "https://kenney.nl/assets/modular-cave-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/modular-cave-kit"
+      }
+    },
+    {
+      "id": "kenney-city-kit-roads",
+      "category": "models",
+      "name": "Kenney City Kit (Roads)",
+      "url": "https://kenney.nl/assets/city-kit-roads",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/city-kit-roads",
+      "en": "90-asset 3D city and town road kit with variations. Released 2021-10-15, last update 2.2 on 2026-10-10.",
+      "zh": "90 件 3D 城市与小镇道路套件，含变体。2021-10-15 发布，2.2 更新于 2026-10-10。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/city-kit-roads/8021370415-1787042780/sample.png",
+        "source": "https://kenney.nl/assets/city-kit-roads",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/city-kit-roads"
+      }
+    },
+    {
+      "id": "kenney-city-kit-industrial",
+      "category": "models",
+      "name": "Kenney City Kit (Industrial)",
+      "url": "https://kenney.nl/assets/city-kit-industrial",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/city-kit-industrial",
+      "en": "40-asset 3D industrial city, factory and warehouse kit with variations. Released 2025-06-25, last update 2.0 on 2026-08-31.",
+      "zh": "40 件 3D 工业城市、工厂与仓库套件，含变体。2025-06-25 发布，2.0 更新于 2026-08-31。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/city-kit-industrial/18dcc5d6ce-1788171818/sample.png",
+        "source": "https://kenney.nl/assets/city-kit-industrial",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/city-kit-industrial"
+      }
+    },
+    {
+      "id": "kenney-factory-kit",
+      "category": "models",
+      "name": "Kenney Factory Kit",
+      "url": "https://kenney.nl/assets/factory-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/factory-kit",
+      "en": "140-asset animated 3D factory, conveyor and warehouse kit with variations. Released 2023-02-14, last update 3.0 on 2026-05-01. Distinct from Kenney Tiny Factory (2D pixel).",
+      "zh": "140 件带动画的 3D 工厂、传送带与仓库套件，含变体。2023-02-14 发布，3.0 更新于 2026-05-01。与 2D 像素的 Kenney Tiny Factory 不是同一包。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/factory-kit/7e1e831724-1777639590/sample.png",
+        "source": "https://kenney.nl/assets/factory-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/factory-kit"
+      }
+    },
+    {
+      "id": "kenney-scribble-dungeons",
+      "category": "models",
+      "name": "Kenney Scribble Dungeons",
+      "url": "https://kenney.nl/assets/scribble-dungeons",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/scribble-dungeons",
+      "en": "256 64x64 top-down scribble dungeon and RPG assets, released 2022-02-16. Same Scribble series as packs already in the catalog.",
+      "zh": "256 张 64x64 俯视涂鸦风地城与 RPG 素材，2022-02-16 发布。与目录中已有 Scribble 包属同一系列。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/scribble-dungeons/5b084d9272-1674932853/sample.png",
+        "source": "https://kenney.nl/assets/scribble-dungeons",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/scribble-dungeons"
+      }
+    },
+    {
+      "id": "kenney-domino-pack",
+      "category": "models",
+      "name": "Kenney Domino Pack",
+      "url": "https://kenney.nl/assets/domino-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/domino-pack",
+      "en": "30-asset 2D board-game domino tile pack, released 2026-08-02.",
+      "zh": "30 件 2D 桌游多米诺骨牌图块包，2026-08-02 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/domino-pack/eb1f762289-1785701503/preview.png",
+        "source": "https://kenney.nl/assets/domino-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/domino-pack"
+      }
+    },
+    {
+      "id": "kenney-light-masks",
+      "category": "vfx",
+      "name": "Kenney Light Masks",
+      "url": "https://kenney.nl/assets/light-masks",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/light-masks",
+      "en": "150 2D light and cookie masks for shaders and VFX, released 2026-04-08.",
+      "zh": "150 张 2D 灯光与 cookie 遮罩，适合着色器与特效，2026-04-08 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/light-masks/718ab296a1-1775631590/preview.png",
+        "source": "https://kenney.nl/assets/light-masks",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/light-masks"
+      }
+    },
+    {
+      "id": "kaykit-mixed-bag-2",
+      "category": "models",
+      "name": "KayKit Mixed Bag 2",
+      "url": "https://kaylousberg.itch.io/mixed-bag-2",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/mixed-bag-2",
+      "en": "Free KayKit Mixed Bag 2: 16+ low-poly models (OBJ/FBX/GLTF) from a 40+ model stream pack. Extra ($3.99+) and SOURCE ($5.99+, .blend) are paid; this row covers the free pack only. Page lists CC0, personal and commercial use, no attribution required; do not resell unmodified copies or claim as your own. No generative AI. Updated about 2026-12-05.",
+      "zh": "KayKit Mixed Bag 2 免费档：40+ 直播模型包中的 16+ 低多边形模型（OBJ/FBX/GLTF）。EXTRA（$3.99 起）与 SOURCE（$5.99 起，.blend）为付费档；本条只收录免费包。页面写明 CC0，可个人与商用、免署名；不得原样转售或据为己有。未使用生成式 AI。约 2026-12-05 更新。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1hZ2UvNTI4NjgzNy8zMTcyNjg2NS5wbmc=/original/C21YAk.png",
+        "source": "https://kaylousberg.itch.io/mixed-bag-2",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official itch pack screenshot of free vs Extra models; cover art is a title card, not a pack shot. URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/mixed-bag-2"
+      }
+    },
+    {
+      "id": "colefoster-voxel-dungeon",
+      "category": "models",
+      "name": "Voxel Dungeon Sprites & Tiles",
+      "url": "https://colefoster.itch.io/voxel-dungeon-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://colefoster.itch.io/voxel-dungeon-pack",
+      "en": "28 animated creatures, a stone golem boss, 283 32x32 tiles, props, loot, spell effects and a UI kit; Tiled and Godot 4 files. Page states free under CC0 for personal or commercial projects, no credit needed. No generative AI.",
+      "zh": "28 个带动画的生物、石魔像 Boss、283 张 32x32 图块、道具、掉落、法术特效与 UI 套件；附 Tiled 与 Godot 4 文件。页面写明 CC0，可用于个人或商业项目，免署名。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMwODU1NTc1LnBuZw==/original/4F6Hu%2B.png",
+        "source": "https://colefoster.itch.io/voxel-dungeon-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the itch pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://colefoster.itch.io/voxel-dungeon-pack"
+      }
+    },
+    {
+      "id": "colefoster-voxel-crypt",
+      "category": "models",
+      "name": "Voxel Crypt Sprites & Tiles",
+      "url": "https://colefoster.itch.io/voxel-crypt-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://colefoster.itch.io/voxel-crypt-pack",
+      "en": "24 animated undead creatures, 283 tiles and 5 props; Tiled and Godot 4 files. Same 32x32 grid as Voxel Dungeon. Free under CC0 for personal or commercial projects; no credit needed.",
+      "zh": "24 个带动画的亡灵生物、283 张图块与 5 个道具；附 Tiled 与 Godot 4 文件。与 Voxel Dungeon 同一 32x32 网格。CC0，可用于个人或商业项目，免署名。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMxMzc2NTE4LnBuZw==/original/QPqEj9.png",
+        "source": "https://colefoster.itch.io/voxel-crypt-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the itch pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://colefoster.itch.io/voxel-crypt-pack"
+      }
+    },
+    {
+      "id": "colefoster-voxel-forest-ruins",
+      "category": "models",
+      "name": "Voxel Forest Ruins Sprites & Tiles",
+      "url": "https://colefoster.itch.io/voxel-forest-ruins-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://colefoster.itch.io/voxel-forest-ruins-pack",
+      "en": "24 animated forest creatures, 283 tiles and 6 props; Tiled and Godot 4 files. Same CC0 wording and 32x32 grid as the other Cole Foster voxel packs.",
+      "zh": "24 个带动画的森林生物、283 张图块与 6 个道具；附 Tiled 与 Godot 4 文件。与其他 Cole Foster 体素包同一 CC0 说明和 32x32 网格。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMxMzU0NTA4LnBuZw==/original/cx%2FDPG.png",
+        "source": "https://colefoster.itch.io/voxel-forest-ruins-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the itch pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://colefoster.itch.io/voxel-forest-ruins-pack"
+      }
+    },
+    {
+      "id": "taeden-sci-fi-32",
+      "category": "models",
+      "name": "32 x 32 Sci-Fi Asset Pack",
+      "url": "https://taeden.itch.io/32-x-32-sci-fi-asset-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://taeden.itch.io/32-x-32-sci-fi-asset-pack",
+      "en": "High-contrast 32x32 sci-fi pack for spaceships, with some enemy and playable-character animations. Page states CC0: distribute, remix and build upon in any medium, including commercial use; attribution not required. No generative AI.",
+      "zh": "高对比度 32x32 科幻素材包，适合飞船场景，含部分敌人与可操作角色动画。页面写明 CC0：可在任何媒介分发、改编与再创作，含商用，免署名。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzIyNjU3MjcwLnBuZw==/original/l%2BdRMR.png",
+        "source": "https://taeden.itch.io/32-x-32-sci-fi-asset-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-07",
+        "provenance": "Official-site preview hotlink from the itch pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://taeden.itch.io/32-x-32-sci-fi-asset-pack"
+      }
+    },
+    {
+      "id": "theseus-pixel-space",
+      "category": "models",
+      "name": "Pixel Space Pack",
+      "url": "https://theseusinteractivestudio.itch.io/memoryblock-galactic-pack-first-release",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://theseusinteractivestudio.itch.io/memoryblock-galactic-pack-first-release",
+      "en": "18 top-down ships, 3 side-view ships, rockets, items, 8 seamless space backgrounds and 6 8-bit SFX; Memory Block 36 palette (itself CC0). Supporter Duck is a paid bonus; this row covers the free pack only. Page lists CC0. No generative AI.",
+      "zh": "18 艘俯视飞船、3 艘侧视飞船、火箭、道具、8 张无缝太空背景与 6 段 8-bit 音效；使用 Memory Block 36 调色板（本身为 CC0）。Supporter Duck 为付费附赠；本条只收录免费包。页面写明 CC0。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI3NzQ4NzU0LnBuZw==/original/d1hC43.png",
+        "source": "https://theseusinteractivestudio.itch.io/memoryblock-galactic-pack-first-release",
+        "kind": "preview",
+        "display_status": "source_only",
+        "checked_on": "2026-12-07",
+        "provenance": "Official itch page inspected 2026-12-07. Cover and gallery images are single ship sprites, not a pack overview; row is labelled source-only instead of showing a stand-in. Display is a hotlinked reference, not a license grant.",
+        "review_note": "Official page images are single-sprite samples (~5KB), not a usable pack shot; no collage of the full pack found on the same page."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-07",
+        "status": "no_comparable_metric",
+        "source": "https://theseusinteractivestudio.itch.io/memoryblock-galactic-pack-first-release"
       }
     }
   ],

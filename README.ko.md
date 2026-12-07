@@ -6,11 +6,11 @@
 
 자체 제작 일러스트: 시작은 나무 검 한 자루, 에셋은 전리품으로!
 
-**리소스 333개 · 분류 15개 · 5개 언어.** 인디 게임 개발에 필요한 원본 프로젝트 미리보기, 실제 이용 조건, 출처를 비교하세요. 에셋 팩, 도구, 코드 예제가 포함되며 모든 항목이 바로 다운로드 가능하거나 무료 상업 이용 가능한 것은 아닙니다.
+**리소스 353개 · 분류 15개 · 5개 언어.** 인디 게임 개발에 필요한 원본 프로젝트 미리보기, 실제 이용 조건, 출처를 비교하세요. 에셋 팩, 도구, 코드 예제가 포함되며 모든 항목이 바로 다운로드 가능하거나 무료 상업 이용 가능한 것은 아닙니다.
 
 ## 개발 목적에 맞는 에셋 찾기
 
-[2D 스프라이트·픽셀 아트·3D 모델 (42)](#3d-모델과-2d-스프라이트) · [게임 UI·아이콘·HUD (23)](#ui아이콘hud) · [PBR 텍스처·머티리얼 (12)](#텍스처와-머티리얼) · [효과음·게임 오디오 (22)](#효과음과-오디오) · [VFX·파티클·셰이더 (22)](#vfx파티클셰이더) · [리깅·애니메이션·모션 캡처 (29)](#애니메이션과-모션-캡처)
+[2D 스프라이트·픽셀 아트·3D 모델 (59)](#3d-모델과-2d-스프라이트) · [게임 UI·아이콘·HUD (23)](#ui아이콘hud) · [PBR 텍스처·머티리얼 (14)](#텍스처와-머티리얼) · [효과음·게임 오디오 (22)](#효과음과-오디오) · [VFX·파티클·셰이더 (23)](#vfx파티클셰이더) · [리깅·애니메이션·모션 캡처 (29)](#애니메이션과-모션-캡처)
 
 > ⚠️ 불법 복제, 크랙, 유료 에셋 재배포, 스타 조작, 악성 코드가 의심되는 저장소는 피해를 피할 수 있도록 [주의 목록](WARNING.md)에 따로 정리했습니다. 사용하지 마세요.
 
@@ -18,16 +18,16 @@
 
 **[에셋 표 둘러보기](#3d-모델과-2d-스프라이트)** · [기여하기](CONTRIBUTING.md)
 
-분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-06까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](docs/discovery.md).
+분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-07까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](docs/discovery.md).
 
 휴대폰에서는 표를 좌우로 밀어 프로젝트, 사용 조건, 용도를 비교하세요.
 
-- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (42)
+- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (59)
 - [UI·아이콘·HUD](#ui아이콘hud) (23)
-- [텍스처와 머티리얼](#텍스처와-머티리얼) (12)
+- [텍스처와 머티리얼](#텍스처와-머티리얼) (14)
 - [효과음과 오디오](#효과음과-오디오) (22)
 - [글꼴](#글꼴) (15)
-- [VFX·파티클·셰이더](#vfx파티클셰이더) (22)
+- [VFX·파티클·셰이더](#vfx파티클셰이더) (23)
 - [스킬·시전·전투 예제](#스킬시전전투-예제) (15)
 - [애니메이션과 모션 캡처](#애니메이션과-모션-캡처) (29)
 - [물리](#물리) (21)
@@ -43,7 +43,7 @@
 - 프로젝트나 공식 사이트에 라이선스가 명확히 기재된 자료만 수록합니다. 에셋별 라이선스는 따로 표시하므로 사용 전에 개별 조건을 확인하세요.
 - 불법 복제, 크랙, 스타 조작 저장소는 제외합니다. 스타, 포크, 활동 내역을 확인하며 보관 처리되었거나 사용할 수 없는 저장소도 제외합니다.
 - 자동 검사는 끊어진 링크, 봇 차단, 시간 초과를 보고합니다. 경고가 있다고 해서 해당 자료에 정상적으로 접속할 수 있음이 확인된 것은 아닙니다.
-- 라이선스는 목록 스냅샷 2026-11-12에 확인했으며, 이후 추가는 2026-12-06까지입니다. 기존 항목을 그 이후 날짜에 다시 확인한 것은 아닙니다. GitHub API의 `license` 필드 또는 각 행에 연결된 공식 라이선스 페이지에서 확인했습니다.
+- 라이선스는 목록 스냅샷 2026-11-12에 확인했으며, 이후 추가는 2026-12-07까지입니다. 기존 항목을 그 이후 날짜에 다시 확인한 것은 아닙니다. GitHub API의 `license` 필드 또는 각 행에 연결된 공식 라이선스 페이지에서 확인했습니다.
 - 미리보기는 원본 프로젝트의 이미지를 링크하고 출처를 표기합니다. 여기서의 전시는 재사용 권한을 부여하지 않으므로 원본 에셋의 조건을 확인하세요. 대표·분류 이미지는 생성 이미지이며, 원본 미리보기가 없는 경우 이를 명시하고 가상의 결과물로 대체하지 않습니다.
 
 ## 3D 모델과 2D 스프라이트
@@ -68,7 +68,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 장비와 의상을 갖춘 16x16 픽셀 로그라이크 캐릭터 스프라이트입니다. |
 
 <details>
-<summary>나머지 27개 펼치기</summary>
+<summary>나머지 44개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -99,6 +99,23 @@
 | [Kenney Tiny City](https://kenney.nl/assets/tiny-city)<br><img src="https://kenney.nl/media/pages/assets/tiny-city/75846f7f9d-1791720761/sample.png" alt="Kenney Tiny City" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Tiny City](https://kenney.nl/assets/tiny-city)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-city))</sub> | 도시·건물용 16x16 픽셀 타일 130개입니다. 2026-10-19 공개. |
 | [Medieval Megapack - Low Poly](https://rg-poly.itch.io/medieval-megapack-low-poly)<br><img src="https://img.itch.zone/aW1nLzIwOTYwMjIyLmpwZw==/original/yY1I8X.jpg" alt="Medieval Megapack - Low Poly" width="160"><br><sub>이미지 출처: 프로젝트 [Medieval Megapack - Low Poly](https://rg-poly.itch.io/medieval-megapack-low-poly)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://rg-poly.itch.io/medieval-megapack-low-poly))</sub> | 로우폴리 중세 프리팹 1,304개(건물, 자연, 부두, 음식, 방책, 도구, 무기 등)입니다. Godot 프로젝트와 FBX, Unity FBX를 제공합니다. 페이지는 생성형 AI를 쓰지 않았다고 명시합니다. |
 | [Vuena Free Mega Starter](https://vuena.itch.io/vuena-free-mega-starter)<br><img src="https://img.itch.zone/aW1nLzMyMTMzMjM5LnBuZw==/original/DVlbQZ.png" alt="Vuena Free Mega Starter" width="160"><br><sub>이미지 출처: 프로젝트 [Vuena Free Mega Starter](https://vuena.itch.io/vuena-free-mega-starter)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://vuena.itch.io/vuena-free-mega-starter))</sub> | 무료 76모델 스타터(GLB/FBX)로 소품, 탈것, 리깅된 캐릭터 샘플을 담습니다. 이 항목은 무료 스타터만 해당하며, 유료 Vuena All-in-1/전체 팩은 별도 라이선스입니다. 오크·월넛 텍스처는 Poly Haven CC0입니다. |
+| [Kenney Tiny Farm](https://kenney.nl/assets/tiny-farm)<br><img src="https://kenney.nl/media/pages/assets/tiny-farm/6a39809886-1782913585/sample.png" alt="Kenney Tiny Farm" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Tiny Farm](https://kenney.nl/assets/tiny-farm)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-farm))</sub> | 농장·RPG·로그라이크용 16x16 맵 타일 130개입니다. 2026-07-01 공개. 다른 Kenney Tiny 팩과 함께 쓸 수 있습니다. |
+| [Kenney Mini Forest](https://kenney.nl/assets/mini-forest)<br><img src="https://kenney.nl/media/pages/assets/mini-forest/cb98284e11-1784024076/sample.png" alt="Kenney Mini Forest" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Mini Forest](https://kenney.nl/assets/mini-forest)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/mini-forest))</sub> | 애니메이션이 있는 3D Mini 시리즈 숲 팩 20개(숲, 궁수, 텐트, 기지)입니다. 2026-07-14 공개. |
+| [Kenney Mini Characters](https://kenney.nl/assets/mini-characters)<br><img src="https://kenney.nl/media/pages/assets/mini-characters/357d1a9452-1794046878/preview.png" alt="Kenney Mini Characters" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Mini Characters](https://kenney.nl/assets/mini-characters)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/mini-characters))</sub> | 애니메이션이 있는 3D Mini 시리즈 인물 캐릭터 40개(장애 표현 포함)입니다. 2024-07-17 공개, 2.0 업데이트는 2026-11-07. |
+| [Kenney Mini Shop](https://kenney.nl/assets/mini-shop)<br><img src="https://kenney.nl/media/pages/assets/mini-shop/dd6950b1df-1793700392/sample.png" alt="Kenney Mini Shop" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Mini Shop](https://kenney.nl/assets/mini-shop)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/mini-shop))</sub> | 애니메이션이 있는 3D Mini 시리즈 상점·시장 팩 30개(변형 포함)입니다. 2024-10-25 공개, 2.1 업데이트는 2026-11-03. |
+| [Kenney Mini Skate](https://kenney.nl/assets/mini-skate)<br><img src="https://kenney.nl/media/pages/assets/mini-skate/f6068b9ce8-1791798662/sample.png" alt="Kenney Mini Skate" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Mini Skate](https://kenney.nl/assets/mini-skate)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/mini-skate))</sub> | 애니메이션이 있는 3D Mini 시리즈 스케이트 공원 팩 40개(변형 포함)입니다. 2023-08-27 공개, 2.0 업데이트는 2026-10-12. |
+| [Kenney Modular Cave Kit](https://kenney.nl/assets/modular-cave-kit)<br><img src="https://kenney.nl/media/pages/assets/modular-cave-kit/ced1b74dc1-1783667089/sample.png" alt="Kenney Modular Cave Kit" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Modular Cave Kit](https://kenney.nl/assets/modular-cave-kit)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/modular-cave-kit))</sub> | 변형이 있는 모듈형 3D 동굴 타일 키트 40개입니다. 2026-07-10 공개. |
+| [Kenney City Kit (Roads)](https://kenney.nl/assets/city-kit-roads)<br><img src="https://kenney.nl/media/pages/assets/city-kit-roads/8021370415-1787042780/sample.png" alt="Kenney City Kit (Roads)" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney City Kit (Roads)](https://kenney.nl/assets/city-kit-roads)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/city-kit-roads))</sub> | 변형이 있는 3D 도시·마을 도로 키트 90개입니다. 2021-10-15 공개, 2.2 업데이트는 2026-10-10. |
+| [Kenney City Kit (Industrial)](https://kenney.nl/assets/city-kit-industrial)<br><img src="https://kenney.nl/media/pages/assets/city-kit-industrial/18dcc5d6ce-1788171818/sample.png" alt="Kenney City Kit (Industrial)" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney City Kit (Industrial)](https://kenney.nl/assets/city-kit-industrial)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/city-kit-industrial))</sub> | 변형이 있는 3D 산업 도시·공장·창고 키트 40개입니다. 2025-06-25 공개, 2.0 업데이트는 2026-08-31. |
+| [Kenney Factory Kit](https://kenney.nl/assets/factory-kit)<br><img src="https://kenney.nl/media/pages/assets/factory-kit/7e1e831724-1777639590/sample.png" alt="Kenney Factory Kit" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Factory Kit](https://kenney.nl/assets/factory-kit)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/factory-kit))</sub> | 애니메이션이 있는 3D 공장·컨베이어·창고 키트 140개(변형 포함)입니다. 2023-02-14 공개, 3.0 업데이트는 2026-05-01. 2D 픽셀 Kenney Tiny Factory와는 다릅니다. |
+| [Kenney Scribble Dungeons](https://kenney.nl/assets/scribble-dungeons)<br><img src="https://kenney.nl/media/pages/assets/scribble-dungeons/5b084d9272-1674932853/sample.png" alt="Kenney Scribble Dungeons" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Scribble Dungeons](https://kenney.nl/assets/scribble-dungeons)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/scribble-dungeons))</sub> | 탑다운 RPG용 낙서풍 64x64 던전 소재 256개입니다. 2022-02-16 공개. 이미 수록된 Scribble 시리즈와 같습니다. |
+| [Kenney Domino Pack](https://kenney.nl/assets/domino-pack)<br><img src="https://kenney.nl/media/pages/assets/domino-pack/eb1f762289-1785701503/preview.png" alt="Kenney Domino Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Domino Pack](https://kenney.nl/assets/domino-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/domino-pack))</sub> | 2D 보드게임 도미노 타일 30개입니다. 2026-08-02 공개. |
+| [KayKit Mixed Bag 2](https://kaylousberg.itch.io/mixed-bag-2)<br><img src="https://img.itch.zone/aW1hZ2UvNTI4NjgzNy8zMTcyNjg2NS5wbmc=/original/C21YAk.png" alt="KayKit Mixed Bag 2" width="160"><br><sub>이미지 출처: 프로젝트 [KayKit Mixed Bag 2](https://kaylousberg.itch.io/mixed-bag-2)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kaylousberg.itch.io/mixed-bag-2))</sub> | KayKit Mixed Bag 2 무료 단계: 40개 이상 스트림 모델 중 로우폴리 16개 이상(OBJ/FBX/GLTF)입니다. EXTRA($3.99부터)와 SOURCE($5.99부터, .blend)는 유료이며 이 항목은 무료 팩만 해당합니다. 페이지는 CC0, 개인·상업 이용 가능, 출처 표기 불필요, 미수정 재판매나 자기 작품 주장은 불가라고 명시합니다. 생성형 AI 미사용. 약 2026-12-05 업데이트. |
+| [Voxel Dungeon Sprites & Tiles](https://colefoster.itch.io/voxel-dungeon-pack)<br><img src="https://img.itch.zone/aW1nLzMwODU1NTc1LnBuZw==/original/4F6Hu%2B.png" alt="Voxel Dungeon Sprites & Tiles" width="160"><br><sub>이미지 출처: 프로젝트 [Voxel Dungeon Sprites & Tiles](https://colefoster.itch.io/voxel-dungeon-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://colefoster.itch.io/voxel-dungeon-pack))</sub> | 애니메이션 생물 28개, 돌 골렘 보스, 32x32 타일 283장, 소품, 전리품, 주문 이펙트, UI 키트와 Tiled·Godot 4 파일입니다. 페이지는 CC0로 개인·상업 프로젝트에 쓸 수 있고 출처 표기는 필요 없다고 명시합니다. 생성형 AI 미사용. |
+| [Voxel Crypt Sprites & Tiles](https://colefoster.itch.io/voxel-crypt-pack)<br><img src="https://img.itch.zone/aW1nLzMxMzc2NTE4LnBuZw==/original/QPqEj9.png" alt="Voxel Crypt Sprites & Tiles" width="160"><br><sub>이미지 출처: 프로젝트 [Voxel Crypt Sprites & Tiles](https://colefoster.itch.io/voxel-crypt-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://colefoster.itch.io/voxel-crypt-pack))</sub> | 애니메이션 언데드 24개, 타일 283장, 소품 5개와 Tiled·Godot 4 파일입니다. Voxel Dungeon과 같은 32x32 그리드입니다. CC0, 개인·상업 프로젝트 가능, 출처 표기 불필요. |
+| [Voxel Forest Ruins Sprites & Tiles](https://colefoster.itch.io/voxel-forest-ruins-pack)<br><img src="https://img.itch.zone/aW1nLzMxMzU0NTA4LnBuZw==/original/cx%2FDPG.png" alt="Voxel Forest Ruins Sprites & Tiles" width="160"><br><sub>이미지 출처: 프로젝트 [Voxel Forest Ruins Sprites & Tiles](https://colefoster.itch.io/voxel-forest-ruins-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://colefoster.itch.io/voxel-forest-ruins-pack))</sub> | 애니메이션 숲 생물 24개, 타일 283장, 소품 6개와 Tiled·Godot 4 파일입니다. 다른 Cole Foster 복셀 팩과 같은 CC0 문구와 32x32 그리드입니다. |
+| [32 x 32 Sci-Fi Asset Pack](https://taeden.itch.io/32-x-32-sci-fi-asset-pack)<br><img src="https://img.itch.zone/aW1nLzIyNjU3MjcwLnBuZw==/original/l%2BdRMR.png" alt="32 x 32 Sci-Fi Asset Pack" width="160"><br><sub>이미지 출처: 프로젝트 [32 x 32 Sci-Fi Asset Pack](https://taeden.itch.io/32-x-32-sci-fi-asset-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://taeden.itch.io/32-x-32-sci-fi-asset-pack))</sub> | 우주선용 고대비 32x32 SF 팩이며 적과 조작 캐릭터 애니메이션이 일부 있습니다. 페이지는 CC0로 어떤 매체에서든 배포·리믹스·상업 이용이 가능하고 출처 표기는 필요 없다고 명시합니다. 생성형 AI 미사용. |
+| [Pixel Space Pack](https://theseusinteractivestudio.itch.io/memoryblock-galactic-pack-first-release)<br>[원본에서 보기](https://theseusinteractivestudio.itch.io/memoryblock-galactic-pack-first-release)<br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://theseusinteractivestudio.itch.io/memoryblock-galactic-pack-first-release))</sub> | 탑다운 함선 18척, 측면 함선 3척, 로켓, 아이템, 심리스 우주 배경 8장, 8비트 효과음 6개입니다. Memory Block 36 팔레트(자체 CC0)를 씁니다. Supporter Duck은 유료 보너스이며 이 항목은 무료 팩만 해당합니다. 페이지는 CC0입니다. 생성형 AI 미사용. |
 
 </details>
 
@@ -158,6 +175,8 @@
 | [Kenney Retro Textures Liminal](https://kenney.nl/assets/retro-textures-liminal)<br><img src="https://kenney.nl/media/pages/assets/retro-textures-liminal/f86b83356b-1796158179/sample.png" alt="Kenney Retro Textures Liminal" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Retro Textures Liminal](https://kenney.nl/assets/retro-textures-liminal)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/retro-textures-liminal))</sub> | PS1 풍 실내 텍스처 100장 이상(벽지, 타일, 문, 천장. backrooms 풍)입니다. 2026-11-22 공개, 1.1 업데이트는 2026-12-01. |
 | [Kenney Retro Textures Fantasy](https://kenney.nl/assets/retro-textures-fantasy)<br><img src="https://kenney.nl/media/pages/assets/retro-textures-fantasy/1ac0cad8d6-1768475452/sample.png" alt="Kenney Retro Textures Fantasy" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Retro Textures Fantasy](https://kenney.nl/assets/retro-textures-fantasy)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/retro-textures-fantasy))</sub> | 레트로 판타지 마을용 텍스처 115장입니다. 2026-01-15 공개. |
 | [Kenney Pattern Pack Extra](https://kenney.nl/assets/pattern-pack-extra)<br><img src="https://kenney.nl/media/pages/assets/pattern-pack-extra/f17ae7862d-1786358091/preview.png" alt="Kenney Pattern Pack Extra" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Pattern Pack Extra](https://kenney.nl/assets/pattern-pack-extra)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/pattern-pack-extra))</sub> | VFX와 머티리얼용 심리스 256x256 패턴 텍스처 80장입니다. 2026-08-10 공개, 1.1 업데이트는 2026-08-13. |
+| [Kenney Skyboxes](https://kenney.nl/assets/skyboxes)<br><img src="https://kenney.nl/media/pages/assets/skyboxes/d32d55b81b-1784123468/sample-day.png" alt="Kenney Skyboxes" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Skyboxes](https://kenney.nl/assets/skyboxes)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/skyboxes))</sub> | 하늘, 구름, 우주, 별 등 스카이박스 텍스처 5장입니다. 2026-07-15 공개. |
+| [Kenney Skyboxes Space](https://kenney.nl/assets/skyboxes-space)<br><img src="https://kenney.nl/media/pages/assets/skyboxes-space/ca125d51be-1790850365/sample-galaxy.png" alt="Kenney Skyboxes Space" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Skyboxes Space](https://kenney.nl/assets/skyboxes-space)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/skyboxes-space))</sub> | 우주·은하·성운 스카이박스 5장입니다. 2026-10-01 공개. Kenney Skyboxes와는 다른 팩입니다. |
 
 ## 효과음과 오디오
 
@@ -239,7 +258,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>이미지 출처: 프로젝트 [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>프로젝트 식별 이미지이며 에셋 결과 미리보기가 아닙니다</sub><br><sub>GitHub ★ 311</sub> | 해당 콘텐츠·가중치는 비상업적 이용만 가능; 출처 표기, 변경물은 동일 조건 적용<br><sub>([MIT (code) / CC-BY-NC-SA-4.0 (art)](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | 해, 달, 구름, 별을 표현하는 Godot 4용 오픈 소스 스타일화 하늘 셰이더입니다. |
 
 <details>
-<summary>나머지 7개 펼치기</summary>
+<summary>나머지 8개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -250,6 +269,7 @@
 | [Kenney Smoke Particles](https://kenney.nl/assets/smoke-particles)<br><img src="https://kenney.nl/media/pages/assets/smoke-particles/0e73ec90dd-1677695164/preview.png" alt="Kenney Smoke Particles" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Smoke Particles](https://kenney.nl/assets/smoke-particles)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 2D 파티클용 연기, 분출, 폭발 스프라이트 70장입니다. Kenney Particle Pack과는 다른 세트입니다. |
 | [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)<br><img src="https://opengameart.org/sites/default/files/i1kMVZ.png" alt="2D Explosion Animations" width="160"><br><sub>이미지 출처: 프로젝트 [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://opengameart.org/content/2d-explosion-animations-frame-by-frame))</sub> | Sinestesia의 프레임별 2D 폭발 시트입니다. 애니메이션 4종, 512px 프레임, 투명 PNG 아틀라스입니다. |
 | [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)<br><img src="https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png" alt="PVFX Foundry" width="160"><br><sub>이미지 출처: 프로젝트 [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://nerijs.itch.io/pvfx-foundry))</sub> | JSON 메타데이터와 Godot/Unity 임포터가 있는 무료 픽셀아트 VFX 353개(v1.3)입니다. 스프라이트 시트와 메타데이터는 CC0 1.0이며 상업·비상업 게임에 쓸 수 있고 출처 표기는 필요 없습니다. |
+| [Kenney Light Masks](https://kenney.nl/assets/light-masks)<br><img src="https://kenney.nl/media/pages/assets/light-masks/718ab296a1-1775631590/preview.png" alt="Kenney Light Masks" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Light Masks](https://kenney.nl/assets/light-masks)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/light-masks))</sub> | 셰이더와 VFX용 2D 라이트/쿠키 마스크 150장입니다. 2026-04-08 공개. |
 
 </details>
 
