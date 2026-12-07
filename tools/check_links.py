@@ -4,7 +4,7 @@ GitHub entry is public, not archived, and its API `license` field matches the
 listed license. Standard library only. Sends no data anywhere beyond the
 requests themselves (no telemetry).
 
-403/429 answers and timeouts are reported as warnings (kept, marked in the
+403/429/454 answers and timeouts are reported as warnings (kept, marked in the
 list when persistent) because some sites block bots and CI IP ranges; 404 and
 any other >= 400 or a connection error fails. Failures are retried twice.
 """
@@ -80,7 +80,7 @@ def main() -> int:
         results = dict(zip(sorted(targets), ex.map(fetch, sorted(targets))))
     errors, warnings = [], []
     for url, code in results.items():
-        if code in (403, 429):
+        if code in (403, 429, 454):
             warnings.append(f"{code} (bot-blocked?) {url}")
         elif code == TIMEOUT:
             warnings.append(f"timeout {url}")

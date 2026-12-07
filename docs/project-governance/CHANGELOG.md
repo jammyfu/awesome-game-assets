@@ -1,5 +1,12 @@
 # CHANGELOG.md
 
+## 2026-12-07（日更目录采集）
+
+- 新增 20 条已核验素材，清单共 353 条、仍为 15 类五语表格。
+- Kenney 新包与 KayKit Mixed Bag 2、Cole Foster 体素包、Taeden 科幻像素、Pixel Space 均热链官方预览；Pixel Space 官方图仅为单船精灵，标为缺预览。
+- 不改、不关、不合 PR #10 与 PR #11。
+- `check_links.py` 将 HTTP 454 记为机器人拦截警告（GitHub Actions 访问既有 godotshaders.com 链接时出现；链接本身仍可用）。
+
 ## 2026-12-06（日更目录采集）
 
 - 新增 13 条已核验素材，清单共 333 条、仍为 15 类五语表格。

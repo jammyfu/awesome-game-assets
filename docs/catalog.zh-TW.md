@@ -12,16 +12,16 @@
 
 **[瀏覽素材表格](#3d-模型與-2d-精靈圖)** · [參與貢獻](../CONTRIBUTING.md)
 
-每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-12-06 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](discovery.md)。
+每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-12-07 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](discovery.md)。
 
 使用手機時可左右滑動表格，比較專案、授權與用途。
 
-- [3D 模型與 2D 精靈圖](#3d-模型與-2d-精靈圖) (42)
+- [3D 模型與 2D 精靈圖](#3d-模型與-2d-精靈圖) (59)
 - [UI、圖示與 HUD](#ui圖示與-hud) (23)
-- [貼圖與材質](#貼圖與材質) (12)
+- [貼圖與材質](#貼圖與材質) (14)
 - [音效與音訊](#音效與音訊) (22)
 - [字型](#字型) (15)
-- [視覺特效、粒子與著色器](#視覺特效粒子與著色器) (22)
+- [視覺特效、粒子與著色器](#視覺特效粒子與著色器) (23)
 - [技能、施法與戰鬥範例](#技能施法與戰鬥範例) (15)
 - [動畫與動作擷取](#動畫與動作擷取) (29)
 - [物理模擬](#物理模擬) (21)
@@ -37,7 +37,7 @@
 - 只收錄在專案或官方網站明確標示授權的來源。逐項授權的素材會特別註明，使用前請逐一確認。
 - 不收錄盜版、破解或灌星儲存庫；已檢查星標、Fork 與活動情形，也排除已封存或無法使用的來源。
 - 自動檢查會回報失效連結、阻擋機器人或逾時的來源；警告不代表來源已確認可正常存取。
-- 授權依清單快照 2026-11-12 核對；後續新增至 2026-12-06。較舊項目未在該較晚日期重新核驗。GitHub 專案看 API 的 `license` 欄位，網站看各列連結的官方授權頁。
+- 授權依清單快照 2026-11-12 核對；後續新增至 2026-12-07。較舊項目未在該較晚日期重新核驗。GitHub 專案看 API 的 `license` 欄位，網站看各列連結的官方授權頁。
 - 預覽圖連結至原專案並標示出處。此處展示不代表授予再利用權，請確認連結中的素材條款。頭圖與分類插畫為生成圖；缺少原始預覽時會明確標示，不以虛構效果替代。
 
 ## 3D 模型與 2D 精靈圖
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>圖片出處：專案 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16×16 像素 Roguelike 角色精靈圖，附裝備與服裝。 |
 
 <details>
-<summary>展開其餘 27 項</summary>
+<summary>展開其餘 44 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
@@ -93,6 +93,23 @@
 | [Kenney Tiny City](https://kenney.nl/assets/tiny-city)<br><img src="https://kenney.nl/media/pages/assets/tiny-city/75846f7f9d-1791720761/sample.png" alt="Kenney Tiny City" width="160"><br><sub>圖片出處：專案 [Kenney Tiny City](https://kenney.nl/assets/tiny-city)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-city))</sub> | 130 張 16x16 像素城市與建築圖塊，2026-10-19 發布。 |
 | [Medieval Megapack - Low Poly](https://rg-poly.itch.io/medieval-megapack-low-poly)<br><img src="https://img.itch.zone/aW1nLzIwOTYwMjIyLmpwZw==/original/yY1I8X.jpg" alt="Medieval Megapack - Low Poly" width="160"><br><sub>圖片出處：專案 [Medieval Megapack - Low Poly](https://rg-poly.itch.io/medieval-megapack-low-poly)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://rg-poly.itch.io/medieval-megapack-low-poly))</sub> | 1,304 個低多邊形中世紀預製件（建築、自然、碼頭、食物、柵欄、工具、武器等），提供 Godot 專案以及 FBX 與 Unity FBX。頁面寫明未使用生成式 AI。 |
 | [Vuena Free Mega Starter](https://vuena.itch.io/vuena-free-mega-starter)<br><img src="https://img.itch.zone/aW1nLzMyMTMzMjM5LnBuZw==/original/DVlbQZ.png" alt="Vuena Free Mega Starter" width="160"><br><sub>圖片出處：專案 [Vuena Free Mega Starter](https://vuena.itch.io/vuena-free-mega-starter)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://vuena.itch.io/vuena-free-mega-starter))</sub> | 免費 76 模型入門包（GLB／FBX），含道具、載具與綁定角色樣例。本條只收錄該免費入門包；付費 Vuena All-in-1／完整包另有授權。橡木與胡桃木貼圖來自 Poly Haven CC0。 |
+| [Kenney Tiny Farm](https://kenney.nl/assets/tiny-farm)<br><img src="https://kenney.nl/media/pages/assets/tiny-farm/6a39809886-1782913585/sample.png" alt="Kenney Tiny Farm" width="160"><br><sub>圖片出處：專案 [Kenney Tiny Farm](https://kenney.nl/assets/tiny-farm)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-farm))</sub> | 130 張 16x16 農場、RPG 與 roguelike 地圖圖塊，2026-07-01 發布。可與其他 Kenney Tiny 包搭配。 |
+| [Kenney Mini Forest](https://kenney.nl/assets/mini-forest)<br><img src="https://kenney.nl/media/pages/assets/mini-forest/cb98284e11-1784024076/sample.png" alt="Kenney Mini Forest" width="160"><br><sub>圖片出處：專案 [Kenney Mini Forest](https://kenney.nl/assets/mini-forest)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/mini-forest))</sub> | 20 件帶動畫的 3D Mini 系列森林包（森林、弓箭手、帳篷、營地），2026-07-14 發布。 |
+| [Kenney Mini Characters](https://kenney.nl/assets/mini-characters)<br><img src="https://kenney.nl/media/pages/assets/mini-characters/357d1a9452-1794046878/preview.png" alt="Kenney Mini Characters" width="160"><br><sub>圖片出處：專案 [Kenney Mini Characters](https://kenney.nl/assets/mini-characters)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/mini-characters))</sub> | 40 件帶動畫的 3D Mini 系列角色（人物，含身心障礙形象）。2024-07-17 發布，2.0 更新於 2026-11-07。 |
+| [Kenney Mini Shop](https://kenney.nl/assets/mini-shop)<br><img src="https://kenney.nl/media/pages/assets/mini-shop/dd6950b1df-1793700392/sample.png" alt="Kenney Mini Shop" width="160"><br><sub>圖片出處：專案 [Kenney Mini Shop](https://kenney.nl/assets/mini-shop)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/mini-shop))</sub> | 30 件帶動畫的 3D Mini 系列商店與市集包，含變體。2024-10-25 發布，2.1 更新於 2026-11-03。 |
+| [Kenney Mini Skate](https://kenney.nl/assets/mini-skate)<br><img src="https://kenney.nl/media/pages/assets/mini-skate/f6068b9ce8-1791798662/sample.png" alt="Kenney Mini Skate" width="160"><br><sub>圖片出處：專案 [Kenney Mini Skate](https://kenney.nl/assets/mini-skate)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/mini-skate))</sub> | 40 件帶動畫的 3D Mini 系列滑板場包，含變體。2023-08-27 發布，2.0 更新於 2026-10-12。 |
+| [Kenney Modular Cave Kit](https://kenney.nl/assets/modular-cave-kit)<br><img src="https://kenney.nl/media/pages/assets/modular-cave-kit/ced1b74dc1-1783667089/sample.png" alt="Kenney Modular Cave Kit" width="160"><br><sub>圖片出處：專案 [Kenney Modular Cave Kit](https://kenney.nl/assets/modular-cave-kit)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/modular-cave-kit))</sub> | 40 件模組化 3D 洞穴地塊套件，含變體，2026-07-10 發布。 |
+| [Kenney City Kit (Roads)](https://kenney.nl/assets/city-kit-roads)<br><img src="https://kenney.nl/media/pages/assets/city-kit-roads/8021370415-1787042780/sample.png" alt="Kenney City Kit (Roads)" width="160"><br><sub>圖片出處：專案 [Kenney City Kit (Roads)](https://kenney.nl/assets/city-kit-roads)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/city-kit-roads))</sub> | 90 件 3D 城市與小鎮道路套件，含變體。2021-10-15 發布，2.2 更新於 2026-10-10。 |
+| [Kenney City Kit (Industrial)](https://kenney.nl/assets/city-kit-industrial)<br><img src="https://kenney.nl/media/pages/assets/city-kit-industrial/18dcc5d6ce-1788171818/sample.png" alt="Kenney City Kit (Industrial)" width="160"><br><sub>圖片出處：專案 [Kenney City Kit (Industrial)](https://kenney.nl/assets/city-kit-industrial)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/city-kit-industrial))</sub> | 40 件 3D 工業城市、工廠與倉庫套件，含變體。2025-06-25 發布，2.0 更新於 2026-08-31。 |
+| [Kenney Factory Kit](https://kenney.nl/assets/factory-kit)<br><img src="https://kenney.nl/media/pages/assets/factory-kit/7e1e831724-1777639590/sample.png" alt="Kenney Factory Kit" width="160"><br><sub>圖片出處：專案 [Kenney Factory Kit](https://kenney.nl/assets/factory-kit)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/factory-kit))</sub> | 140 件帶動畫的 3D 工廠、輸送帶與倉庫套件，含變體。2023-02-14 發布，3.0 更新於 2026-05-01。與 2D 像素的 Kenney Tiny Factory 不是同一包。 |
+| [Kenney Scribble Dungeons](https://kenney.nl/assets/scribble-dungeons)<br><img src="https://kenney.nl/media/pages/assets/scribble-dungeons/5b084d9272-1674932853/sample.png" alt="Kenney Scribble Dungeons" width="160"><br><sub>圖片出處：專案 [Kenney Scribble Dungeons](https://kenney.nl/assets/scribble-dungeons)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/scribble-dungeons))</sub> | 256 張 64x64 俯視塗鴉風地城與 RPG 素材，2022-02-16 發布。與目錄中已有 Scribble 包屬同一系列。 |
+| [Kenney Domino Pack](https://kenney.nl/assets/domino-pack)<br><img src="https://kenney.nl/media/pages/assets/domino-pack/eb1f762289-1785701503/preview.png" alt="Kenney Domino Pack" width="160"><br><sub>圖片出處：專案 [Kenney Domino Pack](https://kenney.nl/assets/domino-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/domino-pack))</sub> | 30 件 2D 桌遊多米諾骨牌圖塊包，2026-08-02 發布。 |
+| [KayKit Mixed Bag 2](https://kaylousberg.itch.io/mixed-bag-2)<br><img src="https://img.itch.zone/aW1hZ2UvNTI4NjgzNy8zMTcyNjg2NS5wbmc=/original/C21YAk.png" alt="KayKit Mixed Bag 2" width="160"><br><sub>圖片出處：專案 [KayKit Mixed Bag 2](https://kaylousberg.itch.io/mixed-bag-2)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kaylousberg.itch.io/mixed-bag-2))</sub> | KayKit Mixed Bag 2 免費檔：40+ 直播模型包中的 16+ 低多邊形模型（OBJ／FBX／GLTF）。EXTRA（$3.99 起）與 SOURCE（$5.99 起，.blend）為付費檔；本條只收錄免費包。頁面寫明 CC0，可個人與商用、免署名；不得原樣轉售或據為己有。未使用生成式 AI。約 2026-12-05 更新。 |
+| [Voxel Dungeon Sprites & Tiles](https://colefoster.itch.io/voxel-dungeon-pack)<br><img src="https://img.itch.zone/aW1nLzMwODU1NTc1LnBuZw==/original/4F6Hu%2B.png" alt="Voxel Dungeon Sprites & Tiles" width="160"><br><sub>圖片出處：專案 [Voxel Dungeon Sprites & Tiles](https://colefoster.itch.io/voxel-dungeon-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://colefoster.itch.io/voxel-dungeon-pack))</sub> | 28 個帶動畫的生物、石魔像 Boss、283 張 32x32 圖塊、道具、掉落、法術特效與 UI 套件；附 Tiled 與 Godot 4 檔案。頁面寫明 CC0，可用於個人或商業專案，免署名。未使用生成式 AI。 |
+| [Voxel Crypt Sprites & Tiles](https://colefoster.itch.io/voxel-crypt-pack)<br><img src="https://img.itch.zone/aW1nLzMxMzc2NTE4LnBuZw==/original/QPqEj9.png" alt="Voxel Crypt Sprites & Tiles" width="160"><br><sub>圖片出處：專案 [Voxel Crypt Sprites & Tiles](https://colefoster.itch.io/voxel-crypt-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://colefoster.itch.io/voxel-crypt-pack))</sub> | 24 個帶動畫的亡靈生物、283 張圖塊與 5 個道具；附 Tiled 與 Godot 4 檔案。與 Voxel Dungeon 同一 32x32 網格。CC0，可用於個人或商業專案，免署名。 |
+| [Voxel Forest Ruins Sprites & Tiles](https://colefoster.itch.io/voxel-forest-ruins-pack)<br><img src="https://img.itch.zone/aW1nLzMxMzU0NTA4LnBuZw==/original/cx%2FDPG.png" alt="Voxel Forest Ruins Sprites & Tiles" width="160"><br><sub>圖片出處：專案 [Voxel Forest Ruins Sprites & Tiles](https://colefoster.itch.io/voxel-forest-ruins-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://colefoster.itch.io/voxel-forest-ruins-pack))</sub> | 24 個帶動畫的森林生物、283 張圖塊與 6 個道具；附 Tiled 與 Godot 4 檔案。與其他 Cole Foster 體素包同一 CC0 說明和 32x32 網格。 |
+| [32 x 32 Sci-Fi Asset Pack](https://taeden.itch.io/32-x-32-sci-fi-asset-pack)<br><img src="https://img.itch.zone/aW1nLzIyNjU3MjcwLnBuZw==/original/l%2BdRMR.png" alt="32 x 32 Sci-Fi Asset Pack" width="160"><br><sub>圖片出處：專案 [32 x 32 Sci-Fi Asset Pack](https://taeden.itch.io/32-x-32-sci-fi-asset-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://taeden.itch.io/32-x-32-sci-fi-asset-pack))</sub> | 高對比 32x32 科幻素材包，適合太空船場景，含部分敵人與可操作角色動畫。頁面寫明 CC0：可在任何媒介散布、改編與再創作，含商用，免署名。未使用生成式 AI。 |
+| [Pixel Space Pack](https://theseusinteractivestudio.itch.io/memoryblock-galactic-pack-first-release)<br>[查看原始來源](https://theseusinteractivestudio.itch.io/memoryblock-galactic-pack-first-release)<br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://theseusinteractivestudio.itch.io/memoryblock-galactic-pack-first-release))</sub> | 18 艘俯視太空船、3 艘側視太空船、火箭、道具、8 張無縫太空背景與 6 段 8-bit 音訊；使用 Memory Block 36 調色盤（本身為 CC0）。Supporter Duck 為付費附贈；本條只收錄免費包。頁面寫明 CC0。未使用生成式 AI。 |
 
 </details>
 
@@ -152,6 +169,8 @@
 | [Kenney Retro Textures Liminal](https://kenney.nl/assets/retro-textures-liminal)<br><img src="https://kenney.nl/media/pages/assets/retro-textures-liminal/f86b83356b-1796158179/sample.png" alt="Kenney Retro Textures Liminal" width="160"><br><sub>圖片出處：專案 [Kenney Retro Textures Liminal](https://kenney.nl/assets/retro-textures-liminal)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/retro-textures-liminal))</sub> | 100 多張 PS1 風格室內貼圖（壁紙、磁磚、門、天花板；類似 backrooms）；2026-11-22 發布，1.1 更新於 2026-12-01。 |
 | [Kenney Retro Textures Fantasy](https://kenney.nl/assets/retro-textures-fantasy)<br><img src="https://kenney.nl/media/pages/assets/retro-textures-fantasy/1ac0cad8d6-1768475452/sample.png" alt="Kenney Retro Textures Fantasy" width="160"><br><sub>圖片出處：專案 [Kenney Retro Textures Fantasy](https://kenney.nl/assets/retro-textures-fantasy)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/retro-textures-fantasy))</sub> | 115 張復古奇幻城鎮貼圖，適合室內與街道，2026-01-15 發布。 |
 | [Kenney Pattern Pack Extra](https://kenney.nl/assets/pattern-pack-extra)<br><img src="https://kenney.nl/media/pages/assets/pattern-pack-extra/f17ae7862d-1786358091/preview.png" alt="Kenney Pattern Pack Extra" width="160"><br><sub>圖片出處：專案 [Kenney Pattern Pack Extra](https://kenney.nl/assets/pattern-pack-extra)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/pattern-pack-extra))</sub> | 80 張無縫 256x256 圖案貼圖，適合視覺特效與材質；2026-08-10 發布，1.1 更新於 2026-08-13。 |
+| [Kenney Skyboxes](https://kenney.nl/assets/skyboxes)<br><img src="https://kenney.nl/media/pages/assets/skyboxes/d32d55b81b-1784123468/sample-day.png" alt="Kenney Skyboxes" width="160"><br><sub>圖片出處：專案 [Kenney Skyboxes](https://kenney.nl/assets/skyboxes)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/skyboxes))</sub> | 5 套天空盒貼圖（天空、雲、太空、星空），2026-07-15 發布。 |
+| [Kenney Skyboxes Space](https://kenney.nl/assets/skyboxes-space)<br><img src="https://kenney.nl/media/pages/assets/skyboxes-space/ca125d51be-1790850365/sample-galaxy.png" alt="Kenney Skyboxes Space" width="160"><br><sub>圖片出處：專案 [Kenney Skyboxes Space](https://kenney.nl/assets/skyboxes-space)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/skyboxes-space))</sub> | 5 套太空、星系與星雲天空盒，2026-10-01 發布。與 Kenney Skyboxes 不是同一包。 |
 
 ## 音效與音訊
 
@@ -233,7 +252,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>圖片出處：專案 [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 311</sub> | 所列內容／權重僅限非商用，須署名；改作須沿用相同授權<br><sub>([MIT (code) / CC-BY-NC-SA-4.0 (art)](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | 開放原始碼的 Godot 4 風格化天空著色器，含太陽、月亮、雲層與星星。 |
 
 <details>
-<summary>展開其餘 7 項</summary>
+<summary>展開其餘 8 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
@@ -244,6 +263,7 @@
 | [Kenney Smoke Particles](https://kenney.nl/assets/smoke-particles)<br><img src="https://kenney.nl/media/pages/assets/smoke-particles/0e73ec90dd-1677695164/preview.png" alt="Kenney Smoke Particles" width="160"><br><sub>圖片出處：專案 [Kenney Smoke Particles](https://kenney.nl/assets/smoke-particles)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 70 張煙霧、氣團與爆炸精靈圖，給 2D 粒子系統使用；與 Kenney Particle Pack 是另一套。 |
 | [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)<br><img src="https://opengameart.org/sites/default/files/i1kMVZ.png" alt="2D Explosion Animations" width="160"><br><sub>圖片出處：專案 [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://opengameart.org/content/2d-explosion-animations-frame-by-frame))</sub> | Sinestesia 的逐幀 2D 爆炸圖集：4 組動畫，512px 幀，含透明通道的 PNG 圖集。 |
 | [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)<br><img src="https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png" alt="PVFX Foundry" width="160"><br><sub>圖片出處：專案 [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://nerijs.itch.io/pvfx-foundry))</sub> | 353 套免費像素風特效，附 JSON 中繼資料及 Godot／Unity 匯入器（v1.3）。圖集與中繼資料為 CC0 1.0，可用於商業與非商業遊戲，免署名。 |
+| [Kenney Light Masks](https://kenney.nl/assets/light-masks)<br><img src="https://kenney.nl/media/pages/assets/light-masks/718ab296a1-1775631590/preview.png" alt="Kenney Light Masks" width="160"><br><sub>圖片出處：專案 [Kenney Light Masks](https://kenney.nl/assets/light-masks)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/light-masks))</sub> | 150 張 2D 燈光與 cookie 遮罩，適合著色器與視覺特效，2026-04-08 發布。 |
 
 </details>
 

@@ -12,16 +12,16 @@
 
 **[素材の表を見る](#3d-モデル2d-スプライト)** · [貢献する](../CONTRIBUTING.md)
 
-各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-06 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
+各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-07 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
 
 スマートフォンでは表を左右にスワイプして、プロジェクト・利用条件・用途を比較できます。
 
-- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (42)
+- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (59)
 - [UI・アイコン・HUD](#uiアイコンhud) (23)
-- [テクスチャ・マテリアル](#テクスチャマテリアル) (12)
+- [テクスチャ・マテリアル](#テクスチャマテリアル) (14)
 - [効果音・オーディオ](#効果音オーディオ) (22)
 - [フォント](#フォント) (15)
-- [VFX・パーティクル・シェーダー](#vfxパーティクルシェーダー) (22)
+- [VFX・パーティクル・シェーダー](#vfxパーティクルシェーダー) (23)
 - [アビリティ・詠唱・戦闘デモ](#アビリティ詠唱戦闘デモ) (15)
 - [アニメーション・モーションキャプチャー](#アニメーションモーションキャプチャー) (29)
 - [物理](#物理) (21)
@@ -37,7 +37,7 @@
 - プロジェクトまたは公式サイトにライセンスが明記された公開元のみ掲載します。素材ごとのライセンスはその旨を表示しているため、使用前に個別に確認してください。
 - 海賊版、クラック、スターの不正獲得が見られるリポジトリは掲載しません。スター、フォーク、活動状況を確認し、アーカイブ済みまたは利用不能なものも除外します。
 - 自動チェックではリンク切れ、ボット対策による遮断、タイムアウトを報告します。警告があることは、アクセスできると確認済みであることを意味しません。
-- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-06 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
+- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-07 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
 - プレビューは元のプロジェクトの画像を出典付きで参照しています。ここでの表示は再利用の許諾ではありません。リンク先の素材利用条件を確認してください。ヘッダー・分類用イラストは生成画像です。原画像が見つからない場合は明記し、架空の成果画像で代用しません。
 
 ## 3D モデル・2D スプライト
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>画像の出典： [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 装備や衣装を含む、16x16 ピクセルのローグライク用キャラクタースプライト。 |
 
 <details>
-<summary>残り 27 件を表示</summary>
+<summary>残り 44 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -93,6 +93,23 @@
 | [Kenney Tiny City](https://kenney.nl/assets/tiny-city)<br><img src="https://kenney.nl/media/pages/assets/tiny-city/75846f7f9d-1791720761/sample.png" alt="Kenney Tiny City" width="160"><br><sub>画像の出典： [Kenney Tiny City](https://kenney.nl/assets/tiny-city)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-city))</sub> | 都市・建物向け 16x16 ピクセルタイル 130 点。2026-10-19 公開。 |
 | [Medieval Megapack - Low Poly](https://rg-poly.itch.io/medieval-megapack-low-poly)<br><img src="https://img.itch.zone/aW1nLzIwOTYwMjIyLmpwZw==/original/yY1I8X.jpg" alt="Medieval Megapack - Low Poly" width="160"><br><sub>画像の出典： [Medieval Megapack - Low Poly](https://rg-poly.itch.io/medieval-megapack-low-poly)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://rg-poly.itch.io/medieval-megapack-low-poly))</sub> | 低ポリ中世プレハブ 1,304 点（建物、自然、波止場、食料、柵、道具、武器など）。Godot プロジェクト、FBX、Unity FBX を収録。ページは生成 AI 未使用と明記。 |
 | [Vuena Free Mega Starter](https://vuena.itch.io/vuena-free-mega-starter)<br><img src="https://img.itch.zone/aW1nLzMyMTMzMjM5LnBuZw==/original/DVlbQZ.png" alt="Vuena Free Mega Starter" width="160"><br><sub>画像の出典： [Vuena Free Mega Starter](https://vuena.itch.io/vuena-free-mega-starter)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://vuena.itch.io/vuena-free-mega-starter))</sub> | 無料の 76 モデル入門パック（GLB／FBX）。小物、乗り物、リギング済みキャラのサンプル。本項目は無料スターターのみ。有料の Vuena All-in-1／フルパックは別ライセンス。オークとウォールナットのテクスチャは Poly Haven の CC0。 |
+| [Kenney Tiny Farm](https://kenney.nl/assets/tiny-farm)<br><img src="https://kenney.nl/media/pages/assets/tiny-farm/6a39809886-1782913585/sample.png" alt="Kenney Tiny Farm" width="160"><br><sub>画像の出典： [Kenney Tiny Farm](https://kenney.nl/assets/tiny-farm)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-farm))</sub> | 農場・RPG・ローグライク向け 16x16 マップタイル 130 点。2026-07-01 公開。他の Kenney Tiny パックと組み合わせ可能。 |
+| [Kenney Mini Forest](https://kenney.nl/assets/mini-forest)<br><img src="https://kenney.nl/media/pages/assets/mini-forest/cb98284e11-1784024076/sample.png" alt="Kenney Mini Forest" width="160"><br><sub>画像の出典： [Kenney Mini Forest](https://kenney.nl/assets/mini-forest)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/mini-forest))</sub> | アニメ付き 3D Mini シリーズの森林パック 20 点（森、弓兵、テント、拠点）。2026-07-14 公開。 |
+| [Kenney Mini Characters](https://kenney.nl/assets/mini-characters)<br><img src="https://kenney.nl/media/pages/assets/mini-characters/357d1a9452-1794046878/preview.png" alt="Kenney Mini Characters" width="160"><br><sub>画像の出典： [Kenney Mini Characters](https://kenney.nl/assets/mini-characters)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/mini-characters))</sub> | アニメ付き 3D Mini シリーズの人物キャラクター 40 点（障害のある表現を含む）。2024-07-17 公開、2.0 更新は 2026-11-07。 |
+| [Kenney Mini Shop](https://kenney.nl/assets/mini-shop)<br><img src="https://kenney.nl/media/pages/assets/mini-shop/dd6950b1df-1793700392/sample.png" alt="Kenney Mini Shop" width="160"><br><sub>画像の出典： [Kenney Mini Shop](https://kenney.nl/assets/mini-shop)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/mini-shop))</sub> | アニメ付き 3D Mini シリーズの店舗・市場パック 30 点（バリエーションあり）。2024-10-25 公開、2.1 更新は 2026-11-03。 |
+| [Kenney Mini Skate](https://kenney.nl/assets/mini-skate)<br><img src="https://kenney.nl/media/pages/assets/mini-skate/f6068b9ce8-1791798662/sample.png" alt="Kenney Mini Skate" width="160"><br><sub>画像の出典： [Kenney Mini Skate](https://kenney.nl/assets/mini-skate)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/mini-skate))</sub> | アニメ付き 3D Mini シリーズのスケートパークパック 40 点（バリエーションあり）。2023-08-27 公開、2.0 更新は 2026-10-12。 |
+| [Kenney Modular Cave Kit](https://kenney.nl/assets/modular-cave-kit)<br><img src="https://kenney.nl/media/pages/assets/modular-cave-kit/ced1b74dc1-1783667089/sample.png" alt="Kenney Modular Cave Kit" width="160"><br><sub>画像の出典： [Kenney Modular Cave Kit](https://kenney.nl/assets/modular-cave-kit)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/modular-cave-kit))</sub> | バリエーション付きのモジュール式 3D 洞窟タイルキット 40 点。2026-07-10 公開。 |
+| [Kenney City Kit (Roads)](https://kenney.nl/assets/city-kit-roads)<br><img src="https://kenney.nl/media/pages/assets/city-kit-roads/8021370415-1787042780/sample.png" alt="Kenney City Kit (Roads)" width="160"><br><sub>画像の出典： [Kenney City Kit (Roads)](https://kenney.nl/assets/city-kit-roads)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/city-kit-roads))</sub> | バリエーション付きの 3D 都市・街路キット 90 点。2021-10-15 公開、2.2 更新は 2026-10-10。 |
+| [Kenney City Kit (Industrial)](https://kenney.nl/assets/city-kit-industrial)<br><img src="https://kenney.nl/media/pages/assets/city-kit-industrial/18dcc5d6ce-1788171818/sample.png" alt="Kenney City Kit (Industrial)" width="160"><br><sub>画像の出典： [Kenney City Kit (Industrial)](https://kenney.nl/assets/city-kit-industrial)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/city-kit-industrial))</sub> | バリエーション付きの 3D 工業都市・工場・倉庫キット 40 点。2025-06-25 公開、2.0 更新は 2026-08-31。 |
+| [Kenney Factory Kit](https://kenney.nl/assets/factory-kit)<br><img src="https://kenney.nl/media/pages/assets/factory-kit/7e1e831724-1777639590/sample.png" alt="Kenney Factory Kit" width="160"><br><sub>画像の出典： [Kenney Factory Kit](https://kenney.nl/assets/factory-kit)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/factory-kit))</sub> | アニメ付き 3D 工場・コンベヤ・倉庫キット 140 点（バリエーションあり）。2023-02-14 公開、3.0 更新は 2026-05-01。2D ピクセルの Kenney Tiny Factory とは別。 |
+| [Kenney Scribble Dungeons](https://kenney.nl/assets/scribble-dungeons)<br><img src="https://kenney.nl/media/pages/assets/scribble-dungeons/5b084d9272-1674932853/sample.png" alt="Kenney Scribble Dungeons" width="160"><br><sub>画像の出典： [Kenney Scribble Dungeons](https://kenney.nl/assets/scribble-dungeons)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/scribble-dungeons))</sub> | 俯視／RPG 向けの落書き風 64x64 ダンジョン素材 256 点。2022-02-16 公開。収録済み Scribble シリーズと同じ系統。 |
+| [Kenney Domino Pack](https://kenney.nl/assets/domino-pack)<br><img src="https://kenney.nl/media/pages/assets/domino-pack/eb1f762289-1785701503/preview.png" alt="Kenney Domino Pack" width="160"><br><sub>画像の出典： [Kenney Domino Pack](https://kenney.nl/assets/domino-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/domino-pack))</sub> | 2D ボードゲーム用ドミノタイル 30 点。2026-08-02 公開。 |
+| [KayKit Mixed Bag 2](https://kaylousberg.itch.io/mixed-bag-2)<br><img src="https://img.itch.zone/aW1hZ2UvNTI4NjgzNy8zMTcyNjg2NS5wbmc=/original/C21YAk.png" alt="KayKit Mixed Bag 2" width="160"><br><sub>画像の出典： [KayKit Mixed Bag 2](https://kaylousberg.itch.io/mixed-bag-2)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kaylousberg.itch.io/mixed-bag-2))</sub> | KayKit Mixed Bag 2 の無料枠：40 点超の配信モデルから 16 点以上のローポリ（OBJ／FBX／GLTF）。EXTRA（$3.99〜）と SOURCE（$5.99〜、.blend）は有料。本項目は無料パックのみ。ページは CC0、個人・商用可、クレジット不要、未改変の転売や自作主張は不可と明記。生成 AI 未使用。2026-12-05 頃更新。 |
+| [Voxel Dungeon Sprites & Tiles](https://colefoster.itch.io/voxel-dungeon-pack)<br><img src="https://img.itch.zone/aW1nLzMwODU1NTc1LnBuZw==/original/4F6Hu%2B.png" alt="Voxel Dungeon Sprites & Tiles" width="160"><br><sub>画像の出典： [Voxel Dungeon Sprites & Tiles](https://colefoster.itch.io/voxel-dungeon-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://colefoster.itch.io/voxel-dungeon-pack))</sub> | アニメ付きクリーチャー 28 体、ストーンゴーレムのボス、32x32 タイル 283 点、小物、戦利品、呪文エフェクト、UI キット。Tiled と Godot 4 ファイル付き。ページは CC0 で個人・商用可、クレジット不要と明記。生成 AI 未使用。 |
+| [Voxel Crypt Sprites & Tiles](https://colefoster.itch.io/voxel-crypt-pack)<br><img src="https://img.itch.zone/aW1nLzMxMzc2NTE4LnBuZw==/original/QPqEj9.png" alt="Voxel Crypt Sprites & Tiles" width="160"><br><sub>画像の出典： [Voxel Crypt Sprites & Tiles](https://colefoster.itch.io/voxel-crypt-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://colefoster.itch.io/voxel-crypt-pack))</sub> | アニメ付きアンデッド 24 体、タイル 283 点、小物 5 点。Tiled と Godot 4 ファイル付き。Voxel Dungeon と同じ 32x32 グリッド。CC0、個人・商用可、クレジット不要。 |
+| [Voxel Forest Ruins Sprites & Tiles](https://colefoster.itch.io/voxel-forest-ruins-pack)<br><img src="https://img.itch.zone/aW1nLzMxMzU0NTA4LnBuZw==/original/cx%2FDPG.png" alt="Voxel Forest Ruins Sprites & Tiles" width="160"><br><sub>画像の出典： [Voxel Forest Ruins Sprites & Tiles](https://colefoster.itch.io/voxel-forest-ruins-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://colefoster.itch.io/voxel-forest-ruins-pack))</sub> | アニメ付き森林クリーチャー 24 体、タイル 283 点、小物 6 点。Tiled と Godot 4 ファイル付き。他の Cole Foster ボクセルパックと同じ CC0 文言と 32x32 グリッド。 |
+| [32 x 32 Sci-Fi Asset Pack](https://taeden.itch.io/32-x-32-sci-fi-asset-pack)<br><img src="https://img.itch.zone/aW1nLzIyNjU3MjcwLnBuZw==/original/l%2BdRMR.png" alt="32 x 32 Sci-Fi Asset Pack" width="160"><br><sub>画像の出典： [32 x 32 Sci-Fi Asset Pack](https://taeden.itch.io/32-x-32-sci-fi-asset-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://taeden.itch.io/32-x-32-sci-fi-asset-pack))</sub> | 宇宙船向けの高コントラスト 32x32 SF パック。敵と操作キャラのアニメも一部収録。ページは CC0 で、あらゆる媒体での配布・改変・商用利用可、クレジット不要と明記。生成 AI 未使用。 |
+| [Pixel Space Pack](https://theseusinteractivestudio.itch.io/memoryblock-galactic-pack-first-release)<br>[公開元で見る](https://theseusinteractivestudio.itch.io/memoryblock-galactic-pack-first-release)<br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://theseusinteractivestudio.itch.io/memoryblock-galactic-pack-first-release))</sub> | 俯視シップ 18 隻、側面シップ 3 隻、ロケット、アイテム、シームレス宇宙背景 8 枚、8-bit 効果音 6 点。Memory Block 36 パレット（それ自体 CC0）。Supporter Duck は有料特典。本項目は無料パックのみ。ページは CC0。生成 AI 未使用。 |
 
 </details>
 
@@ -152,6 +169,8 @@
 | [Kenney Retro Textures Liminal](https://kenney.nl/assets/retro-textures-liminal)<br><img src="https://kenney.nl/media/pages/assets/retro-textures-liminal/f86b83356b-1796158179/sample.png" alt="Kenney Retro Textures Liminal" width="160"><br><sub>画像の出典： [Kenney Retro Textures Liminal](https://kenney.nl/assets/retro-textures-liminal)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/retro-textures-liminal))</sub> | PS1 風の室内テクスチャ 100 点以上（壁紙、タイル、扉、天井。backrooms 風）。2026-11-22 公開、1.1 更新は 2026-12-01。 |
 | [Kenney Retro Textures Fantasy](https://kenney.nl/assets/retro-textures-fantasy)<br><img src="https://kenney.nl/media/pages/assets/retro-textures-fantasy/1ac0cad8d6-1768475452/sample.png" alt="Kenney Retro Textures Fantasy" width="160"><br><sub>画像の出典： [Kenney Retro Textures Fantasy](https://kenney.nl/assets/retro-textures-fantasy)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/retro-textures-fantasy))</sub> | レトロなファンタジー街向けテクスチャ 115 点。2026-01-15 公開。 |
 | [Kenney Pattern Pack Extra](https://kenney.nl/assets/pattern-pack-extra)<br><img src="https://kenney.nl/media/pages/assets/pattern-pack-extra/f17ae7862d-1786358091/preview.png" alt="Kenney Pattern Pack Extra" width="160"><br><sub>画像の出典： [Kenney Pattern Pack Extra](https://kenney.nl/assets/pattern-pack-extra)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/pattern-pack-extra))</sub> | VFX やマテリアル向けのシームレス 256x256 パターンテクスチャ 80 枚。2026-08-10 公開、1.1 更新は 2026-08-13。 |
+| [Kenney Skyboxes](https://kenney.nl/assets/skyboxes)<br><img src="https://kenney.nl/media/pages/assets/skyboxes/d32d55b81b-1784123468/sample-day.png" alt="Kenney Skyboxes" width="160"><br><sub>画像の出典： [Kenney Skyboxes](https://kenney.nl/assets/skyboxes)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/skyboxes))</sub> | 空、雲、宇宙、星空などのスカイボックステクスチャ 5 点。2026-07-15 公開。 |
+| [Kenney Skyboxes Space](https://kenney.nl/assets/skyboxes-space)<br><img src="https://kenney.nl/media/pages/assets/skyboxes-space/ca125d51be-1790850365/sample-galaxy.png" alt="Kenney Skyboxes Space" width="160"><br><sub>画像の出典： [Kenney Skyboxes Space](https://kenney.nl/assets/skyboxes-space)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/skyboxes-space))</sub> | 宇宙・銀河・星雲のスカイボックス 5 点。2026-10-01 公開。Kenney Skyboxes とは別パック。 |
 
 ## 効果音・オーディオ
 
@@ -233,7 +252,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>画像の出典： [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>プロジェクトのロゴ等であり、素材の完成例ではありません</sub><br><sub>GitHub ★ 311</sub> | 対象コンテンツ・重みは非商用限定。クレジット必須、改変物も同条件<br><sub>([MIT (code) / CC-BY-NC-SA-4.0 (art)](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | 太陽、月、雲、星を備えた Godot 4 用のオープンソースなスタイライズド空シェーダー。 |
 
 <details>
-<summary>残り 7 件を表示</summary>
+<summary>残り 8 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -244,6 +263,7 @@
 | [Kenney Smoke Particles](https://kenney.nl/assets/smoke-particles)<br><img src="https://kenney.nl/media/pages/assets/smoke-particles/0e73ec90dd-1677695164/preview.png" alt="Kenney Smoke Particles" width="160"><br><sub>画像の出典： [Kenney Smoke Particles](https://kenney.nl/assets/smoke-particles)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/support))</sub> | 2D パーティクル向けの煙、噴煙、爆発スプライト 70 枚。Kenney Particle Pack とは別セット。 |
 | [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)<br><img src="https://opengameart.org/sites/default/files/i1kMVZ.png" alt="2D Explosion Animations" width="160"><br><sub>画像の出典： [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://opengameart.org/content/2d-explosion-animations-frame-by-frame))</sub> | Sinestesia のコマ撮り 2D 爆発シート。4 種のアニメ、512px フレーム、透明 PNG アトラス。 |
 | [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)<br><img src="https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png" alt="PVFX Foundry" width="160"><br><sub>画像の出典： [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://nerijs.itch.io/pvfx-foundry))</sub> | JSON メタデータと Godot／Unity インポーター付きの無料ピクセルアート VFX 353 点（v1.3）。スプライトシートとメタデータは CC0 1.0 で、商用・非商用ゲームに利用でき、クレジット不要。 |
+| [Kenney Light Masks](https://kenney.nl/assets/light-masks)<br><img src="https://kenney.nl/media/pages/assets/light-masks/718ab296a1-1775631590/preview.png" alt="Kenney Light Masks" width="160"><br><sub>画像の出典： [Kenney Light Masks](https://kenney.nl/assets/light-masks)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/light-masks))</sub> | シェーダーや VFX 向けの 2D ライト／クッキーマスク 150 点。2026-04-08 公開。 |
 
 </details>
 

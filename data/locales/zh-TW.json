@@ -388,7 +388,27 @@
     "kenney-tiny-city": "130 張 16x16 像素城市與建築圖塊，2026-10-19 發布。",
     "pvfx-foundry": "353 套免費像素風特效，附 JSON 中繼資料及 Godot／Unity 匯入器（v1.3）。圖集與中繼資料為 CC0 1.0，可用於商業與非商業遊戲，免署名。",
     "rg-poly-medieval-megapack": "1,304 個低多邊形中世紀預製件（建築、自然、碼頭、食物、柵欄、工具、武器等），提供 Godot 專案以及 FBX 與 Unity FBX。頁面寫明未使用生成式 AI。",
-    "vuena-free-mega-starter": "免費 76 模型入門包（GLB／FBX），含道具、載具與綁定角色樣例。本條只收錄該免費入門包；付費 Vuena All-in-1／完整包另有授權。橡木與胡桃木貼圖來自 Poly Haven CC0。"
+    "vuena-free-mega-starter": "免費 76 模型入門包（GLB／FBX），含道具、載具與綁定角色樣例。本條只收錄該免費入門包；付費 Vuena All-in-1／完整包另有授權。橡木與胡桃木貼圖來自 Poly Haven CC0。",
+    "kenney-tiny-farm": "130 張 16x16 農場、RPG 與 roguelike 地圖圖塊，2026-07-01 發布。可與其他 Kenney Tiny 包搭配。",
+    "kenney-skyboxes": "5 套天空盒貼圖（天空、雲、太空、星空），2026-07-15 發布。",
+    "kenney-skyboxes-space": "5 套太空、星系與星雲天空盒，2026-10-01 發布。與 Kenney Skyboxes 不是同一包。",
+    "kenney-mini-forest": "20 件帶動畫的 3D Mini 系列森林包（森林、弓箭手、帳篷、營地），2026-07-14 發布。",
+    "kenney-mini-characters": "40 件帶動畫的 3D Mini 系列角色（人物，含身心障礙形象）。2024-07-17 發布，2.0 更新於 2026-11-07。",
+    "kenney-mini-shop": "30 件帶動畫的 3D Mini 系列商店與市集包，含變體。2024-10-25 發布，2.1 更新於 2026-11-03。",
+    "kenney-mini-skate": "40 件帶動畫的 3D Mini 系列滑板場包，含變體。2023-08-27 發布，2.0 更新於 2026-10-12。",
+    "kenney-modular-cave-kit": "40 件模組化 3D 洞穴地塊套件，含變體，2026-07-10 發布。",
+    "kenney-city-kit-roads": "90 件 3D 城市與小鎮道路套件，含變體。2021-10-15 發布，2.2 更新於 2026-10-10。",
+    "kenney-city-kit-industrial": "40 件 3D 工業城市、工廠與倉庫套件，含變體。2025-06-25 發布，2.0 更新於 2026-08-31。",
+    "kenney-factory-kit": "140 件帶動畫的 3D 工廠、輸送帶與倉庫套件，含變體。2023-02-14 發布，3.0 更新於 2026-05-01。與 2D 像素的 Kenney Tiny Factory 不是同一包。",
+    "kenney-scribble-dungeons": "256 張 64x64 俯視塗鴉風地城與 RPG 素材，2022-02-16 發布。與目錄中已有 Scribble 包屬同一系列。",
+    "kenney-domino-pack": "30 件 2D 桌遊多米諾骨牌圖塊包，2026-08-02 發布。",
+    "kenney-light-masks": "150 張 2D 燈光與 cookie 遮罩，適合著色器與視覺特效，2026-04-08 發布。",
+    "kaykit-mixed-bag-2": "KayKit Mixed Bag 2 免費檔：40+ 直播模型包中的 16+ 低多邊形模型（OBJ／FBX／GLTF）。EXTRA（$3.99 起）與 SOURCE（$5.99 起，.blend）為付費檔；本條只收錄免費包。頁面寫明 CC0，可個人與商用、免署名；不得原樣轉售或據為己有。未使用生成式 AI。約 2026-12-05 更新。",
+    "colefoster-voxel-dungeon": "28 個帶動畫的生物、石魔像 Boss、283 張 32x32 圖塊、道具、掉落、法術特效與 UI 套件；附 Tiled 與 Godot 4 檔案。頁面寫明 CC0，可用於個人或商業專案，免署名。未使用生成式 AI。",
+    "colefoster-voxel-crypt": "24 個帶動畫的亡靈生物、283 張圖塊與 5 個道具；附 Tiled 與 Godot 4 檔案。與 Voxel Dungeon 同一 32x32 網格。CC0，可用於個人或商業專案，免署名。",
+    "colefoster-voxel-forest-ruins": "24 個帶動畫的森林生物、283 張圖塊與 6 個道具；附 Tiled 與 Godot 4 檔案。與其他 Cole Foster 體素包同一 CC0 說明和 32x32 網格。",
+    "taeden-sci-fi-32": "高對比 32x32 科幻素材包，適合太空船場景，含部分敵人與可操作角色動畫。頁面寫明 CC0：可在任何媒介散布、改編與再創作，含商用，免署名。未使用生成式 AI。",
+    "theseus-pixel-space": "18 艘俯視太空船、3 艘側視太空船、火箭、道具、8 張無縫太空背景與 6 段 8-bit 音訊；使用 Memory Block 36 調色盤（本身為 CC0）。Supporter Duck 為付費附贈；本條只收錄免費包。頁面寫明 CC0。未使用生成式 AI。"
   },
   "license_summaries": {
     "CC0-1.0": "可商用、可修改，免署名",
@@ -455,5 +475,5 @@
     "pixabay-sfx": "網站對自動檢查回傳 403；授權已人工核對",
     "blender": "官方網站對自動檢查回傳 403；授權已人工核對"
   },
-  "source_sha256": "71f44e9c0e20f370b90004ecd08153a15e8160e40e455a44762b1062114f0622"
+  "source_sha256": "79fd97bf164c1f53d3e62e1ce764bf2a4eba7420cf7cb06246c813ca6bb28e3a"
 }
