@@ -9,8 +9,8 @@
 - 配图：Kenney 热链 kenney.nl/media 的 sample/preview PNG（HTTP 200、918x515）；itch 热链 itch.zone 官方图。不复制进仓。展示不等于再分发授权。
 - 未收：Kenney Input Prompts、Flag Pack；Pixel Maynia 2026（含第三方 IP）；SpriteCanvas Free CC0 Fantasy（生成式 AI）；KayKit Mystery Monthly Series 6 / Bits Bundle 2；Cole Foster Voxel Tier Icons / Small Strangers（非 CC0）；PR #11 已列 59 条与 PR #10 Mint；Tiny Swords 等既有拒绝项。
 - 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。
-- 既有行：本轮未改仍有效的主清单 URL。`check_links.py` **0 errors**，无可修复死链。
-- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）727 URLs、**0 errors**、13 warnings（既有 pixabay/blender 403、三条旧 KayKit itch.zone 403、GitHub 未识别许可证条目）。本轮新增链接无错误。未推 main、未合并。
+- 既有行：本轮未改仍有效的主清单 URL。本地 `check_links.py` **0 errors**。GitHub Actions CI 对既有 `godotshaders.com/license/` 与 Shine 预览图返回 **454**（本环境 HTTP 200/206，非死链）；不改仍可用的官方 URL，将 454 与 403/429 一样记为机器人拦截警告。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；本地 `python3 tools/check_links.py`（`GITHUB_TOKEN`）727 URLs、**0 errors**、13 warnings（既有 pixabay/blender 403、三条旧 KayKit itch.zone 403、GitHub 未识别许可证条目）。本轮新增链接无错误。未推 main、未合并。
 
 ## 2026-12-06（日更目录采集）
 
