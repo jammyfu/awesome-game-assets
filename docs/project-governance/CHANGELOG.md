@@ -1,8 +1,27 @@
 # CHANGELOG.md
 
+## 2026-12-07（合入 current main，使 PR #11 可合并）
+
+- 将 main `ff0e918`（353 条，已合 PR #12 / #13）合并进 `cursor/catalog-expansion-9e11`，解决冲突后保持单一既有 PR。
+- 保留 main 上全部条目，以及 PR #11 的 59 条独有来源；按稳定 id 与来源 URL 去重，**无重叠可删**。清单共 **412** 条、仍为 15 类五语表格。
+- 保留 PR #11 对 Quaternius 总览条目的按套件许可（旧包 CC0，2026-08-28 起 QAL）。不改、不关、不转向 PR #10。
+
+## 2026-12-07（日更目录采集）
+
+- 新增 20 条已核验素材，清单共 353 条、仍为 15 类五语表格。
+- Kenney 新包与 KayKit Mixed Bag 2、Cole Foster 体素包、Taeden 科幻像素、Pixel Space 均热链官方预览；Pixel Space 官方图仅为单船精灵，标为缺预览。
+- 不改、不关、不合 PR #10 与 PR #11。
+- `check_links.py` 将 HTTP 454 记为机器人拦截警告（GitHub Actions 访问既有 godotshaders.com 链接时出现；链接本身仍可用）。
+
+## 2026-12-06（日更目录采集）
+
+- 新增 13 条已核验素材，清单共 333 条、仍为 15 类五语表格。
+- 修正 Kenney Animated Characters 官方页为 Protagonists（旧 animated-characters-1 跳转），不另增条目。
+- Kenney 新包与三条 itch CC0 来源均热链官方预览；Vuena 仅收录免费入门包。
+
 ## 2026-12-05（素材扩充）
 
-- 新增 59 条已核验素材，清单共 379 条、仍为 15 类五语表格。
+- 新增 59 条已核验素材（当时基于 320 条的 main）。合入 current main 后这些条目全部保留。
 - 补 2D/3D 套件（Mint、KayKit、Pixel Frog、Ansimuz、LuizMelo、Kenney、Quaternius、GameArt2D Freebies 等）、贴图、UI、音效与 Universal Animation Library 2。
 - 将总览条目 Quaternius 的许可改为按套件：旧包仍为 CC0，2026-08-28 起为 QAL；QAL 套件单独标明。
 - 每条附 2026-12-05 许可证与原图核验记录。未收录 Tiny Swords（禁止再打包）、Kenney Input Prompts（主机商标）、名称含 pirate 而被禁用词拦截的条目，以及许可不清或付费再分发候选。

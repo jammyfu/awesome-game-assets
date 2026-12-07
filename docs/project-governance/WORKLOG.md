@@ -1,5 +1,38 @@
 # WORKLOG.md
 
+## 2026-12-07（合入 current main，使 PR #11 可合并）
+
+- 基线：PR #11 头 `4841494`（相对旧 main `a103063` 的 320→379）与 current main `ff0e918`（353 条，已合 PR #12/#13）。按 maintainer 要求合并进既有分支 `cursor/catalog-expansion-9e11`，不新开 PR。不改、不关、不转向 PR #10。
+- 去重：按稳定 id 与来源 URL 比较 PR #11 新增 59 条与 current main 353 条，**无 id/URL 重叠**。保留全部 59 条独有条目 + main 全部 353 条（含 #13 的 20 条）= **412**。分类：models 107、ui 25、textures 17、audio 27、fonts 15、vfx 23、abilities 15、animation 30、physics 21、ai 13、procgen 21、engines 29、tools 29、aigen 23、lists 17。
+- 既有行：保留 PR #11 对 `quaternius` 总览的按套件 CC0/QAL 说明（比 main 上的笼统 CC0 更完整）；保留 main 对 `kenney-animated-characters` 官方 Protagonists URL 的修正。`additions_verified_on` 取较晚的 2026-12-07。
+- 五语：main 的 ja/ko/zh-TW 译文 + PR #11 的 59 条译文与两条 QAL 许可摘要；审阅后刷新 `source_sha256`。生成 README/catalog/`llms.txt`，不手改。
+- 工具：保留 PR #11 的 QAL 白话摘要（`render_readme.py`）与 main 的 HTTP 454 警告（`check_links.py`）。
+- 配图：仍为官方站点热链，不把第三方素材文件复制进仓。
+
+## 2026-12-07（日更目录采集）
+
+- 基线：main `c6955d6`（333 条）。不改、不关、不合 PR #10（外部 carrabre）与 PR #11。对本轮 20 条与 PR #11 的 59 条、PR #10 Mint 去重，无重叠。
+- 新增 20 条（核验日 2026-12-07）：Kenney Tiny Farm / Skyboxes / Skyboxes Space / Mini Forest / Mini Characters / Mini Shop / Mini Skate / Modular Cave Kit / City Kit (Roads) / City Kit (Industrial) / Factory Kit / Scribble Dungeons / Domino Pack / Light Masks；KayKit Mixed Bag 2（仅免费档）；Voxel Dungeon / Crypt / Forest Ruins；32 x 32 Sci-Fi Asset Pack；Pixel Space Pack。清单 **353** 条、仍 15 类。分类：models 59、textures 14、vfx 23，其余未变。
+- KayKit Mixed Bag 2 封面为标题卡，改热链官方 FREE vs EXTRA 截图，文案只收录免费 16+ 模型。Pixel Space 官方页仅有约 5KB 单船精灵、无整包样张，标 `source_only`，不生成占位图。文案避开 `pirat*`。
+- 许可证：Kenney 各包页可见 CC0 License，与 support FAQ 一致，记 `CC0-1.0`，`license_source` 为各包页。itch 用各自页面原文（KayKit Asset license CC0；Cole Foster「Free under CC0」；Taeden 页内 CC0 正文；Pixel Space Asset license CC0）。付费档（KayKit EXTRA/SOURCE、Supporter Duck）写明不在本条范围。
+- 配图：Kenney 热链 kenney.nl/media 的 sample/preview PNG（HTTP 200、918x515）；itch 热链 itch.zone 官方图。不复制进仓。展示不等于再分发授权。
+- 未收：Kenney Input Prompts、Flag Pack；Pixel Maynia 2026（含第三方 IP）；SpriteCanvas Free CC0 Fantasy（生成式 AI）；KayKit Mystery Monthly Series 6 / Bits Bundle 2；Cole Foster Voxel Tier Icons / Small Strangers（非 CC0）；PR #11 已列 59 条与 PR #10 Mint；Tiny Swords 等既有拒绝项。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。
+- 既有行：本轮未改仍有效的主清单 URL。本地 `check_links.py` **0 errors**。GitHub Actions CI 对既有 `godotshaders.com/license/` 与 Shine 预览图返回 **454**（本环境 HTTP 200/206，非死链）；不改仍可用的官方 URL，将 454 与 403/429 一样记为机器人拦截警告。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；本地 `python3 tools/check_links.py`（`GITHUB_TOKEN`）727 URLs、**0 errors**、13 warnings（既有 pixabay/blender 403、三条旧 KayKit itch.zone 403、GitHub 未识别许可证条目）。本轮新增链接无错误。未推 main、未合并。
+
+## 2026-12-06（日更目录采集）
+
+- 基线：main `a103063`（320 条）。不改、不关、不合 PR #10（外部）与 PR #11（320→379）。对本轮 13 条与 PR #11 的 59 条去重，无重叠。
+- 新增 13 条（核验日 2026-12-06）：Kenney Scribble Planes / Retro Textures Liminal / Retro Textures Fantasy / Animated Characters Survivors / Scribble Platformer / Scribble Platformer Expansion / Cube Pets / Pattern Pack Extra / Tiny Factory / Tiny City；PVFX Foundry；Medieval Megapack - Low Poly；Vuena Free Mega Starter。清单 **333** 条、仍 15 类。
+- Cube Pets 归入 animation（与 Kenney 已绑定动画角色行一致，非纯静态精灵）。Vuena 只写免费 76 模型入门包，明确付费 All-in-1／完整包另有授权；文案避开 `pirat*`。
+- 既有行修正：`kenney-animated-characters` 的 URL／license_source／预览改为官方 Animated Characters Protagonists 页（旧 `animated-characters-1` 会跳转），不另开第二条。
+- 许可证：Kenney 各包页可见 CC0 License，与 support FAQ 一致，记 `CC0-1.0`；itch 三条用各自页面原文（PVFX 仅图集与元数据 CC0；RG Poly 为 Creative Commons Zero v1.0 Universal；Vuena 免费入门包 CC0，完整包另计）。
+- 配图：全部热链官方预览（kenney.nl/media、itch.zone），HTTP 200 且 PNG/JPEG 魔数已核；不复制进仓。展示不等于再分发授权。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。
+- 未收：PR #11 已列 59 条；Kenney Input Prompts；Tiny Swords 等 PR #11 已跳过项。未另搜 itch 镜像或付费包。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）687 URLs、**0 errors**、13 warnings（既有 pixabay/blender 403、三条旧 KayKit itch.zone 403、GitHub NOASSERTION 许可证条目）。本轮新增链接无错误。未推 main、未合并。
+
 ## 2026-12-05（素材扩充）
 
 - 基线：main `a103063`（已合 PR #8、#9）。不改外部 PR #10（carrabre / Mint）；独立核验 Mint 后收录到本 PR。
