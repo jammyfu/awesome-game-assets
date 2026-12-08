@@ -467,7 +467,13 @@
     "kenney-music-jingles": "클리어·게임 오버·승리·타이틀용 짧은 Kenney 징글.",
     "kenney-voiceover-fighter": "라운드 시작·KO·콤보 콜용 Kenney 격투 아나운서 보이스.",
     "chiptone": "SFBGames의 HTML5/데스크톱 8비트 효과음 생성기. 만든 소리는 CC0이며 상업 게임을 포함한 어떤 용도로도 쓸 수 있습니다.",
-    "quaternius-ual-2": "근접 콤보·파쿠르·농사·낚시·좀비 보행 등 추가 휴머노이드 클립 130개 이상. Unity/Unreal/Godot용. 무료 일부는 CC0, 전체 세트는 유료입니다."
+    "quaternius-ual-2": "근접 콤보·파쿠르·농사·낚시·좀비 보행 등 추가 휴머노이드 클립 130개 이상. Unity/Unreal/Godot용. 무료 일부는 CC0, 전체 세트는 유료입니다.",
+    "kenney-road-block-kit": "변형이 있는 3D 도로 타일 키트 310개입니다. 2015-09-25 공개, 2.0 업데이트는 2026-12-07. 이전 이름은 3D Road Tiles입니다. Kenney City Kit (Roads)와는 다른 팩입니다.",
+    "benchmoth-free-pixel-characters": "무료 픽셀아트 캐릭터 16개입니다. 8방향 Idle/Walk, 32·64픽셀, JSON과 Godot 4 씬이 포함됩니다. 스프라이트는 Quaternius, KayKit, Kenney의 CC0 3D 모델을 렌더한 것이며, 페이지는 CC0 1.0과 이미지 생성 AI 미사용을 명시합니다. 이 항목은 무료 팩만 해당하며 Sprite Maker는 유료입니다.",
+    "cs5475-free-pixel-effects": "무료 픽셀 VFX 30개(폭발 12, 히트 10, 마법 8)입니다. PNG 시트, JSON, Godot 4 SpriteFrames, Unity 프리팹, RPG Maker 애니메이션이 있습니다. 페이지는 상업 이용을 포함한 모든 용도로 CC0이며 출처 표기는 환영하지만 필수는 아니라고 명시합니다. AI 공개는 코드와 텍스트이며 그래픽이 아닙니다. 이 항목은 무료 30개만 해당합니다.",
+    "cs5475-free-pixel-gun-effects": "무료 픽셀 총기 이펙트 8개(총구 화염, 예광탄, 탄착, 흙먼지, 레이저, 탄피)를 3색·3크기로 제공합니다. JSON과 Godot 4 씬이 있습니다. 페이지는 상업 이용을 포함한 모든 용도로 CC0라고 명시합니다. 그림은 코드로 그리며, AI는 코드와 텍스트를 도왔고 이미지 생성은 쓰지 않았습니다. 이 항목은 무료 팩만 해당합니다.",
+    "forge-godot": "Godot 4.7+ .NET(C#)용 Unreal GAS 풍 게임플레이 프레임워크 플러그인입니다. 속성, 효과, 스킬, Gameplay Tag, 큐, 시각적 Statescript 그래프를 제공합니다. MIT입니다. 개발 중이며 API가 바뀔 수 있습니다.",
+    "sajad-unity-gas": "Unreal GAS에서 영감을 받은 Unity 게임플레이 스킬 시스템입니다. 속성, 비용/재사용 대기/대상 지정이 있는 스킬, 지속 효과, 중첩, Gameplay Tag, 커스텀 인스펙터를 제공합니다. MIT입니다."
   },
   "license_summaries": {
     "CC0-1.0": "상업적 이용·수정 가능, 출처 표기 불필요",
@@ -536,5 +542,5 @@
     "pixabay-sfx": "자동 검사에 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다.",
     "blender": "자동 검사에 공식 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다."
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "910225ba6efa2ed50759ddebfc0e5762e29a9ef9ff200329003becf194bf29af"
 }

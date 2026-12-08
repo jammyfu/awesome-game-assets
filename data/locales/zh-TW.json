@@ -467,7 +467,13 @@
     "kenney-music-jingles": "Kenney 的短過場音樂，適合過關、失敗、勝利與標題提示。",
     "kenney-voiceover-fighter": "Kenney 的格鬥解說語音，適合回合開始、KO 與連招提示。",
     "chiptone": "SFBGames 的 HTML5／桌面 8-bit 音效產生器；用它做出的聲音依 CC0，可用於包括商業遊戲在內的任意用途。",
-    "quaternius-ual-2": "130+ 段額外人形動畫（近戰連擊、跑酷、農作、釣魚、殭屍步態），可用於 Unity、Unreal 與 Godot；免費子集為 CC0，完整集需付費。"
+    "quaternius-ual-2": "130+ 段額外人形動畫（近戰連擊、跑酷、農作、釣魚、殭屍步態），可用於 Unity、Unreal 與 Godot；免費子集為 CC0，完整集需付費。",
+    "kenney-road-block-kit": "310 件 3D 道路地塊套件，含變體。2015-09-25 發布，2.0 更新於 2026-12-07。舊稱 3D Road Tiles。與 Kenney City Kit (Roads) 不是同一包。",
+    "benchmoth-free-pixel-characters": "16 個免費像素角色，含 8 方向待機與行走（32 與 64 像素），附 JSON 與 Godot 4 場景。精靈圖為 Quaternius、KayKit 與 Kenney 的 CC0 3D 模型渲染；頁面寫明 CC0 1.0，未使用圖像生成 AI。本條只收錄該免費包；Sprite Maker 為付費工具。",
+    "cs5475-free-pixel-effects": "30 套免費像素特效（12 爆炸、10 受擊、8 魔法爆發），提供 PNG 圖集、JSON、Godot 4 SpriteFrames、Unity 預製件與 RPG Maker 動畫。頁面寫明 CC0，可用於包括商業在內的任何用途，歡迎署名但非必須。AI 揭露為程式碼與文字，非圖形。本條只收錄該免費 30 套。",
+    "cs5475-free-pixel-gun-effects": "8 套免費像素槍械特效（槍口焰、曳光、彈著、揚塵、雷射、彈殼），各 3 色 3 尺寸，附 JSON 與 Godot 4 場景。頁面寫明 CC0，可用於包括商業在內的任何用途。畫面由程式碼繪製；AI 協助程式碼與文字，非圖像生成。本條只收錄該免費包。",
+    "forge-godot": "面向 Godot 4.7+ .NET（C#）的類 Unreal GAS 玩法框架外掛：屬性、效果、技能、Gameplay Tag、提示以及視覺化 Statescript 圖。MIT。仍在開發，API 可能變化。",
+    "sajad-unity-gas": "受 Unreal GAS 啟發的 Unity 技能系統：屬性、帶消耗、冷卻與目標選擇的技能、持續效果、疊加與 Gameplay Tag，並含自訂檢視器。MIT。"
   },
   "license_summaries": {
     "CC0-1.0": "可商用、可修改，免署名",
@@ -536,5 +542,5 @@
     "pixabay-sfx": "網站對自動檢查回傳 403；授權已人工核對",
     "blender": "官方網站對自動檢查回傳 403；授權已人工核對"
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "910225ba6efa2ed50759ddebfc0e5762e29a9ef9ff200329003becf194bf29af"
 }

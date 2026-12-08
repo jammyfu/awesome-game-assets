@@ -1,6 +1,6 @@
 {
   "verified_on": "2026-11-12",
-  "additions_verified_on": "2026-12-07",
+  "additions_verified_on": "2026-12-08",
   "categories": [
     {
       "id": "models",
@@ -10847,6 +10847,167 @@
         "source": "https://quaternius.com/packs/universalanimationlibrary2.html"
       },
       "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-road-block-kit",
+      "category": "models",
+      "name": "Kenney Road Block Kit",
+      "url": "https://kenney.nl/assets/road-block-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/road-block-kit",
+      "en": "310-asset 3D road-tile kit with variations. Released 2015-09-25, last update 2.0 on 2026-12-07. Previously listed as 3D Road Tiles. Distinct from Kenney City Kit (Roads).",
+      "zh": "310 件 3D 道路地块套件，含变体。2015-09-25 发布，2.0 更新于 2026-12-07。旧称 3D Road Tiles。与 Kenney City Kit (Roads) 不是同一包。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/road-block-kit/e5c405674e-1796645455/sample.png",
+        "source": "https://kenney.nl/assets/road-block-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-08",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-08. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-08",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/road-block-kit"
+      }
+    },
+    {
+      "id": "benchmoth-free-pixel-characters",
+      "category": "animation",
+      "name": "Free Pixel Art Characters (CC0)",
+      "url": "https://benchmoth.itch.io/free-pixel-art-characters-cc0",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://benchmoth.itch.io/free-pixel-art-characters-cc0",
+      "en": "16 free pixel-art characters with Idle and Walk in 8 directions at 32 and 64 px, plus JSON and Godot 4 scenes. Sprites are renders of CC0 3D models by Quaternius, KayKit and Kenney; page states CC0 1.0 and no image-generating AI. This row covers the free pack only; Sprite Maker is paid.",
+      "zh": "16 个免费像素角色，含 8 方向待机与行走（32 与 64 像素），附 JSON 与 Godot 4 场景。精灵图为 Quaternius、KayKit 与 Kenney 的 CC0 3D 模型渲染；页面写明 CC0 1.0，未使用图像生成 AI。本条只收录该免费包；Sprite Maker 为付费工具。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMjUxNTY1LnBuZw==/original/kPg6yj.png",
+        "source": "https://benchmoth.itch.io/free-pixel-art-characters-cc0",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-08",
+        "provenance": "Official-site preview hotlink from the itch pack page; URL and image bytes reviewed 2026-12-08. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-08",
+        "status": "no_comparable_metric",
+        "source": "https://benchmoth.itch.io/free-pixel-art-characters-cc0"
+      }
+    },
+    {
+      "id": "cs5475-free-pixel-effects",
+      "category": "vfx",
+      "name": "Free Pixel Effects: 30 Explosions, Hits & Magic",
+      "url": "https://cs5475.itch.io/free-pixel-effects",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://cs5475.itch.io/free-pixel-effects",
+      "en": "30 free pixel VFX (12 explosions, 10 hits, 8 magic bursts) as PNG sheets with JSON, Godot 4 SpriteFrames, Unity prefabs and RPG Maker animations. Page states CC0 for any use including commercial; credit welcome, not required. AI disclosure is code and text, not graphics. This row covers the free 30 only.",
+      "zh": "30 套免费像素特效（12 爆炸、10 受击、8 魔法爆发），提供 PNG 图集、JSON、Godot 4 SpriteFrames、Unity 预制件与 RPG Maker 动画。页面写明 CC0，可用于包括商业在内的任何用途，欢迎署名但非必须。AI 披露为代码与文本，非图形。本条只收录该免费 30 套。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzYzNDI5LmdpZg==/original/gEsE3g.gif",
+        "source": "https://cs5475.itch.io/free-pixel-effects",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-08",
+        "provenance": "Official-site preview hotlink from the itch pack page; URL and image bytes reviewed 2026-12-08. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-08",
+        "status": "no_comparable_metric",
+        "source": "https://cs5475.itch.io/free-pixel-effects"
+      }
+    },
+    {
+      "id": "cs5475-free-pixel-gun-effects",
+      "category": "vfx",
+      "name": "Free Pixel Gun Effects",
+      "url": "https://cs5475.itch.io/free-pixel-gun-effects",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://cs5475.itch.io/free-pixel-gun-effects",
+      "en": "8 free pixel gun effects (muzzle flashes, tracer, impact, dirt kick, laser, shell casing) in 3 colors and 3 sizes, plus JSON and Godot 4 scenes. Page states CC0 for any use including commercial. Pictures are drawn by code; AI helped with code and text, not image generation. This row covers the free pack only.",
+      "zh": "8 套免费像素枪械特效（枪口焰、曳光、弹着、扬尘、激光、弹壳），各 3 色 3 尺寸，附 JSON 与 Godot 4 场景。页面写明 CC0，可用于包括商业在内的任何用途。画面由代码绘制；AI 协助代码与文本，非图像生成。本条只收录该免费包。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMyNTk1Mjc5LmdpZg==/original/8vFAhE.gif",
+        "source": "https://cs5475.itch.io/free-pixel-gun-effects",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-08",
+        "provenance": "Official-site preview hotlink from the itch pack page; URL and image bytes reviewed 2026-12-08. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-08",
+        "status": "no_comparable_metric",
+        "source": "https://cs5475.itch.io/free-pixel-gun-effects"
+      }
+    },
+    {
+      "id": "forge-godot",
+      "category": "abilities",
+      "name": "gamesmiths-guild/forge-godot",
+      "url": "https://github.com/gamesmiths-guild/forge-godot",
+      "license": "MIT",
+      "license_zh": "MIT",
+      "license_source": "https://github.com/gamesmiths-guild/forge-godot",
+      "en": "Unreal GAS-like gameplay framework plugin for Godot 4.7+ .NET (C#): attributes, effects, abilities, gameplay tags, cues and visual Statescript graphs. MIT. Work in progress; API may change.",
+      "zh": "面向 Godot 4.7+ .NET（C#）的类 Unreal GAS 玩法框架插件：属性、效果、技能、Gameplay Tag、提示以及可视化 Statescript 图。MIT。仍在开发，API 可能变化。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/gamesmiths-guild/forge-godot/main/docs/images/quick-start/editor-overview.png",
+        "source": "https://github.com/gamesmiths-guild/forge-godot",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-08",
+        "provenance": "Official repo README image (docs/images/quick-start/editor-overview.png); URL and image bytes reviewed 2026-12-08. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 98,
+        "source": "https://github.com/gamesmiths-guild/forge-godot",
+        "observed_at": "2026-12-08T03:40:48+00:00"
+      }
+    },
+    {
+      "id": "sajad-unity-gas",
+      "category": "abilities",
+      "name": "sajad0131/Unity-Gameplay-Ability-System",
+      "url": "https://github.com/sajad0131/Unity-Gameplay-Ability-System",
+      "license": "MIT",
+      "license_zh": "MIT",
+      "license_source": "https://github.com/sajad0131/Unity-Gameplay-Ability-System",
+      "en": "Unity gameplay ability system inspired by Unreal GAS: attributes, abilities with costs, cooldowns and targeting, duration effects, stacking and gameplay tags, with custom inspectors. MIT.",
+      "zh": "受 Unreal GAS 启发的 Unity 技能系统：属性、带消耗、冷却与目标选择的技能、持续效果、叠加与 Gameplay Tag，并含自定义检视器。MIT。",
+      "image": {
+        "type": "original",
+        "src": "https://github.com/sajad0131/Unity-Gameplay-Ability-System",
+        "source": "https://github.com/sajad0131/Unity-Gameplay-Ability-System",
+        "kind": "preview",
+        "display_status": "source_only",
+        "checked_on": "2026-12-08",
+        "provenance": "Official README inspected 2026-12-08; only a license badge, no usable original content preview. Row labelled source-only. Display is a hotlinked reference, not a license grant.",
+        "review_note": "Official README/site searched; no usable original static preview verified."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 39,
+        "source": "https://github.com/sajad0131/Unity-Gameplay-Ability-System",
+        "observed_at": "2026-12-08T03:40:48+00:00"
+      }
     }
   ],
   "credits": [

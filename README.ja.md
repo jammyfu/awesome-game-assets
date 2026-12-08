@@ -6,11 +6,11 @@
 
 オリジナルイラスト：最初の剣を装備。素材のお宝をアンロック。
 
-**412 件のリソース · 15 カテゴリ · 5 言語。** インディーゲーム開発向けに、元プロジェクトのプレビュー、利用条件、出典を比較できます。素材パック、ツール、コード例を含み、すべてが直接ダウンロード可能または無料で商用利用可能とは限りません。
+**418 件のリソース · 15 カテゴリ · 5 言語。** インディーゲーム開発向けに、元プロジェクトのプレビュー、利用条件、出典を比較できます。素材パック、ツール、コード例を含み、すべてが直接ダウンロード可能または無料で商用利用可能とは限りません。
 
 ## 作りたいものから素材を探す
 
-[2Dスプライト・ピクセルアート・3Dモデル (107)](#3d-モデル2d-スプライト) · [ゲームUI・アイコン・HUD (25)](#uiアイコンhud) · [PBRテクスチャ・マテリアル (17)](#テクスチャマテリアル) · [効果音・ゲームオーディオ (27)](#効果音オーディオ) · [VFX・パーティクル・シェーダー (23)](#vfxパーティクルシェーダー) · [リギング・アニメーション・モーションキャプチャ (30)](#アニメーションモーションキャプチャー)
+[2Dスプライト・ピクセルアート・3Dモデル (108)](#3d-モデル2d-スプライト) · [ゲームUI・アイコン・HUD (25)](#uiアイコンhud) · [PBRテクスチャ・マテリアル (17)](#テクスチャマテリアル) · [効果音・ゲームオーディオ (27)](#効果音オーディオ) · [VFX・パーティクル・シェーダー (25)](#vfxパーティクルシェーダー) · [リギング・アニメーション・モーションキャプチャ (31)](#アニメーションモーションキャプチャー)
 
 > ⚠️ 海賊版、クラック、有料素材の無断再配布、スターの不正獲得、マルウェアが疑われるリポジトリは、回避のため [警告一覧（英語）](WARNING.md) に分けて掲載しています。利用しないでください。
 
@@ -18,18 +18,18 @@
 
 **[素材の表を見る](#3d-モデル2d-スプライト)** · [貢献する](CONTRIBUTING.md)
 
-各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-07 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](docs/discovery.md)。
+各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-08 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](docs/discovery.md)。
 
 スマートフォンでは表を左右にスワイプして、プロジェクト・利用条件・用途を比較できます。
 
-- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (107)
+- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (108)
 - [UI・アイコン・HUD](#uiアイコンhud) (25)
 - [テクスチャ・マテリアル](#テクスチャマテリアル) (17)
 - [効果音・オーディオ](#効果音オーディオ) (27)
 - [フォント](#フォント) (15)
-- [VFX・パーティクル・シェーダー](#vfxパーティクルシェーダー) (23)
-- [アビリティ・詠唱・戦闘デモ](#アビリティ詠唱戦闘デモ) (15)
-- [アニメーション・モーションキャプチャー](#アニメーションモーションキャプチャー) (30)
+- [VFX・パーティクル・シェーダー](#vfxパーティクルシェーダー) (25)
+- [アビリティ・詠唱・戦闘デモ](#アビリティ詠唱戦闘デモ) (17)
+- [アニメーション・モーションキャプチャー](#アニメーションモーションキャプチャー) (31)
 - [物理](#物理) (21)
 - [ゲーム AI・経路探索](#ゲーム-ai経路探索) (13)
 - [プロシージャル生成](#プロシージャル生成) (21)
@@ -43,7 +43,7 @@
 - プロジェクトまたは公式サイトにライセンスが明記された公開元のみ掲載します。素材ごとのライセンスはその旨を表示しているため、使用前に個別に確認してください。
 - 海賊版、クラック、スターの不正獲得が見られるリポジトリは掲載しません。スター、フォーク、活動状況を確認し、アーカイブ済みまたは利用不能なものも除外します。
 - 自動チェックではリンク切れ、ボット対策による遮断、タイムアウトを報告します。警告があることは、アクセスできると確認済みであることを意味しません。
-- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-07 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
+- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-08 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
 - プレビューは元のプロジェクトの画像を出典付きで参照しています。ここでの表示は再利用の許諾ではありません。リンク先の素材利用条件を確認してください。ヘッダー・分類用イラストは生成画像です。原画像が見つからない場合は明記し、架空の成果画像で代用しません。
 
 ## 3D モデル・2D スプライト
@@ -68,7 +68,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>画像の出典： [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 装備や衣装を含む、16x16 ピクセルのローグライク用キャラクタースプライト。 |
 
 <details>
-<summary>残り 92 件を表示</summary>
+<summary>残り 93 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -164,6 +164,7 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>画像の出典： [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 木、岩、植生を含む大型ローポリ自然パック。FBX／OBJ／glTF。パックページは CC0 と明記。 |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>画像の出典： [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 3D ダンジョンクローラー向けのモジュール式壁、床、小物。パックページは CC0 と明記。 |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>画像の出典： [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>比較可能な人気指標なし</sub> | ゲームや製品への商用利用可。素材単体の再販は不可<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | ヒューマノイドのファンタジー種族プレイヤーモデル 12 体。色違い付きで Universal Animation Library に対応。QAL（製品への商用利用可、素材単体の再販不可）。 |
+| [Kenney Road Block Kit](https://kenney.nl/assets/road-block-kit)<br><img src="https://kenney.nl/media/pages/assets/road-block-kit/e5c405674e-1796645455/sample.png" alt="Kenney Road Block Kit" width="160"><br><sub>画像の出典： [Kenney Road Block Kit](https://kenney.nl/assets/road-block-kit)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/road-block-kit))</sub> | バリエーション付きの 3D 道路タイルキット 310 点。2015-09-25 公開、2.0 更新は 2026-12-07。旧称は 3D Road Tiles。Kenney City Kit (Roads) とは別パック。 |
 
 </details>
 
@@ -325,7 +326,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>画像の出典： [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>プロジェクトのロゴ等であり、素材の完成例ではありません</sub><br><sub>GitHub ★ 311</sub> | 対象コンテンツ・重みは非商用限定。クレジット必須、改変物も同条件<br><sub>([MIT (code) / CC-BY-NC-SA-4.0 (art)](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | 太陽、月、雲、星を備えた Godot 4 用のオープンソースなスタイライズド空シェーダー。 |
 
 <details>
-<summary>残り 8 件を表示</summary>
+<summary>残り 10 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -337,6 +338,8 @@
 | [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)<br><img src="https://opengameart.org/sites/default/files/i1kMVZ.png" alt="2D Explosion Animations" width="160"><br><sub>画像の出典： [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://opengameart.org/content/2d-explosion-animations-frame-by-frame))</sub> | Sinestesia のコマ撮り 2D 爆発シート。4 種のアニメ、512px フレーム、透明 PNG アトラス。 |
 | [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)<br><img src="https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png" alt="PVFX Foundry" width="160"><br><sub>画像の出典： [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://nerijs.itch.io/pvfx-foundry))</sub> | JSON メタデータと Godot／Unity インポーター付きの無料ピクセルアート VFX 353 点（v1.3）。スプライトシートとメタデータは CC0 1.0 で、商用・非商用ゲームに利用でき、クレジット不要。 |
 | [Kenney Light Masks](https://kenney.nl/assets/light-masks)<br><img src="https://kenney.nl/media/pages/assets/light-masks/718ab296a1-1775631590/preview.png" alt="Kenney Light Masks" width="160"><br><sub>画像の出典： [Kenney Light Masks](https://kenney.nl/assets/light-masks)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/light-masks))</sub> | シェーダーや VFX 向けの 2D ライト／クッキーマスク 150 点。2026-04-08 公開。 |
+| [Free Pixel Effects: 30 Explosions, Hits & Magic](https://cs5475.itch.io/free-pixel-effects)<br><img src="https://img.itch.zone/aW1nLzMzMzYzNDI5LmdpZg==/original/gEsE3g.gif" alt="Free Pixel Effects: 30 Explosions, Hits & Magic" width="160"><br><sub>画像の出典： [Free Pixel Effects: 30 Explosions, Hits & Magic](https://cs5475.itch.io/free-pixel-effects)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://cs5475.itch.io/free-pixel-effects))</sub> | 無料のピクセル VFX 30 点（爆発 12、ヒット 10、魔法 8）。PNG シート、JSON、Godot 4 SpriteFrames、Unity プレハブ、RPG Maker アニメを収録。ページは商用を含むあらゆる用途で CC0、クレジットは任意と明記。AI 開示はコードとテキストで、グラフィックではない。本項目は無料の 30 点のみ。 |
+| [Free Pixel Gun Effects](https://cs5475.itch.io/free-pixel-gun-effects)<br><img src="https://img.itch.zone/aW1nLzMyNTk1Mjc5LmdpZg==/original/8vFAhE.gif" alt="Free Pixel Gun Effects" width="160"><br><sub>画像の出典： [Free Pixel Gun Effects](https://cs5475.itch.io/free-pixel-gun-effects)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://cs5475.itch.io/free-pixel-gun-effects))</sub> | 無料のピクセル銃エフェクト 8 点（マズルフラッシュ、トレーサー、着弾、土煙、レーザー、薬莢）を 3 色・3 サイズで収録。JSON と Godot 4 シーン付き。ページは商用を含むあらゆる用途で CC0 と明記。絵はコードで描画。AI はコードとテキストの補助で、画像生成ではない。本項目は無料パックのみ。 |
 
 </details>
 
@@ -357,10 +360,21 @@
 | [PhysaliaStudio/Flexi](https://github.com/PhysaliaStudio/Flexi)<br><img src="https://raw.githubusercontent.com/wiki/PhysaliaStudio/Flexi/images/flexi-scope.png" alt="PhysaliaStudio/Flexi" width="160"><br><sub>画像の出典： [PhysaliaStudio/Flexi](https://github.com/PhysaliaStudio/Flexi)</sub><br><sub>GitHub ★ 245</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/PhysaliaStudio/Flexi))</sub> | スキルと効果のノードグラフエディターを備えた Unity ゲームプレイアビリティフレームワーク。 |
 | [Relintai/entity_spell_system](https://github.com/Relintai/entity_spell_system)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/Relintai/entity_spell_system)<br><sub>参考一覧： [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot)</sub><br><sub>GitHub ★ 202</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/Relintai/entity_spell_system))</sub> | 複雑な RPG のエンティティ、呪文、オーラ、能力値を扱う C++ Godot モジュール。マルチプレイヤーにも対応可能。 |
 | [panthavma/castagne](https://github.com/panthavma/castagne)<br><img src="https://castagneengine.com/games/kronian-titans/clip.gif" alt="panthavma/castagne" width="160"><br><sub>画像の出典： [panthavma/castagne](https://castagneengine.com/)</sub><br><sub>GitHub ★ 156</sub> | 商用利用可。配布時は対象ファイルの変更箇所をソースとして公開<br><sub>([MPL-2.0](https://github.com/panthavma/castagne))</sub> | 独自のキャラクタースクリプトとフレームデータツールを備えた Godot 用格闘ゲームエンジン・ツールキット。 |
+| [gamesmiths-guild/forge-godot](https://github.com/gamesmiths-guild/forge-godot)<br><img src="https://raw.githubusercontent.com/gamesmiths-guild/forge-godot/main/docs/images/quick-start/editor-overview.png" alt="gamesmiths-guild/forge-godot" width="160"><br><sub>画像の出典： [gamesmiths-guild/forge-godot](https://github.com/gamesmiths-guild/forge-godot)</sub><br><sub>GitHub ★ 98</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/gamesmiths-guild/forge-godot))</sub> | Godot 4.7+ .NET（C#）向けの Unreal GAS 風ゲームプレイフレームワーク。属性、効果、アビリティ、Gameplay Tag、キュー、視覚的な Statescript グラフを提供。MIT。開発中で API は変わる可能性あり。 |
 | [Leafwing-Studios/leafwing_abilities](https://github.com/Leafwing-Studios/leafwing_abilities)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/Leafwing-Studios/leafwing_abilities)<br><sub>GitHub ★ 86</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT OR Apache-2.0](https://github.com/Leafwing-Studios/leafwing_abilities))</sub> | 入力アクションと連携する Bevy 用アビリティ管理。クールダウン、使用回数、リソースプールに対応。 |
 | [OctoD/godot-gameplay-abilities](https://github.com/OctoD/godot-gameplay-abilities)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/OctoD/godot-gameplay-abilities)<br><sub>GitHub ★ 79</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/OctoD/godot-gameplay-abilities))</sub> | アビリティ、属性、効果、クールダウンを扱う Godot 用ゲームプレイアビリティシステム。 |
 | [homemech/unity-pattern-combo](https://github.com/homemech/unity-pattern-combo)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/homemech/unity-pattern-combo)<br><sub>GitHub ★ 68</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/homemech/unity-pattern-combo))</sub> | コマンドパターンで構築した、Unity のアクション・格闘ゲーム向けコンボシステム例。 |
+
+<details>
+<summary>残り 2 件を表示</summary>
+
+| プロジェクト / プレビュー | 利用条件 | 用途 |
+| --- | --- | --- |
+| [sajad0131/Unity-Gameplay-Ability-System](https://github.com/sajad0131/Unity-Gameplay-Ability-System)<br>[公開元で見る](https://github.com/sajad0131/Unity-Gameplay-Ability-System)<br><sub>GitHub ★ 39</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/sajad0131/Unity-Gameplay-Ability-System))</sub> | Unreal GAS に着想した Unity のゲームプレイアビリティシステム。属性、コスト／クールダウン／ターゲット付きアビリティ、持続効果、スタック、Gameplay Tag、カスタムインスペクタを備える。MIT。 |
 | [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)<br><img src="https://raw.githubusercontent.com/jammyfu/open-game-skills/main/docs/showcase/punchbox-fighter-finisher-flame.gif" alt="jammyfu/open-game-skills" width="160"><br><sub>画像の出典： [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)</sub><br><sub>GitHub ★ 13</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/jammyfu/open-game-skills))</sub> | コーディングエージェントでゲームを作るための Agent Skill。操作感、戦闘、カメラ、エンジンアダプターを実行可能な例とともに提供。 |
+
+</details>
+
 
 ## アニメーション・モーションキャプチャー
 
@@ -384,7 +398,7 @@
 | [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)<br><img src="https://dragonbones.github.io/demo/demos.jpg" alt="DragonBones/DragonBonesJS" width="160"><br><sub>画像の出典： [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)</sub><br><sub>GitHub ★ 862</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/DragonBones/DragonBonesJS))</sub> | DragonBones の 2D スケルタルアニメーション向け JavaScript ランタイム。Pixi、Phaser、Egret などに対応。 |
 
 <details>
-<summary>残り 15 件を表示</summary>
+<summary>残り 16 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -403,6 +417,7 @@
 | [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-survivors/de34934a09-1674931680/preview.png" alt="Kenney Animated Characters Survivors" width="160"><br><sub>画像の出典： [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-survivors))</sub> | アニメ付きローポリの生存者・ゾンビキャラクター 8 体。3D 試作向け。2019-11-05 公開。 |
 | [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)<br><img src="https://kenney.nl/media/pages/assets/cube-pets/c97e02d815-1774520248/preview.png" alt="Kenney Cube Pets" width="160"><br><sub>画像の出典： [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/cube-pets))</sub> | アニメ付きのキューブ風ペット 24 体（犬、猫など）。2026-03-13 公開、2.0 更新は 2026-03-26。 |
 | [Quaternius Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html)<br><img src="https://quaternius.com/assets/images/fullres/universalanimationlibrary2.jpg" alt="Quaternius Universal Animation Library 2" width="160"><br><sub>画像の出典： [Quaternius Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://quaternius.com/packs/universalanimationlibrary2.html))</sub> | 近接コンボ、パルクール、農作業、釣り、ゾンビ歩行など追加ヒューマノイドクリップ 130 以上。Unity／Unreal／Godot 向け。無料分は CC0、全セットは有料。 |
+| [Free Pixel Art Characters (CC0)](https://benchmoth.itch.io/free-pixel-art-characters-cc0)<br><img src="https://img.itch.zone/aW1nLzMzMjUxNTY1LnBuZw==/original/kPg6yj.png" alt="Free Pixel Art Characters (CC0)" width="160"><br><sub>画像の出典： [Free Pixel Art Characters (CC0)](https://benchmoth.itch.io/free-pixel-art-characters-cc0)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://benchmoth.itch.io/free-pixel-art-characters-cc0))</sub> | 無料のピクセルアートキャラクター 16 体。8 方向の Idle／Walk、32 と 64 ピクセル、JSON と Godot 4 シーン付き。スプライトは Quaternius、KayKit、Kenney の CC0 3D モデルをレンダリングしたもの。ページは CC0 1.0、画像生成 AI 未使用と明記。本項目は無料パックのみ。Sprite Maker は有料。 |
 
 </details>
 
