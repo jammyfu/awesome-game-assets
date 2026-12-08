@@ -1,5 +1,16 @@
 # WORKLOG.md
 
+## 2026-12-08（日更目录采集）
+
+- 基线：main `d47cb91`（412 条、15 类）。不改、不关、不合 PR #10（外部 carrabre / Mint Free 3D Models）。按稳定 id、来源 URL 与同一资源包去重，与 current main 无重叠。
+- 新增 6 条（核验日 2026-12-08）：Kenney Road Block Kit（旧称 3D Road Tiles，`kenney.nl/assets/3d-road-tiles` 会跳转到本页，与已收 City Kit Roads 不是同一包）；Benchmoth Free Pixel Art Characters（animation：待机/行走图集）；cs5475 Free Pixel Effects 与 Free Pixel Gun Effects（vfx，各条只收免费包）；gamesmiths-guild/forge-godot（abilities，GitHub API SPDX MIT，98★ 于 2026-12-08）；sajad0131/Unity-Gameplay-Ability-System（abilities，SPDX MIT，39★ 于 2026-12-08，README 仅许可证徽章，标 source_only）。清单 **418** 条、仍 15 类。分类变化：models 108、animation 31、vfx 25、abilities 17，其余未变。
+- 许可证：Kenney 包页可见 CC0 License；itch 三页原文 CC0 1.0 / CC0（可商用，署名非必须）；两个 GitHub 仓 LICENSE 文件与 API `license` 均为 MIT。不把 QAL 写成 CC0。Benchmoth 写明精灵图为 CC0 3D 模型渲染、未使用图像生成 AI（AI 披露为文本）。cs5475 两页 AI 披露为 Code/Text，非 Graphics。
+- 配图：Kenney sample.png、itch.zone 官方图、Forge README `docs/images/quick-start/editor-overview.png` 均为 HTTP 200 且 PNG/GIF 魔数已核；不复制进仓。展示不等于再分发授权。Forge `statescript-demo.gif` 约 3.2MB，改用体积更小的官方编辑器预览。
+- 未收：Kenney Input Prompts、Flag Pack；Tiny Swords；名称含 pirate 的条目；ShareTextures / CraftPix / Poly Pizza / Texture Ninja；SpriteCanvas 生成式 AI；Pixel Maynia 2026；freezepops（AI Assisted, Graphics）；Afterlife Station；Gumroad Free 2D Boss FX；仅 QAL 的 Quaternius 回目录；main 已有 mint-free-3d。
+- 既有行：全量链接检查 **0 errors**；13 条警告均为既有 pixabay/blender 403、三条旧 KayKit itch.zone 预览 403、GitHub 未识别许可证条目。无确认死亡且有官方替换的链接，故未改既有 URL。403/429/454 为机器人拦截警告，不改仍可用的官方 URL。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 审阅并刷新 `source_sha256`。生成 README/catalog/`llms.txt`，不手改。
+- 验证：`python3 tools/render_readme.py` 已写五语 README/catalog；`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）858 URLs、**0 errors**、13 warnings。本轮新增链接无错误。未推 main、未合并。PR #10 未触碰。
+
 ## 2026-12-07（合入 current main，使 PR #11 可合并）
 
 - 基线：PR #11 头 `4841494`（相对旧 main `a103063` 的 320→379）与 current main `ff0e918`（353 条，已合 PR #12/#13）。按 maintainer 要求合并进既有分支 `cursor/catalog-expansion-9e11`，不新开 PR。不改、不关、不转向 PR #10。

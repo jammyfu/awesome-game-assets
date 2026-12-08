@@ -12,18 +12,18 @@
 
 **[에셋 표 둘러보기](#3d-모델과-2d-스프라이트)** · [기여하기](../CONTRIBUTING.md)
 
-분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-07까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](discovery.md).
+분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-08까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](discovery.md).
 
 휴대폰에서는 표를 좌우로 밀어 프로젝트, 사용 조건, 용도를 비교하세요.
 
-- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (107)
+- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (108)
 - [UI·아이콘·HUD](#ui아이콘hud) (25)
 - [텍스처와 머티리얼](#텍스처와-머티리얼) (17)
 - [효과음과 오디오](#효과음과-오디오) (27)
 - [글꼴](#글꼴) (15)
-- [VFX·파티클·셰이더](#vfx파티클셰이더) (23)
-- [스킬·시전·전투 예제](#스킬시전전투-예제) (15)
-- [애니메이션과 모션 캡처](#애니메이션과-모션-캡처) (30)
+- [VFX·파티클·셰이더](#vfx파티클셰이더) (25)
+- [스킬·시전·전투 예제](#스킬시전전투-예제) (17)
+- [애니메이션과 모션 캡처](#애니메이션과-모션-캡처) (31)
 - [물리](#물리) (21)
 - [게임 AI와 경로 탐색](#게임-ai와-경로-탐색) (13)
 - [절차적 생성](#절차적-생성) (21)
@@ -37,7 +37,7 @@
 - 프로젝트나 공식 사이트에 라이선스가 명확히 기재된 자료만 수록합니다. 에셋별 라이선스는 따로 표시하므로 사용 전에 개별 조건을 확인하세요.
 - 불법 복제, 크랙, 스타 조작 저장소는 제외합니다. 스타, 포크, 활동 내역을 확인하며 보관 처리되었거나 사용할 수 없는 저장소도 제외합니다.
 - 자동 검사는 끊어진 링크, 봇 차단, 시간 초과를 보고합니다. 경고가 있다고 해서 해당 자료에 정상적으로 접속할 수 있음이 확인된 것은 아닙니다.
-- 라이선스는 목록 스냅샷 2026-11-12에 확인했으며, 이후 추가는 2026-12-07까지입니다. 기존 항목을 그 이후 날짜에 다시 확인한 것은 아닙니다. GitHub API의 `license` 필드 또는 각 행에 연결된 공식 라이선스 페이지에서 확인했습니다.
+- 라이선스는 목록 스냅샷 2026-11-12에 확인했으며, 이후 추가는 2026-12-08까지입니다. 기존 항목을 그 이후 날짜에 다시 확인한 것은 아닙니다. GitHub API의 `license` 필드 또는 각 행에 연결된 공식 라이선스 페이지에서 확인했습니다.
 - 미리보기는 원본 프로젝트의 이미지를 링크하고 출처를 표기합니다. 여기서의 전시는 재사용 권한을 부여하지 않으므로 원본 에셋의 조건을 확인하세요. 대표·분류 이미지는 생성 이미지이며, 원본 미리보기가 없는 경우 이를 명시하고 가상의 결과물로 대체하지 않습니다.
 
 ## 3D 모델과 2D 스프라이트
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 장비와 의상을 갖춘 16x16 픽셀 로그라이크 캐릭터 스프라이트입니다. |
 
 <details>
-<summary>나머지 92개 펼치기</summary>
+<summary>나머지 93개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -158,6 +158,7 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 나무·바위·식생이 든 대형 로우폴리 자연 팩. FBX/OBJ/glTF. 팩 페이지에 여전히 CC0로 적혀 있습니다. |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 3D 던전 크롤러용 모듈형 벽·바닥·소품. 팩 페이지에 여전히 CC0로 적혀 있습니다. |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>이미지 출처: 프로젝트 [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 게임·완성 제품 상업 이용 가능. 에셋 단독 재판매 금지<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | 리깅된 휴머노이드 판타지 종족 플레이어 모델 12개. 색 변형 포함, Universal Animation Library와 호환. QAL(완성 제품 상업 이용 가능, 에셋 단독 재판매 금지). |
+| [Kenney Road Block Kit](https://kenney.nl/assets/road-block-kit)<br><img src="https://kenney.nl/media/pages/assets/road-block-kit/e5c405674e-1796645455/sample.png" alt="Kenney Road Block Kit" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Road Block Kit](https://kenney.nl/assets/road-block-kit)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/road-block-kit))</sub> | 변형이 있는 3D 도로 타일 키트 310개입니다. 2015-09-25 공개, 2.0 업데이트는 2026-12-07. 이전 이름은 3D Road Tiles입니다. Kenney City Kit (Roads)와는 다른 팩입니다. |
 
 </details>
 
@@ -319,7 +320,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>이미지 출처: 프로젝트 [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>프로젝트 식별 이미지이며 에셋 결과 미리보기가 아닙니다</sub><br><sub>GitHub ★ 311</sub> | 해당 콘텐츠·가중치는 비상업적 이용만 가능; 출처 표기, 변경물은 동일 조건 적용<br><sub>([MIT (code) / CC-BY-NC-SA-4.0 (art)](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | 해, 달, 구름, 별을 표현하는 Godot 4용 오픈 소스 스타일화 하늘 셰이더입니다. |
 
 <details>
-<summary>나머지 8개 펼치기</summary>
+<summary>나머지 10개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -331,6 +332,8 @@
 | [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)<br><img src="https://opengameart.org/sites/default/files/i1kMVZ.png" alt="2D Explosion Animations" width="160"><br><sub>이미지 출처: 프로젝트 [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://opengameart.org/content/2d-explosion-animations-frame-by-frame))</sub> | Sinestesia의 프레임별 2D 폭발 시트입니다. 애니메이션 4종, 512px 프레임, 투명 PNG 아틀라스입니다. |
 | [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)<br><img src="https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png" alt="PVFX Foundry" width="160"><br><sub>이미지 출처: 프로젝트 [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://nerijs.itch.io/pvfx-foundry))</sub> | JSON 메타데이터와 Godot/Unity 임포터가 있는 무료 픽셀아트 VFX 353개(v1.3)입니다. 스프라이트 시트와 메타데이터는 CC0 1.0이며 상업·비상업 게임에 쓸 수 있고 출처 표기는 필요 없습니다. |
 | [Kenney Light Masks](https://kenney.nl/assets/light-masks)<br><img src="https://kenney.nl/media/pages/assets/light-masks/718ab296a1-1775631590/preview.png" alt="Kenney Light Masks" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Light Masks](https://kenney.nl/assets/light-masks)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/light-masks))</sub> | 셰이더와 VFX용 2D 라이트/쿠키 마스크 150장입니다. 2026-04-08 공개. |
+| [Free Pixel Effects: 30 Explosions, Hits & Magic](https://cs5475.itch.io/free-pixel-effects)<br><img src="https://img.itch.zone/aW1nLzMzMzYzNDI5LmdpZg==/original/gEsE3g.gif" alt="Free Pixel Effects: 30 Explosions, Hits & Magic" width="160"><br><sub>이미지 출처: 프로젝트 [Free Pixel Effects: 30 Explosions, Hits & Magic](https://cs5475.itch.io/free-pixel-effects)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://cs5475.itch.io/free-pixel-effects))</sub> | 무료 픽셀 VFX 30개(폭발 12, 히트 10, 마법 8)입니다. PNG 시트, JSON, Godot 4 SpriteFrames, Unity 프리팹, RPG Maker 애니메이션이 있습니다. 페이지는 상업 이용을 포함한 모든 용도로 CC0이며 출처 표기는 환영하지만 필수는 아니라고 명시합니다. AI 공개는 코드와 텍스트이며 그래픽이 아닙니다. 이 항목은 무료 30개만 해당합니다. |
+| [Free Pixel Gun Effects](https://cs5475.itch.io/free-pixel-gun-effects)<br><img src="https://img.itch.zone/aW1nLzMyNTk1Mjc5LmdpZg==/original/8vFAhE.gif" alt="Free Pixel Gun Effects" width="160"><br><sub>이미지 출처: 프로젝트 [Free Pixel Gun Effects](https://cs5475.itch.io/free-pixel-gun-effects)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://cs5475.itch.io/free-pixel-gun-effects))</sub> | 무료 픽셀 총기 이펙트 8개(총구 화염, 예광탄, 탄착, 흙먼지, 레이저, 탄피)를 3색·3크기로 제공합니다. JSON과 Godot 4 씬이 있습니다. 페이지는 상업 이용을 포함한 모든 용도로 CC0라고 명시합니다. 그림은 코드로 그리며, AI는 코드와 텍스트를 도왔고 이미지 생성은 쓰지 않았습니다. 이 항목은 무료 팩만 해당합니다. |
 
 </details>
 
@@ -351,10 +354,21 @@
 | [PhysaliaStudio/Flexi](https://github.com/PhysaliaStudio/Flexi)<br><img src="https://raw.githubusercontent.com/wiki/PhysaliaStudio/Flexi/images/flexi-scope.png" alt="PhysaliaStudio/Flexi" width="160"><br><sub>이미지 출처: 프로젝트 [PhysaliaStudio/Flexi](https://github.com/PhysaliaStudio/Flexi)</sub><br><sub>GitHub ★ 245</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/PhysaliaStudio/Flexi))</sub> | 스킬과 효과용 노드 그래프 에디터를 제공하는 Unity 게임플레이 스킬 프레임워크입니다. |
 | [Relintai/entity_spell_system](https://github.com/Relintai/entity_spell_system)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://github.com/Relintai/entity_spell_system)<br><sub>참고 목록 [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot)</sub><br><sub>GitHub ★ 202</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/Relintai/entity_spell_system))</sub> | 복잡한 RPG의 엔티티, 주문, 오라, 능력치를 다루는 C++ Godot 모듈로 선택적으로 멀티플레이도 지원합니다. |
 | [panthavma/castagne](https://github.com/panthavma/castagne)<br><img src="https://castagneengine.com/games/kronian-titans/clip.gif" alt="panthavma/castagne" width="160"><br><sub>이미지 출처: 프로젝트 [panthavma/castagne](https://castagneengine.com/)</sub><br><sub>GitHub ★ 156</sub> | 상업적 이용 가능; 배포 시 해당 파일의 수정 소스 공개<br><sub>([MPL-2.0](https://github.com/panthavma/castagne))</sub> | 자체 캐릭터 스크립트와 프레임 데이터 도구를 갖춘 Godot 격투 게임 엔진·툴킷입니다. |
+| [gamesmiths-guild/forge-godot](https://github.com/gamesmiths-guild/forge-godot)<br><img src="https://raw.githubusercontent.com/gamesmiths-guild/forge-godot/main/docs/images/quick-start/editor-overview.png" alt="gamesmiths-guild/forge-godot" width="160"><br><sub>이미지 출처: 프로젝트 [gamesmiths-guild/forge-godot](https://github.com/gamesmiths-guild/forge-godot)</sub><br><sub>GitHub ★ 98</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/gamesmiths-guild/forge-godot))</sub> | Godot 4.7+ .NET(C#)용 Unreal GAS 풍 게임플레이 프레임워크 플러그인입니다. 속성, 효과, 스킬, Gameplay Tag, 큐, 시각적 Statescript 그래프를 제공합니다. MIT입니다. 개발 중이며 API가 바뀔 수 있습니다. |
 | [Leafwing-Studios/leafwing_abilities](https://github.com/Leafwing-Studios/leafwing_abilities)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://github.com/Leafwing-Studios/leafwing_abilities)<br><sub>GitHub ★ 86</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT OR Apache-2.0](https://github.com/Leafwing-Studios/leafwing_abilities))</sub> | 입력 액션에 연결된 재사용 대기시간, 충전 횟수, 자원 풀을 관리하는 Bevy 스킬 시스템입니다. |
 | [OctoD/godot-gameplay-abilities](https://github.com/OctoD/godot-gameplay-abilities)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://github.com/OctoD/godot-gameplay-abilities)<br><sub>GitHub ★ 79</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/OctoD/godot-gameplay-abilities))</sub> | 스킬, 속성, 효과, 재사용 대기시간을 제공하는 Godot 게임플레이 스킬 시스템입니다. |
 | [homemech/unity-pattern-combo](https://github.com/homemech/unity-pattern-combo)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://github.com/homemech/unity-pattern-combo)<br><sub>GitHub ★ 68</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/homemech/unity-pattern-combo))</sub> | 커맨드 패턴으로 액션·격투 게임 콤보 시스템을 만드는 Unity 예제입니다. |
+
+<details>
+<summary>나머지 2개 펼치기</summary>
+
+| 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
+| --- | --- | --- |
+| [sajad0131/Unity-Gameplay-Ability-System](https://github.com/sajad0131/Unity-Gameplay-Ability-System)<br>[원본에서 보기](https://github.com/sajad0131/Unity-Gameplay-Ability-System)<br><sub>GitHub ★ 39</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/sajad0131/Unity-Gameplay-Ability-System))</sub> | Unreal GAS에서 영감을 받은 Unity 게임플레이 스킬 시스템입니다. 속성, 비용/재사용 대기/대상 지정이 있는 스킬, 지속 효과, 중첩, Gameplay Tag, 커스텀 인스펙터를 제공합니다. MIT입니다. |
 | [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)<br><img src="https://raw.githubusercontent.com/jammyfu/open-game-skills/main/docs/showcase/punchbox-fighter-finisher-flame.gif" alt="jammyfu/open-game-skills" width="160"><br><sub>이미지 출처: 프로젝트 [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)</sub><br><sub>GitHub ★ 13</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/jammyfu/open-game-skills))</sub> | 코딩 에이전트로 게임을 만들기 위한 스킬 모음입니다. 조작감, 전투, 카메라, 엔진 어댑터와 실행 가능한 예제를 제공합니다. |
+
+</details>
+
 
 ## 애니메이션과 모션 캡처
 
@@ -378,7 +392,7 @@
 | [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)<br><img src="https://dragonbones.github.io/demo/demos.jpg" alt="DragonBones/DragonBonesJS" width="160"><br><sub>이미지 출처: 프로젝트 [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)</sub><br><sub>GitHub ★ 862</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/DragonBones/DragonBonesJS))</sub> | Pixi, Phaser, Egret 등을 지원하는 DragonBones 2D 스켈레탈 애니메이션용 JavaScript 런타임입니다. |
 
 <details>
-<summary>나머지 15개 펼치기</summary>
+<summary>나머지 16개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -397,6 +411,7 @@
 | [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-survivors/de34934a09-1674931680/preview.png" alt="Kenney Animated Characters Survivors" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-survivors))</sub> | 애니메이션이 있는 로우폴리 생존자·좀비 캐릭터 8개로 3D 프로토타입에 맞습니다. 2019-11-05 공개. |
 | [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)<br><img src="https://kenney.nl/media/pages/assets/cube-pets/c97e02d815-1774520248/preview.png" alt="Kenney Cube Pets" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/cube-pets))</sub> | 애니메이션이 있는 큐브풍 반려동물 24개(개, 고양이 등)입니다. 2026-03-13 공개, 2.0 업데이트는 2026-03-26. |
 | [Quaternius Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html)<br><img src="https://quaternius.com/assets/images/fullres/universalanimationlibrary2.jpg" alt="Quaternius Universal Animation Library 2" width="160"><br><sub>이미지 출처: 프로젝트 [Quaternius Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://quaternius.com/packs/universalanimationlibrary2.html))</sub> | 근접 콤보·파쿠르·농사·낚시·좀비 보행 등 추가 휴머노이드 클립 130개 이상. Unity/Unreal/Godot용. 무료 일부는 CC0, 전체 세트는 유료입니다. |
+| [Free Pixel Art Characters (CC0)](https://benchmoth.itch.io/free-pixel-art-characters-cc0)<br><img src="https://img.itch.zone/aW1nLzMzMjUxNTY1LnBuZw==/original/kPg6yj.png" alt="Free Pixel Art Characters (CC0)" width="160"><br><sub>이미지 출처: 프로젝트 [Free Pixel Art Characters (CC0)](https://benchmoth.itch.io/free-pixel-art-characters-cc0)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://benchmoth.itch.io/free-pixel-art-characters-cc0))</sub> | 무료 픽셀아트 캐릭터 16개입니다. 8방향 Idle/Walk, 32·64픽셀, JSON과 Godot 4 씬이 포함됩니다. 스프라이트는 Quaternius, KayKit, Kenney의 CC0 3D 모델을 렌더한 것이며, 페이지는 CC0 1.0과 이미지 생성 AI 미사용을 명시합니다. 이 항목은 무료 팩만 해당하며 Sprite Maker는 유료입니다. |
 
 </details>
 
