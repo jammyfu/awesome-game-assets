@@ -1,5 +1,17 @@
 # WORKLOG.md
 
+## 2026-12-09（日更目录采集）
+
+- 基线：main `d47cb91`（412 条、15 类）。新开分支 `cursor/daily-catalog-2026-12-09-9eaa`，一对一 PR 对 main。不改、不关、不合、不转向 PR #14 与 PR #10。PR #14 的 6 条（kenney-road-block-kit、benchmoth-free-pixel-characters、cs5475-free-pixel-effects、cs5475-free-pixel-gun-effects、forge-godot、sajad-unity-gas）视为已采集，未再添加。`mint-free-3d` 已在 main。
+- 新增 19 条（核验日 2026-12-09）：Kenney Holiday Kit / Fish Pack / Pattern Pack / Sci-Fi RTS / Blocky Characters / Pixel Platformer Farm Expansion；KayKit Mixed Bag 1（仅免费档）/ Board Game Bits / RPG Tools Bits / Holiday Bits / Block Bits / Halloween Bits；LuizMelo Tiny Platformer Forest / Hills / Huntress / Evil Wizard；Pulse Pixel Platformer Pack；LiGameAcademy/godot_ability_system；strayTrain/SimpleGameplayAbilitySystem。清单 **431** 条、仍 15 类。分类：models 123、textures 18、abilities 17，其余未变。
+- Mixed Bag 1 封面为标题卡，改热链官方 FREE vs EXTRA 截图。godot_ability_system 官方文档仅有架构图、无玩法截图，标 `source_only`，不生成占位图。SimpleGAS 热链官方文档蓝图激活截图。
+- 许可证：Kenney 各包页可见 CC0 License，记 `CC0-1.0`，`license_source` 为各包页。KayKit / LuizMelo 各 itch 页写明 Creative Commons Zero v1.0 Universal，且 “No generative AI”。Pulse 页正文写明 CC0 license、标签含 CC0，未使用生成式 AI（itch 无单独 Asset license 字段，以页面可见正文为准）。GitHub 两条 API SPDX MIT，LICENSE 文件 MIT。
+- 配图：Kenney 热链 kenney.nl/media 的 sample/preview PNG（HTTP 200、918x515）；itch 热链 itch.zone 官方图；SimpleGAS 热链 docs 站 PNG。不复制进仓。展示不等于再分发授权。
+- 未收：PR #14 已列 6 条及其跳过项（Kenney Input Prompts / Flag Pack、Tiny Swords、Pirate Bomb / Kenney Pirate Kit、ShareTextures / CraftPix / Poly Pizza / Texture Ninja、SpriteCanvas 生成式 AI、Pixel Maynia 第三方 IP、freezepops AI 图形、Afterlife Station、Gumroad $0+ 捆绑、Quaternius 仅 QAL 无 CC0 徽章）；KayKit Mystery Monthly Series 6 / Bits Bundle 2（与 12-07 相同跳过）；UnityStarter（完整工程框架，非技能演示、README 无玩法预览）；UnityGameplayAbilitySystemSample（体积大，未核验捆绑第三方美术）；h2v9696/UnityGAS（README 仅 UML、尚无 Samples）；TheDinoSet / freegamesprites Dungeon Pack（AI Assisted, Graphics）；Kyle Fuji Frogger 包（第三方 IP）；Kenney Abstract Platformer / Tappy Plane（与已收录平台/飞机包重叠且更旧）；watercraft-pack / weapon-pack / puzzle-pack（官方页 404）。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。
+- 既有行：本轮未改仍有效的主清单 URL。全量 `check_links.py`：**0 errors**。14 条警告为既有机器人拦截（403/429）与 GitHub 未识别许可证文件，不是死链。新增的 Cole Foster Voxel Crypt 页面对检查器返回 429，记警告，不改仍可用的官方 URL。无 404 可替换。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）886 URLs、**0 errors**、14 warnings。本轮新增链接无错误。未推 main、未合并。
+
 ## 2026-12-07（合入 current main，使 PR #11 可合并）
 
 - 基线：PR #11 头 `4841494`（相对旧 main `a103063` 的 320→379）与 current main `ff0e918`（353 条，已合 PR #12/#13）。按 maintainer 要求合并进既有分支 `cursor/catalog-expansion-9e11`，不新开 PR。不改、不关、不转向 PR #10。

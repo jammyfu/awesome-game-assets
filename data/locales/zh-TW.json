@@ -467,7 +467,26 @@
     "kenney-music-jingles": "Kenney 的短過場音樂，適合過關、失敗、勝利與標題提示。",
     "kenney-voiceover-fighter": "Kenney 的格鬥解說語音，適合回合開始、KO 與連招提示。",
     "chiptone": "SFBGames 的 HTML5／桌面 8-bit 音效產生器；用它做出的聲音依 CC0，可用於包括商業遊戲在內的任意用途。",
-    "quaternius-ual-2": "130+ 段額外人形動畫（近戰連擊、跑酷、農作、釣魚、殭屍步態），可用於 Unity、Unreal 與 Godot；免費子集為 CC0，完整集需付費。"
+    "quaternius-ual-2": "130+ 段額外人形動畫（近戰連擊、跑酷、農作、釣魚、殭屍步態），可用於 Unity、Unreal 與 Godot；免費子集為 CC0，完整集需付費。",
+    "kenney-holiday-kit": "100 個帶動畫的低多邊形節日模型（木屋、樹、禮物、雪景）；2020-10-03 發布，2.0 更新於 2024-12-11。素材頁寫明 CC0 License。",
+    "kenney-fish-pack": "120 張 2D 魚類、魚骨與水草，適合側視水族或游泳遊戲；2017-11-28 發布，2.0 更新於 2025-05-14。素材頁寫明 CC0 License。",
+    "kenney-pattern-pack": "80 張 256x256 無縫黑白圖案，適合視覺特效、介面填充與原型貼圖；有別於已收錄的 Pattern Pack Extra。素材頁寫明 CC0 License。",
+    "kenney-sci-fi-rts": "120 張俯視科幻 RTS 圖塊、建築與單位，適合未來基地地圖；2016-11-30 發布。素材頁寫明 CC0 License。",
+    "kenney-blocky-characters": "20 個帶動畫的方塊風 3D 角色（人類、機器人、生物）；2016-05-05 發布，2.0 更新於 2025-06-10。素材頁寫明 CC0 License。",
+    "kenney-pixel-platformer-farm": "110 張 18x18 農場圖塊、作物、溫室與道具，用來擴充已收錄的 Kenney Pixel Platformer；2022-10-05 發布。素材頁寫明 CC0 License。",
+    "kaykit-mixed-bag-1": "KayKit Mixed Bag 1 免費檔：50+ 直播點播模型包中的 16+ 低多邊形模型（OBJ／FBX／GLTF）。EXTRA（$3.99 起）與 SOURCE（$5.99 起，.blend）為付費檔；本條只收錄免費包。頁面寫明 CC0，可個人與商用、免署名；不得原樣轉售或據為己有。未使用生成式 AI。",
+    "kaykit-board-game-bits": "KayKit 桌遊配件免費檔：75+ 低多邊形米寶、骰子、硬幣、標記與棋子（含換色共 162），OBJ／FBX／GLTF。EXTRA（$4.99 起，含西洋棋與撲克牌）與 SOURCE（$7.49 起）為付費檔；本條只收錄免費包。頁面寫明 CC0。未使用生成式 AI。",
+    "kaykit-rpg-tools-bits": "KayKit RPG 工具免費檔：45+ 低多邊形鎬、鎚、燈籠、鐵砧與手工具，OBJ／FBX／GLTF，適合採集或生存。EXTRA（$4.99 起，釣魚／開鎖）與 SOURCE（$7.49 起）為付費檔；本條只收錄免費包。頁面寫明 CC0。未使用生成式 AI。",
+    "kaykit-holiday-bits": "KayKit 節日模型免費檔：55+ 低多邊形聖誕樹、禮物、雪人、火車與點心，OBJ／FBX／GLTF。EXTRA（$4.99 起，薑餅平台）與 SOURCE（$7.49 起）為付費檔；本條只收錄免費包。有別於 Kenney Holiday Kit。頁面寫明 CC0。未使用生成式 AI。",
+    "kaykit-block-bits": "KayKit 方塊地形免費檔：32+ 低多邊形方塊、泥土、沙子與道具，OBJ／FBX／GLTF，適合微縮場景或挖礦原型。EXTRA（$4.99 起）與 SOURCE（$7.49 起）為付費檔；本條只收錄免費包。頁面寫明 CC0。未使用生成式 AI。",
+    "kaykit-halloween-bits": "KayKit 萬聖節墓地免費檔：60+ 低多邊形墓碑、圍欄、南瓜與樹木，OBJ／FBX／GLTF。EXTRA（$3.95 起，糖果／迷宮）與 SOURCE（$5.95 起）為付費檔；本條只收錄免費包。頁面寫明 CC0。未使用生成式 AI。",
+    "luizmelo-tiny-platformer-forest": "LuizMelo 的 16x16 森林平台套件：地面與背景圖塊、3 層視差、10 件場景道具、主角待機／走／跳／下落／受擊及三隻敵人。PNG，附可玩演示。頁面寫明 CC0。未使用生成式 AI。",
+    "luizmelo-tiny-platformer-hills": "LuizMelo 的 16x16 丘陵平台套件：圖塊、4 層視差、6 件道具及三名角色（待機／跑／跳／下落／受擊／死亡）。PNG。有別於森林包。頁面寫明 CC0。未使用生成式 AI。",
+    "luizmelo-huntress": "LuizMelo 的 2D 女獵手精靈圖：待機、跑、跳、下落、三套攻擊、受擊與死亡。頁面寫明 CC0，可用於個人與商用。未使用生成式 AI。",
+    "luizmelo-evil-wizard": "LuizMelo 的 2D 邪巫師精靈圖：待機、移動、攻擊、受擊與死亡。頁面寫明 CC0，可用於個人與商用。未使用生成式 AI。",
+    "pulse-pixel-platformer": "手繪 16x16 平台入門包：18 張地形圖塊、7 幀主角、史萊姆、金幣／寶石／心、路牌、旗幟與樹；含圖集與單張 PNG。頁面正文寫明 CC0 license。未使用生成式 AI。",
+    "ligame-godot-ability-system": "Godot 4.5+ 技能外掛：資料驅動的技能、屬性、狀態、效果、標籤與表現提示，行為樹邏輯，附範例場景。GitHub API SPDX 為 MIT，LICENSE 檔案為 MIT。2026-12-09 觀察 28 顆星。",
+    "simple-gas": "Unreal Engine 5 外掛：以藍圖為主的 Epic GAS 替代方案，含預測技能、複製屬性、修正器與事件。GitHub API SPDX 為 MIT，LICENSE 檔案為 MIT。2026-12-09 觀察 101 顆星。"
   },
   "license_summaries": {
     "CC0-1.0": "可商用、可修改，免署名",
@@ -536,5 +555,5 @@
     "pixabay-sfx": "網站對自動檢查回傳 403；授權已人工核對",
     "blender": "官方網站對自動檢查回傳 403；授權已人工核對"
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "a515a49cf8e0f5d81f57586ba92344f6a65cf42656aa748945f7653d68eb8252"
 }

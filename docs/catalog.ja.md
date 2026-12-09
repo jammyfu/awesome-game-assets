@@ -12,17 +12,17 @@
 
 **[素材の表を見る](#3d-モデル2d-スプライト)** · [貢献する](../CONTRIBUTING.md)
 
-各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-07 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
+各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-09 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
 
 スマートフォンでは表を左右にスワイプして、プロジェクト・利用条件・用途を比較できます。
 
-- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (107)
+- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (123)
 - [UI・アイコン・HUD](#uiアイコンhud) (25)
-- [テクスチャ・マテリアル](#テクスチャマテリアル) (17)
+- [テクスチャ・マテリアル](#テクスチャマテリアル) (18)
 - [効果音・オーディオ](#効果音オーディオ) (27)
 - [フォント](#フォント) (15)
 - [VFX・パーティクル・シェーダー](#vfxパーティクルシェーダー) (23)
-- [アビリティ・詠唱・戦闘デモ](#アビリティ詠唱戦闘デモ) (15)
+- [アビリティ・詠唱・戦闘デモ](#アビリティ詠唱戦闘デモ) (17)
 - [アニメーション・モーションキャプチャー](#アニメーションモーションキャプチャー) (30)
 - [物理](#物理) (21)
 - [ゲーム AI・経路探索](#ゲーム-ai経路探索) (13)
@@ -37,7 +37,7 @@
 - プロジェクトまたは公式サイトにライセンスが明記された公開元のみ掲載します。素材ごとのライセンスはその旨を表示しているため、使用前に個別に確認してください。
 - 海賊版、クラック、スターの不正獲得が見られるリポジトリは掲載しません。スター、フォーク、活動状況を確認し、アーカイブ済みまたは利用不能なものも除外します。
 - 自動チェックではリンク切れ、ボット対策による遮断、タイムアウトを報告します。警告があることは、アクセスできると確認済みであることを意味しません。
-- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-07 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
+- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-09 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
 - プレビューは元のプロジェクトの画像を出典付きで参照しています。ここでの表示は再利用の許諾ではありません。リンク先の素材利用条件を確認してください。ヘッダー・分類用イラストは生成画像です。原画像が見つからない場合は明記し、架空の成果画像で代用しません。
 
 ## 3D モデル・2D スプライト
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>画像の出典： [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 装備や衣装を含む、16x16 ピクセルのローグライク用キャラクタースプライト。 |
 
 <details>
-<summary>残り 92 件を表示</summary>
+<summary>残り 108 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -158,6 +158,22 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>画像の出典： [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 木、岩、植生を含む大型ローポリ自然パック。FBX／OBJ／glTF。パックページは CC0 と明記。 |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>画像の出典： [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 3D ダンジョンクローラー向けのモジュール式壁、床、小物。パックページは CC0 と明記。 |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>画像の出典： [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>比較可能な人気指標なし</sub> | ゲームや製品への商用利用可。素材単体の再販は不可<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | ヒューマノイドのファンタジー種族プレイヤーモデル 12 体。色違い付きで Universal Animation Library に対応。QAL（製品への商用利用可、素材単体の再販不可）。 |
+| [Kenney Holiday Kit](https://kenney.nl/assets/holiday-kit)<br><img src="https://kenney.nl/media/pages/assets/holiday-kit/2e8f59c1ab-1733923964/sample.png" alt="Kenney Holiday Kit" width="160"><br><sub>画像の出典： [Kenney Holiday Kit](https://kenney.nl/assets/holiday-kit)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/holiday-kit))</sub> | アニメ付きローポリの休日モデル 100 点（小屋、木、贈り物、雪）。2020-10-03 公開、2.0 は 2024-12-11。パックページに CC0 License と明記。 |
+| [Kenney Fish Pack](https://kenney.nl/assets/fish-pack)<br><img src="https://kenney.nl/media/pages/assets/fish-pack/d45432eddb-1747237954/sample.png" alt="Kenney Fish Pack" width="160"><br><sub>画像の出典： [Kenney Fish Pack](https://kenney.nl/assets/fish-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/fish-pack))</sub> | 横スクロールの水中ゲーム向け 2D の魚、骨、水草 120 点。2017-11-28 公開、2.0 は 2025-05-14。パックページに CC0 License と明記。 |
+| [Kenney Sci-Fi RTS](https://kenney.nl/assets/sci-fi-rts)<br><img src="https://kenney.nl/media/pages/assets/sci-fi-rts/f4e82fcedc-1677693646/sample.png" alt="Kenney Sci-Fi RTS" width="160"><br><sub>画像の出典： [Kenney Sci-Fi RTS](https://kenney.nl/assets/sci-fi-rts)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/sci-fi-rts))</sub> | 未来基地マップ向けのトップダウン SF RTS タイル、建物、ユニット 120 点。2016-11-30 公開。パックページに CC0 License と明記。 |
+| [Kenney Blocky Characters](https://kenney.nl/assets/blocky-characters)<br><img src="https://kenney.nl/media/pages/assets/blocky-characters/4ace046751-1749547441/preview.png" alt="Kenney Blocky Characters" width="160"><br><sub>画像の出典： [Kenney Blocky Characters](https://kenney.nl/assets/blocky-characters)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/blocky-characters))</sub> | アニメ付きのブロック風 3D キャラ 20 体（人、ロボット、クリーチャー）。2016-05-05 公開、2.0 は 2025-06-10。パックページに CC0 License と明記。 |
+| [Kenney Pixel Platformer Farm Expansion](https://kenney.nl/assets/pixel-platformer-farm-expansion)<br><img src="https://kenney.nl/media/pages/assets/pixel-platformer-farm-expansion/774e7e43c1-1668789788/sample.png" alt="Kenney Pixel Platformer Farm Expansion" width="160"><br><sub>画像の出典： [Kenney Pixel Platformer Farm Expansion](https://kenney.nl/assets/pixel-platformer-farm-expansion)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/pixel-platformer-farm-expansion))</sub> | 既存 Kenney Pixel Platformer を拡張する 18x18 の農場タイル、作物、温室、小物 110 点。2022-10-05 公開。パックページに CC0 License と明記。 |
+| [KayKit Mixed Bag 1](https://kaylousberg.itch.io/mixed-bag-1)<br><img src="https://img.itch.zone/aW1hZ2UvNTAwMjI4NC8yOTk0NjgzNS5wbmc=/original/7Ooazg.png" alt="KayKit Mixed Bag 1" width="160"><br><sub>画像の出典： [KayKit Mixed Bag 1](https://kaylousberg.itch.io/mixed-bag-1)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kaylousberg.itch.io/mixed-bag-1))</sub> | KayKit Mixed Bag 1 無料枠：50 点超の配信リクエストパックのうち 16 点以上のローポリ（OBJ／FBX／GLTF）。EXTRA（$3.99〜）と SOURCE（$5.99〜、.blend）は有料。本行は無料パックのみ。ページは CC0、個人・商用可、クレジット不要。無改変の転売や自作主張は不可。生成 AI 未使用。 |
+| [KayKit Board Game Bits](https://kaylousberg.itch.io/board-game-bits)<br><img src="https://img.itch.zone/aW1nLzMzMzA2NzU0LnBuZw==/original/ZuwVin.png" alt="KayKit Board Game Bits" width="160"><br><sub>画像の出典： [KayKit Board Game Bits](https://kaylousberg.itch.io/board-game-bits)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kaylousberg.itch.io/board-game-bits))</sub> | KayKit ボードゲーム無料枠：ミープル、ダイス、コイン、トークン、駒など 75 点以上（色違い込み 162）。OBJ／FBX／GLTF。EXTRA（$4.99〜、チェス／カード）と SOURCE（$7.49〜）は有料。本行は無料パックのみ。ページは CC0。生成 AI 未使用。 |
+| [KayKit RPG Tools Bits](https://kaylousberg.itch.io/rpg-tools-bits)<br><img src="https://img.itch.zone/aW1nLzMzMzA2Nzk5LnBuZw==/original/uQKb0o.png" alt="KayKit RPG Tools Bits" width="160"><br><sub>画像の出典： [KayKit RPG Tools Bits](https://kaylousberg.itch.io/rpg-tools-bits)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kaylousberg.itch.io/rpg-tools-bits))</sub> | KayKit RPG ツール無料枠：ツルハシ、ハンマー、ランタン、金床、手工具など 45 点以上。OBJ／FBX／GLTF。クラフトやサバイバル向け。EXTRA（$4.99〜、釣り／解錠）と SOURCE（$7.49〜）は有料。本行は無料パックのみ。ページは CC0。生成 AI 未使用。 |
+| [KayKit Holiday Bits](https://kaylousberg.itch.io/holiday-bits)<br><img src="https://img.itch.zone/aW1nLzMzMzA2NzcwLnBuZw==/original/f3LJy5.png" alt="KayKit Holiday Bits" width="160"><br><sub>画像の出典： [KayKit Holiday Bits](https://kaylousberg.itch.io/holiday-bits)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kaylousberg.itch.io/holiday-bits))</sub> | KayKit 休日モデル無料枠：ツリー、贈り物、雪だるま、汽車、菓子など 55 点以上。OBJ／FBX／GLTF。EXTRA（$4.99〜、ジンジャーブレッド足場）と SOURCE（$7.49〜）は有料。本行は無料パックのみ。Kenney Holiday Kit とは別。ページは CC0。生成 AI 未使用。 |
+| [KayKit Block Bits](https://kaylousberg.itch.io/block-bits)<br><img src="https://img.itch.zone/aW1nLzMzMzA2NzUwLmpwZw==/original/We185U.jpg" alt="KayKit Block Bits" width="160"><br><sub>画像の出典： [KayKit Block Bits](https://kaylousberg.itch.io/block-bits)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kaylousberg.itch.io/block-bits))</sub> | KayKit ブロック地形無料枠：立方体、土、砂、小物など 32 点以上。OBJ／FBX／GLTF。ジオラマや採掘プロト向け。EXTRA（$4.99〜）と SOURCE（$7.49〜）は有料。本行は無料パックのみ。ページは CC0。生成 AI 未使用。 |
+| [KayKit Halloween Bits](https://kaylousberg.itch.io/halloween-bits)<br><img src="https://img.itch.zone/aW1nLzMzMzA2NzY3LmpwZw==/original/7hAQFT.jpg" alt="KayKit Halloween Bits" width="160"><br><sub>画像の出典： [KayKit Halloween Bits](https://kaylousberg.itch.io/halloween-bits)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kaylousberg.itch.io/halloween-bits))</sub> | KayKit ハロウィン墓地無料枠：墓、柵、カボチャ、木など 60 点以上。OBJ／FBX／GLTF。EXTRA（$3.95〜、菓子／迷路）と SOURCE（$5.95〜）は有料。本行は無料パックのみ。ページは CC0。生成 AI 未使用。 |
+| [Tiny Platformer Forest Asset Pack](https://luizmelo.itch.io/tiny-platformer-forest-asset-pack)<br><img src="https://img.itch.zone/aW1nLzI1NTUxNzgucG5n/original/yhLjAD.png" alt="Tiny Platformer Forest Asset Pack" width="160"><br><sub>画像の出典： [Tiny Platformer Forest Asset Pack](https://luizmelo.itch.io/tiny-platformer-forest-asset-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/tiny-platformer-forest-asset-pack))</sub> | LuizMelo の 16x16 森プラットフォーマー。地面／背景タイル、視差 3 層、小物 10、プレイヤーの待機／歩き／ジャンプ／落下／被弾、敵 3 体。PNG、プレイ可能なデモ付き。ページは CC0。生成 AI 未使用。 |
+| [Tiny Platformer Hills Asset Pack](https://luizmelo.itch.io/tiny-platformer-hills-asset-pack)<br><img src="https://img.itch.zone/aW1nLzMwMjY5MTEucG5n/original/Y8EVDG.png" alt="Tiny Platformer Hills Asset Pack" width="160"><br><sub>画像の出典： [Tiny Platformer Hills Asset Pack](https://luizmelo.itch.io/tiny-platformer-hills-asset-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/tiny-platformer-hills-asset-pack))</sub> | LuizMelo の 16x16 丘陵プラットフォーマー。タイル、視差 4 層、小物 6、キャラ 3 体（待機／走り／ジャンプ／落下／被弾／死亡）。PNG。森パックとは別。ページは CC0。生成 AI 未使用。 |
+| [Huntress](https://luizmelo.itch.io/huntress)<br><img src="https://img.itch.zone/aW1nLzQ0NjU3NDcuZ2lm/original/fYonQN.gif" alt="Huntress" width="160"><br><sub>画像の出典： [Huntress](https://luizmelo.itch.io/huntress)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/huntress))</sub> | LuizMelo の 2D ハントレス。待機、走り、ジャンプ、落下、攻撃 3 種、被弾、死亡。ページは個人・商用とも CC0。生成 AI 未使用。 |
+| [Evil Wizard](https://luizmelo.itch.io/evil-wizard)<br><img src="https://img.itch.zone/aW1nLzQxMjk4MDcuZ2lm/original/%2BiUaGa.gif" alt="Evil Wizard" width="160"><br><sub>画像の出典： [Evil Wizard](https://luizmelo.itch.io/evil-wizard)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/evil-wizard))</sub> | LuizMelo の 2D 悪のウィザード。待機、移動、攻撃、被弾、死亡。ページは個人・商用とも CC0。生成 AI 未使用。 |
+| [Pulse Pixel Platformer Pack](https://edfaygo.itch.io/pulse-pixel-platformer-pack)<br><img src="https://img.itch.zone/aW1nLzMwMDMxOTk2LnBuZw==/original/Lr0Huh.png" alt="Pulse Pixel Platformer Pack" width="160"><br><sub>画像の出典： [Pulse Pixel Platformer Pack](https://edfaygo.itch.io/pulse-pixel-platformer-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://edfaygo.itch.io/pulse-pixel-platformer-pack))</sub> | 手描き 16x16 プラットフォーマー入門パック。地形タイル 18、プレイヤー 7 フレーム、スライム、コイン／宝石／ハート、看板、旗、木。シートと個別 PNG。本文に CC0 license と明記。生成 AI 未使用。 |
 
 </details>
 
@@ -224,12 +240,13 @@
 | [Tiny Texture Pack 1](https://screamingbrainstudios.itch.io/tiny-texture-pack)<br><img src="https://img.itch.zone/aW1nLzU4OTc4NDMucG5n/original/N5PRcr.png" alt="Tiny Texture Pack 1" width="160"><br><sub>画像の出典： [Tiny Texture Pack 1](https://screamingbrainstudios.itch.io/tiny-texture-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://screamingbrainstudios.itch.io/tiny-texture-pack))</sub> | Screaming Brain Studios の極小低解像度シームレステクスチャ。レトロ 3D やピクセル風マテリアル向け。CC0／パブリックドメイン。 |
 
 <details>
-<summary>残り 2 件を表示</summary>
+<summary>残り 3 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
 | [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)<br><img src="https://img.itch.zone/aW1nLzc4NjgyMDcucG5n/original/D8nZsP.png" alt="Tiny Texture Pack 2" width="160"><br><sub>画像の出典： [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://screamingbrainstudios.itch.io/tiny-texture-pack-2))</sub> | Screaming Brain Studios の追加ミニテクスチャ 480 枚。CC0／パブリックドメイン。 |
 | [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)<br><img src="https://img.itch.zone/aW1nLzI4NDI3NTU1LnBuZw==/original/nyCdUT.png" alt="300+ CC0 Low-Res Textures" width="160"><br><sub>画像の出典： [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luke100000.itch.io/textures))</sub> | Luke100000 のピクセル風 PBR（32／64px）。ambientCG、Poly Haven、cgbookcase 由来。アルベド、法線、AO、ラフネス、メタリック付き。 |
+| [Kenney Pattern Pack](https://kenney.nl/assets/pattern-pack)<br><img src="https://kenney.nl/media/pages/assets/pattern-pack/3b80483303-1677484337/preview.png" alt="Kenney Pattern Pack" width="160"><br><sub>画像の出典： [Kenney Pattern Pack](https://kenney.nl/assets/pattern-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/pattern-pack))</sub> | VFX、UI 塗り、プロトタイプ用の 256x256 シームレス白黒パターン 80 枚。既存の Pattern Pack Extra とは別。パックページに CC0 License と明記。 |
 
 </details>
 
@@ -351,10 +368,21 @@
 | [PhysaliaStudio/Flexi](https://github.com/PhysaliaStudio/Flexi)<br><img src="https://raw.githubusercontent.com/wiki/PhysaliaStudio/Flexi/images/flexi-scope.png" alt="PhysaliaStudio/Flexi" width="160"><br><sub>画像の出典： [PhysaliaStudio/Flexi](https://github.com/PhysaliaStudio/Flexi)</sub><br><sub>GitHub ★ 245</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/PhysaliaStudio/Flexi))</sub> | スキルと効果のノードグラフエディターを備えた Unity ゲームプレイアビリティフレームワーク。 |
 | [Relintai/entity_spell_system](https://github.com/Relintai/entity_spell_system)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/Relintai/entity_spell_system)<br><sub>参考一覧： [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot)</sub><br><sub>GitHub ★ 202</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/Relintai/entity_spell_system))</sub> | 複雑な RPG のエンティティ、呪文、オーラ、能力値を扱う C++ Godot モジュール。マルチプレイヤーにも対応可能。 |
 | [panthavma/castagne](https://github.com/panthavma/castagne)<br><img src="https://castagneengine.com/games/kronian-titans/clip.gif" alt="panthavma/castagne" width="160"><br><sub>画像の出典： [panthavma/castagne](https://castagneengine.com/)</sub><br><sub>GitHub ★ 156</sub> | 商用利用可。配布時は対象ファイルの変更箇所をソースとして公開<br><sub>([MPL-2.0](https://github.com/panthavma/castagne))</sub> | 独自のキャラクタースクリプトとフレームデータツールを備えた Godot 用格闘ゲームエンジン・ツールキット。 |
+| [strayTrain/SimpleGameplayAbilitySystem](https://github.com/strayTrain/SimpleGameplayAbilitySystem)<br><img src="https://straytrain.github.io/SimpleGameplayAbilitySystem/images/index_1.png" alt="strayTrain/SimpleGameplayAbilitySystem" width="160"><br><sub>画像の出典： [strayTrain/SimpleGameplayAbilitySystem](https://straytrain.github.io/SimpleGameplayAbilitySystem/)</sub><br><sub>GitHub ★ 101</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/strayTrain/SimpleGameplayAbilitySystem))</sub> | Unreal Engine 5 プラグイン。Epic GAS の Blueprint 優先の代替。予測アビリティ、複製属性、モディファイア、イベント。GitHub API の SPDX は MIT、LICENSE も MIT。2026-12-09 時点で 101 スター。 |
 | [Leafwing-Studios/leafwing_abilities](https://github.com/Leafwing-Studios/leafwing_abilities)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/Leafwing-Studios/leafwing_abilities)<br><sub>GitHub ★ 86</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT OR Apache-2.0](https://github.com/Leafwing-Studios/leafwing_abilities))</sub> | 入力アクションと連携する Bevy 用アビリティ管理。クールダウン、使用回数、リソースプールに対応。 |
 | [OctoD/godot-gameplay-abilities](https://github.com/OctoD/godot-gameplay-abilities)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/OctoD/godot-gameplay-abilities)<br><sub>GitHub ★ 79</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/OctoD/godot-gameplay-abilities))</sub> | アビリティ、属性、効果、クールダウンを扱う Godot 用ゲームプレイアビリティシステム。 |
 | [homemech/unity-pattern-combo](https://github.com/homemech/unity-pattern-combo)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/homemech/unity-pattern-combo)<br><sub>GitHub ★ 68</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/homemech/unity-pattern-combo))</sub> | コマンドパターンで構築した、Unity のアクション・格闘ゲーム向けコンボシステム例。 |
+
+<details>
+<summary>残り 2 件を表示</summary>
+
+| プロジェクト / プレビュー | 利用条件 | 用途 |
+| --- | --- | --- |
+| [LiGameAcademy/godot_ability_system](https://github.com/LiGameAcademy/godot_ability_system)<br>[公開元で見る](https://github.com/LiGameAcademy/godot_ability_system)<br><sub>GitHub ★ 28</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/LiGameAcademy/godot_ability_system))</sub> | Godot 4.5+ のゲームプレイアビリティプラグイン。データ駆動のアビリティ、属性、状態、効果、タグ、キュー。ビヘイビアツリーとサンプルシーン付き。GitHub API の SPDX は MIT、LICENSE も MIT。2026-12-09 時点で 28 スター。 |
 | [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)<br><img src="https://raw.githubusercontent.com/jammyfu/open-game-skills/main/docs/showcase/punchbox-fighter-finisher-flame.gif" alt="jammyfu/open-game-skills" width="160"><br><sub>画像の出典： [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)</sub><br><sub>GitHub ★ 13</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/jammyfu/open-game-skills))</sub> | コーディングエージェントでゲームを作るための Agent Skill。操作感、戦闘、カメラ、エンジンアダプターを実行可能な例とともに提供。 |
+
+</details>
+
 
 ## アニメーション・モーションキャプチャー
 

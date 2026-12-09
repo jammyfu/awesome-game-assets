@@ -12,17 +12,17 @@
 
 **[에셋 표 둘러보기](#3d-모델과-2d-스프라이트)** · [기여하기](../CONTRIBUTING.md)
 
-분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-07까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](discovery.md).
+분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-09까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](discovery.md).
 
 휴대폰에서는 표를 좌우로 밀어 프로젝트, 사용 조건, 용도를 비교하세요.
 
-- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (107)
+- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (123)
 - [UI·아이콘·HUD](#ui아이콘hud) (25)
-- [텍스처와 머티리얼](#텍스처와-머티리얼) (17)
+- [텍스처와 머티리얼](#텍스처와-머티리얼) (18)
 - [효과음과 오디오](#효과음과-오디오) (27)
 - [글꼴](#글꼴) (15)
 - [VFX·파티클·셰이더](#vfx파티클셰이더) (23)
-- [스킬·시전·전투 예제](#스킬시전전투-예제) (15)
+- [스킬·시전·전투 예제](#스킬시전전투-예제) (17)
 - [애니메이션과 모션 캡처](#애니메이션과-모션-캡처) (30)
 - [물리](#물리) (21)
 - [게임 AI와 경로 탐색](#게임-ai와-경로-탐색) (13)
@@ -37,7 +37,7 @@
 - 프로젝트나 공식 사이트에 라이선스가 명확히 기재된 자료만 수록합니다. 에셋별 라이선스는 따로 표시하므로 사용 전에 개별 조건을 확인하세요.
 - 불법 복제, 크랙, 스타 조작 저장소는 제외합니다. 스타, 포크, 활동 내역을 확인하며 보관 처리되었거나 사용할 수 없는 저장소도 제외합니다.
 - 자동 검사는 끊어진 링크, 봇 차단, 시간 초과를 보고합니다. 경고가 있다고 해서 해당 자료에 정상적으로 접속할 수 있음이 확인된 것은 아닙니다.
-- 라이선스는 목록 스냅샷 2026-11-12에 확인했으며, 이후 추가는 2026-12-07까지입니다. 기존 항목을 그 이후 날짜에 다시 확인한 것은 아닙니다. GitHub API의 `license` 필드 또는 각 행에 연결된 공식 라이선스 페이지에서 확인했습니다.
+- 라이선스는 목록 스냅샷 2026-11-12에 확인했으며, 이후 추가는 2026-12-09까지입니다. 기존 항목을 그 이후 날짜에 다시 확인한 것은 아닙니다. GitHub API의 `license` 필드 또는 각 행에 연결된 공식 라이선스 페이지에서 확인했습니다.
 - 미리보기는 원본 프로젝트의 이미지를 링크하고 출처를 표기합니다. 여기서의 전시는 재사용 권한을 부여하지 않으므로 원본 에셋의 조건을 확인하세요. 대표·분류 이미지는 생성 이미지이며, 원본 미리보기가 없는 경우 이를 명시하고 가상의 결과물로 대체하지 않습니다.
 
 ## 3D 모델과 2D 스프라이트
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 장비와 의상을 갖춘 16x16 픽셀 로그라이크 캐릭터 스프라이트입니다. |
 
 <details>
-<summary>나머지 92개 펼치기</summary>
+<summary>나머지 108개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -158,6 +158,22 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 나무·바위·식생이 든 대형 로우폴리 자연 팩. FBX/OBJ/glTF. 팩 페이지에 여전히 CC0로 적혀 있습니다. |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 3D 던전 크롤러용 모듈형 벽·바닥·소품. 팩 페이지에 여전히 CC0로 적혀 있습니다. |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>이미지 출처: 프로젝트 [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 게임·완성 제품 상업 이용 가능. 에셋 단독 재판매 금지<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | 리깅된 휴머노이드 판타지 종족 플레이어 모델 12개. 색 변형 포함, Universal Animation Library와 호환. QAL(완성 제품 상업 이용 가능, 에셋 단독 재판매 금지). |
+| [Kenney Holiday Kit](https://kenney.nl/assets/holiday-kit)<br><img src="https://kenney.nl/media/pages/assets/holiday-kit/2e8f59c1ab-1733923964/sample.png" alt="Kenney Holiday Kit" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Holiday Kit](https://kenney.nl/assets/holiday-kit)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/holiday-kit))</sub> | 애니메이션이 있는 로우폴리 휴일 모델 100개(오두막, 나무, 선물, 눈). 2020-10-03 공개, 2.0은 2024-12-11. 팩 페이지에 CC0 License라고 적혀 있습니다. |
+| [Kenney Fish Pack](https://kenney.nl/assets/fish-pack)<br><img src="https://kenney.nl/media/pages/assets/fish-pack/d45432eddb-1747237954/sample.png" alt="Kenney Fish Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Fish Pack](https://kenney.nl/assets/fish-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/fish-pack))</sub> | 측면 아쿠아리움·수영 게임용 2D 물고기, 뼈, 수초 120개. 2017-11-28 공개, 2.0은 2025-05-14. 팩 페이지에 CC0 License라고 적혀 있습니다. |
+| [Kenney Sci-Fi RTS](https://kenney.nl/assets/sci-fi-rts)<br><img src="https://kenney.nl/media/pages/assets/sci-fi-rts/f4e82fcedc-1677693646/sample.png" alt="Kenney Sci-Fi RTS" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Sci-Fi RTS](https://kenney.nl/assets/sci-fi-rts)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/sci-fi-rts))</sub> | 미래 기지 맵용 탑다운 SF RTS 타일·건물·유닛 120개. 2016-11-30 공개. 팩 페이지에 CC0 License라고 적혀 있습니다. |
+| [Kenney Blocky Characters](https://kenney.nl/assets/blocky-characters)<br><img src="https://kenney.nl/media/pages/assets/blocky-characters/4ace046751-1749547441/preview.png" alt="Kenney Blocky Characters" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Blocky Characters](https://kenney.nl/assets/blocky-characters)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/blocky-characters))</sub> | 애니메이션이 있는 블록형 3D 캐릭터 20개(사람, 로봇, 생물). 2016-05-05 공개, 2.0은 2025-06-10. 팩 페이지에 CC0 License라고 적혀 있습니다. |
+| [Kenney Pixel Platformer Farm Expansion](https://kenney.nl/assets/pixel-platformer-farm-expansion)<br><img src="https://kenney.nl/media/pages/assets/pixel-platformer-farm-expansion/774e7e43c1-1668789788/sample.png" alt="Kenney Pixel Platformer Farm Expansion" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Pixel Platformer Farm Expansion](https://kenney.nl/assets/pixel-platformer-farm-expansion)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/pixel-platformer-farm-expansion))</sub> | 기존 Kenney Pixel Platformer를 확장하는 18x18 농장 타일·작물·온실·소품 110개. 2022-10-05 공개. 팩 페이지에 CC0 License라고 적혀 있습니다. |
+| [KayKit Mixed Bag 1](https://kaylousberg.itch.io/mixed-bag-1)<br><img src="https://img.itch.zone/aW1hZ2UvNTAwMjI4NC8yOTk0NjgzNS5wbmc=/original/7Ooazg.png" alt="KayKit Mixed Bag 1" width="160"><br><sub>이미지 출처: 프로젝트 [KayKit Mixed Bag 1](https://kaylousberg.itch.io/mixed-bag-1)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kaylousberg.itch.io/mixed-bag-1))</sub> | KayKit Mixed Bag 1 무료 티어: 라이브 요청 팩 50개 이상 중 로우폴리 16개 이상(OBJ/FBX/GLTF). EXTRA($3.99+)와 SOURCE($5.99+, .blend)는 유료이며 이 항목은 무료 팩만 다룹니다. 페이지에 CC0, 개인·상업 이용 가능, 출처 표기 불필요. 무수정 재판매·자기 작품 주장 금지. 생성형 AI 미사용. |
+| [KayKit Board Game Bits](https://kaylousberg.itch.io/board-game-bits)<br><img src="https://img.itch.zone/aW1nLzMzMzA2NzU0LnBuZw==/original/ZuwVin.png" alt="KayKit Board Game Bits" width="160"><br><sub>이미지 출처: 프로젝트 [KayKit Board Game Bits](https://kaylousberg.itch.io/board-game-bits)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kaylousberg.itch.io/board-game-bits))</sub> | KayKit 보드게임 무료 티어: 미플, 주사위, 동전, 토큰, 말 75개 이상(색 변형 포함 162). OBJ/FBX/GLTF. EXTRA($4.99+, 체스/카드)와 SOURCE($7.49+)는 유료이며 이 항목은 무료 팩만 다룹니다. 페이지에 CC0. 생성형 AI 미사용. |
+| [KayKit RPG Tools Bits](https://kaylousberg.itch.io/rpg-tools-bits)<br><img src="https://img.itch.zone/aW1nLzMzMzA2Nzk5LnBuZw==/original/uQKb0o.png" alt="KayKit RPG Tools Bits" width="160"><br><sub>이미지 출처: 프로젝트 [KayKit RPG Tools Bits](https://kaylousberg.itch.io/rpg-tools-bits)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kaylousberg.itch.io/rpg-tools-bits))</sub> | KayKit RPG 도구 무료 티어: 곡괭이, 망치, 랜턴, 모루, 수공구 45개 이상. OBJ/FBX/GLTF. 제작·생존용. EXTRA($4.99+, 낚시/자물쇠)와 SOURCE($7.49+)는 유료이며 이 항목은 무료 팩만 다룹니다. 페이지에 CC0. 생성형 AI 미사용. |
+| [KayKit Holiday Bits](https://kaylousberg.itch.io/holiday-bits)<br><img src="https://img.itch.zone/aW1nLzMzMzA2NzcwLnBuZw==/original/f3LJy5.png" alt="KayKit Holiday Bits" width="160"><br><sub>이미지 출처: 프로젝트 [KayKit Holiday Bits](https://kaylousberg.itch.io/holiday-bits)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kaylousberg.itch.io/holiday-bits))</sub> | KayKit 휴일 모델 무료 티어: 트리, 선물, 눈사람, 기차, 간식 55개 이상. OBJ/FBX/GLTF. EXTRA($4.99+, 진저브레드 플랫폼)와 SOURCE($7.49+)는 유료이며 이 항목은 무료 팩만 다룹니다. Kenney Holiday Kit와는 별개. 페이지에 CC0. 생성형 AI 미사용. |
+| [KayKit Block Bits](https://kaylousberg.itch.io/block-bits)<br><img src="https://img.itch.zone/aW1nLzMzMzA2NzUwLmpwZw==/original/We185U.jpg" alt="KayKit Block Bits" width="160"><br><sub>이미지 출처: 프로젝트 [KayKit Block Bits](https://kaylousberg.itch.io/block-bits)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kaylousberg.itch.io/block-bits))</sub> | KayKit 블록 지형 무료 티어: 큐브, 흙, 모래, 소품 32개 이상. OBJ/FBX/GLTF. 디오라마·채굴 프로토타입용. EXTRA($4.99+)와 SOURCE($7.49+)는 유료이며 이 항목은 무료 팩만 다룹니다. 페이지에 CC0. 생성형 AI 미사용. |
+| [KayKit Halloween Bits](https://kaylousberg.itch.io/halloween-bits)<br><img src="https://img.itch.zone/aW1nLzMzMzA2NzY3LmpwZw==/original/7hAQFT.jpg" alt="KayKit Halloween Bits" width="160"><br><sub>이미지 출처: 프로젝트 [KayKit Halloween Bits](https://kaylousberg.itch.io/halloween-bits)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kaylousberg.itch.io/halloween-bits))</sub> | KayKit 할로윈 묘지 무료 티어: 묘비, 울타리, 호박, 나무 60개 이상. OBJ/FBX/GLTF. EXTRA($3.95+, 사탕/미로)와 SOURCE($5.95+)는 유료이며 이 항목은 무료 팩만 다룹니다. 페이지에 CC0. 생성형 AI 미사용. |
+| [Tiny Platformer Forest Asset Pack](https://luizmelo.itch.io/tiny-platformer-forest-asset-pack)<br><img src="https://img.itch.zone/aW1nLzI1NTUxNzgucG5n/original/yhLjAD.png" alt="Tiny Platformer Forest Asset Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Tiny Platformer Forest Asset Pack](https://luizmelo.itch.io/tiny-platformer-forest-asset-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://luizmelo.itch.io/tiny-platformer-forest-asset-pack))</sub> | LuizMelo의 16x16 숲 플랫포머. 지면/배경 타일, 시차 3층, 소품 10개, 플레이어 대기/걷기/점프/낙하/피격, 적 3종. PNG, 플레이 가능한 데모 포함. 페이지에 CC0. 생성형 AI 미사용. |
+| [Tiny Platformer Hills Asset Pack](https://luizmelo.itch.io/tiny-platformer-hills-asset-pack)<br><img src="https://img.itch.zone/aW1nLzMwMjY5MTEucG5n/original/Y8EVDG.png" alt="Tiny Platformer Hills Asset Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Tiny Platformer Hills Asset Pack](https://luizmelo.itch.io/tiny-platformer-hills-asset-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://luizmelo.itch.io/tiny-platformer-hills-asset-pack))</sub> | LuizMelo의 16x16 언덕 플랫포머. 타일, 시차 4층, 소품 6개, 캐릭터 3명(대기/달리기/점프/낙하/피격/사망). PNG. 숲 팩과는 별개. 페이지에 CC0. 생성형 AI 미사용. |
+| [Huntress](https://luizmelo.itch.io/huntress)<br><img src="https://img.itch.zone/aW1nLzQ0NjU3NDcuZ2lm/original/fYonQN.gif" alt="Huntress" width="160"><br><sub>이미지 출처: 프로젝트 [Huntress](https://luizmelo.itch.io/huntress)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://luizmelo.itch.io/huntress))</sub> | LuizMelo의 2D 헌트리스. 대기, 달리기, 점프, 낙하, 공격 3종, 피격, 사망. 페이지에 개인·상업 모두 CC0. 생성형 AI 미사용. |
+| [Evil Wizard](https://luizmelo.itch.io/evil-wizard)<br><img src="https://img.itch.zone/aW1nLzQxMjk4MDcuZ2lm/original/%2BiUaGa.gif" alt="Evil Wizard" width="160"><br><sub>이미지 출처: 프로젝트 [Evil Wizard](https://luizmelo.itch.io/evil-wizard)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://luizmelo.itch.io/evil-wizard))</sub> | LuizMelo의 2D 사악한 마법사. 대기, 이동, 공격, 피격, 사망. 페이지에 개인·상업 모두 CC0. 생성형 AI 미사용. |
+| [Pulse Pixel Platformer Pack](https://edfaygo.itch.io/pulse-pixel-platformer-pack)<br><img src="https://img.itch.zone/aW1nLzMwMDMxOTk2LnBuZw==/original/Lr0Huh.png" alt="Pulse Pixel Platformer Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Pulse Pixel Platformer Pack](https://edfaygo.itch.io/pulse-pixel-platformer-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://edfaygo.itch.io/pulse-pixel-platformer-pack))</sub> | 손그림 16x16 플랫포머 스타터. 지형 타일 18, 플레이어 7프레임, 슬라임, 동전/보석/하트, 표지판, 깃발, 나무. 시트와 개별 PNG. 본문에 CC0 license라고 적혀 있습니다. 생성형 AI 미사용. |
 
 </details>
 
@@ -224,12 +240,13 @@
 | [Tiny Texture Pack 1](https://screamingbrainstudios.itch.io/tiny-texture-pack)<br><img src="https://img.itch.zone/aW1nLzU4OTc4NDMucG5n/original/N5PRcr.png" alt="Tiny Texture Pack 1" width="160"><br><sub>이미지 출처: 프로젝트 [Tiny Texture Pack 1](https://screamingbrainstudios.itch.io/tiny-texture-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://screamingbrainstudios.itch.io/tiny-texture-pack))</sub> | Screaming Brain Studios의 초소형 저해상도 심리스 텍스처. 레트로 3D·픽셀풍 재질용. CC0/퍼블릭 도메인. |
 
 <details>
-<summary>나머지 2개 펼치기</summary>
+<summary>나머지 3개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
 | [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)<br><img src="https://img.itch.zone/aW1nLzc4NjgyMDcucG5n/original/D8nZsP.png" alt="Tiny Texture Pack 2" width="160"><br><sub>이미지 출처: 프로젝트 [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://screamingbrainstudios.itch.io/tiny-texture-pack-2))</sub> | Screaming Brain Studios의 추가 초소형 저해상도 게임 텍스처 480장. CC0/퍼블릭 도메인. |
 | [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)<br><img src="https://img.itch.zone/aW1nLzI4NDI3NTU1LnBuZw==/original/nyCdUT.png" alt="300+ CC0 Low-Res Textures" width="160"><br><sub>이미지 출처: 프로젝트 [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://luke100000.itch.io/textures))</sub> | Luke100000의 픽셀풍 PBR(32/64px). ambientCG, Poly Haven, cgbookcase 기반. 알베도, 노멀, AO, 거칠기, 메탈릭 맵 포함. |
+| [Kenney Pattern Pack](https://kenney.nl/assets/pattern-pack)<br><img src="https://kenney.nl/media/pages/assets/pattern-pack/3b80483303-1677484337/preview.png" alt="Kenney Pattern Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Pattern Pack](https://kenney.nl/assets/pattern-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/pattern-pack))</sub> | VFX, UI 채움, 프로토타입용 256x256 심리스 흑백 패턴 80장. 기존 Pattern Pack Extra와는 다른 팩입니다. 팩 페이지에 CC0 License라고 적혀 있습니다. |
 
 </details>
 
@@ -351,10 +368,21 @@
 | [PhysaliaStudio/Flexi](https://github.com/PhysaliaStudio/Flexi)<br><img src="https://raw.githubusercontent.com/wiki/PhysaliaStudio/Flexi/images/flexi-scope.png" alt="PhysaliaStudio/Flexi" width="160"><br><sub>이미지 출처: 프로젝트 [PhysaliaStudio/Flexi](https://github.com/PhysaliaStudio/Flexi)</sub><br><sub>GitHub ★ 245</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/PhysaliaStudio/Flexi))</sub> | 스킬과 효과용 노드 그래프 에디터를 제공하는 Unity 게임플레이 스킬 프레임워크입니다. |
 | [Relintai/entity_spell_system](https://github.com/Relintai/entity_spell_system)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://github.com/Relintai/entity_spell_system)<br><sub>참고 목록 [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot)</sub><br><sub>GitHub ★ 202</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/Relintai/entity_spell_system))</sub> | 복잡한 RPG의 엔티티, 주문, 오라, 능력치를 다루는 C++ Godot 모듈로 선택적으로 멀티플레이도 지원합니다. |
 | [panthavma/castagne](https://github.com/panthavma/castagne)<br><img src="https://castagneengine.com/games/kronian-titans/clip.gif" alt="panthavma/castagne" width="160"><br><sub>이미지 출처: 프로젝트 [panthavma/castagne](https://castagneengine.com/)</sub><br><sub>GitHub ★ 156</sub> | 상업적 이용 가능; 배포 시 해당 파일의 수정 소스 공개<br><sub>([MPL-2.0](https://github.com/panthavma/castagne))</sub> | 자체 캐릭터 스크립트와 프레임 데이터 도구를 갖춘 Godot 격투 게임 엔진·툴킷입니다. |
+| [strayTrain/SimpleGameplayAbilitySystem](https://github.com/strayTrain/SimpleGameplayAbilitySystem)<br><img src="https://straytrain.github.io/SimpleGameplayAbilitySystem/images/index_1.png" alt="strayTrain/SimpleGameplayAbilitySystem" width="160"><br><sub>이미지 출처: 프로젝트 [strayTrain/SimpleGameplayAbilitySystem](https://straytrain.github.io/SimpleGameplayAbilitySystem/)</sub><br><sub>GitHub ★ 101</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/strayTrain/SimpleGameplayAbilitySystem))</sub> | Unreal Engine 5 플러그인. 블루프린트 우선의 Epic GAS 대안. 예측 능력, 복제 속성, 모디파이어, 이벤트. GitHub API SPDX는 MIT, LICENSE 파일도 MIT. 2026-12-09 기준 별 101개. |
 | [Leafwing-Studios/leafwing_abilities](https://github.com/Leafwing-Studios/leafwing_abilities)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://github.com/Leafwing-Studios/leafwing_abilities)<br><sub>GitHub ★ 86</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT OR Apache-2.0](https://github.com/Leafwing-Studios/leafwing_abilities))</sub> | 입력 액션에 연결된 재사용 대기시간, 충전 횟수, 자원 풀을 관리하는 Bevy 스킬 시스템입니다. |
 | [OctoD/godot-gameplay-abilities](https://github.com/OctoD/godot-gameplay-abilities)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://github.com/OctoD/godot-gameplay-abilities)<br><sub>GitHub ★ 79</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/OctoD/godot-gameplay-abilities))</sub> | 스킬, 속성, 효과, 재사용 대기시간을 제공하는 Godot 게임플레이 스킬 시스템입니다. |
 | [homemech/unity-pattern-combo](https://github.com/homemech/unity-pattern-combo)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://github.com/homemech/unity-pattern-combo)<br><sub>GitHub ★ 68</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/homemech/unity-pattern-combo))</sub> | 커맨드 패턴으로 액션·격투 게임 콤보 시스템을 만드는 Unity 예제입니다. |
+
+<details>
+<summary>나머지 2개 펼치기</summary>
+
+| 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
+| --- | --- | --- |
+| [LiGameAcademy/godot_ability_system](https://github.com/LiGameAcademy/godot_ability_system)<br>[원본에서 보기](https://github.com/LiGameAcademy/godot_ability_system)<br><sub>GitHub ★ 28</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/LiGameAcademy/godot_ability_system))</sub> | Godot 4.5+ 게임플레이 능력 플러그인. 데이터 기반 능력·속성·상태·효과·태그·큐, 행동 트리와 예제 씬. GitHub API SPDX는 MIT, LICENSE 파일도 MIT. 2026-12-09 기준 별 28개. |
 | [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)<br><img src="https://raw.githubusercontent.com/jammyfu/open-game-skills/main/docs/showcase/punchbox-fighter-finisher-flame.gif" alt="jammyfu/open-game-skills" width="160"><br><sub>이미지 출처: 프로젝트 [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)</sub><br><sub>GitHub ★ 13</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/jammyfu/open-game-skills))</sub> | 코딩 에이전트로 게임을 만들기 위한 스킬 모음입니다. 조작감, 전투, 카메라, 엔진 어댑터와 실행 가능한 예제를 제공합니다. |
+
+</details>
+
 
 ## 애니메이션과 모션 캡처
 

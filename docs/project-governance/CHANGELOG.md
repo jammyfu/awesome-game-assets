@@ -1,5 +1,11 @@
 # CHANGELOG.md
 
+## 2026-12-09（日更目录采集）
+
+- 新增 19 条已核验素材，清单共 431 条、仍为 15 类五语表格。
+- Kenney 节日/鱼类/图案/科幻 RTS/方块角色/农场平台扩展，KayKit 其余 Bits 免费档，LuizMelo 平台与角色包，Pulse 手绘平台包，以及两条 MIT 技能系统。
+- 不改、不关、不合 PR #14 与 PR #10。
+
 ## 2026-12-07（合入 current main，使 PR #11 可合并）
 
 - 将 main `ff0e918`（353 条，已合 PR #12 / #13）合并进 `cursor/catalog-expansion-9e11`，解决冲突后保持单一既有 PR。
