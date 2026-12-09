@@ -467,7 +467,26 @@
     "kenney-music-jingles": "클리어·게임 오버·승리·타이틀용 짧은 Kenney 징글.",
     "kenney-voiceover-fighter": "라운드 시작·KO·콤보 콜용 Kenney 격투 아나운서 보이스.",
     "chiptone": "SFBGames의 HTML5/데스크톱 8비트 효과음 생성기. 만든 소리는 CC0이며 상업 게임을 포함한 어떤 용도로도 쓸 수 있습니다.",
-    "quaternius-ual-2": "근접 콤보·파쿠르·농사·낚시·좀비 보행 등 추가 휴머노이드 클립 130개 이상. Unity/Unreal/Godot용. 무료 일부는 CC0, 전체 세트는 유료입니다."
+    "quaternius-ual-2": "근접 콤보·파쿠르·농사·낚시·좀비 보행 등 추가 휴머노이드 클립 130개 이상. Unity/Unreal/Godot용. 무료 일부는 CC0, 전체 세트는 유료입니다.",
+    "kenney-holiday-kit": "애니메이션이 있는 로우폴리 휴일 모델 100개(오두막, 나무, 선물, 눈). 2020-10-03 공개, 2.0은 2024-12-11. 팩 페이지에 CC0 License라고 적혀 있습니다.",
+    "kenney-fish-pack": "측면 아쿠아리움·수영 게임용 2D 물고기, 뼈, 수초 120개. 2017-11-28 공개, 2.0은 2025-05-14. 팩 페이지에 CC0 License라고 적혀 있습니다.",
+    "kenney-pattern-pack": "VFX, UI 채움, 프로토타입용 256x256 심리스 흑백 패턴 80장. 기존 Pattern Pack Extra와는 다른 팩입니다. 팩 페이지에 CC0 License라고 적혀 있습니다.",
+    "kenney-sci-fi-rts": "미래 기지 맵용 탑다운 SF RTS 타일·건물·유닛 120개. 2016-11-30 공개. 팩 페이지에 CC0 License라고 적혀 있습니다.",
+    "kenney-blocky-characters": "애니메이션이 있는 블록형 3D 캐릭터 20개(사람, 로봇, 생물). 2016-05-05 공개, 2.0은 2025-06-10. 팩 페이지에 CC0 License라고 적혀 있습니다.",
+    "kenney-pixel-platformer-farm": "기존 Kenney Pixel Platformer를 확장하는 18x18 농장 타일·작물·온실·소품 110개. 2022-10-05 공개. 팩 페이지에 CC0 License라고 적혀 있습니다.",
+    "kaykit-mixed-bag-1": "KayKit Mixed Bag 1 무료 티어: 라이브 요청 팩 50개 이상 중 로우폴리 16개 이상(OBJ/FBX/GLTF). EXTRA($3.99+)와 SOURCE($5.99+, .blend)는 유료이며 이 항목은 무료 팩만 다룹니다. 페이지에 CC0, 개인·상업 이용 가능, 출처 표기 불필요. 무수정 재판매·자기 작품 주장 금지. 생성형 AI 미사용.",
+    "kaykit-board-game-bits": "KayKit 보드게임 무료 티어: 미플, 주사위, 동전, 토큰, 말 75개 이상(색 변형 포함 162). OBJ/FBX/GLTF. EXTRA($4.99+, 체스/카드)와 SOURCE($7.49+)는 유료이며 이 항목은 무료 팩만 다룹니다. 페이지에 CC0. 생성형 AI 미사용.",
+    "kaykit-rpg-tools-bits": "KayKit RPG 도구 무료 티어: 곡괭이, 망치, 랜턴, 모루, 수공구 45개 이상. OBJ/FBX/GLTF. 제작·생존용. EXTRA($4.99+, 낚시/자물쇠)와 SOURCE($7.49+)는 유료이며 이 항목은 무료 팩만 다룹니다. 페이지에 CC0. 생성형 AI 미사용.",
+    "kaykit-holiday-bits": "KayKit 휴일 모델 무료 티어: 트리, 선물, 눈사람, 기차, 간식 55개 이상. OBJ/FBX/GLTF. EXTRA($4.99+, 진저브레드 플랫폼)와 SOURCE($7.49+)는 유료이며 이 항목은 무료 팩만 다룹니다. Kenney Holiday Kit와는 별개. 페이지에 CC0. 생성형 AI 미사용.",
+    "kaykit-block-bits": "KayKit 블록 지형 무료 티어: 큐브, 흙, 모래, 소품 32개 이상. OBJ/FBX/GLTF. 디오라마·채굴 프로토타입용. EXTRA($4.99+)와 SOURCE($7.49+)는 유료이며 이 항목은 무료 팩만 다룹니다. 페이지에 CC0. 생성형 AI 미사용.",
+    "kaykit-halloween-bits": "KayKit 할로윈 묘지 무료 티어: 묘비, 울타리, 호박, 나무 60개 이상. OBJ/FBX/GLTF. EXTRA($3.95+, 사탕/미로)와 SOURCE($5.95+)는 유료이며 이 항목은 무료 팩만 다룹니다. 페이지에 CC0. 생성형 AI 미사용.",
+    "luizmelo-tiny-platformer-forest": "LuizMelo의 16x16 숲 플랫포머. 지면/배경 타일, 시차 3층, 소품 10개, 플레이어 대기/걷기/점프/낙하/피격, 적 3종. PNG, 플레이 가능한 데모 포함. 페이지에 CC0. 생성형 AI 미사용.",
+    "luizmelo-tiny-platformer-hills": "LuizMelo의 16x16 언덕 플랫포머. 타일, 시차 4층, 소품 6개, 캐릭터 3명(대기/달리기/점프/낙하/피격/사망). PNG. 숲 팩과는 별개. 페이지에 CC0. 생성형 AI 미사용.",
+    "luizmelo-huntress": "LuizMelo의 2D 헌트리스. 대기, 달리기, 점프, 낙하, 공격 3종, 피격, 사망. 페이지에 개인·상업 모두 CC0. 생성형 AI 미사용.",
+    "luizmelo-evil-wizard": "LuizMelo의 2D 사악한 마법사. 대기, 이동, 공격, 피격, 사망. 페이지에 개인·상업 모두 CC0. 생성형 AI 미사용.",
+    "pulse-pixel-platformer": "손그림 16x16 플랫포머 스타터. 지형 타일 18, 플레이어 7프레임, 슬라임, 동전/보석/하트, 표지판, 깃발, 나무. 시트와 개별 PNG. 본문에 CC0 license라고 적혀 있습니다. 생성형 AI 미사용.",
+    "ligame-godot-ability-system": "Godot 4.5+ 게임플레이 능력 플러그인. 데이터 기반 능력·속성·상태·효과·태그·큐, 행동 트리와 예제 씬. GitHub API SPDX는 MIT, LICENSE 파일도 MIT. 2026-12-09 기준 별 28개.",
+    "simple-gas": "Unreal Engine 5 플러그인. 블루프린트 우선의 Epic GAS 대안. 예측 능력, 복제 속성, 모디파이어, 이벤트. GitHub API SPDX는 MIT, LICENSE 파일도 MIT. 2026-12-09 기준 별 101개."
   },
   "license_summaries": {
     "CC0-1.0": "상업적 이용·수정 가능, 출처 표기 불필요",
@@ -536,5 +555,5 @@
     "pixabay-sfx": "자동 검사에 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다.",
     "blender": "자동 검사에 공식 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다."
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "a515a49cf8e0f5d81f57586ba92344f6a65cf42656aa748945f7653d68eb8252"
 }

@@ -1,6 +1,6 @@
 {
   "verified_on": "2026-11-12",
-  "additions_verified_on": "2026-12-07",
+  "additions_verified_on": "2026-12-09",
   "categories": [
     {
       "id": "models",
@@ -10847,6 +10847,518 @@
         "source": "https://quaternius.com/packs/universalanimationlibrary2.html"
       },
       "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-holiday-kit",
+      "category": "models",
+      "name": "Kenney Holiday Kit",
+      "url": "https://kenney.nl/assets/holiday-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/holiday-kit",
+      "en": "100 animated low-poly holiday models (cabins, trees, gifts, snow); released 2020-10-03, last update 2.0 on 2024-12-11. Pack page shows CC0 License.",
+      "zh": "100 个带动画的低多边形节日模型（木屋、树、礼物、雪景）；2020-10-03 发布，2.0 更新于 2024-12-11。素材页写明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/holiday-kit/2e8f59c1ab-1733923964/sample.png",
+        "source": "https://kenney.nl/assets/holiday-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-09",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/holiday-kit"
+      }
+    },
+    {
+      "id": "kenney-fish-pack",
+      "category": "models",
+      "name": "Kenney Fish Pack",
+      "url": "https://kenney.nl/assets/fish-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/fish-pack",
+      "en": "120 2D fish, bones and underwater plants for side-view aquarium or swim games; released 2017-11-28, last update 2.0 on 2025-05-14. Pack page shows CC0 License.",
+      "zh": "120 张 2D 鱼类、鱼骨与水草，适合侧视水族或游泳游戏；2017-11-28 发布，2.0 更新于 2025-05-14。素材页写明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/fish-pack/d45432eddb-1747237954/sample.png",
+        "source": "https://kenney.nl/assets/fish-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-09",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/fish-pack"
+      }
+    },
+    {
+      "id": "kenney-pattern-pack",
+      "category": "textures",
+      "name": "Kenney Pattern Pack",
+      "url": "https://kenney.nl/assets/pattern-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/pattern-pack",
+      "en": "80 seamless 256x256 black-and-white patterns for VFX, UI fills and prototype textures; distinct from Kenney Pattern Pack Extra. Pack page shows CC0 License.",
+      "zh": "80 张 256x256 无缝黑白图案，适合特效、界面填充与原型贴图；有别于已收录的 Pattern Pack Extra。素材页写明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/pattern-pack/3b80483303-1677484337/preview.png",
+        "source": "https://kenney.nl/assets/pattern-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-09",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/pattern-pack"
+      }
+    },
+    {
+      "id": "kenney-sci-fi-rts",
+      "category": "models",
+      "name": "Kenney Sci-Fi RTS",
+      "url": "https://kenney.nl/assets/sci-fi-rts",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/sci-fi-rts",
+      "en": "120 top-down sci-fi RTS tiles, buildings and units for future-base maps; released 2016-11-30. Pack page shows CC0 License.",
+      "zh": "120 张俯视科幻 RTS 图块、建筑与单位，适合未来基地地图；2016-11-30 发布。素材页写明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/sci-fi-rts/f4e82fcedc-1677693646/sample.png",
+        "source": "https://kenney.nl/assets/sci-fi-rts",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-09",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/sci-fi-rts"
+      }
+    },
+    {
+      "id": "kenney-blocky-characters",
+      "category": "models",
+      "name": "Kenney Blocky Characters",
+      "url": "https://kenney.nl/assets/blocky-characters",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/blocky-characters",
+      "en": "20 animated blocky 3D characters (humans, robots, creatures); released 2016-05-05, last update 2.0 on 2025-06-10. Pack page shows CC0 License.",
+      "zh": "20 个带动画的方块风 3D 角色（人类、机器人、生物）；2016-05-05 发布，2.0 更新于 2025-06-10。素材页写明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/blocky-characters/4ace046751-1749547441/preview.png",
+        "source": "https://kenney.nl/assets/blocky-characters",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-09",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/blocky-characters"
+      }
+    },
+    {
+      "id": "kenney-pixel-platformer-farm",
+      "category": "models",
+      "name": "Kenney Pixel Platformer Farm Expansion",
+      "url": "https://kenney.nl/assets/pixel-platformer-farm-expansion",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/pixel-platformer-farm-expansion",
+      "en": "110 18x18 farm tiles, crops, greenhouse and props that extend the existing Kenney Pixel Platformer pack; released 2022-10-05. Pack page shows CC0 License.",
+      "zh": "110 张 18x18 农场图块、作物、温室与道具，用于扩展已收录的 Kenney Pixel Platformer；2022-10-05 发布。素材页写明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/pixel-platformer-farm-expansion/774e7e43c1-1668789788/sample.png",
+        "source": "https://kenney.nl/assets/pixel-platformer-farm-expansion",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-09",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/pixel-platformer-farm-expansion"
+      }
+    },
+    {
+      "id": "kaykit-mixed-bag-1",
+      "category": "models",
+      "name": "KayKit Mixed Bag 1",
+      "url": "https://kaylousberg.itch.io/mixed-bag-1",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/mixed-bag-1",
+      "en": "Free KayKit Mixed Bag 1: 16+ low-poly stream-request models (OBJ/FBX/GLTF) from a 50+ model pack. Extra ($3.99+) and SOURCE ($5.99+, .blend) are paid; this row covers the free pack only. Page lists CC0, personal and commercial use, no attribution required; do not resell unmodified copies or claim as your own. No generative AI.",
+      "zh": "KayKit Mixed Bag 1 免费档：50+ 直播点播模型包中的 16+ 低多边形模型（OBJ/FBX/GLTF）。EXTRA（$3.99 起）与 SOURCE（$5.99 起，.blend）为付费档；本条只收录免费包。页面写明 CC0，可个人与商用、免署名；不得原样转售或据为己有。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1hZ2UvNTAwMjI4NC8yOTk0NjgzNS5wbmc=/original/7Ooazg.png",
+        "source": "https://kaylousberg.itch.io/mixed-bag-1",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official itch pack screenshot of free vs Extra models; cover art is a title card, not a pack shot. URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-09",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/mixed-bag-1"
+      }
+    },
+    {
+      "id": "kaykit-board-game-bits",
+      "category": "models",
+      "name": "KayKit Board Game Bits",
+      "url": "https://kaylousberg.itch.io/board-game-bits",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/board-game-bits",
+      "en": "Free KayKit board-game pieces: 75+ low-poly meeples, dice, coins, tokens and figures (162 including recolours) in OBJ/FBX/GLTF. Extra ($4.99+, chess/cards) and SOURCE ($7.49+) are paid; this row covers the free pack only. Page lists CC0. No generative AI.",
+      "zh": "KayKit 桌游配件免费档：75+ 低多边形米宝、骰子、硬币、标记与棋子（含换色共 162），OBJ/FBX/GLTF。EXTRA（$4.99 起，含国际象棋与扑克牌）与 SOURCE（$7.49 起）为付费档；本条只收录免费包。页面写明 CC0。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzA2NzU0LnBuZw==/original/ZuwVin.png",
+        "source": "https://kaylousberg.itch.io/board-game-bits",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-09",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/board-game-bits"
+      }
+    },
+    {
+      "id": "kaykit-rpg-tools-bits",
+      "category": "models",
+      "name": "KayKit RPG Tools Bits",
+      "url": "https://kaylousberg.itch.io/rpg-tools-bits",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/rpg-tools-bits",
+      "en": "Free KayKit RPG tools: 45+ low-poly pickaxes, hammers, lanterns, anvils and hand tools in OBJ/FBX/GLTF for crafting or survival. Extra ($4.99+, fishing/lockpicking) and SOURCE ($7.49+) are paid; this row covers the free pack only. Page lists CC0. No generative AI.",
+      "zh": "KayKit RPG 工具免费档：45+ 低多边形镐、锤、灯笼、铁砧与手工具，OBJ/FBX/GLTF，适合采集或生存。EXTRA（$4.99 起，钓鱼/开锁）与 SOURCE（$7.49 起）为付费档；本条只收录免费包。页面写明 CC0。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzA2Nzk5LnBuZw==/original/uQKb0o.png",
+        "source": "https://kaylousberg.itch.io/rpg-tools-bits",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-09",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/rpg-tools-bits"
+      }
+    },
+    {
+      "id": "kaykit-holiday-bits",
+      "category": "models",
+      "name": "KayKit Holiday Bits",
+      "url": "https://kaylousberg.itch.io/holiday-bits",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/holiday-bits",
+      "en": "Free KayKit holiday models: 55+ low-poly tree, gifts, snowman, train and snacks in OBJ/FBX/GLTF. Extra ($4.99+, gingerbread platforms) and SOURCE ($7.49+) are paid; this row covers the free pack only. Distinct from Kenney Holiday Kit. Page lists CC0. No generative AI.",
+      "zh": "KayKit 节日模型免费档：55+ 低多边形圣诞树、礼物、雪人、火车与点心，OBJ/FBX/GLTF。EXTRA（$4.99 起，姜饼平台）与 SOURCE（$7.49 起）为付费档；本条只收录免费包。有别于 Kenney Holiday Kit。页面写明 CC0。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzA2NzcwLnBuZw==/original/f3LJy5.png",
+        "source": "https://kaylousberg.itch.io/holiday-bits",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-09",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/holiday-bits"
+      }
+    },
+    {
+      "id": "kaykit-block-bits",
+      "category": "models",
+      "name": "KayKit Block Bits",
+      "url": "https://kaylousberg.itch.io/block-bits",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/block-bits",
+      "en": "Free KayKit blocky terrain: 32+ low-poly cubes, dirt, sand and props in OBJ/FBX/GLTF for dioramas or mining prototypes. Extra ($4.99+) and SOURCE ($7.49+) are paid; this row covers the free pack only. Page lists CC0. No generative AI.",
+      "zh": "KayKit 方块地形免费档：32+ 低多边形方块、泥土、沙子与道具，OBJ/FBX/GLTF，适合微缩场景或挖矿原型。EXTRA（$4.99 起）与 SOURCE（$7.49 起）为付费档；本条只收录免费包。页面写明 CC0。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzA2NzUwLmpwZw==/original/We185U.jpg",
+        "source": "https://kaylousberg.itch.io/block-bits",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-09",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/block-bits"
+      }
+    },
+    {
+      "id": "kaykit-halloween-bits",
+      "category": "models",
+      "name": "KayKit Halloween Bits",
+      "url": "https://kaylousberg.itch.io/halloween-bits",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kaylousberg.itch.io/halloween-bits",
+      "en": "Free KayKit Halloween graveyard: 60+ low-poly tombs, fences, pumpkins and trees in OBJ/FBX/GLTF. Extra ($3.95+, candy/maze) and SOURCE ($5.95+) are paid; this row covers the free pack only. Page lists CC0. No generative AI.",
+      "zh": "KayKit 万圣节墓地免费档：60+ 低多边形墓碑、围栏、南瓜与树木，OBJ/FBX/GLTF。EXTRA（$3.95 起，糖果/迷宫）与 SOURCE（$5.95 起）为付费档；本条只收录免费包。页面写明 CC0。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzA2NzY3LmpwZw==/original/7hAQFT.jpg",
+        "source": "https://kaylousberg.itch.io/halloween-bits",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-09",
+        "status": "no_comparable_metric",
+        "source": "https://kaylousberg.itch.io/halloween-bits"
+      }
+    },
+    {
+      "id": "luizmelo-tiny-platformer-forest",
+      "category": "models",
+      "name": "Tiny Platformer Forest Asset Pack",
+      "url": "https://luizmelo.itch.io/tiny-platformer-forest-asset-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/tiny-platformer-forest-asset-pack",
+      "en": "LuizMelo 16x16 forest platformer: ground/background tiles, 3 parallax layers, 10 props, player idle/walk/jump/fall/hit and three enemies. PNG plus playable demo. Page lists CC0. No generative AI.",
+      "zh": "LuizMelo 的 16x16 森林平台套件：地面与背景图块、3 层视差、10 件场景道具、主角待机/走/跳/下落/受击及三只敌人。PNG，附可玩演示。页面写明 CC0。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI1NTUxNzgucG5n/original/yhLjAD.png",
+        "source": "https://luizmelo.itch.io/tiny-platformer-forest-asset-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-09",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/tiny-platformer-forest-asset-pack"
+      }
+    },
+    {
+      "id": "luizmelo-tiny-platformer-hills",
+      "category": "models",
+      "name": "Tiny Platformer Hills Asset Pack",
+      "url": "https://luizmelo.itch.io/tiny-platformer-hills-asset-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/tiny-platformer-hills-asset-pack",
+      "en": "LuizMelo 16x16 hills platformer: tiles, 4 parallax layers, 6 props and three characters with idle/run/jump/fall/hit/death. PNG. Distinct from the Forest pack. Page lists CC0. No generative AI.",
+      "zh": "LuizMelo 的 16x16 丘陵平台套件：图块、4 层视差、6 件道具及三名角色（待机/跑/跳/下落/受击/死亡）。PNG。有别于森林包。页面写明 CC0。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMwMjY5MTEucG5n/original/Y8EVDG.png",
+        "source": "https://luizmelo.itch.io/tiny-platformer-hills-asset-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-09",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/tiny-platformer-hills-asset-pack"
+      }
+    },
+    {
+      "id": "luizmelo-huntress",
+      "category": "models",
+      "name": "Huntress",
+      "url": "https://luizmelo.itch.io/huntress",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/huntress",
+      "en": "LuizMelo 2D huntress sprites: idle, run, jump, fall, three attacks, hit and death. Page lists CC0 for personal and commercial use. No generative AI.",
+      "zh": "LuizMelo 的 2D 女猎手精灵图：待机、跑、跳、下落、三套攻击、受击与死亡。页面写明 CC0，可用于个人与商用。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzQ0NjU3NDcuZ2lm/original/fYonQN.gif",
+        "source": "https://luizmelo.itch.io/huntress",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-09",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/huntress"
+      }
+    },
+    {
+      "id": "luizmelo-evil-wizard",
+      "category": "models",
+      "name": "Evil Wizard",
+      "url": "https://luizmelo.itch.io/evil-wizard",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/evil-wizard",
+      "en": "LuizMelo 2D evil-wizard sprites: idle, move, attack, hit and death. Page lists CC0 for personal and commercial use. No generative AI.",
+      "zh": "LuizMelo 的 2D 邪巫师精灵图：待机、移动、攻击、受击与死亡。页面写明 CC0，可用于个人与商用。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzQxMjk4MDcuZ2lm/original/%2BiUaGa.gif",
+        "source": "https://luizmelo.itch.io/evil-wizard",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-09",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/evil-wizard"
+      }
+    },
+    {
+      "id": "pulse-pixel-platformer",
+      "category": "models",
+      "name": "Pulse Pixel Platformer Pack",
+      "url": "https://edfaygo.itch.io/pulse-pixel-platformer-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://edfaygo.itch.io/pulse-pixel-platformer-pack",
+      "en": "Hand-drawn 16x16 platformer starter: 18 terrain tiles, 7-frame player, slime, coin/gem/heart, sign, flag and tree; sprite sheets plus individual PNGs. Page text states CC0 license. No generative AI.",
+      "zh": "手绘 16x16 平台入门包：18 张地形图块、7 帧主角、史莱姆、金币/宝石/心、路牌、旗帜与树；含图集与单张 PNG。页面正文写明 CC0 license。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMwMDMxOTk2LnBuZw==/original/Lr0Huh.png",
+        "source": "https://edfaygo.itch.io/pulse-pixel-platformer-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-09",
+        "status": "no_comparable_metric",
+        "source": "https://edfaygo.itch.io/pulse-pixel-platformer-pack"
+      }
+    },
+    {
+      "id": "ligame-godot-ability-system",
+      "category": "abilities",
+      "name": "LiGameAcademy/godot_ability_system",
+      "url": "https://github.com/LiGameAcademy/godot_ability_system",
+      "license": "MIT",
+      "license_zh": "MIT",
+      "license_source": "https://github.com/LiGameAcademy/godot_ability_system",
+      "en": "Godot 4.5+ gameplay ability plugin: data-driven abilities, attributes, statuses, effects, tags and cues with behavior-tree logic and example scenes. GitHub API SPDX MIT; LICENSE file MIT. 28 stars observed 2026-12-09.",
+      "zh": "Godot 4.5+ 技能插件：数据驱动的技能、属性、状态、效果、标签与表现提示，行为树逻辑，附示例场景。GitHub API SPDX 为 MIT，LICENSE 文件为 MIT。2026-12-09 观察 28 星。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/LiGameAcademy/godot_ability_system/main/docs/gameplay_ability_system.png",
+        "source": "https://github.com/LiGameAcademy/godot_ability_system",
+        "kind": "preview",
+        "display_status": "source_only",
+        "checked_on": "2026-12-09",
+        "provenance": "Official README/docs inspected 2026-12-09. Only an architecture flowchart is present, not a gameplay screenshot; row is labelled source-only instead of showing a stand-in. Display is a hotlinked reference, not a license grant.",
+        "review_note": "README and docs have an architecture diagram only; no usable gameplay preview found."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 28,
+        "source": "https://github.com/LiGameAcademy/godot_ability_system",
+        "observed_at": "2026-12-09T12:00:00+08:00"
+      }
+    },
+    {
+      "id": "simple-gas",
+      "category": "abilities",
+      "name": "strayTrain/SimpleGameplayAbilitySystem",
+      "url": "https://github.com/strayTrain/SimpleGameplayAbilitySystem",
+      "license": "MIT",
+      "license_zh": "MIT",
+      "license_source": "https://github.com/strayTrain/SimpleGameplayAbilitySystem",
+      "en": "Unreal Engine 5 plugin: Blueprint-first alternative to Epic GAS with predicted abilities, replicated attributes, modifiers and events. GitHub API SPDX MIT; LICENSE file MIT. 101 stars observed 2026-12-09.",
+      "zh": "Unreal Engine 5 插件：以蓝图为主的 Epic GAS 替代方案，含预测技能、复制属性、修正器与事件。GitHub API SPDX 为 MIT，LICENSE 文件为 MIT。2026-12-09 观察 101 星。",
+      "image": {
+        "type": "original",
+        "src": "https://straytrain.github.io/SimpleGameplayAbilitySystem/images/index_1.png",
+        "source": "https://straytrain.github.io/SimpleGameplayAbilitySystem/",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-09",
+        "provenance": "Official SimpleGAS documentation screenshot of ability activation in Blueprint; URL and image bytes reviewed 2026-12-09. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 101,
+        "source": "https://github.com/strayTrain/SimpleGameplayAbilitySystem",
+        "observed_at": "2026-12-09T12:00:00+08:00"
+      }
     }
   ],
   "credits": [

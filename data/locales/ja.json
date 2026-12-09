@@ -467,7 +467,26 @@
     "kenney-music-jingles": "クリア、ゲームオーバー、勝利、タイトル用の短い Kenney ジングル。",
     "kenney-voiceover-fighter": "ラウンド開始、KO、コンボコール向けの Kenney 格闘アナウンス音声。",
     "chiptone": "SFBGames の HTML5／デスクトップ 8-bit 効果音ジェネレーター。作成した音は CC0 で、商用ゲームを含む任意用途に利用可。",
-    "quaternius-ual-2": "近接コンボ、パルクール、農作業、釣り、ゾンビ歩行など追加ヒューマノイドクリップ 130 以上。Unity／Unreal／Godot 向け。無料分は CC0、全セットは有料。"
+    "quaternius-ual-2": "近接コンボ、パルクール、農作業、釣り、ゾンビ歩行など追加ヒューマノイドクリップ 130 以上。Unity／Unreal／Godot 向け。無料分は CC0、全セットは有料。",
+    "kenney-holiday-kit": "アニメ付きローポリの休日モデル 100 点（小屋、木、贈り物、雪）。2020-10-03 公開、2.0 は 2024-12-11。パックページに CC0 License と明記。",
+    "kenney-fish-pack": "横スクロールの水中ゲーム向け 2D の魚、骨、水草 120 点。2017-11-28 公開、2.0 は 2025-05-14。パックページに CC0 License と明記。",
+    "kenney-pattern-pack": "VFX、UI 塗り、プロトタイプ用の 256x256 シームレス白黒パターン 80 枚。既存の Pattern Pack Extra とは別。パックページに CC0 License と明記。",
+    "kenney-sci-fi-rts": "未来基地マップ向けのトップダウン SF RTS タイル、建物、ユニット 120 点。2016-11-30 公開。パックページに CC0 License と明記。",
+    "kenney-blocky-characters": "アニメ付きのブロック風 3D キャラ 20 体（人、ロボット、クリーチャー）。2016-05-05 公開、2.0 は 2025-06-10。パックページに CC0 License と明記。",
+    "kenney-pixel-platformer-farm": "既存 Kenney Pixel Platformer を拡張する 18x18 の農場タイル、作物、温室、小物 110 点。2022-10-05 公開。パックページに CC0 License と明記。",
+    "kaykit-mixed-bag-1": "KayKit Mixed Bag 1 無料枠：50 点超の配信リクエストパックのうち 16 点以上のローポリ（OBJ／FBX／GLTF）。EXTRA（$3.99〜）と SOURCE（$5.99〜、.blend）は有料。本行は無料パックのみ。ページは CC0、個人・商用可、クレジット不要。無改変の転売や自作主張は不可。生成 AI 未使用。",
+    "kaykit-board-game-bits": "KayKit ボードゲーム無料枠：ミープル、ダイス、コイン、トークン、駒など 75 点以上（色違い込み 162）。OBJ／FBX／GLTF。EXTRA（$4.99〜、チェス／カード）と SOURCE（$7.49〜）は有料。本行は無料パックのみ。ページは CC0。生成 AI 未使用。",
+    "kaykit-rpg-tools-bits": "KayKit RPG ツール無料枠：ツルハシ、ハンマー、ランタン、金床、手工具など 45 点以上。OBJ／FBX／GLTF。クラフトやサバイバル向け。EXTRA（$4.99〜、釣り／解錠）と SOURCE（$7.49〜）は有料。本行は無料パックのみ。ページは CC0。生成 AI 未使用。",
+    "kaykit-holiday-bits": "KayKit 休日モデル無料枠：ツリー、贈り物、雪だるま、汽車、菓子など 55 点以上。OBJ／FBX／GLTF。EXTRA（$4.99〜、ジンジャーブレッド足場）と SOURCE（$7.49〜）は有料。本行は無料パックのみ。Kenney Holiday Kit とは別。ページは CC0。生成 AI 未使用。",
+    "kaykit-block-bits": "KayKit ブロック地形無料枠：立方体、土、砂、小物など 32 点以上。OBJ／FBX／GLTF。ジオラマや採掘プロト向け。EXTRA（$4.99〜）と SOURCE（$7.49〜）は有料。本行は無料パックのみ。ページは CC0。生成 AI 未使用。",
+    "kaykit-halloween-bits": "KayKit ハロウィン墓地無料枠：墓、柵、カボチャ、木など 60 点以上。OBJ／FBX／GLTF。EXTRA（$3.95〜、菓子／迷路）と SOURCE（$5.95〜）は有料。本行は無料パックのみ。ページは CC0。生成 AI 未使用。",
+    "luizmelo-tiny-platformer-forest": "LuizMelo の 16x16 森プラットフォーマー。地面／背景タイル、視差 3 層、小物 10、プレイヤーの待機／歩き／ジャンプ／落下／被弾、敵 3 体。PNG、プレイ可能なデモ付き。ページは CC0。生成 AI 未使用。",
+    "luizmelo-tiny-platformer-hills": "LuizMelo の 16x16 丘陵プラットフォーマー。タイル、視差 4 層、小物 6、キャラ 3 体（待機／走り／ジャンプ／落下／被弾／死亡）。PNG。森パックとは別。ページは CC0。生成 AI 未使用。",
+    "luizmelo-huntress": "LuizMelo の 2D ハントレス。待機、走り、ジャンプ、落下、攻撃 3 種、被弾、死亡。ページは個人・商用とも CC0。生成 AI 未使用。",
+    "luizmelo-evil-wizard": "LuizMelo の 2D 悪のウィザード。待機、移動、攻撃、被弾、死亡。ページは個人・商用とも CC0。生成 AI 未使用。",
+    "pulse-pixel-platformer": "手描き 16x16 プラットフォーマー入門パック。地形タイル 18、プレイヤー 7 フレーム、スライム、コイン／宝石／ハート、看板、旗、木。シートと個別 PNG。本文に CC0 license と明記。生成 AI 未使用。",
+    "ligame-godot-ability-system": "Godot 4.5+ のゲームプレイアビリティプラグイン。データ駆動のアビリティ、属性、状態、効果、タグ、キュー。ビヘイビアツリーとサンプルシーン付き。GitHub API の SPDX は MIT、LICENSE も MIT。2026-12-09 時点で 28 スター。",
+    "simple-gas": "Unreal Engine 5 プラグイン。Epic GAS の Blueprint 優先の代替。予測アビリティ、複製属性、モディファイア、イベント。GitHub API の SPDX は MIT、LICENSE も MIT。2026-12-09 時点で 101 スター。"
   },
   "license_summaries": {
     "CC0-1.0": "商用利用・改変可。クレジット不要",
@@ -536,5 +555,5 @@
     "pixabay-sfx": "自動チェックではサイトが 403 を返します。ライセンスは手動で確認済み",
     "blender": "自動チェックでは公式サイトが 403 を返します。ライセンスは手動で確認済み"
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "a515a49cf8e0f5d81f57586ba92344f6a65cf42656aa748945f7653d68eb8252"
 }
