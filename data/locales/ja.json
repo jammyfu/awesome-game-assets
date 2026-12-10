@@ -467,7 +467,26 @@
     "kenney-music-jingles": "クリア、ゲームオーバー、勝利、タイトル用の短い Kenney ジングル。",
     "kenney-voiceover-fighter": "ラウンド開始、KO、コンボコール向けの Kenney 格闘アナウンス音声。",
     "chiptone": "SFBGames の HTML5／デスクトップ 8-bit 効果音ジェネレーター。作成した音は CC0 で、商用ゲームを含む任意用途に利用可。",
-    "quaternius-ual-2": "近接コンボ、パルクール、農作業、釣り、ゾンビ歩行など追加ヒューマノイドクリップ 130 以上。Unity／Unreal／Godot 向け。無料分は CC0、全セットは有料。"
+    "quaternius-ual-2": "近接コンボ、パルクール、農作業、釣り、ゾンビ歩行など追加ヒューマノイドクリップ 130 以上。Unity／Unreal／Godot 向け。無料分は CC0、全セットは有料。",
+    "kenney-desert-shooter-pack": "砂漠ローグライクシューター向けの 16x16 ピクセルタイル・キャラクター・UI 500 点。パックページに CC0 License。2025-09-25 公開。",
+    "kenney-modular-dungeon-kit": "アニメーションと配色バリエーション付きのモジュール式 3D ダンジョンタイル 40 点。パックページに CC0 License。2025-08-19 公開。",
+    "kenney-modular-space-kit": "アニメーションと配色バリエーション付きのモジュール式 3D SF ステーションタイル 40 点。パックページに CC0 License。2026-02-15 公開。Space Kit および Space Station Kit とは別。",
+    "kenney-fantasy-town-kit": "配色バリエーション付きのローポリ中世タウンの壁・家・小物 160 点。パックページに CC0 License。2022-06-03 公開。",
+    "kenney-splat-pack": "VFX やデカール向けの飛沫／汚れテクスチャ 30 点。パックページに CC0 License。2022-03-16 公開。",
+    "kenney-city-kit-suburban": "配色バリエーション付きのローポリ郊外住宅 40 点。パックページに CC0 License。City Kit (Roads) および (Industrial) と組み合わせ可能。",
+    "kenney-ui-pack-sci-fi": "SF 風パネル、バー、ボタン 130 点。パックページに CC0 License。既存の UI Pack、Adventure、RPG Expansion とは別。",
+    "kenney-tiny-ski": "Tiny シリーズの 16x16 冬季スキー場タイルとスプライト 130 点。パックページに CC0 License。2023-03-30 公開。",
+    "luizmelo-wizard-pack": "LuizMelo の 58x86 ピクセル魔法使い（キャンバス 190x190）。待機、走り、ジャンプ、攻撃 2 種、被弾、死亡。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI 未使用。",
+    "luizmelo-knights-pack": "LuizMelo の騎士 3 体（片手剣、剣と盾、両手剣）。待機、走り、ジャンプ、攻撃、防御、被弾、死亡。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI 未使用。",
+    "luizmelo-warrior-character": "LuizMelo の 20x53 ピクセル戦士（キャンバス 173x173）。空中攻撃、ロール、壁滑り、ダッシュなど 22 アニメ。ページは CC0 (creative commons zero) と明記。生成 AI 未使用。",
+    "luizmelo-ghost-warrior-4": "LuizMelo の 54x64 ピクセルゴースト戦士。25 フレームの抜刀、攻撃 3 種、被弾、死亡を含む 9 シート。ページは CC0 (creative commons zero) と明記。生成 AI 未使用。",
+    "colefoster-voxel-winter-ruins": "アニメ付き冬季クリーチャー 24 体、32x32 タイル 283 点、小物 10、降雪オーバーレイ。Tiled と Godot 4 ファイル付き。他の Cole Foster ボクセルパックと同じグリッド。ページは CC0 1.0。コード描画で画像生成モデル未使用。",
+    "colefoster-quiet-crypt-furnishings": "Voxel Crypt に合わせた 96x96 の葬送小物 8 点（石棺、壺、記念碑、燭台、聖遺物箱、旗、石ベンチ）。ページは CC0。コード描画で生成 AI 未使用。",
+    "colefoster-impact-vfx": "爆発、雷、炎、氷、毒、シールド、斬撃、投射物などピクセル演出 49 本。48x48 PNG シート、atlas JSON、Godot 4 サンプル付き。ページは CC0 1.0 Universal。Python 描画で画像生成モデル未使用。",
+    "ansimuz-tiny-rpg-forest": "Ansimuz の 16x16 トップダウン RPG キット。タイル、小物、4 方向ヒーロー、トレントとモグラ、アイテムと VFX、Phaser デモ。itch の Asset license は Creative Commons Zero v1.0 Universal。無料の森／山地ファイルのみ。ダンジョン zip は有料。生成 AI 未使用。",
+    "godot-gameplay-systems": "能力、属性、効果、インベントリ、装備向けの Godot 4 プラグイン。GitHub API の SPDX は MIT。README は GDExtension への書き換え中とし、新規開発には godot-gameplay-abilities と godot_gameplay_attributes を案内。",
+    "egameplay": "Excel または ScriptableObject で設定する Unity の Entity-Component 戦闘／スキル枠。RPG デモ付き。GitHub API の SPDX は MIT。2026-12-10 時点 2413 スター。デモは有料 Unity プラグイン（Odin Inspector、DOTween Pro、Animancer Pro）に依存。",
+    "yulrun-godot-gas": "Godot 4.6+ 向け GDScript の Gameplay Ability System。タグ、属性、効果、キュー、エディタダッシュボード。GitHub API の license は空。README に MIT License 全文（Copyright 2026 YulRun）。2026-12-10 時点 122 スター。"
   },
   "license_summaries": {
     "CC0-1.0": "商用利用・改変可。クレジット不要",
@@ -536,5 +555,5 @@
     "pixabay-sfx": "自動チェックではサイトが 403 を返します。ライセンスは手動で確認済み",
     "blender": "自動チェックでは公式サイトが 403 を返します。ライセンスは手動で確認済み"
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "6a03b088f6533545ff108f83dfe83d3a313009df8464d2620388db866f8088d2"
 }

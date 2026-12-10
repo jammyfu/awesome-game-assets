@@ -1,5 +1,11 @@
 # CHANGELOG.md
 
+## 2026-12-10（日更目录采集）
+
+- 新增 19 条已核验素材，清单共 431 条、仍为 15 类五语表格。
+- 技能分类补 Godot Gameplay Systems、EGamePlay、GodotGAS；Kenney／LuizMelo／Cole Foster／Ansimuz 新包热链官方预览。
+- 不改、不关、不合 PR #10、#14、#15。
+
 ## 2026-12-07（合入 current main，使 PR #11 可合并）
 
 - 将 main `ff0e918`（353 条，已合 PR #12 / #13）合并进 `cursor/catalog-expansion-9e11`，解决冲突后保持单一既有 PR。

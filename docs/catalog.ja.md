@@ -12,17 +12,17 @@
 
 **[素材の表を見る](#3d-モデル2d-スプライト)** · [貢献する](../CONTRIBUTING.md)
 
-各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-07 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
+各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-10 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
 
 スマートフォンでは表を左右にスワイプして、プロジェクト・利用条件・用途を比較できます。
 
-- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (107)
-- [UI・アイコン・HUD](#uiアイコンhud) (25)
+- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (120)
+- [UI・アイコン・HUD](#uiアイコンhud) (26)
 - [テクスチャ・マテリアル](#テクスチャマテリアル) (17)
 - [効果音・オーディオ](#効果音オーディオ) (27)
 - [フォント](#フォント) (15)
-- [VFX・パーティクル・シェーダー](#vfxパーティクルシェーダー) (23)
-- [アビリティ・詠唱・戦闘デモ](#アビリティ詠唱戦闘デモ) (15)
+- [VFX・パーティクル・シェーダー](#vfxパーティクルシェーダー) (25)
+- [アビリティ・詠唱・戦闘デモ](#アビリティ詠唱戦闘デモ) (18)
 - [アニメーション・モーションキャプチャー](#アニメーションモーションキャプチャー) (30)
 - [物理](#物理) (21)
 - [ゲーム AI・経路探索](#ゲーム-ai経路探索) (13)
@@ -37,7 +37,7 @@
 - プロジェクトまたは公式サイトにライセンスが明記された公開元のみ掲載します。素材ごとのライセンスはその旨を表示しているため、使用前に個別に確認してください。
 - 海賊版、クラック、スターの不正獲得が見られるリポジトリは掲載しません。スター、フォーク、活動状況を確認し、アーカイブ済みまたは利用不能なものも除外します。
 - 自動チェックではリンク切れ、ボット対策による遮断、タイムアウトを報告します。警告があることは、アクセスできると確認済みであることを意味しません。
-- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-07 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
+- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-10 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
 - プレビューは元のプロジェクトの画像を出典付きで参照しています。ここでの表示は再利用の許諾ではありません。リンク先の素材利用条件を確認してください。ヘッダー・分類用イラストは生成画像です。原画像が見つからない場合は明記し、架空の成果画像で代用しません。
 
 ## 3D モデル・2D スプライト
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>画像の出典： [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 装備や衣装を含む、16x16 ピクセルのローグライク用キャラクタースプライト。 |
 
 <details>
-<summary>残り 92 件を表示</summary>
+<summary>残り 105 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -158,6 +158,19 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>画像の出典： [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 木、岩、植生を含む大型ローポリ自然パック。FBX／OBJ／glTF。パックページは CC0 と明記。 |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>画像の出典： [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 3D ダンジョンクローラー向けのモジュール式壁、床、小物。パックページは CC0 と明記。 |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>画像の出典： [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>比較可能な人気指標なし</sub> | ゲームや製品への商用利用可。素材単体の再販は不可<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | ヒューマノイドのファンタジー種族プレイヤーモデル 12 体。色違い付きで Universal Animation Library に対応。QAL（製品への商用利用可、素材単体の再販不可）。 |
+| [Kenney Desert Shooter Pack](https://kenney.nl/assets/desert-shooter-pack)<br><img src="https://kenney.nl/media/pages/assets/desert-shooter-pack/a6ead20778-1758814237/sample-a.png" alt="Kenney Desert Shooter Pack" width="160"><br><sub>画像の出典： [Kenney Desert Shooter Pack](https://kenney.nl/assets/desert-shooter-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/desert-shooter-pack))</sub> | 砂漠ローグライクシューター向けの 16x16 ピクセルタイル・キャラクター・UI 500 点。パックページに CC0 License。2025-09-25 公開。 |
+| [Kenney Modular Dungeon Kit](https://kenney.nl/assets/modular-dungeon-kit)<br><img src="https://kenney.nl/media/pages/assets/modular-dungeon-kit/fe4b7d1cba-1771926047/sample.png" alt="Kenney Modular Dungeon Kit" width="160"><br><sub>画像の出典： [Kenney Modular Dungeon Kit](https://kenney.nl/assets/modular-dungeon-kit)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/modular-dungeon-kit))</sub> | アニメーションと配色バリエーション付きのモジュール式 3D ダンジョンタイル 40 点。パックページに CC0 License。2025-08-19 公開。 |
+| [Kenney Modular Space Kit](https://kenney.nl/assets/modular-space-kit)<br><img src="https://kenney.nl/media/pages/assets/modular-space-kit/0d6aef3da9-1771146082/sample.png" alt="Kenney Modular Space Kit" width="160"><br><sub>画像の出典： [Kenney Modular Space Kit](https://kenney.nl/assets/modular-space-kit)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/modular-space-kit))</sub> | アニメーションと配色バリエーション付きのモジュール式 3D SF ステーションタイル 40 点。パックページに CC0 License。2026-02-15 公開。Space Kit および Space Station Kit とは別。 |
+| [Kenney Fantasy Town Kit](https://kenney.nl/assets/fantasy-town-kit)<br><img src="https://kenney.nl/media/pages/assets/fantasy-town-kit/c13eafebab-1754222363/sample.png" alt="Kenney Fantasy Town Kit" width="160"><br><sub>画像の出典： [Kenney Fantasy Town Kit](https://kenney.nl/assets/fantasy-town-kit)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/fantasy-town-kit))</sub> | 配色バリエーション付きのローポリ中世タウンの壁・家・小物 160 点。パックページに CC0 License。2022-06-03 公開。 |
+| [Kenney City Kit (Suburban)](https://kenney.nl/assets/city-kit-suburban)<br><img src="https://kenney.nl/media/pages/assets/city-kit-suburban/8c3d4e93a3-1745479402/sample.png" alt="Kenney City Kit (Suburban)" width="160"><br><sub>画像の出典： [Kenney City Kit (Suburban)](https://kenney.nl/assets/city-kit-suburban)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/city-kit-suburban))</sub> | 配色バリエーション付きのローポリ郊外住宅 40 点。パックページに CC0 License。City Kit (Roads) および (Industrial) と組み合わせ可能。 |
+| [Kenney Tiny Ski](https://kenney.nl/assets/tiny-ski)<br><img src="https://kenney.nl/media/pages/assets/tiny-ski/05dca5ebc4-1680201502/sample.png" alt="Kenney Tiny Ski" width="160"><br><sub>画像の出典： [Kenney Tiny Ski](https://kenney.nl/assets/tiny-ski)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-ski))</sub> | Tiny シリーズの 16x16 冬季スキー場タイルとスプライト 130 点。パックページに CC0 License。2023-03-30 公開。 |
+| [Wizard Pack](https://luizmelo.itch.io/wizard-pack)<br><img src="https://img.itch.zone/aW1nLzI4OTI0OTYuZ2lm/original/gkOoqs.gif" alt="Wizard Pack" width="160"><br><sub>画像の出典： [Wizard Pack](https://luizmelo.itch.io/wizard-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/wizard-pack))</sub> | LuizMelo の 58x86 ピクセル魔法使い（キャンバス 190x190）。待機、走り、ジャンプ、攻撃 2 種、被弾、死亡。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI 未使用。 |
+| [Knights Pack](https://luizmelo.itch.io/knights-pack)<br><img src="https://img.itch.zone/aW1nLzM1Njg0MTkucG5n/original/%2BCgtG7.png" alt="Knights Pack" width="160"><br><sub>画像の出典： [Knights Pack](https://luizmelo.itch.io/knights-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/knights-pack))</sub> | LuizMelo の騎士 3 体（片手剣、剣と盾、両手剣）。待機、走り、ジャンプ、攻撃、防御、被弾、死亡。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI 未使用。 |
+| [Warrior Character](https://luizmelo.itch.io/warrior-character)<br><img src="https://img.itch.zone/aW1nLzE1MTAxMjM5LmdpZg==/original/6vr4WP.gif" alt="Warrior Character" width="160"><br><sub>画像の出典： [Warrior Character](https://luizmelo.itch.io/warrior-character)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/warrior-character))</sub> | LuizMelo の 20x53 ピクセル戦士（キャンバス 173x173）。空中攻撃、ロール、壁滑り、ダッシュなど 22 アニメ。ページは CC0 (creative commons zero) と明記。生成 AI 未使用。 |
+| [Ghost Warrior 4](https://luizmelo.itch.io/ghost-warrior-4)<br><img src="https://img.itch.zone/aW1nLzE1ODM5NjY5LmdpZg==/original/KDZBL%2F.gif" alt="Ghost Warrior 4" width="160"><br><sub>画像の出典： [Ghost Warrior 4](https://luizmelo.itch.io/ghost-warrior-4)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/ghost-warrior-4))</sub> | LuizMelo の 54x64 ピクセルゴースト戦士。25 フレームの抜刀、攻撃 3 種、被弾、死亡を含む 9 シート。ページは CC0 (creative commons zero) と明記。生成 AI 未使用。 |
+| [Voxel Winter Ruins Sprites & Tiles](https://colefoster.itch.io/voxel-winter-ruins-pack)<br><img src="https://img.itch.zone/aW1nLzMzMDgyMjk0LnBuZw==/original/GsmD9%2B.png" alt="Voxel Winter Ruins Sprites & Tiles" width="160"><br><sub>画像の出典： [Voxel Winter Ruins Sprites & Tiles](https://colefoster.itch.io/voxel-winter-ruins-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://colefoster.itch.io/voxel-winter-ruins-pack))</sub> | アニメ付き冬季クリーチャー 24 体、32x32 タイル 283 点、小物 10、降雪オーバーレイ。Tiled と Godot 4 ファイル付き。他の Cole Foster ボクセルパックと同じグリッド。ページは CC0 1.0。コード描画で画像生成モデル未使用。 |
+| [The Quiet Crypt Furnishings](https://colefoster.itch.io/quiet-crypt-furnishings)<br><img src="https://img.itch.zone/aW1nLzMyMTExNjYwLnBuZw==/original/DpxAd5.png" alt="The Quiet Crypt Furnishings" width="160"><br><sub>画像の出典： [The Quiet Crypt Furnishings](https://colefoster.itch.io/quiet-crypt-furnishings)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://colefoster.itch.io/quiet-crypt-furnishings))</sub> | Voxel Crypt に合わせた 96x96 の葬送小物 8 点（石棺、壺、記念碑、燭台、聖遺物箱、旗、石ベンチ）。ページは CC0。コード描画で生成 AI 未使用。 |
+| [Tiny RPG Adventure](https://ansimuz.itch.io/tiny-rpg-forest)<br><img src="https://img.itch.zone/aW1nLzI2MjE3ODgxLnBuZw==/original/Je2qzH.png" alt="Tiny RPG Adventure" width="160"><br><sub>画像の出典： [Tiny RPG Adventure](https://ansimuz.itch.io/tiny-rpg-forest)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://ansimuz.itch.io/tiny-rpg-forest))</sub> | Ansimuz の 16x16 トップダウン RPG キット。タイル、小物、4 方向ヒーロー、トレントとモグラ、アイテムと VFX、Phaser デモ。itch の Asset license は Creative Commons Zero v1.0 Universal。無料の森／山地ファイルのみ。ダンジョン zip は有料。生成 AI 未使用。 |
 
 </details>
 
@@ -184,7 +197,7 @@
 | [Kenney UI Pack](https://kenney.nl/assets/ui-pack)<br><img src="https://kenney.nl/media/pages/assets/ui-pack/ab9e396e4d-1718203978/preview.png" alt="Kenney UI Pack" width="160"><br><sub>画像の出典： [Kenney UI Pack](https://kenney.nl/assets/ui-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack))</sub> | ボタン、スライダー、パネルなど 430 点の UI 素材を複数色で収録。メニューや HUD に。 |
 
 <details>
-<summary>残り 10 件を表示</summary>
+<summary>残り 11 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -198,6 +211,7 @@
 | [Fantasy UI Elements by Ravenmore](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore)<br><img src="https://opengameart.org/sites/default/files/ADOM-OGA-UI-Preview.png" alt="Fantasy UI Elements by Ravenmore" width="160"><br><sub>画像の出典： [Fantasy UI Elements by Ravenmore](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用可。クレジット表記が必要<br><sub>([CC-BY-3.0](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore))</sub> | Ravenmore のファンタジー UI 案（ボタン、枠、バー）。元は ADOM 試作用。クレジット必須。 |
 | [Kenney Game Icons](https://kenney.nl/assets/game-icons)<br><img src="https://kenney.nl/media/pages/assets/game-icons/349f36a54d-1677661575/preview.png" alt="Kenney Game Icons" width="160"><br><sub>画像の出典： [Kenney Game Icons](https://kenney.nl/assets/game-icons)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/game-icons))</sub> | アイテム、アクション、HUD 用の Kenney ゲームアイコン。既存の Game-icons.net とは別。 |
 | [Kenney UI Pack Adventure](https://kenney.nl/assets/ui-pack-adventure)<br><img src="https://kenney.nl/media/pages/assets/ui-pack-adventure/6ee19514ca-1723597272/sample.png" alt="Kenney UI Pack Adventure" width="160"><br><sub>画像の出典： [Kenney UI Pack Adventure](https://kenney.nl/assets/ui-pack-adventure)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack-adventure))</sub> | 冒険風のパネル、バー、ボタン。既存の Kenney UI Pack および RPG 拡張とは別。 |
+| [Kenney UI Pack - Sci-Fi](https://kenney.nl/assets/ui-pack-sci-fi)<br><img src="https://kenney.nl/media/pages/assets/ui-pack-sci-fi/00227142e5-1724181103/sample.png" alt="Kenney UI Pack - Sci-Fi" width="160"><br><sub>画像の出典： [Kenney UI Pack - Sci-Fi](https://kenney.nl/assets/ui-pack-sci-fi)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack-sci-fi))</sub> | SF 風パネル、バー、ボタン 130 点。パックページに CC0 License。既存の UI Pack、Adventure、RPG Expansion とは別。 |
 
 </details>
 
@@ -319,7 +333,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>画像の出典： [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>プロジェクトのロゴ等であり、素材の完成例ではありません</sub><br><sub>GitHub ★ 311</sub> | 対象コンテンツ・重みは非商用限定。クレジット必須、改変物も同条件<br><sub>([MIT (code) / CC-BY-NC-SA-4.0 (art)](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | 太陽、月、雲、星を備えた Godot 4 用のオープンソースなスタイライズド空シェーダー。 |
 
 <details>
-<summary>残り 8 件を表示</summary>
+<summary>残り 10 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -331,6 +345,8 @@
 | [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)<br><img src="https://opengameart.org/sites/default/files/i1kMVZ.png" alt="2D Explosion Animations" width="160"><br><sub>画像の出典： [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://opengameart.org/content/2d-explosion-animations-frame-by-frame))</sub> | Sinestesia のコマ撮り 2D 爆発シート。4 種のアニメ、512px フレーム、透明 PNG アトラス。 |
 | [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)<br><img src="https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png" alt="PVFX Foundry" width="160"><br><sub>画像の出典： [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://nerijs.itch.io/pvfx-foundry))</sub> | JSON メタデータと Godot／Unity インポーター付きの無料ピクセルアート VFX 353 点（v1.3）。スプライトシートとメタデータは CC0 1.0 で、商用・非商用ゲームに利用でき、クレジット不要。 |
 | [Kenney Light Masks](https://kenney.nl/assets/light-masks)<br><img src="https://kenney.nl/media/pages/assets/light-masks/718ab296a1-1775631590/preview.png" alt="Kenney Light Masks" width="160"><br><sub>画像の出典： [Kenney Light Masks](https://kenney.nl/assets/light-masks)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/light-masks))</sub> | シェーダーや VFX 向けの 2D ライト／クッキーマスク 150 点。2026-04-08 公開。 |
+| [Kenney Splat Pack](https://kenney.nl/assets/splat-pack)<br><img src="https://kenney.nl/media/pages/assets/splat-pack/91cb9b703e-1677495346/preview.png" alt="Kenney Splat Pack" width="160"><br><sub>画像の出典： [Kenney Splat Pack](https://kenney.nl/assets/splat-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/splat-pack))</sub> | VFX やデカール向けの飛沫／汚れテクスチャ 30 点。パックページに CC0 License。2022-03-16 公開。 |
+| [Impact VFX](https://colefoster.itch.io/impact-vfx)<br><img src="https://img.itch.zone/aW1nLzMzNDA0NjU3LnBuZw==/original/3Hse9D.png" alt="Impact VFX" width="160"><br><sub>画像の出典： [Impact VFX](https://colefoster.itch.io/impact-vfx)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://colefoster.itch.io/impact-vfx))</sub> | 爆発、雷、炎、氷、毒、シールド、斬撃、投射物などピクセル演出 49 本。48x48 PNG シート、atlas JSON、Godot 4 サンプル付き。ページは CC0 1.0 Universal。Python 描画で画像生成モデル未使用。 |
 
 </details>
 
@@ -342,19 +358,31 @@
 | --- | --- | --- |
 | [tranek/GASDocumentation](https://github.com/tranek/GASDocumentation)<br><img src="https://github.com/tranek/GASDocumentation/raw/master/Images/gameplaytageditor.png" alt="tranek/GASDocumentation" width="160"><br><sub>画像の出典： [tranek/GASDocumentation](https://github.com/tranek/GASDocumentation)</sub><br><sub>GitHub ★ 5,995</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/tranek/GASDocumentation))</sub> | Unreal Engine 5 の Gameplay Ability System を詳しく解説する非公式ガイド。UE 5.3 のマルチプレイヤーサンプル付き。 |
 | [gdquest-demos/godot-open-rpg](https://github.com/gdquest-demos/godot-open-rpg)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-open-rpg/main/media/Open-RPG.png" alt="gdquest-demos/godot-open-rpg" width="160"><br><sub>画像の出典： [gdquest-demos/godot-open-rpg](https://github.com/gdquest-demos/godot-open-rpg)</sub><br><sub>GitHub ★ 3,085</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/gdquest-demos/godot-open-rpg))</sub> | ターン制戦闘、インベントリー、会話を学べるオープンソースの Godot RPG デモ。 |
+| [m969/EGamePlay](https://github.com/m969/EGamePlay)<br><img src="https://raw.githubusercontent.com/m969/EGamePlay/main/Readme/EGamePlay.gif" alt="m969/EGamePlay" width="160"><br><sub>画像の出典： [m969/EGamePlay](https://github.com/m969/EGamePlay)</sub><br><sub>GitHub ★ 2,413</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/m969/EGamePlay))</sub> | Excel または ScriptableObject で設定する Unity の Entity-Component 戦闘／スキル枠。RPG デモ付き。GitHub API の SPDX は MIT。2026-12-10 時点 2413 スター。デモは有料 Unity プラグイン（Odin Inspector、DOTween Pro、Animancer Pro）に依存。 |
 | [achrefelouafi/LinearAbiltyCastingThreeJS](https://github.com/achrefelouafi/LinearAbiltyCastingThreeJS)<br><img src="https://raw.githubusercontent.com/achrefelouafi/LinearAbiltyCastingThreeJS/main/docs/screenshots/nova-beam.jpg" alt="achrefelouafi/LinearAbiltyCastingThreeJS" width="160"><br><sub>画像の出典： [achrefelouafi/LinearAbiltyCastingThreeJS](https://github.com/achrefelouafi/LinearAbiltyCastingThreeJS)</sub><br><sub>GitHub ★ 1,201</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/achrefelouafi/LinearAbiltyCastingThreeJS))</sub> | 照準矢印、ターゲット円、ビーム、ランス、隕石など、直線・遠距離スキルを HUD 付きで示す three.js デモ。 |
 | [tranek/GASShooter](https://github.com/tranek/GASShooter)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/tranek/GASShooter)<br><sub>GitHub ★ 1,174</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/tranek/GASShooter))</sub> | 武器、アビリティ、予測処理を備えたマルチプレイヤー FPS/TPS。Unreal GAS の高度なサンプル。 |
 | [No78Vino/gameplay-ability-system-for-unity](https://github.com/No78Vino/gameplay-ability-system-for-unity)<br><img src="https://raw.githubusercontent.com/No78Vino/gameplay-ability-system-for-unity/EX-GAS-1.0/Wiki/QQ20240313114652.png" alt="No78Vino/gameplay-ability-system-for-unity" width="160"><br><sub>画像の出典： [No78Vino/gameplay-ability-system-for-unity](https://github.com/No78Vino/gameplay-ability-system-for-unity)</sub><br><sub>GitHub ★ 857</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/No78Vino/gameplay-ability-system-for-unity))</sub> | Unreal の Gameplay Ability System を Unity で実装。タグ、属性、効果、アビリティに対応するが、実装は一部で開発中。文書は中国語。 |
+| [OctoD/godot-gameplay-systems](https://github.com/OctoD/godot-gameplay-systems)<br>[公開元で見る](https://github.com/OctoD/godot-gameplay-systems)<br><sub>GitHub ★ 745</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/OctoD/godot-gameplay-systems))</sub> | 能力、属性、効果、インベントリ、装備向けの Godot 4 プラグイン。GitHub API の SPDX は MIT。README は GDExtension への書き換え中とし、新規開発には godot-gameplay-abilities と godot_gameplay_attributes を案内。 |
 | [Narxim/Narxim-GAS-Example](https://github.com/Narxim/Narxim-GAS-Example)<br><img src="https://github.com/user-attachments/assets/2518ffc8-ef3b-4bbf-bcce-48d00338237a" alt="Narxim/Narxim-GAS-Example" width="160"><br><sub>画像の出典： [Narxim/Narxim-GAS-Example](https://github.com/Narxim/Narxim-GAS-Example)</sub><br><sub>GitHub ★ 456</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/Narxim/Narxim-GAS-Example))</sub> | 属性とアビリティを設定済みの、すっきりした Unreal Gameplay Ability System テンプレート。 |
 | [gdquest-demos/godot-2d-jrpg-combat](https://github.com/gdquest-demos/godot-2d-jrpg-combat)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-2d-jrpg-combat/master/images/2d-jrpg-banner.png" alt="gdquest-demos/godot-2d-jrpg-combat" width="160"><br><sub>画像の出典： [gdquest-demos/godot-2d-jrpg-combat](https://github.com/gdquest-demos/godot-2d-jrpg-combat)</sub><br><sub>GitHub ★ 319</sub> | 商用利用可。クレジット表記が必要<br><sub>([MIT (code) / CC-BY-4.0 (art)](https://github.com/gdquest-demos/godot-2d-jrpg-combat))</sub> | 行動順、スキル、UI を示す Godot の 2D JRPG アクティブタイムバトルデモ。 |
 | [Pyxus/fray](https://github.com/Pyxus/fray)<br><img src="https://raw.githubusercontent.com/Pyxus/fray/main/assets/images/fray_banner.gif" alt="Pyxus/fray" width="160"><br><sub>画像の出典： [Pyxus/fray](https://github.com/Pyxus/fray)</sub><br><sub>GitHub ★ 313</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/Pyxus/fray))</sub> | 階層型状態機械、入力バッファー、ヒットボックス管理を備えた Godot 戦闘フレームワーク。 |
 | [PhysaliaStudio/Flexi](https://github.com/PhysaliaStudio/Flexi)<br><img src="https://raw.githubusercontent.com/wiki/PhysaliaStudio/Flexi/images/flexi-scope.png" alt="PhysaliaStudio/Flexi" width="160"><br><sub>画像の出典： [PhysaliaStudio/Flexi](https://github.com/PhysaliaStudio/Flexi)</sub><br><sub>GitHub ★ 245</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/PhysaliaStudio/Flexi))</sub> | スキルと効果のノードグラフエディターを備えた Unity ゲームプレイアビリティフレームワーク。 |
 | [Relintai/entity_spell_system](https://github.com/Relintai/entity_spell_system)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/Relintai/entity_spell_system)<br><sub>参考一覧： [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot)</sub><br><sub>GitHub ★ 202</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/Relintai/entity_spell_system))</sub> | 複雑な RPG のエンティティ、呪文、オーラ、能力値を扱う C++ Godot モジュール。マルチプレイヤーにも対応可能。 |
 | [panthavma/castagne](https://github.com/panthavma/castagne)<br><img src="https://castagneengine.com/games/kronian-titans/clip.gif" alt="panthavma/castagne" width="160"><br><sub>画像の出典： [panthavma/castagne](https://castagneengine.com/)</sub><br><sub>GitHub ★ 156</sub> | 商用利用可。配布時は対象ファイルの変更箇所をソースとして公開<br><sub>([MPL-2.0](https://github.com/panthavma/castagne))</sub> | 独自のキャラクタースクリプトとフレームデータツールを備えた Godot 用格闘ゲームエンジン・ツールキット。 |
+| [yulrun/godot-gas](https://github.com/yulrun/godot-gas)<br>[公開元で見る](https://github.com/yulrun/godot-gas)<br><sub>GitHub ★ 122</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/yulrun/godot-gas/blob/main/README.md))</sub> | Godot 4.6+ 向け GDScript の Gameplay Ability System。タグ、属性、効果、キュー、エディタダッシュボード。GitHub API の license は空。README に MIT License 全文（Copyright 2026 YulRun）。2026-12-10 時点 122 スター。 |
 | [Leafwing-Studios/leafwing_abilities](https://github.com/Leafwing-Studios/leafwing_abilities)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/Leafwing-Studios/leafwing_abilities)<br><sub>GitHub ★ 86</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT OR Apache-2.0](https://github.com/Leafwing-Studios/leafwing_abilities))</sub> | 入力アクションと連携する Bevy 用アビリティ管理。クールダウン、使用回数、リソースプールに対応。 |
+
+<details>
+<summary>残り 3 件を表示</summary>
+
+| プロジェクト / プレビュー | 利用条件 | 用途 |
+| --- | --- | --- |
 | [OctoD/godot-gameplay-abilities](https://github.com/OctoD/godot-gameplay-abilities)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/OctoD/godot-gameplay-abilities)<br><sub>GitHub ★ 79</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/OctoD/godot-gameplay-abilities))</sub> | アビリティ、属性、効果、クールダウンを扱う Godot 用ゲームプレイアビリティシステム。 |
 | [homemech/unity-pattern-combo](https://github.com/homemech/unity-pattern-combo)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/homemech/unity-pattern-combo)<br><sub>GitHub ★ 68</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/homemech/unity-pattern-combo))</sub> | コマンドパターンで構築した、Unity のアクション・格闘ゲーム向けコンボシステム例。 |
 | [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)<br><img src="https://raw.githubusercontent.com/jammyfu/open-game-skills/main/docs/showcase/punchbox-fighter-finisher-flame.gif" alt="jammyfu/open-game-skills" width="160"><br><sub>画像の出典： [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)</sub><br><sub>GitHub ★ 13</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/jammyfu/open-game-skills))</sub> | コーディングエージェントでゲームを作るための Agent Skill。操作感、戦闘、カメラ、エンジンアダプターを実行可能な例とともに提供。 |
+
+</details>
+
 
 ## アニメーション・モーションキャプチャー
 

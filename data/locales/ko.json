@@ -467,7 +467,26 @@
     "kenney-music-jingles": "클리어·게임 오버·승리·타이틀용 짧은 Kenney 징글.",
     "kenney-voiceover-fighter": "라운드 시작·KO·콤보 콜용 Kenney 격투 아나운서 보이스.",
     "chiptone": "SFBGames의 HTML5/데스크톱 8비트 효과음 생성기. 만든 소리는 CC0이며 상업 게임을 포함한 어떤 용도로도 쓸 수 있습니다.",
-    "quaternius-ual-2": "근접 콤보·파쿠르·농사·낚시·좀비 보행 등 추가 휴머노이드 클립 130개 이상. Unity/Unreal/Godot용. 무료 일부는 CC0, 전체 세트는 유료입니다."
+    "quaternius-ual-2": "근접 콤보·파쿠르·농사·낚시·좀비 보행 등 추가 휴머노이드 클립 130개 이상. Unity/Unreal/Godot용. 무료 일부는 CC0, 전체 세트는 유료입니다.",
+    "kenney-desert-shooter-pack": "사막 로그라이크 슈터용 16x16 픽셀 타일·캐릭터·UI 500개. 팩 페이지에 CC0 License. 2025-09-25 공개.",
+    "kenney-modular-dungeon-kit": "애니메이션과 색 변형이 있는 모듈형 3D 던전 타일 40개. 팩 페이지에 CC0 License. 2025-08-19 공개.",
+    "kenney-modular-space-kit": "애니메이션과 색 변형이 있는 모듈형 3D SF 정거장 타일 40개. 팩 페이지에 CC0 License. 2026-02-15 공개. Space Kit·Space Station Kit와는 별개.",
+    "kenney-fantasy-town-kit": "색 변형이 있는 로우폴리 중세 마을 성벽·집·소품 160개. 팩 페이지에 CC0 License. 2022-06-03 공개.",
+    "kenney-splat-pack": "VFX·데칼용 튀김/얼룩 텍스처 30장. 팩 페이지에 CC0 License. 2022-03-16 공개.",
+    "kenney-city-kit-suburban": "색 변형이 있는 로우폴리 교외 주택 40개. 팩 페이지에 CC0 License. City Kit (Roads)·(Industrial)과 함께 쓸 수 있습니다.",
+    "kenney-ui-pack-sci-fi": "SF 풍 패널·바·버튼 130개. 팩 페이지에 CC0 License. 기존 UI Pack, Adventure, RPG Expansion과는 별개.",
+    "kenney-tiny-ski": "Tiny 시리즈 16x16 겨울 스키장 타일과 스프라이트 130개. 팩 페이지에 CC0 License. 2023-03-30 공개.",
+    "luizmelo-wizard-pack": "LuizMelo 58x86 픽셀 마법사(캔버스 190x190). 대기, 달리기, 점프, 공격 2종, 피격, 사망. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "luizmelo-knights-pack": "LuizMelo 기사 3명(한손 검, 검과 방패, 양손 검). 대기, 달리기, 점프, 공격, 방어, 피격, 사망. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "luizmelo-warrior-character": "LuizMelo 20x53 픽셀 전사(캔버스 173x173). 공중 공격, 구르기, 벽 슬라이드, 대시 등 애니메이션 22종. 페이지에 CC0 (creative commons zero) 명시. 생성형 AI 미사용.",
+    "luizmelo-ghost-warrior-4": "LuizMelo 54x64 픽셀 유령 전사. 25프레임 검 회수, 공격 3종, 피격, 사망이 있는 시트 9장. 페이지에 CC0 (creative commons zero) 명시. 생성형 AI 미사용.",
+    "colefoster-voxel-winter-ruins": "애니메이션 겨울 생물 24개, 32x32 타일 283장, 소품 10개, 눈 오버레이. Tiled·Godot 4 파일. 다른 Cole Foster 복셀 팩과 같은 그리드. 페이지에 CC0 1.0. 코드로 그렸으며 이미지 생성 모델 미사용.",
+    "colefoster-quiet-crypt-furnishings": "Voxel Crypt에 맞춘 96x96 장례 소품 8개(석관, 항아리, 기념비, 촛불, 유골함, 깃발, 돌벤치). 페이지에 CC0. 코드로 그렸으며 생성형 AI 미사용.",
+    "colefoster-impact-vfx": "폭발, 번개, 불, 얼음, 독, 방패, 베기, 투사체 등 픽셀 이펙트 애니메이션 49개. 48x48 PNG 시트, atlas JSON, Godot 4 예제. 페이지에 CC0 1.0 Universal. Python으로 그렸으며 이미지 생성 모델 미사용.",
+    "ansimuz-tiny-rpg-forest": "Ansimuz 16x16 탑다운 RPG 키트. 타일, 소품, 4방향 주인공, 트리엔트와 두더지, 아이템과 VFX, Phaser 데모. itch Asset license는 Creative Commons Zero v1.0 Universal. 무료 숲/산 파일만 수록하며 던전 zip은 유료. 생성형 AI 미사용.",
+    "godot-gameplay-systems": "능력, 속성, 효과, 인벤토리, 장비용 Godot 4 플러그인. GitHub API SPDX는 MIT. README는 GDExtension 재작성이 진행 중이며 새 프로젝트에는 godot-gameplay-abilities와 godot_gameplay_attributes를 안내합니다.",
+    "egameplay": "Excel 또는 ScriptableObject로 설정하는 Unity Entity-Component 전투/스킬 프레임워크. RPG 데모 포함. GitHub API SPDX는 MIT. 2026-12-10 기준 별 2413개. 데모는 유료 Unity 플러그인(Odin Inspector, DOTween Pro, Animancer Pro)에 의존합니다.",
+    "yulrun-godot-gas": "Godot 4.6+용 GDScript Gameplay Ability System. 태그, 속성, 효과, 큐, 에디터 대시보드. GitHub API license 필드는 비어 있고 README에 MIT License 전문(Copyright 2026 YulRun)이 있습니다. 2026-12-10 기준 별 122개."
   },
   "license_summaries": {
     "CC0-1.0": "상업적 이용·수정 가능, 출처 표기 불필요",
@@ -536,5 +555,5 @@
     "pixabay-sfx": "자동 검사에 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다.",
     "blender": "자동 검사에 공식 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다."
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "6a03b088f6533545ff108f83dfe83d3a313009df8464d2620388db866f8088d2"
 }

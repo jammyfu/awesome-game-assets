@@ -6,11 +6,11 @@
 
 原創頭圖：開局一把木劍，素材全靠撿。
 
-**412 項資源 · 15 個分類 · 5 種語言。** 為獨立遊戲開發者整理原專案預覽、實際使用條件與來源。內容包含素材包、工具及程式碼範例，並非每項都可直接下載或免費商用。
+**431 項資源 · 15 個分類 · 5 種語言。** 為獨立遊戲開發者整理原專案預覽、實際使用條件與來源。內容包含素材包、工具及程式碼範例，並非每項都可直接下載或免費商用。
 
 ## 依開發需求找素材
 
-[2D 精靈圖、像素美術與 3D 模型 (107)](#3d-模型與-2d-精靈圖) · [遊戲 UI、圖示與 HUD (25)](#ui圖示與-hud) · [PBR 紋理與材質 (17)](#貼圖與材質) · [音效與遊戲音訊 (27)](#音效與音訊) · [VFX、粒子與著色器 (23)](#視覺特效粒子與著色器) · [骨架綁定、動畫與動作捕捉 (30)](#動畫與動作擷取)
+[2D 精靈圖、像素美術與 3D 模型 (120)](#3d-模型與-2d-精靈圖) · [遊戲 UI、圖示與 HUD (26)](#ui圖示與-hud) · [PBR 紋理與材質 (17)](#貼圖與材質) · [音效與遊戲音訊 (27)](#音效與音訊) · [VFX、粒子與著色器 (25)](#視覺特效粒子與著色器) · [骨架綁定、動畫與動作捕捉 (30)](#動畫與動作擷取)
 
 > ⚠️ 疑似盜版、破解、付費素材違規轉散布、灌星或含惡意軟體的儲存庫，另列於 [WARNING.md](WARNING.md)，協助辨識風險，請勿使用。
 
@@ -18,17 +18,17 @@
 
 **[瀏覽素材表格](#3d-模型與-2d-精靈圖)** · [參與貢獻](CONTRIBUTING.md)
 
-每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-12-07 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](docs/discovery.md)。
+每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-12-10 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](docs/discovery.md)。
 
 使用手機時可左右滑動表格，比較專案、授權與用途。
 
-- [3D 模型與 2D 精靈圖](#3d-模型與-2d-精靈圖) (107)
-- [UI、圖示與 HUD](#ui圖示與-hud) (25)
+- [3D 模型與 2D 精靈圖](#3d-模型與-2d-精靈圖) (120)
+- [UI、圖示與 HUD](#ui圖示與-hud) (26)
 - [貼圖與材質](#貼圖與材質) (17)
 - [音效與音訊](#音效與音訊) (27)
 - [字型](#字型) (15)
-- [視覺特效、粒子與著色器](#視覺特效粒子與著色器) (23)
-- [技能、施法與戰鬥範例](#技能施法與戰鬥範例) (15)
+- [視覺特效、粒子與著色器](#視覺特效粒子與著色器) (25)
+- [技能、施法與戰鬥範例](#技能施法與戰鬥範例) (18)
 - [動畫與動作擷取](#動畫與動作擷取) (30)
 - [物理模擬](#物理模擬) (21)
 - [遊戲 AI 與路徑搜尋](#遊戲-ai-與路徑搜尋) (13)
@@ -43,7 +43,7 @@
 - 只收錄在專案或官方網站明確標示授權的來源。逐項授權的素材會特別註明，使用前請逐一確認。
 - 不收錄盜版、破解或灌星儲存庫；已檢查星標、Fork 與活動情形，也排除已封存或無法使用的來源。
 - 自動檢查會回報失效連結、阻擋機器人或逾時的來源；警告不代表來源已確認可正常存取。
-- 授權依清單快照 2026-11-12 核對；後續新增至 2026-12-07。較舊項目未在該較晚日期重新核驗。GitHub 專案看 API 的 `license` 欄位，網站看各列連結的官方授權頁。
+- 授權依清單快照 2026-11-12 核對；後續新增至 2026-12-10。較舊項目未在該較晚日期重新核驗。GitHub 專案看 API 的 `license` 欄位，網站看各列連結的官方授權頁。
 - 預覽圖連結至原專案並標示出處。此處展示不代表授予再利用權，請確認連結中的素材條款。頭圖與分類插畫為生成圖；缺少原始預覽時會明確標示，不以虛構效果替代。
 
 ## 3D 模型與 2D 精靈圖
@@ -68,7 +68,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>圖片出處：專案 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16×16 像素 Roguelike 角色精靈圖，附裝備與服裝。 |
 
 <details>
-<summary>展開其餘 92 項</summary>
+<summary>展開其餘 105 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
@@ -164,6 +164,19 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>圖片出處：專案 [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 大型低多邊形自然套裝（樹木、岩石、植栽），FBX／OBJ／glTF；素材頁仍寫明 CC0。 |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>圖片出處：專案 [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 模組化地城牆、地板與道具，適合 3D 爬行遊戲；素材頁仍寫明 CC0。 |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>圖片出處：專案 [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用進遊戲或成品；不可作為素材單獨轉售<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | 12 個已綁定的人形奇幻種族玩家模型，含配色變體，可搭配通用動畫庫。採用 QAL（可商用進成品，不可作為素材單獨轉售）。 |
+| [Kenney Desert Shooter Pack](https://kenney.nl/assets/desert-shooter-pack)<br><img src="https://kenney.nl/media/pages/assets/desert-shooter-pack/a6ead20778-1758814237/sample-a.png" alt="Kenney Desert Shooter Pack" width="160"><br><sub>圖片出處：專案 [Kenney Desert Shooter Pack](https://kenney.nl/assets/desert-shooter-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/desert-shooter-pack))</sub> | 500 張 16x16 像素圖塊、角色與介面，適合沙漠 roguelike 射擊；套件頁顯示 CC0 License，2025-09-25 發布。 |
+| [Kenney Modular Dungeon Kit](https://kenney.nl/assets/modular-dungeon-kit)<br><img src="https://kenney.nl/media/pages/assets/modular-dungeon-kit/fe4b7d1cba-1771926047/sample.png" alt="Kenney Modular Dungeon Kit" width="160"><br><sub>圖片出處：專案 [Kenney Modular Dungeon Kit](https://kenney.nl/assets/modular-dungeon-kit)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/modular-dungeon-kit))</sub> | 40 個模組化 3D 地城圖塊，含動畫與配色變體；套件頁顯示 CC0 License，2025-08-19 發布。 |
+| [Kenney Modular Space Kit](https://kenney.nl/assets/modular-space-kit)<br><img src="https://kenney.nl/media/pages/assets/modular-space-kit/0d6aef3da9-1771146082/sample.png" alt="Kenney Modular Space Kit" width="160"><br><sub>圖片出處：專案 [Kenney Modular Space Kit](https://kenney.nl/assets/modular-space-kit)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/modular-space-kit))</sub> | 40 個模組化 3D 科幻太空站圖塊，含動畫與配色變體；套件頁顯示 CC0 License，2026-02-15 發布。不同於 Space Kit 與 Space Station Kit。 |
+| [Kenney Fantasy Town Kit](https://kenney.nl/assets/fantasy-town-kit)<br><img src="https://kenney.nl/media/pages/assets/fantasy-town-kit/c13eafebab-1754222363/sample.png" alt="Kenney Fantasy Town Kit" width="160"><br><sub>圖片出處：專案 [Kenney Fantasy Town Kit](https://kenney.nl/assets/fantasy-town-kit)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/fantasy-town-kit))</sub> | 160 個低多邊形中世紀城鎮城牆、房屋與道具，含配色變體；套件頁顯示 CC0 License，2022-06-03 發布。 |
+| [Kenney City Kit (Suburban)](https://kenney.nl/assets/city-kit-suburban)<br><img src="https://kenney.nl/media/pages/assets/city-kit-suburban/8c3d4e93a3-1745479402/sample.png" alt="Kenney City Kit (Suburban)" width="160"><br><sub>圖片出處：專案 [Kenney City Kit (Suburban)](https://kenney.nl/assets/city-kit-suburban)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/city-kit-suburban))</sub> | 40 個低多邊形郊區房屋與地塊，含配色變體；套件頁顯示 CC0 License。可與 City Kit (Roads)、(Industrial) 搭配。 |
+| [Kenney Tiny Ski](https://kenney.nl/assets/tiny-ski)<br><img src="https://kenney.nl/media/pages/assets/tiny-ski/05dca5ebc4-1680201502/sample.png" alt="Kenney Tiny Ski" width="160"><br><sub>圖片出處：專案 [Kenney Tiny Ski](https://kenney.nl/assets/tiny-ski)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-ski))</sub> | 130 張 Tiny 系列 16x16 冬季滑雪道圖塊與精靈圖；套件頁顯示 CC0 License，2023-03-30 發布。 |
+| [Wizard Pack](https://luizmelo.itch.io/wizard-pack)<br><img src="https://img.itch.zone/aW1nLzI4OTI0OTYuZ2lm/original/gkOoqs.gif" alt="Wizard Pack" width="160"><br><sub>圖片出處：專案 [Wizard Pack](https://luizmelo.itch.io/wizard-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://luizmelo.itch.io/wizard-pack))</sub> | LuizMelo 的 58x86 像素法師（畫布 190x190），含待機、跑、跳、兩套攻擊、受擊與死亡。itch 素材授權為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
+| [Knights Pack](https://luizmelo.itch.io/knights-pack)<br><img src="https://img.itch.zone/aW1nLzM1Njg0MTkucG5n/original/%2BCgtG7.png" alt="Knights Pack" width="160"><br><sub>圖片出處：專案 [Knights Pack](https://luizmelo.itch.io/knights-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://luizmelo.itch.io/knights-pack))</sub> | LuizMelo 的三名騎士（單手劍、劍盾、雙手劍），含待機、跑、跳、攻擊、格擋、受擊與死亡。itch 素材授權為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
+| [Warrior Character](https://luizmelo.itch.io/warrior-character)<br><img src="https://img.itch.zone/aW1nLzE1MTAxMjM5LmdpZg==/original/6vr4WP.gif" alt="Warrior Character" width="160"><br><sub>圖片出處：專案 [Warrior Character](https://luizmelo.itch.io/warrior-character)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://luizmelo.itch.io/warrior-character))</sub> | LuizMelo 的 20x53 像素戰士（畫布 173x173），22 套動畫，含空中攻擊、翻滾、貼牆滑與衝刺。頁面寫明 CC0 (creative commons zero)。未使用生成式 AI。 |
+| [Ghost Warrior 4](https://luizmelo.itch.io/ghost-warrior-4)<br><img src="https://img.itch.zone/aW1nLzE1ODM5NjY5LmdpZg==/original/KDZBL%2F.gif" alt="Ghost Warrior 4" width="160"><br><sub>圖片出處：專案 [Ghost Warrior 4](https://luizmelo.itch.io/ghost-warrior-4)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://luizmelo.itch.io/ghost-warrior-4))</sub> | LuizMelo 的 54x64 像素幽靈戰士，九張圖集，含 25 幀拔劍、三連擊、受擊與死亡。頁面寫明 CC0 (creative commons zero)。未使用生成式 AI。 |
+| [Voxel Winter Ruins Sprites & Tiles](https://colefoster.itch.io/voxel-winter-ruins-pack)<br><img src="https://img.itch.zone/aW1nLzMzMDgyMjk0LnBuZw==/original/GsmD9%2B.png" alt="Voxel Winter Ruins Sprites & Tiles" width="160"><br><sub>圖片出處：專案 [Voxel Winter Ruins Sprites & Tiles](https://colefoster.itch.io/voxel-winter-ruins-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://colefoster.itch.io/voxel-winter-ruins-pack))</sub> | 24 個帶動畫的冬季生物、283 張 32x32 圖塊、10 個道具與落雪疊加層；附 Tiled 與 Godot 4 檔案。與其他 Cole Foster 體素包同一網格。頁面寫明 CC0 1.0。由程式碼繪製，未使用圖像生成模型。 |
+| [The Quiet Crypt Furnishings](https://colefoster.itch.io/quiet-crypt-furnishings)<br><img src="https://img.itch.zone/aW1nLzMyMTExNjYwLnBuZw==/original/DpxAd5.png" alt="The Quiet Crypt Furnishings" width="160"><br><sub>圖片出處：專案 [The Quiet Crypt Furnishings](https://colefoster.itch.io/quiet-crypt-furnishings)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://colefoster.itch.io/quiet-crypt-furnishings))</sub> | 八件 96x96 墓葬道具（石棺、甕、紀念碑、蠟燭、聖骨盒、旗幟、石凳），與 Voxel Crypt 配套。頁面寫明 CC0。由程式碼繪製，未使用生成式 AI。 |
+| [Tiny RPG Adventure](https://ansimuz.itch.io/tiny-rpg-forest)<br><img src="https://img.itch.zone/aW1nLzI2MjE3ODgxLnBuZw==/original/Je2qzH.png" alt="Tiny RPG Adventure" width="160"><br><sub>圖片出處：專案 [Tiny RPG Adventure](https://ansimuz.itch.io/tiny-rpg-forest)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://ansimuz.itch.io/tiny-rpg-forest))</sub> | Ansimuz 的 16x16 俯視 RPG 套件：圖塊、道具、四向主角、樹人與鼴鼠敵人、物品與視覺特效，附 Phaser 演示。itch 素材授權為 Creative Commons Zero v1.0 Universal。本條只收錄免費森林／山地檔案，地城壓縮檔需付費。未使用生成式 AI。 |
 
 </details>
 
@@ -190,7 +203,7 @@
 | [Kenney UI Pack](https://kenney.nl/assets/ui-pack)<br><img src="https://kenney.nl/media/pages/assets/ui-pack/ab9e396e4d-1718203978/preview.png" alt="Kenney UI Pack" width="160"><br><sub>圖片出處：專案 [Kenney UI Pack](https://kenney.nl/assets/ui-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack))</sub> | 430 個多色 UI 元件，含按鈕、滑桿與面板，適合選單及 HUD。 |
 
 <details>
-<summary>展開其餘 10 項</summary>
+<summary>展開其餘 11 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
@@ -204,6 +217,7 @@
 | [Fantasy UI Elements by Ravenmore](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore)<br><img src="https://opengameart.org/sites/default/files/ADOM-OGA-UI-Preview.png" alt="Fantasy UI Elements by Ravenmore" width="160"><br><sub>圖片出處：專案 [Fantasy UI Elements by Ravenmore](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用，須署名<br><sub>([CC-BY-3.0](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore))</sub> | Ravenmore 的奇幻介面稿（按鈕、邊框、條）最初給 ADOM 做原型；使用須署名。 |
 | [Kenney Game Icons](https://kenney.nl/assets/game-icons)<br><img src="https://kenney.nl/media/pages/assets/game-icons/349f36a54d-1677661575/preview.png" alt="Kenney Game Icons" width="160"><br><sub>圖片出處：專案 [Kenney Game Icons](https://kenney.nl/assets/game-icons)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/game-icons))</sub> | Kenney 的遊戲風格圖示，用於道具、行動與 HUD 標記，有別於已收錄的 Game-icons.net。 |
 | [Kenney UI Pack Adventure](https://kenney.nl/assets/ui-pack-adventure)<br><img src="https://kenney.nl/media/pages/assets/ui-pack-adventure/6ee19514ca-1723597272/sample.png" alt="Kenney UI Pack Adventure" width="160"><br><sub>圖片出處：專案 [Kenney UI Pack Adventure](https://kenney.nl/assets/ui-pack-adventure)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack-adventure))</sub> | 冒險風格面板、條與按鈕，有別於已收錄的 Kenney UI Pack 及 RPG 擴充。 |
+| [Kenney UI Pack - Sci-Fi](https://kenney.nl/assets/ui-pack-sci-fi)<br><img src="https://kenney.nl/media/pages/assets/ui-pack-sci-fi/00227142e5-1724181103/sample.png" alt="Kenney UI Pack - Sci-Fi" width="160"><br><sub>圖片出處：專案 [Kenney UI Pack - Sci-Fi](https://kenney.nl/assets/ui-pack-sci-fi)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack-sci-fi))</sub> | 130 個科幻風面板、進度條與按鈕；套件頁顯示 CC0 License。不同於 UI Pack、UI Pack Adventure 與 UI Pack RPG Expansion。 |
 
 </details>
 
@@ -325,7 +339,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>圖片出處：專案 [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 311</sub> | 所列內容／權重僅限非商用，須署名；改作須沿用相同授權<br><sub>([MIT (code) / CC-BY-NC-SA-4.0 (art)](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | 開放原始碼的 Godot 4 風格化天空著色器，含太陽、月亮、雲層與星星。 |
 
 <details>
-<summary>展開其餘 8 項</summary>
+<summary>展開其餘 10 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
@@ -337,6 +351,8 @@
 | [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)<br><img src="https://opengameart.org/sites/default/files/i1kMVZ.png" alt="2D Explosion Animations" width="160"><br><sub>圖片出處：專案 [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://opengameart.org/content/2d-explosion-animations-frame-by-frame))</sub> | Sinestesia 的逐幀 2D 爆炸圖集：4 組動畫，512px 幀，含透明通道的 PNG 圖集。 |
 | [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)<br><img src="https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png" alt="PVFX Foundry" width="160"><br><sub>圖片出處：專案 [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://nerijs.itch.io/pvfx-foundry))</sub> | 353 套免費像素風特效，附 JSON 中繼資料及 Godot／Unity 匯入器（v1.3）。圖集與中繼資料為 CC0 1.0，可用於商業與非商業遊戲，免署名。 |
 | [Kenney Light Masks](https://kenney.nl/assets/light-masks)<br><img src="https://kenney.nl/media/pages/assets/light-masks/718ab296a1-1775631590/preview.png" alt="Kenney Light Masks" width="160"><br><sub>圖片出處：專案 [Kenney Light Masks](https://kenney.nl/assets/light-masks)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/light-masks))</sub> | 150 張 2D 燈光與 cookie 遮罩，適合著色器與視覺特效，2026-04-08 發布。 |
+| [Kenney Splat Pack](https://kenney.nl/assets/splat-pack)<br><img src="https://kenney.nl/media/pages/assets/splat-pack/91cb9b703e-1677495346/preview.png" alt="Kenney Splat Pack" width="160"><br><sub>圖片出處：專案 [Kenney Splat Pack](https://kenney.nl/assets/splat-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/splat-pack))</sub> | 30 張飛濺／污漬貼圖，適合視覺特效與貼花；套件頁顯示 CC0 License，2022-03-16 發布。 |
+| [Impact VFX](https://colefoster.itch.io/impact-vfx)<br><img src="https://img.itch.zone/aW1nLzMzNDA0NjU3LnBuZw==/original/3Hse9D.png" alt="Impact VFX" width="160"><br><sub>圖片出處：專案 [Impact VFX](https://colefoster.itch.io/impact-vfx)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://colefoster.itch.io/impact-vfx))</sub> | 49 段像素特效動畫（爆炸、閃電、火、冰、毒、護盾、斬擊、投射物），48x48 PNG 圖集，附 atlas JSON 與 Godot 4 範例。頁面寫明 CC0 1.0 Universal。由 Python 繪製，未使用圖像生成模型。 |
 
 </details>
 
@@ -348,19 +364,31 @@
 | --- | --- | --- |
 | [tranek/GASDocumentation](https://github.com/tranek/GASDocumentation)<br><img src="https://github.com/tranek/GASDocumentation/raw/master/Images/gameplaytageditor.png" alt="tranek/GASDocumentation" width="160"><br><sub>圖片出處：專案 [tranek/GASDocumentation](https://github.com/tranek/GASDocumentation)</sub><br><sub>GitHub ★ 5,995</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/tranek/GASDocumentation))</sub> | Unreal Engine 5 Gameplay Ability System 的非官方深入指南，附 UE 5.3 多人遊戲範例專案。 |
 | [gdquest-demos/godot-open-rpg](https://github.com/gdquest-demos/godot-open-rpg)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-open-rpg/main/media/Open-RPG.png" alt="gdquest-demos/godot-open-rpg" width="160"><br><sub>圖片出處：專案 [gdquest-demos/godot-open-rpg](https://github.com/gdquest-demos/godot-open-rpg)</sub><br><sub>GitHub ★ 3,085</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/gdquest-demos/godot-open-rpg))</sub> | 開放原始碼的 Godot RPG 範例，適合學習回合制戰鬥、物品欄與對話。 |
+| [m969/EGamePlay](https://github.com/m969/EGamePlay)<br><img src="https://raw.githubusercontent.com/m969/EGamePlay/main/Readme/EGamePlay.gif" alt="m969/EGamePlay" width="160"><br><sub>圖片出處：專案 [m969/EGamePlay](https://github.com/m969/EGamePlay)</sub><br><sub>GitHub ★ 2,413</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/m969/EGamePlay))</sub> | Unity 的實體-元件戰鬥／技能框架，可用 Excel 或 ScriptableObject 設定，附 RPG 演示。GitHub API SPDX 為 MIT，2026-12-10 記錄 2413 星。演示依賴付費 Unity 外掛（Odin Inspector、DOTween Pro、Animancer Pro）。 |
 | [achrefelouafi/LinearAbiltyCastingThreeJS](https://github.com/achrefelouafi/LinearAbiltyCastingThreeJS)<br><img src="https://raw.githubusercontent.com/achrefelouafi/LinearAbiltyCastingThreeJS/main/docs/screenshots/nova-beam.jpg" alt="achrefelouafi/LinearAbiltyCastingThreeJS" width="160"><br><sub>圖片出處：專案 [achrefelouafi/LinearAbiltyCastingThreeJS](https://github.com/achrefelouafi/LinearAbiltyCastingThreeJS)</sub><br><sub>GitHub ★ 1,201</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/achrefelouafi/LinearAbiltyCastingThreeJS))</sub> | three.js 直線與遠距施法範例，含瞄準箭頭、目標圈、光束、長矛、隕石及 HUD。 |
 | [tranek/GASShooter](https://github.com/tranek/GASShooter)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/tranek/GASShooter)<br><sub>GitHub ★ 1,174</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/tranek/GASShooter))</sub> | 進階 Unreal GAS 範例：多人 FPS／TPS，含武器、技能與預測機制。 |
 | [No78Vino/gameplay-ability-system-for-unity](https://github.com/No78Vino/gameplay-ability-system-for-unity)<br><img src="https://raw.githubusercontent.com/No78Vino/gameplay-ability-system-for-unity/EX-GAS-1.0/Wiki/QQ20240313114652.png" alt="No78Vino/gameplay-ability-system-for-unity" width="160"><br><sub>圖片出處：專案 [No78Vino/gameplay-ability-system-for-unity](https://github.com/No78Vino/gameplay-ability-system-for-unity)</sub><br><sub>GitHub ★ 857</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/No78Vino/gameplay-ability-system-for-unity))</sub> | 以 Unity 實作 Unreal Gameplay Ability System，涵蓋標籤、屬性、效果與技能；尚未完整，持續開發中，文件為中文。 |
+| [OctoD/godot-gameplay-systems](https://github.com/OctoD/godot-gameplay-systems)<br>[查看原始來源](https://github.com/OctoD/godot-gameplay-systems)<br><sub>GitHub ★ 745</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/OctoD/godot-gameplay-systems))</sub> | Godot 4 外掛，涵蓋技能、屬性、效果、背包與裝備。GitHub API SPDX 為 MIT。README 說明正在用 GDExtension 重寫，新專案可改用 godot-gameplay-abilities 與 godot_gameplay_attributes。 |
 | [Narxim/Narxim-GAS-Example](https://github.com/Narxim/Narxim-GAS-Example)<br><img src="https://github.com/user-attachments/assets/2518ffc8-ef3b-4bbf-bcce-48d00338237a" alt="Narxim/Narxim-GAS-Example" width="160"><br><sub>圖片出處：專案 [Narxim/Narxim-GAS-Example](https://github.com/Narxim/Narxim-GAS-Example)</sub><br><sub>GitHub ★ 456</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/Narxim/Narxim-GAS-Example))</sub> | 結構清楚的 Unreal Gameplay Ability System 範本，已設定屬性與技能。 |
 | [gdquest-demos/godot-2d-jrpg-combat](https://github.com/gdquest-demos/godot-2d-jrpg-combat)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-2d-jrpg-combat/master/images/2d-jrpg-banner.png" alt="gdquest-demos/godot-2d-jrpg-combat" width="160"><br><sub>圖片出處：專案 [gdquest-demos/godot-2d-jrpg-combat](https://github.com/gdquest-demos/godot-2d-jrpg-combat)</sub><br><sub>GitHub ★ 319</sub> | 可商用，須署名<br><sub>([MIT (code) / CC-BY-4.0 (art)](https://github.com/gdquest-demos/godot-2d-jrpg-combat))</sub> | Godot 2D JRPG 即時回合制戰鬥範例，展示行動順序、技能與 UI。 |
 | [Pyxus/fray](https://github.com/Pyxus/fray)<br><img src="https://raw.githubusercontent.com/Pyxus/fray/main/assets/images/fray_banner.gif" alt="Pyxus/fray" width="160"><br><sub>圖片出處：專案 [Pyxus/fray](https://github.com/Pyxus/fray)</sub><br><sub>GitHub ★ 313</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/Pyxus/fray))</sub> | Godot 戰鬥框架，支援階層式狀態機、輸入緩衝與攻擊判定區域管理。 |
 | [PhysaliaStudio/Flexi](https://github.com/PhysaliaStudio/Flexi)<br><img src="https://raw.githubusercontent.com/wiki/PhysaliaStudio/Flexi/images/flexi-scope.png" alt="PhysaliaStudio/Flexi" width="160"><br><sub>圖片出處：專案 [PhysaliaStudio/Flexi](https://github.com/PhysaliaStudio/Flexi)</sub><br><sub>GitHub ★ 245</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/PhysaliaStudio/Flexi))</sub> | Unity 遊戲技能框架，附技能與效果用的節點圖編輯器。 |
 | [Relintai/entity_spell_system](https://github.com/Relintai/entity_spell_system)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/Relintai/entity_spell_system)<br><sub>收錄於 [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot)</sub><br><sub>GitHub ★ 202</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/Relintai/entity_spell_system))</sub> | C++ Godot 模組，提供複雜 RPG 的實體、法術、光環與數值系統，可選擇支援多人。 |
 | [panthavma/castagne](https://github.com/panthavma/castagne)<br><img src="https://castagneengine.com/games/kronian-titans/clip.gif" alt="panthavma/castagne" width="160"><br><sub>圖片出處：專案 [panthavma/castagne](https://castagneengine.com/)</sub><br><sub>GitHub ★ 156</sub> | 可商用；散布時須提供受授權涵蓋檔案的修改原始碼<br><sub>([MPL-2.0](https://github.com/panthavma/castagne))</sub> | Godot 格鬥遊戲引擎與工具組，附角色腳本系統及影格資料工具。 |
+| [yulrun/godot-gas](https://github.com/yulrun/godot-gas)<br>[查看原始來源](https://github.com/yulrun/godot-gas)<br><sub>GitHub ★ 122</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/yulrun/godot-gas/blob/main/README.md))</sub> | 面向 Godot 4.6+ 的 GDScript Gameplay Ability System：標籤、屬性、效果、表現提示與編輯器面板。GitHub API 授權欄位為空；README 刊出 MIT License 全文（Copyright 2026 YulRun）。2026-12-10 記錄 122 星。 |
 | [Leafwing-Studios/leafwing_abilities](https://github.com/Leafwing-Studios/leafwing_abilities)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/Leafwing-Studios/leafwing_abilities)<br><sub>GitHub ★ 86</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT OR Apache-2.0](https://github.com/Leafwing-Studios/leafwing_abilities))</sub> | Bevy 技能管理工具，將冷卻時間、充能次數及資源池與輸入動作連結。 |
+
+<details>
+<summary>展開其餘 3 項</summary>
+
+| 專案／預覽 | 授權與使用方式 | 適合用途 |
+| --- | --- | --- |
 | [OctoD/godot-gameplay-abilities](https://github.com/OctoD/godot-gameplay-abilities)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/OctoD/godot-gameplay-abilities)<br><sub>GitHub ★ 79</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/OctoD/godot-gameplay-abilities))</sub> | Godot 遊戲技能系統，支援技能、屬性、效果與冷卻時間。 |
 | [homemech/unity-pattern-combo](https://github.com/homemech/unity-pattern-combo)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/homemech/unity-pattern-combo)<br><sub>GitHub ★ 68</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/homemech/unity-pattern-combo))</sub> | 以命令模式實作動作／格鬥遊戲連段系統的 Unity 範例。 |
 | [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)<br><img src="https://raw.githubusercontent.com/jammyfu/open-game-skills/main/docs/showcase/punchbox-fighter-finisher-flame.gif" alt="jammyfu/open-game-skills" width="160"><br><sub>圖片出處：專案 [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)</sub><br><sub>GitHub ★ 13</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/jammyfu/open-game-skills))</sub> | 供程式設計代理製作遊戲的技能集，涵蓋操作手感、戰鬥、攝影機與引擎介接，附可執行範例。 |
+
+</details>
+
 
 ## 動畫與動作擷取
 
