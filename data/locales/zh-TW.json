@@ -467,7 +467,26 @@
     "kenney-music-jingles": "Kenney 的短過場音樂，適合過關、失敗、勝利與標題提示。",
     "kenney-voiceover-fighter": "Kenney 的格鬥解說語音，適合回合開始、KO 與連招提示。",
     "chiptone": "SFBGames 的 HTML5／桌面 8-bit 音效產生器；用它做出的聲音依 CC0，可用於包括商業遊戲在內的任意用途。",
-    "quaternius-ual-2": "130+ 段額外人形動畫（近戰連擊、跑酷、農作、釣魚、殭屍步態），可用於 Unity、Unreal 與 Godot；免費子集為 CC0，完整集需付費。"
+    "quaternius-ual-2": "130+ 段額外人形動畫（近戰連擊、跑酷、農作、釣魚、殭屍步態），可用於 Unity、Unreal 與 Godot；免費子集為 CC0，完整集需付費。",
+    "kenney-desert-shooter-pack": "500 張 16x16 像素圖塊、角色與介面，適合沙漠 roguelike 射擊；套件頁顯示 CC0 License，2025-09-25 發布。",
+    "kenney-modular-dungeon-kit": "40 個模組化 3D 地城圖塊，含動畫與配色變體；套件頁顯示 CC0 License，2025-08-19 發布。",
+    "kenney-modular-space-kit": "40 個模組化 3D 科幻太空站圖塊，含動畫與配色變體；套件頁顯示 CC0 License，2026-02-15 發布。不同於 Space Kit 與 Space Station Kit。",
+    "kenney-fantasy-town-kit": "160 個低多邊形中世紀城鎮城牆、房屋與道具，含配色變體；套件頁顯示 CC0 License，2022-06-03 發布。",
+    "kenney-splat-pack": "30 張飛濺／污漬貼圖，適合視覺特效與貼花；套件頁顯示 CC0 License，2022-03-16 發布。",
+    "kenney-city-kit-suburban": "40 個低多邊形郊區房屋與地塊，含配色變體；套件頁顯示 CC0 License。可與 City Kit (Roads)、(Industrial) 搭配。",
+    "kenney-ui-pack-sci-fi": "130 個科幻風面板、進度條與按鈕；套件頁顯示 CC0 License。不同於 UI Pack、UI Pack Adventure 與 UI Pack RPG Expansion。",
+    "kenney-tiny-ski": "130 張 Tiny 系列 16x16 冬季滑雪道圖塊與精靈圖；套件頁顯示 CC0 License，2023-03-30 發布。",
+    "luizmelo-wizard-pack": "LuizMelo 的 58x86 像素法師（畫布 190x190），含待機、跑、跳、兩套攻擊、受擊與死亡。itch 素材授權為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "luizmelo-knights-pack": "LuizMelo 的三名騎士（單手劍、劍盾、雙手劍），含待機、跑、跳、攻擊、格擋、受擊與死亡。itch 素材授權為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "luizmelo-warrior-character": "LuizMelo 的 20x53 像素戰士（畫布 173x173），22 套動畫，含空中攻擊、翻滾、貼牆滑與衝刺。頁面寫明 CC0 (creative commons zero)。未使用生成式 AI。",
+    "luizmelo-ghost-warrior-4": "LuizMelo 的 54x64 像素幽靈戰士，九張圖集，含 25 幀拔劍、三連擊、受擊與死亡。頁面寫明 CC0 (creative commons zero)。未使用生成式 AI。",
+    "colefoster-voxel-winter-ruins": "24 個帶動畫的冬季生物、283 張 32x32 圖塊、10 個道具與落雪疊加層；附 Tiled 與 Godot 4 檔案。與其他 Cole Foster 體素包同一網格。頁面寫明 CC0 1.0。由程式碼繪製，未使用圖像生成模型。",
+    "colefoster-quiet-crypt-furnishings": "八件 96x96 墓葬道具（石棺、甕、紀念碑、蠟燭、聖骨盒、旗幟、石凳），與 Voxel Crypt 配套。頁面寫明 CC0。由程式碼繪製，未使用生成式 AI。",
+    "colefoster-impact-vfx": "49 段像素特效動畫（爆炸、閃電、火、冰、毒、護盾、斬擊、投射物），48x48 PNG 圖集，附 atlas JSON 與 Godot 4 範例。頁面寫明 CC0 1.0 Universal。由 Python 繪製，未使用圖像生成模型。",
+    "ansimuz-tiny-rpg-forest": "Ansimuz 的 16x16 俯視 RPG 套件：圖塊、道具、四向主角、樹人與鼴鼠敵人、物品與視覺特效，附 Phaser 演示。itch 素材授權為 Creative Commons Zero v1.0 Universal。本條只收錄免費森林／山地檔案，地城壓縮檔需付費。未使用生成式 AI。",
+    "godot-gameplay-systems": "Godot 4 外掛，涵蓋技能、屬性、效果、背包與裝備。GitHub API SPDX 為 MIT。README 說明正在用 GDExtension 重寫，新專案可改用 godot-gameplay-abilities 與 godot_gameplay_attributes。",
+    "egameplay": "Unity 的實體-元件戰鬥／技能框架，可用 Excel 或 ScriptableObject 設定，附 RPG 演示。GitHub API SPDX 為 MIT，2026-12-10 記錄 2413 星。演示依賴付費 Unity 外掛（Odin Inspector、DOTween Pro、Animancer Pro）。",
+    "yulrun-godot-gas": "面向 Godot 4.6+ 的 GDScript Gameplay Ability System：標籤、屬性、效果、表現提示與編輯器面板。GitHub API 授權欄位為空；README 刊出 MIT License 全文（Copyright 2026 YulRun）。2026-12-10 記錄 122 星。"
   },
   "license_summaries": {
     "CC0-1.0": "可商用、可修改，免署名",
@@ -536,5 +555,5 @@
     "pixabay-sfx": "網站對自動檢查回傳 403；授權已人工核對",
     "blender": "官方網站對自動檢查回傳 403；授權已人工核對"
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "6a03b088f6533545ff108f83dfe83d3a313009df8464d2620388db866f8088d2"
 }

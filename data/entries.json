@@ -1,6 +1,6 @@
 {
   "verified_on": "2026-11-12",
-  "additions_verified_on": "2026-12-07",
+  "additions_verified_on": "2026-12-10",
   "categories": [
     {
       "id": "models",
@@ -10847,6 +10847,519 @@
         "source": "https://quaternius.com/packs/universalanimationlibrary2.html"
       },
       "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-desert-shooter-pack",
+      "category": "models",
+      "name": "Kenney Desert Shooter Pack",
+      "url": "https://kenney.nl/assets/desert-shooter-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/desert-shooter-pack",
+      "en": "500 16x16 pixel tiles, characters and UI for a desert roguelike shooter; pack page shows CC0 License, released 2025-09-25.",
+      "zh": "500 张 16x16 像素图块、角色与 UI，适合沙漠 roguelike 射击；包页显示 CC0 License，2025-09-25 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/desert-shooter-pack/a6ead20778-1758814237/sample-a.png",
+        "source": "https://kenney.nl/assets/desert-shooter-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-10",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/desert-shooter-pack"
+      }
+    },
+    {
+      "id": "kenney-modular-dungeon-kit",
+      "category": "models",
+      "name": "Kenney Modular Dungeon Kit",
+      "url": "https://kenney.nl/assets/modular-dungeon-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/modular-dungeon-kit",
+      "en": "40 modular 3D dungeon tiles with animation and colour variants; pack page shows CC0 License, released 2025-08-19.",
+      "zh": "40 个模块化 3D 地城图块，含动画与配色变体；包页显示 CC0 License，2025-08-19 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/modular-dungeon-kit/fe4b7d1cba-1771926047/sample.png",
+        "source": "https://kenney.nl/assets/modular-dungeon-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-10",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/modular-dungeon-kit"
+      }
+    },
+    {
+      "id": "kenney-modular-space-kit",
+      "category": "models",
+      "name": "Kenney Modular Space Kit",
+      "url": "https://kenney.nl/assets/modular-space-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/modular-space-kit",
+      "en": "40 modular 3D sci-fi station tiles with animation and colour variants; pack page shows CC0 License, released 2026-02-15. Distinct from Space Kit and Space Station Kit.",
+      "zh": "40 个模块化 3D 科幻空间站图块，含动画与配色变体；包页显示 CC0 License，2026-02-15 发布。不同于 Space Kit 与 Space Station Kit。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/modular-space-kit/0d6aef3da9-1771146082/sample.png",
+        "source": "https://kenney.nl/assets/modular-space-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-10",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/modular-space-kit"
+      }
+    },
+    {
+      "id": "kenney-fantasy-town-kit",
+      "category": "models",
+      "name": "Kenney Fantasy Town Kit",
+      "url": "https://kenney.nl/assets/fantasy-town-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/fantasy-town-kit",
+      "en": "160 low-poly medieval town walls, houses and props with colour variants; pack page shows CC0 License, released 2022-06-03.",
+      "zh": "160 个低多边形中世纪城镇城墙、房屋与道具，含配色变体；包页显示 CC0 License，2022-06-03 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/fantasy-town-kit/c13eafebab-1754222363/sample.png",
+        "source": "https://kenney.nl/assets/fantasy-town-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-10",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/fantasy-town-kit"
+      }
+    },
+    {
+      "id": "kenney-splat-pack",
+      "category": "vfx",
+      "name": "Kenney Splat Pack",
+      "url": "https://kenney.nl/assets/splat-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/splat-pack",
+      "en": "30 splat/stain textures for VFX and decals; pack page shows CC0 License, released 2022-03-16.",
+      "zh": "30 张飞溅/污渍贴图，适合特效与贴花；包页显示 CC0 License，2022-03-16 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/splat-pack/91cb9b703e-1677495346/preview.png",
+        "source": "https://kenney.nl/assets/splat-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-10",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/splat-pack"
+      }
+    },
+    {
+      "id": "kenney-city-kit-suburban",
+      "category": "models",
+      "name": "Kenney City Kit (Suburban)",
+      "url": "https://kenney.nl/assets/city-kit-suburban",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/city-kit-suburban",
+      "en": "40 low-poly suburban houses and lots with colour variants; pack page shows CC0 License. Complements City Kit (Roads) and City Kit (Industrial).",
+      "zh": "40 个低多边形郊区房屋与地块，含配色变体；包页显示 CC0 License。可与 City Kit (Roads)、(Industrial) 搭配。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/city-kit-suburban/8c3d4e93a3-1745479402/sample.png",
+        "source": "https://kenney.nl/assets/city-kit-suburban",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-10",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/city-kit-suburban"
+      }
+    },
+    {
+      "id": "kenney-ui-pack-sci-fi",
+      "category": "ui",
+      "name": "Kenney UI Pack - Sci-Fi",
+      "url": "https://kenney.nl/assets/ui-pack-sci-fi",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/ui-pack-sci-fi",
+      "en": "130 sci-fi panels, bars and buttons; pack page shows CC0 License. Distinct from UI Pack, UI Pack Adventure and UI Pack RPG Expansion.",
+      "zh": "130 个科幻风面板、进度条与按钮；包页显示 CC0 License。不同于 UI Pack、UI Pack Adventure 与 UI Pack RPG Expansion。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/ui-pack-sci-fi/00227142e5-1724181103/sample.png",
+        "source": "https://kenney.nl/assets/ui-pack-sci-fi",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-10",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/ui-pack-sci-fi"
+      }
+    },
+    {
+      "id": "kenney-tiny-ski",
+      "category": "models",
+      "name": "Kenney Tiny Ski",
+      "url": "https://kenney.nl/assets/tiny-ski",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/tiny-ski",
+      "en": "130 16x16 winter ski-slope tiles and sprites in the Tiny series; pack page shows CC0 License, released 2023-03-30.",
+      "zh": "130 张 Tiny 系列 16x16 冬季滑雪道图块与精灵图；包页显示 CC0 License，2023-03-30 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/tiny-ski/05dca5ebc4-1680201502/sample.png",
+        "source": "https://kenney.nl/assets/tiny-ski",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-10",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/tiny-ski"
+      }
+    },
+    {
+      "id": "luizmelo-wizard-pack",
+      "category": "models",
+      "name": "Wizard Pack",
+      "url": "https://luizmelo.itch.io/wizard-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/wizard-pack",
+      "en": "LuizMelo 58x86 pixel wizard (190x190 canvas) with idle, run, jump, two attacks, hit and death. itch Asset license Creative Commons Zero v1.0 Universal. No generative AI.",
+      "zh": "LuizMelo 的 58x86 像素法师（画布 190x190），含待机、跑、跳、两套攻击、受击与死亡。itch 素材授权为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI4OTI0OTYuZ2lm/original/gkOoqs.gif",
+        "source": "https://luizmelo.itch.io/wizard-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-10",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/wizard-pack"
+      }
+    },
+    {
+      "id": "luizmelo-knights-pack",
+      "category": "models",
+      "name": "Knights Pack",
+      "url": "https://luizmelo.itch.io/knights-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/knights-pack",
+      "en": "LuizMelo pack of three knights (one-hand sword, sword and shield, two-handed sword) with idle, run, jump, attack, block, hit and death. itch Asset license Creative Commons Zero v1.0 Universal. No generative AI.",
+      "zh": "LuizMelo 的三名骑士（单手剑、剑盾、双手剑），含待机、跑、跳、攻击、格挡、受击与死亡。itch 素材授权为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzM1Njg0MTkucG5n/original/%2BCgtG7.png",
+        "source": "https://luizmelo.itch.io/knights-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-10",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/knights-pack"
+      }
+    },
+    {
+      "id": "luizmelo-warrior-character",
+      "category": "models",
+      "name": "Warrior Character",
+      "url": "https://luizmelo.itch.io/warrior-character",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/warrior-character",
+      "en": "LuizMelo 20x53 pixel warrior (173x173 canvas) with 22 animations including air attacks, roll, wall slide and dash. Page states CC0 (creative commons zero). No generative AI.",
+      "zh": "LuizMelo 的 20x53 像素战士（画布 173x173），22 套动画，含空中攻击、翻滚、贴墙滑与冲刺。页面写明 CC0 (creative commons zero)。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzE1MTAxMjM5LmdpZg==/original/6vr4WP.gif",
+        "source": "https://luizmelo.itch.io/warrior-character",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-10",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/warrior-character"
+      }
+    },
+    {
+      "id": "luizmelo-ghost-warrior-4",
+      "category": "models",
+      "name": "Ghost Warrior 4",
+      "url": "https://luizmelo.itch.io/ghost-warrior-4",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/ghost-warrior-4",
+      "en": "LuizMelo 54x64 pixel ghost warrior with nine sheets including a 25-frame sword pickup, three attacks, hit and death. Page states CC0 (creative commons zero). No generative AI.",
+      "zh": "LuizMelo 的 54x64 像素幽灵战士，九张图集，含 25 帧拔剑、三连击、受击与死亡。页面写明 CC0 (creative commons zero)。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzE1ODM5NjY5LmdpZg==/original/KDZBL%2F.gif",
+        "source": "https://luizmelo.itch.io/ghost-warrior-4",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-10",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/ghost-warrior-4"
+      }
+    },
+    {
+      "id": "colefoster-voxel-winter-ruins",
+      "category": "models",
+      "name": "Voxel Winter Ruins Sprites & Tiles",
+      "url": "https://colefoster.itch.io/voxel-winter-ruins-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://colefoster.itch.io/voxel-winter-ruins-pack",
+      "en": "24 animated winter creatures, 283 32x32 tiles, 10 props and a snowfall overlay; Tiled and Godot 4 files. Same grid as the other Cole Foster voxel packs. Page states CC0 1.0. Art rendered by code, no image-generation models.",
+      "zh": "24 个带动画的冬季生物、283 张 32x32 图块、10 个道具与落雪叠加层；附 Tiled 与 Godot 4 文件。与其他 Cole Foster 体素包同一网格。页面写明 CC0 1.0。由代码绘制，未使用图像生成模型。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMDgyMjk0LnBuZw==/original/GsmD9%2B.png",
+        "source": "https://colefoster.itch.io/voxel-winter-ruins-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-10",
+        "status": "no_comparable_metric",
+        "source": "https://colefoster.itch.io/voxel-winter-ruins-pack"
+      }
+    },
+    {
+      "id": "colefoster-quiet-crypt-furnishings",
+      "category": "models",
+      "name": "The Quiet Crypt Furnishings",
+      "url": "https://colefoster.itch.io/quiet-crypt-furnishings",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://colefoster.itch.io/quiet-crypt-furnishings",
+      "en": "Eight 96x96 funerary props (sarcophagus, urns, memorial, candles, reliquary, banner, bench) matching Voxel Crypt. Page states free under CC0. Drawn by code; no generative AI.",
+      "zh": "八件 96x96 墓葬道具（石棺、瓮、纪念碑、蜡烛、圣骨盒、旗帜、石凳），与 Voxel Crypt 配套。页面写明 CC0。由代码绘制，未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMyMTExNjYwLnBuZw==/original/DpxAd5.png",
+        "source": "https://colefoster.itch.io/quiet-crypt-furnishings",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-10",
+        "status": "no_comparable_metric",
+        "source": "https://colefoster.itch.io/quiet-crypt-furnishings"
+      }
+    },
+    {
+      "id": "colefoster-impact-vfx",
+      "category": "vfx",
+      "name": "Impact VFX",
+      "url": "https://colefoster.itch.io/impact-vfx",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://colefoster.itch.io/impact-vfx",
+      "en": "49 pixel effect animations (explosions, lightning, fire, ice, poison, shields, slashes, projectiles) as 48x48 PNG sheets plus atlas JSON and a Godot 4 example. Page states CC0 1.0 Universal. Rendered by Python drawing code, no image-generation models.",
+      "zh": "49 段像素特效动画（爆炸、闪电、火、冰、毒、护盾、斩击、投射物），48x48 PNG 图集，附 atlas JSON 与 Godot 4 示例。页面写明 CC0 1.0 Universal。由 Python 绘制，未使用图像生成模型。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzNDA0NjU3LnBuZw==/original/3Hse9D.png",
+        "source": "https://colefoster.itch.io/impact-vfx",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-10",
+        "status": "no_comparable_metric",
+        "source": "https://colefoster.itch.io/impact-vfx"
+      }
+    },
+    {
+      "id": "ansimuz-tiny-rpg-forest",
+      "category": "models",
+      "name": "Tiny RPG Adventure",
+      "url": "https://ansimuz.itch.io/tiny-rpg-forest",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://ansimuz.itch.io/tiny-rpg-forest",
+      "en": "Ansimuz 16x16 top-down RPG kit: tiles, props, four-direction hero, Treant and Mole enemies, items and VFX, plus a Phaser demo. itch Asset license Creative Commons Zero v1.0 Universal. This row covers the free forest/mountain files; the dungeon zip is paid. No generative AI.",
+      "zh": "Ansimuz 的 16x16 俯视 RPG 套件：图块、道具、四向主角、树人与鼹鼠敌人、物品与特效，附 Phaser 演示。itch 素材授权为 Creative Commons Zero v1.0 Universal。本条只收录免费森林／山地文件，地城压缩包需付费。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI2MjE3ODgxLnBuZw==/original/Je2qzH.png",
+        "source": "https://ansimuz.itch.io/tiny-rpg-forest",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-10",
+        "status": "no_comparable_metric",
+        "source": "https://ansimuz.itch.io/tiny-rpg-forest"
+      }
+    },
+    {
+      "id": "godot-gameplay-systems",
+      "category": "abilities",
+      "name": "OctoD/godot-gameplay-systems",
+      "url": "https://github.com/OctoD/godot-gameplay-systems",
+      "license": "MIT",
+      "license_zh": "MIT",
+      "license_source": "https://github.com/OctoD/godot-gameplay-systems",
+      "en": "Godot 4 plugin for abilities, attributes, effects, inventory and equipment. GitHub API SPDX MIT. README warns a GDExtension rewrite is underway and points to godot-gameplay-abilities and godot_gameplay_attributes for new games.",
+      "zh": "Godot 4 插件，覆盖技能、属性、效果、背包与装备。GitHub API SPDX 为 MIT。README 说明正在用 GDExtension 重写，新项目可改用 godot-gameplay-abilities 与 godot_gameplay_attributes。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/OctoD/godot-gameplay-systems/main/addons/godot_gameplay_systems/attributes_and_abilities/assets/Ability@0.15x.png",
+        "source": "https://github.com/OctoD/godot-gameplay-systems",
+        "kind": "identity",
+        "display_status": "source_only",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant.",
+        "review_note": "Official README has node icons only, no gameplay screenshot; row labelled source-only."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 745,
+        "source": "https://github.com/OctoD/godot-gameplay-systems",
+        "observed_at": "2026-12-10"
+      }
+    },
+    {
+      "id": "egameplay",
+      "category": "abilities",
+      "name": "m969/EGamePlay",
+      "url": "https://github.com/m969/EGamePlay",
+      "license": "MIT",
+      "license_zh": "MIT",
+      "license_source": "https://github.com/m969/EGamePlay",
+      "en": "Unity Entity-Component combat/skill framework with Excel or ScriptableObject config and an RPG demo. GitHub API SPDX MIT, 2413 stars on 2026-12-10. Demo depends on paid Unity plugins (Odin Inspector, DOTween Pro, Animancer Pro).",
+      "zh": "Unity 的实体-组件战斗／技能框架，可用 Excel 或 ScriptableObject 配置，附 RPG 演示。GitHub API SPDX 为 MIT，2026-12-10 记录 2413 星。演示依赖付费 Unity 插件（Odin Inspector、DOTween Pro、Animancer Pro）。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/m969/EGamePlay/main/Readme/EGamePlay.gif",
+        "source": "https://github.com/m969/EGamePlay",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 2413,
+        "source": "https://github.com/m969/EGamePlay",
+        "observed_at": "2026-12-10"
+      }
+    },
+    {
+      "id": "yulrun-godot-gas",
+      "category": "abilities",
+      "name": "yulrun/godot-gas",
+      "url": "https://github.com/yulrun/godot-gas",
+      "license": "MIT",
+      "license_zh": "MIT",
+      "license_source": "https://github.com/yulrun/godot-gas/blob/main/README.md",
+      "en": "GDScript Gameplay Ability System for Godot 4.6+: tags, attributes, effects, cues and an editor dashboard. GitHub API license is empty; README publishes the MIT License text (Copyright 2026 YulRun). 122 stars on 2026-12-10.",
+      "zh": "面向 Godot 4.6+ 的 GDScript Gameplay Ability System：标签、属性、效果、表现提示与编辑器面板。GitHub API 许可证为空；README 刊出 MIT License 全文（Copyright 2026 YulRun）。2026-12-10 记录 122 星。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/yulrun/godot-gas/main/github_images/godot-gas-medium.png",
+        "source": "https://github.com/yulrun/godot-gas",
+        "kind": "identity",
+        "display_status": "source_only",
+        "checked_on": "2026-12-10",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-10. Display is a hotlinked reference, not a license grant.",
+            "review_note": "Official README image is a project logo, not a gameplay screenshot; row labelled source-only."
+      },
+      "license_in_readme": true,
+      "popularity": {
+        "metric": "github_stars",
+        "value": 122,
+        "source": "https://github.com/yulrun/godot-gas",
+        "observed_at": "2026-12-10"
+      }
     }
   ],
   "credits": [

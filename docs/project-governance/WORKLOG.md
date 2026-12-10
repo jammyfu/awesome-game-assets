@@ -1,5 +1,15 @@
 # WORKLOG.md
 
+## 2026-12-10（日更目录采集）
+
+- 基线：main `d47cb91`（412 条，15 类）。不改、不关、不合、不转向 PR #10（carrabre / Mint）、PR #14（2026-12-08）与 PR #15（2026-12-09）。对本轮 19 条与上述 PR 已列 id 去重，无重叠。
+- 新增 19 条（核验日 2026-12-10）：Kenney Desert Shooter / Modular Dungeon Kit / Modular Space Kit / Fantasy Town Kit / Splat Pack / City Kit (Suburban) / UI Pack Sci-Fi / Tiny Ski；LuizMelo Wizard Pack / Knights Pack / Warrior Character / Ghost Warrior 4；Cole Foster Voxel Winter Ruins / Quiet Crypt Furnishings / Impact VFX；Ansimuz Tiny RPG Adventure（仅免费森林／山地档）；OctoD/godot-gameplay-systems、m969/EGamePlay、yulrun/godot-gas。清单 **431** 条、仍 15 类。分类：models 120、ui 26、vfx 25、abilities 18，其余未变。
+- 许可证：Kenney 各包页可见 “CC0 License”。LuizMelo Wizard／Knights 的 itch Asset license 为 Creative Commons Zero v1.0 Universal；Warrior／Ghost 页正文写明 CC0。Cole Foster 三页写明 CC0 1.0。Ansimuz itch Asset license 为 CC0；付费地城 zip 不在本条范围。GitHub：godot-gameplay-systems 与 EGamePlay 的 API SPDX 为 MIT；yulrun/godot-gas 的 API license 为空，README 刊出 MIT License 全文（Copyright 2026 YulRun），`license_source` 指向该 README。
+- 配图：Kenney 热链 kenney.nl/media 的 sample/preview PNG（HTTP 200）；itch 热链官方 GIF/PNG。EGamePlay 热链仓库 README 演示 GIF。godot-gameplay-systems 与 yulrun-godot-gas 官方页无玩法截图（仅节点图标／项目标识），标 `source_only`，不生成占位图。不复制进仓。展示不等于再分发授权。
+- 未收：PR #14／#15 已列 25 条与 PR #10 Mint；Kenney Input Prompts、Flag Pack、Pirate Pack／Kit、Abstract Platformer／Tappy Plane、404 的 watercraft-pack／weapon-pack／puzzle-pack；LuizMelo Knight Pack（正文另有 “Cannot be shared or resold as an asset”）；KayKit Mystery Monthly Series 6／Bits Bundle 2；Tiny Swords、生成式 AI 图形包、第三方 IP、Gumroad $0+ 捆绑；yulrun 以外已知跳过的 Unity GAS 样例。
+- 既有行：本轮未改仍有效的主清单 URL。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。
+
 ## 2026-12-07（合入 current main，使 PR #11 可合并）
 
 - 基线：PR #11 头 `4841494`（相对旧 main `a103063` 的 320→379）与 current main `ff0e918`（353 条，已合 PR #12/#13）。按 maintainer 要求合并进既有分支 `cursor/catalog-expansion-9e11`，不新开 PR。不改、不关、不转向 PR #10。
