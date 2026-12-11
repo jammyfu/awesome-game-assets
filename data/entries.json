@@ -1,6 +1,6 @@
 {
   "verified_on": "2026-11-12",
-  "additions_verified_on": "2026-12-07",
+  "additions_verified_on": "2026-12-11",
   "categories": [
     {
       "id": "models",
@@ -10847,6 +10847,545 @@
         "source": "https://quaternius.com/packs/universalanimationlibrary2.html"
       },
       "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-space-station-kit",
+      "category": "models",
+      "name": "Kenney Space Station Kit",
+      "url": "https://kenney.nl/assets/space-station-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/space-station-kit",
+      "en": "90 low-poly sci-fi station interiors (released 2024-04-10). Distinct from Space Kit vehicles already in this catalog.",
+      "zh": "90 个低多边形科幻空间站室内件（2024-04-10 发布）。有别于本清单已收录的 Space Kit 载具。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/space-station-kit/a795b59757-1712749915/sample.png",
+        "source": "https://kenney.nl/assets/space-station-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/space-station-kit"
+      }
+    },
+    {
+      "id": "kenney-train-kit",
+      "category": "models",
+      "name": "Kenney Train Kit",
+      "url": "https://kenney.nl/assets/train-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/train-kit",
+      "en": "100 low-poly trains, trams, trolleys and tracks (released 2024-07-31, update 1.1 on 2024-09-22).",
+      "zh": "100 个低多边形火车、电车、轨道与车厢（2024-07-31 发布，1.1 更新于 2024-09-22）。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/train-kit/625675b011-1722429699/preview.png",
+        "source": "https://kenney.nl/assets/train-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/train-kit"
+      }
+    },
+    {
+      "id": "kenney-toy-car-kit",
+      "category": "models",
+      "name": "Kenney Toy Car Kit",
+      "url": "https://kenney.nl/assets/toy-car-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/toy-car-kit",
+      "en": "100 toy-scale cars and track pieces with colour variations (released 2024-09-24, update 1.2 on 2025-01-08). Distinct from Car Kit / Racing Kit.",
+      "zh": "100 个玩具比例小车与赛道件，含配色变体（2024-09-24 发布，1.2 更新于 2025-01-08）。有别于已收录的 Car Kit 与 Racing Kit。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/toy-car-kit/17be15ec2b-1736346119/preview.png",
+        "source": "https://kenney.nl/assets/toy-car-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/toy-car-kit"
+      }
+    },
+    {
+      "id": "kenney-hexagon-pack",
+      "category": "models",
+      "name": "Kenney Hexagon Pack",
+      "url": "https://kenney.nl/assets/hexagon-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/hexagon-pack",
+      "en": "310 2D hex tiles for nature, buildings and maps (released 2015-10-28). Distinct from KayKit Medieval Hexagon 3D tiles.",
+      "zh": "310 张 2D 六边形自然、建筑与地图图块（2015-10-28 发布）。有别于已收录的 KayKit 中世纪六边形 3D 地块。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/hexagon-pack/ba67de4094-1677662327/sample.png",
+        "source": "https://kenney.nl/assets/hexagon-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/hexagon-pack"
+      }
+    },
+    {
+      "id": "kenney-sokoban",
+      "category": "models",
+      "name": "Kenney Sokoban",
+      "url": "https://kenney.nl/assets/sokoban",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/sokoban",
+      "en": "100 top-down puzzle tiles and characters for Sokoban-style crate puzzles (released 2017-02-24).",
+      "zh": "100 张俯视推箱子图块与角色，适合 Sokoban 式箱子谜题（2017-02-24 发布）。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/sokoban/8ed55d0eea-1677579116/sample.png",
+        "source": "https://kenney.nl/assets/sokoban",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/sokoban"
+      }
+    },
+    {
+      "id": "kenney-shape-characters",
+      "category": "models",
+      "name": "Kenney Shape Characters",
+      "url": "https://kenney.nl/assets/shape-characters",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/shape-characters",
+      "en": "100 geometric 2D characters in simple shapes (released 2023-10-26). Distinct from Toon Characters already in this catalog.",
+      "zh": "100 个几何形状的 2D 角色（2023-10-26 发布）。有别于本清单已收录的 Toon Characters。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/shape-characters/f7aa93d6d0-1698339460/sample.png",
+        "source": "https://kenney.nl/assets/shape-characters",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/shape-characters"
+      }
+    },
+    {
+      "id": "kenney-micro-roguelike",
+      "category": "models",
+      "name": "Kenney Micro Roguelike",
+      "url": "https://kenney.nl/assets/micro-roguelike",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/micro-roguelike",
+      "en": "320 8x8 1-bit roguelike tiles for RPG maps (released 2021-11-01). Distinct from 1-Bit Pack and Roguelike Characters.",
+      "zh": "320 张 8×8 的 1-bit 类 Roguelike 图块，适合 RPG 地图（2021-11-01 发布）。有别于已收录的 1-Bit Pack 与 Roguelike Characters。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/micro-roguelike/f2c3725ce4-1677578235/sample.png",
+        "source": "https://kenney.nl/assets/micro-roguelike",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/micro-roguelike"
+      }
+    },
+    {
+      "id": "kenney-monster-builder-pack",
+      "category": "models",
+      "name": "Kenney Monster Builder Pack",
+      "url": "https://kenney.nl/assets/monster-builder-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/monster-builder-pack",
+      "en": "170 mix-and-match 2D monster parts for assembling creatures (released 2022-01-19).",
+      "zh": "170 个可拼接的 2D 怪物部件，用来组合生物（2022-01-19 发布）。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/monster-builder-pack/82ac296d53-1677495442/sample.png",
+        "source": "https://kenney.nl/assets/monster-builder-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/monster-builder-pack"
+      }
+    },
+    {
+      "id": "kenney-emotes-pack",
+      "category": "ui",
+      "name": "Kenney Emotes Pack",
+      "url": "https://kenney.nl/assets/emotes-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/emotes-pack",
+      "en": "480 chat-balloon emote icons for multiplayer HUD and dialogue (released 2018-07-09).",
+      "zh": "480 个聊天气泡表情图标，适合多人 HUD 与对话（2018-07-09 发布）。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/emotes-pack/0cae06c6af-1677578794/preview.png",
+        "source": "https://kenney.nl/assets/emotes-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/emotes-pack"
+      }
+    },
+    {
+      "id": "kenney-voiceover-pack",
+      "category": "audio",
+      "name": "Kenney Voiceover Pack",
+      "url": "https://kenney.nl/assets/voiceover-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/voiceover-pack",
+      "en": "90 male and female voice lines for menus and tutorials (released 2015-08-07). Distinct from Voiceover Pack (Fighter).",
+      "zh": "90 条男女语音，适合菜单与教程（2015-08-07 发布）。有别于已收录的格斗解说 Voiceover Pack (Fighter)。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/voiceover-pack/c0acda5198-1677589880/preview-1.png",
+        "source": "https://kenney.nl/assets/voiceover-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/voiceover-pack"
+      }
+    },
+    {
+      "id": "luizmelo-martial-hero-2",
+      "category": "models",
+      "name": "LuizMelo Martial Hero 2",
+      "url": "https://luizmelo.itch.io/martial-hero-2",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/martial-hero-2",
+      "en": "Animated martial-hero sheets: idle 4, run 8, jump/fall 2, two 4-frame attacks, hit 3, death 7. Itch lists Creative Commons Zero v1.0 Universal. No generative AI.",
+      "zh": "武侠英雄动画图集：待机 4、跑 8、跳/落 2、两套 4 帧攻击、受击 3、死亡 7。itch 写明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzQwMzc0MTguZ2lm/original/55ZZwX.gif",
+        "source": "https://luizmelo.itch.io/martial-hero-2",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/martial-hero-2"
+      }
+    },
+    {
+      "id": "luizmelo-evil-wizard-2",
+      "category": "models",
+      "name": "LuizMelo Evil Wizard 2",
+      "url": "https://luizmelo.itch.io/evil-wizard-2",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/evil-wizard-2",
+      "en": "Animated wizard sheets: idle/run/attack 8 frames each, jump/fall 2, hit 3, death 7. Itch lists Creative Commons Zero v1.0 Universal. No generative AI.",
+      "zh": "巫师动画图集：待机/跑/攻击各 8 帧，跳/落 2、受击 3、死亡 7。itch 写明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzQxMzUxMjMuZ2lm/original/%2FnE0t4.gif",
+        "source": "https://luizmelo.itch.io/evil-wizard-2",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/evil-wizard-2"
+      }
+    },
+    {
+      "id": "luizmelo-hero-knight-2",
+      "category": "models",
+      "name": "LuizMelo Hero Knight 2",
+      "url": "https://luizmelo.itch.io/hero-knight-2",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/hero-knight-2",
+      "en": "Animated knight sheets: idle 11, run 8, jump/fall/dash 4, attack 6, hit 4, death 9. Itch lists Creative Commons Zero v1.0 Universal. No generative AI. Distinct from Hero Knight.",
+      "zh": "骑士动画图集：待机 11、跑 8、跳/落/冲刺 4、攻击 6、受击 4、死亡 9。itch 写明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有别于已收录的 Hero Knight。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMjQ0OTAuZ2lm/original/fStTqk.gif",
+        "source": "https://luizmelo.itch.io/hero-knight-2",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/hero-knight-2"
+      }
+    },
+    {
+      "id": "luizmelo-huntress-2",
+      "category": "models",
+      "name": "LuizMelo Huntress 2",
+      "url": "https://luizmelo.itch.io/huntress-2",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/huntress-2",
+      "en": "30x30 huntress sheets: idle 10, run 8, jump/fall 2, attack 6, hit 3, death 10. Itch lists Creative Commons Zero v1.0 Universal. No generative AI.",
+      "zh": "30×30 女猎手图集：待机 10、跑 8、跳/落 2、攻击 6、受击 3、死亡 10。itch 写明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzUxNDA3NjQuZ2lm/original/N08e8Y.gif",
+        "source": "https://luizmelo.itch.io/huntress-2",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/huntress-2"
+      }
+    },
+    {
+      "id": "luizmelo-fire-worm",
+      "category": "models",
+      "name": "LuizMelo Fire Worm",
+      "url": "https://luizmelo.itch.io/fire-worm",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/fire-worm",
+      "en": "51x41 fire-worm sheets (idle/walk 9, attack 16, hit 3, death 8) plus a 19x11 fireball move/explode. Itch lists Creative Commons Zero v1.0 Universal. No generative AI.",
+      "zh": "51×41 火焰蠕虫图集（待机/走 9、攻击 16、受击 3、死亡 8），另含 19×11 火球飞行与爆炸。itch 写明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzUwNjIxNjQuZ2lm/original/UouD8Y.gif",
+        "source": "https://luizmelo.itch.io/fire-worm",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/fire-worm"
+      }
+    },
+    {
+      "id": "colefoster-monster-anim-pack",
+      "category": "animation",
+      "name": "Cole Foster Monster Anim Pack",
+      "url": "https://colefoster.itch.io/monster-anim-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://colefoster.itch.io/monster-anim-pack",
+      "en": "8 top-down monsters (slime, bat, mushroom, goblin archer, ghost, 3 beetles) with idle/walk/attack/hurt/death in 4 directions, 25 palettes, 2,600 frames, PNG plus Godot 4 example. Page states CC0 1.0 Universal; art rendered by original Python drawing code, no image-generation models.",
+      "zh": "8 个俯视怪物（史莱姆、蝙蝠、蘑菇、哥布林弓手、幽灵、3 种甲虫），四向待机/走/攻/受伤/死亡，25 套配色共 2600 帧，PNG 并附 Godot 4 示例。页面写明 CC0 1.0 Universal；图由原创 Python 绘制，未用图像生成模型。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMDc2NjQ0LmdpZg==/original/v2IWek.gif",
+        "source": "https://colefoster.itch.io/monster-anim-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://colefoster.itch.io/monster-anim-pack"
+      }
+    },
+    {
+      "id": "ansimuz-legend-of-faune",
+      "category": "models",
+      "name": "Ansimuz Legend of Faune",
+      "url": "https://ansimuz.itch.io/legend-of-faune",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://ansimuz.itch.io/legend-of-faune",
+      "en": "Top-down adventure kit: 16x16 beach tiles with animated water, a ~32x32 heroine with 11 walk/run/lift/push/faint anims, and a portrait. Itch lists Creative Commons Zero v1.0 Universal. No generative AI. Original art, not third-party IP.",
+      "zh": "俯视冒险套件：16×16 海滩图块（含水动画）、约 32×32 女主角 11 套走/跑/举起/推/晕倒动画，以及肖像。itch 写明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。为原创画风，不含第三方 IP。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI2MjE3NjAyLnBuZw==/original/qke3KK.png",
+        "source": "https://ansimuz.itch.io/legend-of-faune",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://ansimuz.itch.io/legend-of-faune"
+      }
+    },
+    {
+      "id": "stealthix-horror-fantasy",
+      "category": "models",
+      "name": "Stealthix Horror Fantasy Assets",
+      "url": "https://stealthix.itch.io/horror-interior-assets",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://stealthix.itch.io/horror-interior-assets",
+      "en": "18 hand-drawn horror sprites on one transparent sheet (Endesga 32 palette). Itch lists Creative Commons Zero v1.0 Universal; page says use however you want (CC0). No generative AI.",
+      "zh": "18 个手绘恐怖精灵，单张透明图集（Endesga 32 调色板）。itch 写明 Creative Commons Zero v1.0 Universal；页面写可随意使用（CC0）。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzE4NTIwNjkucG5n/original/aU4ZLf.png",
+        "source": "https://stealthix.itch.io/horror-interior-assets",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://stealthix.itch.io/horror-interior-assets"
+      }
+    },
+    {
+      "id": "rgsdev-square-characters",
+      "category": "animation",
+      "name": "RGS_Dev Square Characters (8 directions)",
+      "url": "https://rgsdev.itch.io/hand-drawn-square-characters-animated-8-directions-top-down-free-cc0",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://rgsdev.itch.io/hand-drawn-square-characters-animated-8-directions-top-down-free-cc0",
+      "en": "4 tiny 128x128 square characters (base, hero, skeleton, monster) with 8-direction idle/walk, jump and death FX, plus sheets and separate PNGs. Itch lists Creative Commons Zero v1.0 Universal. No generative AI.",
+      "zh": "4 个 128×128 方形小角色（基础、英雄、骷髅、怪物），八向待机/走、跳跃与死亡特效，含图集与单帧 PNG。itch 写明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzEzNTQyNzUxLnBuZw==/original/axxGR6.png",
+        "source": "https://rgsdev.itch.io/hand-drawn-square-characters-animated-8-directions-top-down-free-cc0",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-11",
+        "status": "no_comparable_metric",
+        "source": "https://rgsdev.itch.io/hand-drawn-square-characters-animated-8-directions-top-down-free-cc0"
+      }
+    },
+    {
+      "id": "clarkwain-godot-arpg-kit",
+      "category": "abilities",
+      "name": "ClarkWain/godot-arpg-kit",
+      "url": "https://github.com/ClarkWain/godot-arpg-kit",
+      "license": "MIT",
+      "license_zh": "MIT",
+      "license_source": "https://github.com/ClarkWain/godot-arpg-kit",
+      "en": "Reusable Godot 4.5+ GDScript ARPG components: combat, stats, status effects, skills, inventory, equipment, loot and quests, with 228 tests. README has architecture diagrams only; catalog shows the official project icon.",
+      "zh": "可复用的 Godot 4.5+ GDScript ARPG 组件：战斗、属性、状态、技能、背包、装备、掉落与任务，含 228 项测试。README 仅有架构图，目录展示官方项目图标。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/ClarkWain/godot-arpg-kit/master/icon.svg",
+        "source": "https://github.com/ClarkWain/godot-arpg-kit",
+        "kind": "identity",
+        "display_status": "verified",
+        "checked_on": "2026-12-11",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-11. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 23,
+        "source": "https://github.com/ClarkWain/godot-arpg-kit",
+        "observed_at": "2026-12-11"
+      }
     }
   ],
   "credits": [

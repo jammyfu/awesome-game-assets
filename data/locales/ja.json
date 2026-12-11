@@ -467,7 +467,27 @@
     "kenney-music-jingles": "クリア、ゲームオーバー、勝利、タイトル用の短い Kenney ジングル。",
     "kenney-voiceover-fighter": "ラウンド開始、KO、コンボコール向けの Kenney 格闘アナウンス音声。",
     "chiptone": "SFBGames の HTML5／デスクトップ 8-bit 効果音ジェネレーター。作成した音は CC0 で、商用ゲームを含む任意用途に利用可。",
-    "quaternius-ual-2": "近接コンボ、パルクール、農作業、釣り、ゾンビ歩行など追加ヒューマノイドクリップ 130 以上。Unity／Unreal／Godot 向け。無料分は CC0、全セットは有料。"
+    "quaternius-ual-2": "近接コンボ、パルクール、農作業、釣り、ゾンビ歩行など追加ヒューマノイドクリップ 130 以上。Unity／Unreal／Godot 向け。無料分は CC0、全セットは有料。",
+    "kenney-space-station-kit": "ローポリの SF ステーション内装 90 点（2024-04-10 公開）。本リスト収録の Space Kit 機体とは別パックです。",
+    "kenney-train-kit": "ローポリの列車、路面電車、トロリー、線路 100 点（2024-07-31 公開、1.1 は 2024-09-22）。",
+    "kenney-toy-car-kit": "トイサイズの車とコース部品 100 点、配色違い付き（2024-09-24 公開、1.2 は 2025-01-08）。収録済みの Car Kit / Racing Kit とは別です。",
+    "kenney-hexagon-pack": "自然・建物・地図向けの 2D ヘクスタイル 310 枚（2015-10-28 公開）。KayKit の中世ヘクス 3D タイルとは別です。",
+    "kenney-sokoban": "倉庫番風の箱パズル向け、トップダウンタイルとキャラ 100 点（2017-02-24 公開）。",
+    "kenney-shape-characters": "単純な図形の 2D キャラクター 100 体（2023-10-26 公開）。本リスト収録の Toon Characters とは別パックです。",
+    "kenney-micro-roguelike": "RPG マップ向け 8×8 の 1-bit ローグライクタイル 320 枚（2021-11-01 公開）。1-Bit Pack や Roguelike Characters とは別です。",
+    "kenney-monster-builder-pack": "組み合わせて生物を作る 2D モンスターパーツ 170 点（2022-01-19 公開）。",
+    "kenney-emotes-pack": "マルチプレイの HUD や会話向け、吹き出し絵文字アイコン 480 点（2018-07-09 公開）。",
+    "kenney-voiceover-pack": "メニューやチュートリアル向けの男女ボイス 90 本（2015-08-07 公開）。格闘実況の Voiceover Pack (Fighter) とは別です。",
+    "luizmelo-martial-hero-2": "武侠ヒーローのアニメシート。待機 4、走り 8、ジャンプ／落下 2、4 フレーム攻撃 2 種、被弾 3、死亡 7。itch に Creative Commons Zero v1.0 Universal。生成 AI 不使用。",
+    "luizmelo-evil-wizard-2": "ウィザードのアニメシート。待機／走り／攻撃が各 8 フレーム、ジャンプ／落下 2、被弾 3、死亡 7。itch に Creative Commons Zero v1.0 Universal。生成 AI 不使用。",
+    "luizmelo-hero-knight-2": "騎士のアニメシート。待機 11、走り 8、ジャンプ／落下／ダッシュ 4、攻撃 6、被弾 4、死亡 9。itch に Creative Commons Zero v1.0 Universal。生成 AI 不使用。Hero Knight とは別です。",
+    "luizmelo-huntress-2": "30×30 の女狩人シート。待機 10、走り 8、ジャンプ／落下 2、攻撃 6、被弾 3、死亡 10。itch に Creative Commons Zero v1.0 Universal。生成 AI 不使用。",
+    "luizmelo-fire-worm": "51×41 のファイアワーム（待機／歩き 9、攻撃 16、被弾 3、死亡 8）と 19×11 の火球の飛行／爆発。itch に Creative Commons Zero v1.0 Universal。生成 AI 不使用。",
+    "colefoster-monster-anim-pack": "トップダウンのモンスター 8 体（スライム、コウモリ、キノコ、ゴブリン弓兵、ゴースト、甲虫 3 種）。4 方向の待機／歩き／攻撃／被弾／死亡、25 パレットで 2600 フレーム。PNG と Godot 4 サンプル付き。ページに CC0 1.0 Universal。オリジナルの Python 描画で、画像生成モデルは未使用。",
+    "ansimuz-legend-of-faune": "トップダウン冒険キット。16×16 のビーチタイル（水アニメ付き）、約 32×32 のヒロイン 11 種（歩き／走り／持ち上げ／押し／気絶）と肖像。itch に Creative Commons Zero v1.0 Universal。生成 AI 不使用。第三者 IP ではなくオリジナル絵です。",
+    "stealthix-horror-fantasy": "手描きホラー用スプライト 18 点を 1 枚の透明シートに（Endesga 32 パレット）。itch に Creative Commons Zero v1.0 Universal。ページは CC0 で自由に使ってよいと記載。生成 AI 不使用。",
+    "rgsdev-square-characters": "128×128 の小さな四角キャラ 4 体（ベース、ヒーロー、スケルトン、モンスター）。8 方向の待機／歩き、ジャンプと死亡演出。シートと単体 PNG 付き。itch に Creative Commons Zero v1.0 Universal。生成 AI 不使用。",
+    "clarkwain-godot-arpg-kit": "再利用できる Godot 4.5+ の GDScript ARPG コンポーネント。戦闘、ステータス、状態異常、スキル、インベントリ、装備、ドロップ、クエスト。テスト 228。README は構成図のみのため、カタログは公式アイコンを表示します。"
   },
   "license_summaries": {
     "CC0-1.0": "商用利用・改変可。クレジット不要",
@@ -536,5 +556,5 @@
     "pixabay-sfx": "自動チェックではサイトが 403 を返します。ライセンスは手動で確認済み",
     "blender": "自動チェックでは公式サイトが 403 を返します。ライセンスは手動で確認済み"
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "7c2007bb04e1ea35456d5f81f4123595db203a199bcef96e4354b212dcc24291"
 }

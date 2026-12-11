@@ -467,7 +467,27 @@
     "kenney-music-jingles": "Kenney 的短過場音樂，適合過關、失敗、勝利與標題提示。",
     "kenney-voiceover-fighter": "Kenney 的格鬥解說語音，適合回合開始、KO 與連招提示。",
     "chiptone": "SFBGames 的 HTML5／桌面 8-bit 音效產生器；用它做出的聲音依 CC0，可用於包括商業遊戲在內的任意用途。",
-    "quaternius-ual-2": "130+ 段額外人形動畫（近戰連擊、跑酷、農作、釣魚、殭屍步態），可用於 Unity、Unreal 與 Godot；免費子集為 CC0，完整集需付費。"
+    "quaternius-ual-2": "130+ 段額外人形動畫（近戰連擊、跑酷、農作、釣魚、殭屍步態），可用於 Unity、Unreal 與 Godot；免費子集為 CC0，完整集需付費。",
+    "kenney-space-station-kit": "90 個低多邊形科幻太空站室內件（2024-04-10 發布）。有別於本清單已收錄的 Space Kit 載具。",
+    "kenney-train-kit": "100 個低多邊形火車、電車、軌道與車廂（2024-07-31 發布，1.1 更新於 2024-09-22）。",
+    "kenney-toy-car-kit": "100 個玩具比例小車與賽道件，含配色變體（2024-09-24 發布，1.2 更新於 2025-01-08）。有別於已收錄的 Car Kit 與 Racing Kit。",
+    "kenney-hexagon-pack": "310 張 2D 六邊形自然、建築與地圖圖塊（2015-10-28 發布）。有別於已收錄的 KayKit 中世紀六邊形 3D 地塊。",
+    "kenney-sokoban": "100 張俯視推箱子圖塊與角色，適合 Sokoban 式箱子謎題（2017-02-24 發布）。",
+    "kenney-shape-characters": "100 個幾何形狀的 2D 角色（2023-10-26 發布）。有別於本清單已收錄的 Toon Characters。",
+    "kenney-micro-roguelike": "320 張 8×8 的 1-bit 類 Roguelike 圖塊，適合 RPG 地圖（2021-11-01 發布）。有別於已收錄的 1-Bit Pack 與 Roguelike Characters。",
+    "kenney-monster-builder-pack": "170 個可拼接的 2D 怪物部件，用來組合生物（2022-01-19 發布）。",
+    "kenney-emotes-pack": "480 個聊天氣泡表情圖示，適合多人 HUD 與對話（2018-07-09 發布）。",
+    "kenney-voiceover-pack": "90 條男女語音，適合選單與教學（2015-08-07 發布）。有別於已收錄的格鬥解說 Voiceover Pack (Fighter)。",
+    "luizmelo-martial-hero-2": "武俠英雄動畫圖集：待機 4、跑 8、跳／落 2、兩套 4 幀攻擊、受擊 3、死亡 7。itch 寫明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "luizmelo-evil-wizard-2": "巫師動畫圖集：待機／跑／攻擊各 8 幀，跳／落 2、受擊 3、死亡 7。itch 寫明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "luizmelo-hero-knight-2": "騎士動畫圖集：待機 11、跑 8、跳／落／衝刺 4、攻擊 6、受擊 4、死亡 9。itch 寫明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有別於已收錄的 Hero Knight。",
+    "luizmelo-huntress-2": "30×30 女獵手圖集：待機 10、跑 8、跳／落 2、攻擊 6、受擊 3、死亡 10。itch 寫明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "luizmelo-fire-worm": "51×41 火焰蠕蟲圖集（待機／走 9、攻擊 16、受擊 3、死亡 8），另含 19×11 火球飛行與爆炸。itch 寫明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "colefoster-monster-anim-pack": "8 個俯視怪物（史萊姆、蝙蝠、蘑菇、哥布林弓手、幽靈、3 種甲蟲），四向待機／走／攻／受傷／死亡，25 套配色共 2600 幀，PNG 並附 Godot 4 示例。頁面寫明 CC0 1.0 Universal；圖由原創 Python 繪製，未用圖像生成模型。",
+    "ansimuz-legend-of-faune": "俯視冒險套件：16×16 海灘圖塊（含水動畫）、約 32×32 女主角 11 套走／跑／舉起／推／暈倒動畫，以及肖像。itch 寫明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。為原創畫風，不含第三方 IP。",
+    "stealthix-horror-fantasy": "18 個手繪恐怖精靈圖，單張透明圖集（Endesga 32 調色盤）。itch 寫明 Creative Commons Zero v1.0 Universal；頁面寫可隨意使用（CC0）。未使用生成式 AI。",
+    "rgsdev-square-characters": "4 個 128×128 方形小角色（基礎、英雄、骷髏、怪物），八向待機／走、跳躍與死亡特效，含圖集與單幀 PNG。itch 寫明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "clarkwain-godot-arpg-kit": "可重用的 Godot 4.5+ GDScript ARPG 元件：戰鬥、屬性、狀態、技能、背包、裝備、掉落與任務，含 228 項測試。README 僅有架構圖，目錄展示官方專案圖示。"
   },
   "license_summaries": {
     "CC0-1.0": "可商用、可修改，免署名",
@@ -536,5 +556,5 @@
     "pixabay-sfx": "網站對自動檢查回傳 403；授權已人工核對",
     "blender": "官方網站對自動檢查回傳 403；授權已人工核對"
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "7c2007bb04e1ea35456d5f81f4123595db203a199bcef96e4354b212dcc24291"
 }
