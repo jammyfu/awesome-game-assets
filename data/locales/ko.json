@@ -467,7 +467,27 @@
     "kenney-music-jingles": "클리어·게임 오버·승리·타이틀용 짧은 Kenney 징글.",
     "kenney-voiceover-fighter": "라운드 시작·KO·콤보 콜용 Kenney 격투 아나운서 보이스.",
     "chiptone": "SFBGames의 HTML5/데스크톱 8비트 효과음 생성기. 만든 소리는 CC0이며 상업 게임을 포함한 어떤 용도로도 쓸 수 있습니다.",
-    "quaternius-ual-2": "근접 콤보·파쿠르·농사·낚시·좀비 보행 등 추가 휴머노이드 클립 130개 이상. Unity/Unreal/Godot용. 무료 일부는 CC0, 전체 세트는 유료입니다."
+    "quaternius-ual-2": "근접 콤보·파쿠르·농사·낚시·좀비 보행 등 추가 휴머노이드 클립 130개 이상. Unity/Unreal/Godot용. 무료 일부는 CC0, 전체 세트는 유료입니다.",
+    "kenney-space-station-kit": "로우폴리 SF 정거장 실내 부품 90개(2024-04-10 공개). 이 목록의 Space Kit 기체와는 다른 팩입니다.",
+    "kenney-train-kit": "로우폴리 기차·전차·트롤리·선로 100개(2024-07-31 공개, 1.1은 2024-09-22).",
+    "kenney-toy-car-kit": "장난감 비율 자동차와 트랙 부품 100개, 색 변형 포함(2024-09-24 공개, 1.2는 2025-01-08). 기존 Car Kit / Racing Kit와는 별개입니다.",
+    "kenney-hexagon-pack": "자연·건물·지도용 2D 헥스 타일 310장(2015-10-28 공개). KayKit 중세 헥스 3D 타일과는 다릅니다.",
+    "kenney-sokoban": "소코반형 상자 퍼즐용 탑다운 타일과 캐릭터 100개(2017-02-24 공개).",
+    "kenney-shape-characters": "단순한 도형 2D 캐릭터 100개(2023-10-26 공개). 이 목록의 Toon Characters와는 다른 팩입니다.",
+    "kenney-micro-roguelike": "RPG 맵용 8×8 1비트 로그라이크 타일 320장(2021-11-01 공개). 1-Bit Pack·Roguelike Characters와는 별개입니다.",
+    "kenney-monster-builder-pack": "조합해 생물을 만드는 2D 몬스터 부품 170개(2022-01-19 공개).",
+    "kenney-emotes-pack": "멀티플레이 HUD·대화용 말풍선 이모트 아이콘 480개(2018-07-09 공개).",
+    "kenney-voiceover-pack": "메뉴·튜토리얼용 남녀 보이스 90개(2015-08-07 공개). 격투 실황 Voiceover Pack (Fighter)와는 다릅니다.",
+    "luizmelo-martial-hero-2": "무협 히어로 애니메이션 시트. 대기 4, 달리기 8, 점프/낙하 2, 4프레임 공격 2종, 피격 3, 사망 7. itch에 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "luizmelo-evil-wizard-2": "마법사 애니메이션 시트. 대기/달리기/공격 각 8프레임, 점프/낙하 2, 피격 3, 사망 7. itch에 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "luizmelo-hero-knight-2": "기사 애니메이션 시트. 대기 11, 달리기 8, 점프/낙하/대시 4, 공격 6, 피격 4, 사망 9. itch에 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. Hero Knight와는 별개입니다.",
+    "luizmelo-huntress-2": "30×30 여사냥꾼 시트. 대기 10, 달리기 8, 점프/낙하 2, 공격 6, 피격 3, 사망 10. itch에 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "luizmelo-fire-worm": "51×41 파이어 웜(대기/걷기 9, 공격 16, 피격 3, 사망 8)과 19×11 화염구 비행/폭발. itch에 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "colefoster-monster-anim-pack": "탑다운 몬스터 8종(슬라임, 박쥐, 버섯, 고블린 궁수, 유령, 딱정벌레 3종). 4방향 대기/걷기/공격/피격/사망, 팔레트 25종 2600프레임. PNG와 Godot 4 예제. 페이지에 CC0 1.0 Universal. 원본 Python 드로잉이며 이미지 생성 모델 미사용.",
+    "ansimuz-legend-of-faune": "탑다운 모험 키트. 16×16 해변 타일(물 애니메이션), 약 32×32 여주인공 걷기/달리기/들기/밀기/기절 11종과 초상. itch에 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. 제3자 IP가 아닌 오리지널 그림입니다.",
+    "stealthix-horror-fantasy": "손그림 호러 스프라이트 18개를 투명 시트 한 장에(Endesga 32 팔레트). itch에 Creative Commons Zero v1.0 Universal. 페이지는 CC0로 자유롭게 쓰라고 적혀 있습니다. 생성형 AI 미사용.",
+    "rgsdev-square-characters": "128×128 작은 사각 캐릭터 4개(베이스, 히어로, 스켈레톤, 몬스터). 8방향 대기/걷기, 점프와 사망 FX. 시트와 개별 PNG. itch에 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "clarkwain-godot-arpg-kit": "재사용 가능한 Godot 4.5+ GDScript ARPG 컴포넌트. 전투, 스탯, 상태 효과, 스킬, 인벤토리, 장비, 루팅, 퀘스트. 테스트 228개. README는 구조도만 있어 카탈로그에는 공식 아이콘을 표시합니다."
   },
   "license_summaries": {
     "CC0-1.0": "상업적 이용·수정 가능, 출처 표기 불필요",
@@ -536,5 +556,5 @@
     "pixabay-sfx": "자동 검사에 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다.",
     "blender": "자동 검사에 공식 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다."
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "7c2007bb04e1ea35456d5f81f4123595db203a199bcef96e4354b212dcc24291"
 }

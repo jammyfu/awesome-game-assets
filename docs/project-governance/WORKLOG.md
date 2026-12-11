@@ -1,5 +1,16 @@
 # WORKLOG.md
 
+## 2026-12-11（日更目录采集）
+
+- 基线：main `d47cb91`（412 条）。不改、不关、不合 PR #14 / #15 / #16 与其他已开 PR。对本轮 20 条与这三条 PR 的新增条目去重，无 id/URL 重叠。
+- 新增 20 条（核验日 2026-12-11）：Kenney Space Station Kit / Train Kit / Toy Car Kit / Hexagon Pack / Sokoban / Shape Characters / Micro Roguelike / Monster Builder Pack / Emotes Pack / Voiceover Pack；LuizMelo Martial Hero 2 / Evil Wizard 2 / Hero Knight 2 / Huntress 2 / Fire Worm；Cole Foster Monster Anim Pack；Ansimuz Legend of Faune；Stealthix Horror Fantasy Assets；RGS_Dev Square Characters；ClarkWain/godot-arpg-kit。清单 **432** 条、仍 15 类。分类：models 122、ui 26、textures 17、audio 28、fonts 15、vfx 23、abilities 16、animation 32、physics 21、ai 13、procgen 21、engines 29、tools 29、aigen 23、lists 17。
+- 许可证：Kenney 各包页可见 CC0 License，记 `CC0-1.0`，`license_source` 为各包页。itch 各页 Asset license 或正文为 Creative Commons Zero v1.0 Universal / CC0 1.0 Universal。godot-arpg-kit GitHub API SPDX MIT，LICENSE 文件 MIT，**23** 星（2026-12-11）。
+- 配图：Kenney 热链 kenney.nl/media 的 sample/preview PNG（HTTP 206、PNG 魔数）；itch 热链 itch.zone 官方 GIF/PNG；godot-arpg-kit README 仅有架构图与徽章，目录展示官方 `icon.svg`（`kind: identity`）。不复制进仓。展示不等于再分发授权。
+- 未收：PR #14/#15/#16 已列条目；Kenney Input Prompts、Flag Pack；Tiny Swords；Pirate Bomb / Kenney Pirate Kit（`pirat`）；ShareTextures / CraftPix / Poly Pizza / Texture Ninja；生成式 AI 包；第三方 IP；QAL-only Quaternius；KayKit Mystery Monthly 6 / Bits Bundle 2；Kenney ui-pack-round / watercraft-pack / weapon-pack / puzzle-pack 404；Ansimuz Tiny RPG / Overworld / Fantasy 404；Cole Foster Hearthmark 404；GAS_Combo（Epic 商标/同人声明）；delta-battle（Deltarune 再创作）；Godot Logo 商标素材。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。
+- 既有行：全量 `check_links.py` **0 errors**。无 404 可修；未改仍有效的主清单 URL。新增警告为既有 `ansimuz.itch.io/sunnyland-forest` 429（机器人拦截），官方 URL 未改。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）887 URLs、**0 errors**、14 warnings（既有 pixabay/blender 403、三条旧 KayKit itch.zone 403、既有 itch 429、GitHub 未识别许可证条目）。本轮新增链接无错误。未推 main、未合并。
+
 ## 2026-12-07（合入 current main，使 PR #11 可合并）
 
 - 基线：PR #11 头 `4841494`（相对旧 main `a103063` 的 320→379）与 current main `ff0e918`（353 条，已合 PR #12/#13）。按 maintainer 要求合并进既有分支 `cursor/catalog-expansion-9e11`，不新开 PR。不改、不关、不转向 PR #10。

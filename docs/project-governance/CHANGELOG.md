@@ -1,5 +1,11 @@
 # CHANGELOG.md
 
+## 2026-12-11（日更目录采集）
+
+- 新增 20 条已核验素材，清单共 432 条、仍为 15 类五语表格。
+- Kenney 十个新包、LuizMelo 五套角色图集、Cole Foster 怪物动画、Ansimuz / Stealthix / RGS_Dev 的 CC0 素材，以及 MIT 的 Godot ARPG 组件库；均热链官方预览或项目图标。
+- 不改、不关、不合 PR #14、#15、#16 与其他已开 PR。
+
 ## 2026-12-07（合入 current main，使 PR #11 可合并）
 
 - 将 main `ff0e918`（353 条，已合 PR #12 / #13）合并进 `cursor/catalog-expansion-9e11`，解决冲突后保持单一既有 PR。
