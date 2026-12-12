@@ -467,7 +467,27 @@
     "kenney-music-jingles": "클리어·게임 오버·승리·타이틀용 짧은 Kenney 징글.",
     "kenney-voiceover-fighter": "라운드 시작·KO·콤보 콜용 Kenney 격투 아나운서 보이스.",
     "chiptone": "SFBGames의 HTML5/데스크톱 8비트 효과음 생성기. 만든 소리는 CC0이며 상업 게임을 포함한 어떤 용도로도 쓸 수 있습니다.",
-    "quaternius-ual-2": "근접 콤보·파쿠르·농사·낚시·좀비 보행 등 추가 휴머노이드 클립 130개 이상. Unity/Unreal/Godot용. 무료 일부는 CC0, 전체 세트는 유료입니다."
+    "quaternius-ual-2": "근접 콤보·파쿠르·농사·낚시·좀비 보행 등 추가 휴머노이드 클립 130개 이상. Unity/Unreal/Godot용. 무료 일부는 CC0, 전체 세트는 유료입니다.",
+    "kenney-pixel-ui-pack": "Kenney 픽셀 아트 UI 키트(750): 패널, 버튼, HUD 화살표. 기존 벡터 Kenney UI Pack과 별개. 팩 페이지에 CC0 License 표시.",
+    "kenney-rune-pack": "룬·석재·퍼즐 타일 640장. 매치3나 던전 명문용. 팩 페이지에 CC0 License 표시.",
+    "kenney-roguelike-modern-city": "탑다운 도시 로그라이크 타일 1,036장(거리, 건물, 차량). Tiny City·City Kit과 별개. 팩 페이지에 CC0 License 표시.",
+    "kenney-roguelike-rpg-pack": "Kenney 2D 로그라이크/RPG 타일 1,700장(바닥, 벽, 가구, 캐릭터). 기존 Roguelike Characters와 별개. 팩 페이지에 CC0 License 표시.",
+    "kenney-roguelike-caves-dungeons": "동굴·던전 로그라이크 타일 520장. Tiny Dungeon/Mini Dungeon과 함께 쓸 수 있음. 팩 페이지에 CC0 License 표시.",
+    "kenney-city-kit-commercial": "로폴리 3D 상업 도시 건물 50개(상점, 사무실). 기존 City Kit Roads/Industrial/Suburban을 보완. 팩 페이지에 CC0 License 표시.",
+    "kenney-tiny-battle": "Kenney Tiny 시리즈 탑다운 전투 스프라이트(유닛, 타일, HUD 190). 팩 페이지에 CC0 License 표시.",
+    "kenney-space-shooter-remastered": "리마스터 2D 우주 슈팅 함선·무기·레이저 295. Pixel Shmup·Space Kit과 별개. 팩 페이지에 CC0 License 표시.",
+    "kenney-animal-pack-remastered": "리마스터 2D 동물 얼굴·토큰 240, 8가지 스타일. 펫, 아바타, 보드 토큰용. 팩 페이지에 CC0 License 표시.",
+    "kenney-sci-fi-sounds": "Kenney SF 인터페이스·무기 효과음 70. Digital Audio·Interface Sounds와 별개. 팩 페이지에 CC0 License 표시.",
+    "kenney-ui-audio": "Kenney UI 클릭·토글·알림 효과음 50. Interface Sounds와 별개. 팩 페이지에 CC0 License 표시.",
+    "kenney-letter-tiles": "글자·숫자 타일 215. 단어 게임, 점수, HUD 라벨용. 팩 페이지에 CC0 License 표시.",
+    "kenney-medieval-rts": "탑다운 중세 RTS 타일·유닛 120. Sci-Fi RTS·Tower Defense Kit과 별개. 팩 페이지에 CC0 License 표시.",
+    "kenney-mobile-controls": "일반 모바일 화면 HUD 조작(가상 스틱, 패드, 버튼, 8스타일) 900. 콘솔 상표 프롬프트 아트가 아님. 팩 페이지에 CC0 License 표시.",
+    "luizmelo-monsters-creatures-fantasy": "LuizMelo 횡스크롤 몬스터 4종(해골, 버섯, 고블린, 비행 눈). 대기, 걷기/달리기, 공격, 피격, 사망 시트. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "luizmelo-monsters-creatures-fantasy-2": "LuizMelo 후속: 미믹, 쥐, 슬라임, 박쥐. 변신, 깨물기, 혀, 비행 시트. 페이지에 CC0(Creative Commons Zero) 명시. 생성형 AI 미사용.",
+    "ansimuz-spaceship-shooter": "Ansimuz 슈팅 키트: 루프 우주 배경, 플레이어/적 함선, 레이저, 폭발, 파워업. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "ansimuz-explosion-animations": "Ansimuz 픽셀 폭발 스프라이트시트 7종. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. 무료 팩만 수록, 유료 보너스는 제외.",
+    "colefoster-hearthmark-rpg-ui": "Cole Foster 픽셀 RPG UI. 나무/돌/양피지 나인슬라이스 창, 아이템 아이콘 96, 5x7 비트맵 글꼴, 인벤토리/대화/미니맵 키트. 페이지에 CC0 1.0 Universal 명시. 생성형 AI 미사용.",
+    "godot-visual-shader-extras": "Godot 4 비주얼 셰이더 노드 라이브러리(블렌드 모드, 절차적, UV). GitHub API SPDX는 MIT, LICENSE.md는 MIT License."
   },
   "license_summaries": {
     "CC0-1.0": "상업적 이용·수정 가능, 출처 표기 불필요",
@@ -536,5 +556,5 @@
     "pixabay-sfx": "자동 검사에 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다.",
     "blender": "자동 검사에 공식 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다."
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "cda9790a96227a190b6a8e9ff86b97c3985f22f53e7d70435480cb4101e10044"
 }

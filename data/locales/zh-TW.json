@@ -467,7 +467,27 @@
     "kenney-music-jingles": "Kenney 的短過場音樂，適合過關、失敗、勝利與標題提示。",
     "kenney-voiceover-fighter": "Kenney 的格鬥解說語音，適合回合開始、KO 與連招提示。",
     "chiptone": "SFBGames 的 HTML5／桌面 8-bit 音效產生器；用它做出的聲音依 CC0，可用於包括商業遊戲在內的任意用途。",
-    "quaternius-ual-2": "130+ 段額外人形動畫（近戰連擊、跑酷、農作、釣魚、殭屍步態），可用於 Unity、Unreal 與 Godot；免費子集為 CC0，完整集需付費。"
+    "quaternius-ual-2": "130+ 段額外人形動畫（近戰連擊、跑酷、農作、釣魚、殭屍步態），可用於 Unity、Unreal 與 Godot；免費子集為 CC0，完整集需付費。",
+    "kenney-pixel-ui-pack": "Kenney 像素風 UI 套件（750）：面板、按鈕與 HUD 箭頭，有別於已收錄的向量 Kenney UI Pack。套件頁標示 CC0 License。",
+    "kenney-rune-pack": "640 張符文、石磚與解謎圖塊，適合三消或地城銘文。套件頁標示 CC0 License。",
+    "kenney-roguelike-modern-city": "1,036 張俯視都市 roguelike 圖塊（街道、建築、車輛），有別於 Tiny City 與 City Kit。套件頁標示 CC0 License。",
+    "kenney-roguelike-rpg-pack": "Kenney 的 1,700 張 2D roguelike／RPG 圖塊（地面、牆、家具、角色），有別於已收錄的 Roguelike Characters。套件頁標示 CC0 License。",
+    "kenney-roguelike-caves-dungeons": "520 張洞穴與地城 roguelike 圖塊，可與 Tiny Dungeon／Mini Dungeon 搭配。套件頁標示 CC0 License。",
+    "kenney-city-kit-commercial": "50 個低多邊形 3D 商業城區建築（店鋪、辦公），補充已收錄的 City Kit Roads／Industrial／Suburban。套件頁標示 CC0 License。",
+    "kenney-tiny-battle": "Kenney Tiny 系列俯視戰鬥精靈圖（190 個單位、圖塊與 HUD）。套件頁標示 CC0 License。",
+    "kenney-space-shooter-remastered": "295 個重製版 2D 太空射擊飛船、武器與雷射，有別於 Pixel Shmup 與 Space Kit。套件頁標示 CC0 License。",
+    "kenney-animal-pack-remastered": "240 個重製版 2D 動物頭像與棋子，8 種風格，適合寵物、頭像或桌遊標記。套件頁標示 CC0 License。",
+    "kenney-sci-fi-sounds": "70 個 Kenney 科幻介面與武器音效，有別於 Digital Audio／Interface Sounds。套件頁標示 CC0 License。",
+    "kenney-ui-audio": "50 個 Kenney UI 點擊、開關與提示短音，有別於 Interface Sounds。套件頁標示 CC0 License。",
+    "kenney-letter-tiles": "215 張字母與數字圖塊，適合文字遊戲、分數與 HUD 標籤。套件頁標示 CC0 License。",
+    "kenney-medieval-rts": "120 張俯視中世紀 RTS 圖塊與單位，有別於 Sci-Fi RTS 與 Tower Defense Kit。套件頁標示 CC0 License。",
+    "kenney-mobile-controls": "900 個通用手機螢幕操作控件（虛擬搖桿、方向鍵、按鈕，8 種風格），不是主機商標按鍵提示圖。套件頁標示 CC0 License。",
+    "luizmelo-monsters-creatures-fantasy": "LuizMelo 四套橫版怪物動畫（骷髏、蘑菇、哥布林、飛眼），含待機、走／跑、攻擊、受擊與死亡圖集。itch 素材授權為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "luizmelo-monsters-creatures-fantasy-2": "LuizMelo 續包：寶箱怪、老鼠、史萊姆與蝙蝠，含變形、撕咬、舌頭與飛行圖集。頁面寫明 CC0（Creative Commons Zero）。未使用生成式 AI。",
+    "ansimuz-spaceship-shooter": "Ansimuz 射擊捲軸套件：循環太空背景、玩家／敵機、雷射、爆炸與道具。itch 素材授權為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "ansimuz-explosion-animations": "七套 Ansimuz 像素爆炸精靈圖集。itch 素材授權為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。只收錄免費包，付費附贈另計。",
+    "colefoster-hearthmark-rpg-ui": "Cole Foster 像素 RPG 介面：木／石／羊皮紙九宮格視窗、96 個物品圖示、5x7 點陣字型，含背包、對話與小地圖套件。頁面寫明 CC0 1.0 Universal。未使用生成式 AI。",
+    "godot-visual-shader-extras": "Godot 4 視覺化著色器節點庫（混合模式、程序化、UV）。GitHub API SPDX 為 MIT，LICENSE.md 為 MIT License。"
   },
   "license_summaries": {
     "CC0-1.0": "可商用、可修改，免署名",
@@ -536,5 +556,5 @@
     "pixabay-sfx": "網站對自動檢查回傳 403；授權已人工核對",
     "blender": "官方網站對自動檢查回傳 403；授權已人工核對"
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "cda9790a96227a190b6a8e9ff86b97c3985f22f53e7d70435480cb4101e10044"
 }

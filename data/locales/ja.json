@@ -467,7 +467,27 @@
     "kenney-music-jingles": "クリア、ゲームオーバー、勝利、タイトル用の短い Kenney ジングル。",
     "kenney-voiceover-fighter": "ラウンド開始、KO、コンボコール向けの Kenney 格闘アナウンス音声。",
     "chiptone": "SFBGames の HTML5／デスクトップ 8-bit 効果音ジェネレーター。作成した音は CC0 で、商用ゲームを含む任意用途に利用可。",
-    "quaternius-ual-2": "近接コンボ、パルクール、農作業、釣り、ゾンビ歩行など追加ヒューマノイドクリップ 130 以上。Unity／Unreal／Godot 向け。無料分は CC0、全セットは有料。"
+    "quaternius-ual-2": "近接コンボ、パルクール、農作業、釣り、ゾンビ歩行など追加ヒューマノイドクリップ 130 以上。Unity／Unreal／Godot 向け。無料分は CC0、全セットは有料。",
+    "kenney-pixel-ui-pack": "Kenney のピクセル UI キット（750）：パネル、ボタン、HUD 矢印。既存のベクター Kenney UI Pack とは別。パックページに CC0 License と表示。",
+    "kenney-rune-pack": "ルーン、石、パズル用タイル 640 枚。マッチ3やダンジョン銘文向け。パックページに CC0 License と表示。",
+    "kenney-roguelike-modern-city": "俯瞰の都市ローグライクタイル 1,036 枚（街路、建物、車両）。Tiny City や City Kit とは別。パックページに CC0 License と表示。",
+    "kenney-roguelike-rpg-pack": "Kenney の 2D ローグライク／RPG タイル 1,700 枚（床、壁、家具、キャラクター）。既存の Roguelike Characters とは別。パックページに CC0 License と表示。",
+    "kenney-roguelike-caves-dungeons": "洞窟とダンジョンのローグライクタイル 520 枚。Tiny Dungeon／Mini Dungeon と組み合わせ可能。パックページに CC0 License と表示。",
+    "kenney-city-kit-commercial": "低ポリ 3D 商業都市ビル 50 点（店舗、オフィス）。既存の City Kit Roads／Industrial／Suburban を補完。パックページに CC0 License と表示。",
+    "kenney-tiny-battle": "Kenney Tiny シリーズの俯瞰バトルスプライト（ユニット、タイル、HUD 190）。パックページに CC0 License と表示。",
+    "kenney-space-shooter-remastered": "リマスターの 2D スペースシューター用機体、武器、レーザー 295。Pixel Shmup や Space Kit とは別。パックページに CC0 License と表示。",
+    "kenney-animal-pack-remastered": "リマスターの 2D 動物フェイス／トークン 240。8 スタイル。ペット、アバター、ボードゲーム向け。パックページに CC0 License と表示。",
+    "kenney-sci-fi-sounds": "Kenney の SF インターフェース／武器効果音 70。Digital Audio や Interface Sounds とは別。パックページに CC0 License と表示。",
+    "kenney-ui-audio": "Kenney の UI クリック、トグル、通知ジングル 50。Interface Sounds とは別。パックページに CC0 License と表示。",
+    "kenney-letter-tiles": "文字ゲーム、スコア、HUD ラベル向けの文字・数字タイル 215。パックページに CC0 License と表示。",
+    "kenney-medieval-rts": "俯瞰の中世 RTS タイルとユニット 120。Sci-Fi RTS や Tower Defense Kit とは別。パックページに CC0 License と表示。",
+    "kenney-mobile-controls": "汎用の画面上モバイル HUD 操作（仮想スティック、パッド、ボタン、8 スタイル）900。コンソール商標のプロンプト絵ではない。パックページに CC0 License と表示。",
+    "luizmelo-monsters-creatures-fantasy": "LuizMelo の横スクロールモンスター 4 体（スケルトン、キノコ、ゴブリン、飛行眼）。待機、歩行／走行、攻撃、被弾、死亡シート。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。",
+    "luizmelo-monsters-creatures-fantasy-2": "LuizMelo 続編：ミミック、ネズミ、スライム、コウモリ。変形、噛みつき、舌、飛行シート。ページに CC0（Creative Commons Zero）と記載。生成 AI 不使用。",
+    "ansimuz-spaceship-shooter": "Ansimuz のシューティングキット：ループする宇宙背景、自機／敵機、レーザー、爆発、パワーアップ。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。",
+    "ansimuz-explosion-animations": "Ansimuz のピクセル爆発スプライトシート 7 種。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。無料パックのみ。有料ボーナスは対象外。",
+    "colefoster-hearthmark-rpg-ui": "Cole Foster のピクセル RPG UI。木／石／羊皮紙の 9-slice ウィンドウ、アイテムアイコン 96、5x7 ビットマップフォント、インベントリ／会話／ミニマップキット。ページに CC0 1.0 Universal と記載。生成 AI 不使用。",
+    "godot-visual-shader-extras": "Godot 4 のビジュアルシェーダーノードライブラリ（ブレンドモード、プロシージャル、UV）。GitHub API の SPDX は MIT、LICENSE.md は MIT License。"
   },
   "license_summaries": {
     "CC0-1.0": "商用利用・改変可。クレジット不要",
@@ -536,5 +556,5 @@
     "pixabay-sfx": "自動チェックではサイトが 403 を返します。ライセンスは手動で確認済み",
     "blender": "自動チェックでは公式サイトが 403 を返します。ライセンスは手動で確認済み"
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "cda9790a96227a190b6a8e9ff86b97c3985f22f53e7d70435480cb4101e10044"
 }

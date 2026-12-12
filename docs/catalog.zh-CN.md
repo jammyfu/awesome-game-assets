@@ -12,18 +12,18 @@
 
 **[开始浏览素材](#3d-模型与-2d-素材)** · [参与贡献](../CONTRIBUTING.md)
 
-每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-07 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](discovery.md)。
+每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-12 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](discovery.md)。
 
 手机浏览：表格可左右滑动，保留项目、许可与用途对照。
 
-- [3D 模型与 2D 素材](#3d-模型与-2d-素材) (107)
-- [UI、图标与 HUD](#ui图标与-hud) (25)
+- [3D 模型与 2D 素材](#3d-模型与-2d-素材) (117)
+- [UI、图标与 HUD](#ui图标与-hud) (29)
 - [贴图与材质](#贴图与材质) (17)
-- [音效与音频](#音效与音频) (27)
+- [音效与音频](#音效与音频) (29)
 - [字体](#字体) (15)
-- [特效、粒子与着色器](#特效粒子与着色器) (23)
+- [特效、粒子与着色器](#特效粒子与着色器) (25)
 - [技能 / 施法 / 战斗演示](#技能--施法--战斗演示) (15)
-- [动画与动捕](#动画与动捕) (30)
+- [动画与动捕](#动画与动捕) (32)
 - [物理](#物理) (21)
 - [游戏 AI 与寻路](#游戏-ai-与寻路) (13)
 - [程序化生成](#程序化生成) (21)
@@ -37,7 +37,7 @@
 - 只收在项目或官网上写清许可证的来源。按素材单独授权的会标明，使用前请逐个确认。
 - 不收盗版、破解或刷星的仓库（看过 star、fork 和活跃度），不收已归档且不可用的仓库。
 - 自动检查报告失效、被拦截或超时的来源；警告不等于已验证可达。
-- 许可证按清单快照 2026-11-12 核实；后续新增至 2026-12-07。较旧条目未在该较晚日期重新核验。GitHub 仓库看 API 的 `license` 字段，网站看每行链接的官方许可页。
+- 许可证按清单快照 2026-11-12 核实；后续新增至 2026-12-12。较旧条目未在该较晚日期重新核验。GitHub 仓库看 API 的 `license` 字段，网站看每行链接的官方许可页。
 - 预览优先引用原项目图片并署名。这里展示不等于授予再使用权，请按原始素材条款使用。头图和分类插画为生成图；缺少真实预览会明确说明，不用虚构效果替代。
 
 ## 3D 模型与 2D 素材
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>图片来源：项目 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16x16 像素 Roguelike 角色精灵，含装备和服饰。 |
 
 <details>
-<summary>展开其余 92 项</summary>
+<summary>展开其余 102 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -158,6 +158,16 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>图片来源：项目 [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 大型低多边形自然套装（树木、岩石、植被），FBX/OBJ/glTF；素材页仍写明 CC0。 |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>图片来源：项目 [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 模块化地城墙、地板与道具，适合 3D 爬行游戏；素材页仍写明 CC0。 |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>图片来源：项目 [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>热度暂无可比数据</sub> | 可商用进游戏或成品；不可作为素材单独转售<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | 12 个已绑定的人形奇幻种族玩家模型，含配色变体，可搭配通用动画库。采用 QAL（可商用进成品，不可作为素材单独转售）。 |
+| [Kenney Rune Pack](https://kenney.nl/assets/rune-pack)<br><img src="https://kenney.nl/media/pages/assets/rune-pack/1af2851319-1702144003/preview.png" alt="Kenney Rune Pack" width="160"><br><sub>图片来源：项目 [Kenney Rune Pack](https://kenney.nl/assets/rune-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/rune-pack))</sub> | 640 张符文、石砖与解谜图块，适合三消或地城铭文。包页标明 CC0 License。 |
+| [Kenney Roguelike Modern City](https://kenney.nl/assets/roguelike-modern-city)<br><img src="https://kenney.nl/media/pages/assets/roguelike-modern-city/69c121b8ae-1677694738/sample.png" alt="Kenney Roguelike Modern City" width="160"><br><sub>图片来源：项目 [Kenney Roguelike Modern City](https://kenney.nl/assets/roguelike-modern-city)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-modern-city))</sub> | 1,036 张俯视都市 roguelike 图块（街道、建筑、车辆），有别于 Tiny City 与 City Kit。包页标明 CC0 License。 |
+| [Kenney Roguelike/RPG Pack](https://kenney.nl/assets/roguelike-rpg-pack)<br><img src="https://kenney.nl/media/pages/assets/roguelike-rpg-pack/6b88b8d663-1677697411/sample1.png" alt="Kenney Roguelike/RPG Pack" width="160"><br><sub>图片来源：项目 [Kenney Roguelike/RPG Pack](https://kenney.nl/assets/roguelike-rpg-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-rpg-pack))</sub> | Kenney 的 1,700 张 2D roguelike／RPG 图块（地面、墙、家具、角色），有别于已收录的 Roguelike Characters。包页标明 CC0 License。 |
+| [Kenney Roguelike Caves & Dungeons](https://kenney.nl/assets/roguelike-caves-dungeons)<br><img src="https://kenney.nl/media/pages/assets/roguelike-caves-dungeons/154aef76de-1677694827/sample.png" alt="Kenney Roguelike Caves & Dungeons" width="160"><br><sub>图片来源：项目 [Kenney Roguelike Caves & Dungeons](https://kenney.nl/assets/roguelike-caves-dungeons)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-caves-dungeons))</sub> | 520 张洞穴与地城 roguelike 图块，可与 Tiny Dungeon／Mini Dungeon 搭配。包页标明 CC0 License。 |
+| [Kenney City Kit (Commercial)](https://kenney.nl/assets/city-kit-commercial)<br><img src="https://kenney.nl/media/pages/assets/city-kit-commercial/ca60ea54ef-1747481474/sample.png" alt="Kenney City Kit (Commercial)" width="160"><br><sub>图片来源：项目 [Kenney City Kit (Commercial)](https://kenney.nl/assets/city-kit-commercial)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/city-kit-commercial))</sub> | 50 个低多边形 3D 商业城区建筑（店铺、办公），补充已收录的 City Kit Roads／Industrial／Suburban。包页标明 CC0 License。 |
+| [Kenney Tiny Battle](https://kenney.nl/assets/tiny-battle)<br><img src="https://kenney.nl/media/pages/assets/tiny-battle/a33076fa44-1691487572/sample.png" alt="Kenney Tiny Battle" width="160"><br><sub>图片来源：项目 [Kenney Tiny Battle](https://kenney.nl/assets/tiny-battle)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-battle))</sub> | Kenney Tiny 系列俯视战斗精灵（190 个单位、图块与 HUD）。包页标明 CC0 License。 |
+| [Kenney Space Shooter Remastered](https://kenney.nl/assets/space-shooter-remastered)<br><img src="https://kenney.nl/media/pages/assets/space-shooter-remastered/3a292e0d18-1677669436/sample.png" alt="Kenney Space Shooter Remastered" width="160"><br><sub>图片来源：项目 [Kenney Space Shooter Remastered](https://kenney.nl/assets/space-shooter-remastered)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/space-shooter-remastered))</sub> | 295 个重制版 2D 太空射击飞船、武器与激光，有别于 Pixel Shmup 与 Space Kit。包页标明 CC0 License。 |
+| [Kenney Animal Pack Remastered](https://kenney.nl/assets/animal-pack-remastered)<br><img src="https://kenney.nl/media/pages/assets/animal-pack-remastered/e08024dab7-1677666930/preview.png" alt="Kenney Animal Pack Remastered" width="160"><br><sub>图片来源：项目 [Kenney Animal Pack Remastered](https://kenney.nl/assets/animal-pack-remastered)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/animal-pack-remastered))</sub> | 240 个重制版 2D 动物头像与棋子，8 种风格，适合宠物、头像或桌游标记。包页标明 CC0 License。 |
+| [Kenney Medieval RTS](https://kenney.nl/assets/medieval-rts)<br><img src="https://kenney.nl/media/pages/assets/medieval-rts/fdf8b5d6e5-1677693585/sample.png" alt="Kenney Medieval RTS" width="160"><br><sub>图片来源：项目 [Kenney Medieval RTS](https://kenney.nl/assets/medieval-rts)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/medieval-rts))</sub> | 120 张俯视中世纪 RTS 图块与单位，有别于 Sci-Fi RTS 与 Tower Defense Kit。包页标明 CC0 License。 |
+| [Ansimuz Spaceship Shooter Environment](https://ansimuz.itch.io/spaceship-shooter-environment)<br><img src="https://img.itch.zone/aW1nLzI1NTAwMTgwLnBuZw==/original/BvIo2o.png" alt="Ansimuz Spaceship Shooter Environment" width="160"><br><sub>图片来源：项目 [Ansimuz Spaceship Shooter Environment](https://ansimuz.itch.io/spaceship-shooter-environment)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://ansimuz.itch.io/spaceship-shooter-environment))</sub> | Ansimuz 射击卷轴套件：循环太空背景、玩家／敌机、激光、爆炸与道具。itch 素材授权为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
 
 </details>
 
@@ -184,7 +194,7 @@
 | [Kenney UI Pack](https://kenney.nl/assets/ui-pack)<br><img src="https://kenney.nl/media/pages/assets/ui-pack/ab9e396e4d-1718203978/preview.png" alt="Kenney UI Pack" width="160"><br><sub>图片来源：项目 [Kenney UI Pack](https://kenney.nl/assets/ui-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack))</sub> | 430 个 UI 元素（按钮、滑条、面板），多种配色，做菜单和 HUD。 |
 
 <details>
-<summary>展开其余 10 项</summary>
+<summary>展开其余 14 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -198,6 +208,10 @@
 | [Fantasy UI Elements by Ravenmore](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore)<br><img src="https://opengameart.org/sites/default/files/ADOM-OGA-UI-Preview.png" alt="Fantasy UI Elements by Ravenmore" width="160"><br><sub>图片来源：项目 [Fantasy UI Elements by Ravenmore](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore)</sub><br><sub>热度暂无可比数据</sub> | 可商用，须署名<br><sub>([CC-BY-3.0](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore))</sub> | Ravenmore 的奇幻 UI 稿（按钮、边框、条）最初给 ADOM 做原型；使用须署名。 |
 | [Kenney Game Icons](https://kenney.nl/assets/game-icons)<br><img src="https://kenney.nl/media/pages/assets/game-icons/349f36a54d-1677661575/preview.png" alt="Kenney Game Icons" width="160"><br><sub>图片来源：项目 [Kenney Game Icons](https://kenney.nl/assets/game-icons)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/game-icons))</sub> | Kenney 的游戏风格图标，用于道具、行动与 HUD 标记，有别于已收录的 Game-icons.net。 |
 | [Kenney UI Pack Adventure](https://kenney.nl/assets/ui-pack-adventure)<br><img src="https://kenney.nl/media/pages/assets/ui-pack-adventure/6ee19514ca-1723597272/sample.png" alt="Kenney UI Pack Adventure" width="160"><br><sub>图片来源：项目 [Kenney UI Pack Adventure](https://kenney.nl/assets/ui-pack-adventure)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack-adventure))</sub> | 冒险风格面板、条与按钮，有别于已收录的 Kenney UI Pack 及 RPG 扩展。 |
+| [Kenney Pixel UI Pack](https://kenney.nl/assets/pixel-ui-pack)<br><img src="https://kenney.nl/media/pages/assets/pixel-ui-pack/0ac499be0d-1677661504/preview.png" alt="Kenney Pixel UI Pack" width="160"><br><sub>图片来源：项目 [Kenney Pixel UI Pack](https://kenney.nl/assets/pixel-ui-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/pixel-ui-pack))</sub> | Kenney 像素风 UI 套件（750）：面板、按钮与 HUD 箭头，有别于已收录的矢量 Kenney UI Pack。包页标明 CC0 License。 |
+| [Kenney Letter Tiles](https://kenney.nl/assets/letter-tiles)<br><img src="https://kenney.nl/media/pages/assets/letter-tiles/6f5e0d27e7-1677670600/sample.png" alt="Kenney Letter Tiles" width="160"><br><sub>图片来源：项目 [Kenney Letter Tiles](https://kenney.nl/assets/letter-tiles)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/letter-tiles))</sub> | 215 张字母与数字图块，适合文字游戏、分数与 HUD 标签。包页标明 CC0 License。 |
+| [Kenney Mobile Controls](https://kenney.nl/assets/mobile-controls)<br><img src="https://kenney.nl/media/pages/assets/mobile-controls/616d64eeba-1754738447/sample.png" alt="Kenney Mobile Controls" width="160"><br><sub>图片来源：项目 [Kenney Mobile Controls](https://kenney.nl/assets/mobile-controls)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/mobile-controls))</sub> | 900 个通用手机屏幕操作控件（虚拟摇杆、方向键、按钮，8 种风格），不是主机商标按键提示图。包页标明 CC0 License。 |
+| [Cole Foster Hearthmark RPG UI](https://colefoster.itch.io/hearthmark-rpg-ui)<br><img src="https://img.itch.zone/aW1nLzMzMzk4NzA5LnBuZw==/original/ck8roa.png" alt="Cole Foster Hearthmark RPG UI" width="160"><br><sub>图片来源：项目 [Cole Foster Hearthmark RPG UI](https://colefoster.itch.io/hearthmark-rpg-ui)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://colefoster.itch.io/hearthmark-rpg-ui))</sub> | Cole Foster 像素 RPG 界面：木／石／羊皮纸九宫格窗口、96 个物品图标、5x7 点阵字体，含背包、对话与小地图套件。页面写明 CC0 1.0 Universal。未使用生成式 AI。 |
 
 </details>
 
@@ -242,7 +256,7 @@
 | [goldfire/howler.js](https://github.com/goldfire/howler.js)<br><img src="https://s3.amazonaws.com/howler.js/howler-logo.png" alt="goldfire/howler.js" width="160"><br><sub>图片来源：项目 [goldfire/howler.js](https://github.com/goldfire/howler.js)</sub><br><sub>项目标识，非素材效果</sub><br><sub>GitHub ★ 25,443</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/goldfire/howler.js))</sub> | 网页游戏音频库：音频精灵、空间音效、跨浏览器播放。 |
 | [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js)<br>[未找到可用原图 · 查看项目](https://github.com/Tonejs/Tone.js)<br><sub>GitHub ★ 14,897</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/Tonejs/Tone.js))</sub> | Web Audio 交互音乐框架：浏览器里的合成器、效果器和节拍调度。 |
 | [mackron/miniaudio](https://github.com/mackron/miniaudio)<br><img src="https://miniaud.io/img/miniaudio_wide.png" alt="mackron/miniaudio" width="160"><br><sub>图片来源：项目 [mackron/miniaudio](https://github.com/mackron/miniaudio)</sub><br><sub>项目标识，非素材效果</sub><br><sub>GitHub ★ 7,615</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([Unlicense 或 MIT-0（二选一）](https://github.com/mackron/miniaudio))</sub> | 单文件 C 音频播放 / 录音库，带混音和效果，好嵌进引擎。 |
-| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br><img src="https://surge-synthesizer.github.io/images/hero_dark.png" alt="surge-synthesizer/surge" width="160"><br><sub>图片来源：项目 [surge-synthesizer/surge](https://surge-synthesizer.github.io/)</sub><br><sub>GitHub ★ 4,116</sub> | 可商用；分发受许可代码须按要求开源<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | Surge XT，强大的开源合成器，做游戏音乐和音效。 |
+| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br><img src="https://surge-synth-team.org/_astro/hero_dark.2Wkht2LJ_26qkeH.webp" alt="surge-synthesizer/surge" width="160"><br><sub>图片来源：项目 [surge-synthesizer/surge](https://surge-synth-team.org/surge-xt/)</sub><br><sub>GitHub ★ 4,116</sub> | 可商用；分发受许可代码须按要求开源<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | Surge XT，强大的开源合成器，做游戏音乐和音效。 |
 | [tildearrow/furnace](https://github.com/tildearrow/furnace)<br><img src="https://raw.githubusercontent.com/tildearrow/furnace/master/papers/screenshot3.png" alt="tildearrow/furnace" width="160"><br><sub>图片来源：项目 [tildearrow/furnace](https://github.com/tildearrow/furnace)</sub><br><sub>GitHub ★ 3,912</sub> | 可商用；分发受许可代码须按要求开源<br><sub>([GPL-2.0-or-later](https://github.com/tildearrow/furnace))</sub> | 多系统芯片音乐编曲器，模拟几十种经典音源芯片，做复古音乐。 |
 | [ValveSoftware/steam-audio](https://github.com/ValveSoftware/steam-audio)<br>[未找到可用原图 · 查看项目](https://github.com/ValveSoftware/steam-audio)<br><sub>GitHub ★ 3,006</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([Apache-2.0](https://github.com/ValveSoftware/steam-audio))</sub> | 空间音频 SDK：HRTF、遮挡和基于物理的混响，提供 Unity、Unreal、FMOD 插件。 |
 | [kcat/openal-soft](https://github.com/kcat/openal-soft)<br>[未找到可用原图 · 查看项目](https://github.com/kcat/openal-soft)<br><sub>GitHub ★ 2,775</sub> | 可商用；分发时履行库源码及替换义务<br><sub>([LGPL-2.0-or-later](https://github.com/kcat/openal-soft))</sub> | OpenAL 3D 音频 API 的软件实现，支持 HRTF 和环绕声输出。 |
@@ -256,7 +270,7 @@
 | [chr15m/jsfxr](https://github.com/chr15m/jsfxr)<br><img src="https://raw.githubusercontent.com/chr15m/jsfxr/master/screenshot.png" alt="chr15m/jsfxr" width="160"><br><sub>图片来源：项目 [chr15m/jsfxr](https://github.com/chr15m/jsfxr)</sub><br><sub>GitHub ★ 464</sub> | 可商用、可修改，免署名<br><sub>([Unlicense](https://github.com/chr15m/jsfxr))</sub> | 浏览器里的复古音效生成器（sfxr 移植），一键出跳跃、金币、受击、激光音。 |
 
 <details>
-<summary>展开其余 12 项</summary>
+<summary>展开其余 14 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -272,6 +286,8 @@
 | [Kenney Music Jingles](https://kenney.nl/assets/music-jingles)<br><img src="https://kenney.nl/media/pages/assets/music-jingles/ef8668e122-1677590390/preview-5.png" alt="Kenney Music Jingles" width="160"><br><sub>图片来源：项目 [Kenney Music Jingles](https://kenney.nl/assets/music-jingles)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/music-jingles))</sub> | Kenney 的短过场音乐，适合过关、失败、胜利与标题提示。 |
 | [Kenney Voiceover Pack (Fighter)](https://kenney.nl/assets/voiceover-pack-fighter)<br><img src="https://kenney.nl/media/pages/assets/voiceover-pack-fighter/3ba8f3be6e-1677589824/preview.png" alt="Kenney Voiceover Pack (Fighter)" width="160"><br><sub>图片来源：项目 [Kenney Voiceover Pack (Fighter)](https://kenney.nl/assets/voiceover-pack-fighter)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/voiceover-pack-fighter))</sub> | Kenney 的格斗解说语音，适合回合开始、KO 与连招提示。 |
 | [ChipTone](https://sfbgames.itch.io/chiptone)<br><img src="https://img.itch.zone/aW1nLzM3NzY1NDIucG5n/original/yFTn8t.png" alt="ChipTone" width="160"><br><sub>图片来源：项目 [ChipTone](https://sfbgames.itch.io/chiptone)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://sfbgames.itch.io/chiptone))</sub> | SFBGames 的 HTML5／桌面 8-bit 音效生成器；用它做出的声音按 CC0，可用于包括商业游戏在内的任意用途。 |
+| [Kenney Sci-fi Sounds](https://kenney.nl/assets/sci-fi-sounds)<br><img src="https://kenney.nl/media/pages/assets/sci-fi-sounds/112ea5fed7-1677589328/audiopreview_scifi.png" alt="Kenney Sci-fi Sounds" width="160"><br><sub>图片来源：项目 [Kenney Sci-fi Sounds](https://kenney.nl/assets/sci-fi-sounds)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/sci-fi-sounds))</sub> | 70 个 Kenney 科幻界面与武器音效，有别于 Digital Audio／Interface Sounds。包页标明 CC0 License。 |
+| [Kenney UI Audio](https://kenney.nl/assets/ui-audio)<br><img src="https://kenney.nl/media/pages/assets/ui-audio/2dbeff8f75-1677590482/preview-6.png" alt="Kenney UI Audio" width="160"><br><sub>图片来源：项目 [Kenney UI Audio](https://kenney.nl/assets/ui-audio)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-audio))</sub> | 50 个 Kenney UI 点击、开关与提示短音，有别于 Interface Sounds。包页标明 CC0 License。 |
 
 </details>
 
@@ -319,10 +335,11 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>图片来源：项目 [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>项目标识，非素材效果</sub><br><sub>GitHub ★ 311</sub> | 所列内容/权重仅限非商用，须署名；改编沿用同许可<br><sub>([MIT（代码）/ CC-BY-NC-SA-4.0（美术）](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | Godot 4 开源风格化天空着色器，含太阳、月亮、云和星空。 |
 
 <details>
-<summary>展开其余 8 项</summary>
+<summary>展开其余 10 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
+| [paddy-exe/GodotVisualShader-Extras](https://github.com/paddy-exe/GodotVisualShader-Extras)<br><img src="https://raw.githubusercontent.com/paddy-exe/GodotVisualShader-Extras/v4.x/readme/blend_modes-showcase.png" alt="paddy-exe/GodotVisualShader-Extras" width="160"><br><sub>图片来源：项目 [paddy-exe/GodotVisualShader-Extras](https://github.com/paddy-exe/GodotVisualShader-Extras)</sub><br><sub>GitHub ★ 207</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/paddy-exe/GodotVisualShader-Extras))</sub> | Godot 4 可视化着色器节点库（混合模式、程序化、UV）。GitHub API SPDX 为 MIT，LICENSE.md 为 MIT License。 |
 | [Chrisknyfe/boujie_water_shader](https://github.com/Chrisknyfe/boujie_water_shader)<br><img src="https://github.com/Chrisknyfe/boujie_water_shader/assets/652027/0be34247-e32e-48a9-972c-65302e06bbe3" alt="Chrisknyfe/boujie_water_shader" width="160"><br><sub>图片来源：项目 [Chrisknyfe/boujie_water_shader](https://github.com/Chrisknyfe/boujie_water_shader)</sub><br><sub>GitHub ★ 189</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/Chrisknyfe/boujie_water_shader))</sub> | Godot 4 风格化水面着色器，含波浪、泡沫和折射。 |
 | [Kenney Particle Pack](https://kenney.nl/assets/particle-pack)<br><img src="https://kenney.nl/media/pages/assets/particle-pack/d50c7fc9b6-1677578655/preview.png" alt="Kenney Particle Pack" width="160"><br><sub>图片来源：项目 [Kenney Particle Pack](https://kenney.nl/assets/particle-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/particle-pack))</sub> | 80 张粒子贴图（烟、火、火花、魔法），可直接放进任意粒子系统。 |
 | [JangaFX Free VDB Animations](https://jangafx.com/software/embergen/download/free-vdb-animations/)<br><img src="https://jangafx.com/opengraph-image.png?opengraph-image.2xwmfd9hv7l5u.png" alt="JangaFX Free VDB Animations" width="160"><br><sub>图片来源：项目 [JangaFX Free VDB Animations](https://jangafx.com/)</sub><br><sub>参考清单 [madjin/awesome-cc0](https://github.com/madjin/awesome-cc0)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://jangafx.com/software/embergen/download/free-vdb-animations/))</sub> | 免费体积火焰、烟雾、爆炸模拟（OpenVDB），用于 Blender、Houdini 和离线渲染。 |
@@ -331,6 +348,7 @@
 | [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)<br><img src="https://opengameart.org/sites/default/files/i1kMVZ.png" alt="2D Explosion Animations" width="160"><br><sub>图片来源：项目 [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://opengameart.org/content/2d-explosion-animations-frame-by-frame))</sub> | Sinestesia 的逐帧 2D 爆炸图集：4 组动画，512px 帧，带透明通道的 PNG 图集。 |
 | [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)<br><img src="https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png" alt="PVFX Foundry" width="160"><br><sub>图片来源：项目 [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://nerijs.itch.io/pvfx-foundry))</sub> | 353 套免费像素风特效，附 JSON 元数据及 Godot/Unity 导入器（v1.3）。图集与元数据为 CC0 1.0，可用于商业与非商业游戏，免署名。 |
 | [Kenney Light Masks](https://kenney.nl/assets/light-masks)<br><img src="https://kenney.nl/media/pages/assets/light-masks/718ab296a1-1775631590/preview.png" alt="Kenney Light Masks" width="160"><br><sub>图片来源：项目 [Kenney Light Masks](https://kenney.nl/assets/light-masks)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/light-masks))</sub> | 150 张 2D 灯光与 cookie 遮罩，适合着色器与特效，2026-04-08 发布。 |
+| [Ansimuz Explosion Animations Pack](https://ansimuz.itch.io/explosion-animations-pack)<br><img src="https://img.itch.zone/aW1nLzI1NTUwMDIxLnBuZw==/original/tO96En.png" alt="Ansimuz Explosion Animations Pack" width="160"><br><sub>图片来源：项目 [Ansimuz Explosion Animations Pack](https://ansimuz.itch.io/explosion-animations-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://ansimuz.itch.io/explosion-animations-pack))</sub> | 七套 Ansimuz 像素爆炸精灵图集。itch 素材授权为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。只收录免费包，付费附赠另计。 |
 
 </details>
 
@@ -378,7 +396,7 @@
 | [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)<br><img src="https://dragonbones.github.io/demo/demos.jpg" alt="DragonBones/DragonBonesJS" width="160"><br><sub>图片来源：项目 [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)</sub><br><sub>GitHub ★ 862</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/DragonBones/DragonBonesJS))</sub> | DragonBones 2D 骨骼动画的 JavaScript 运行时（支持 Pixi、Phaser、Egret 等）。 |
 
 <details>
-<summary>展开其余 15 项</summary>
+<summary>展开其余 17 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -397,6 +415,8 @@
 | [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-survivors/de34934a09-1674931680/preview.png" alt="Kenney Animated Characters Survivors" width="160"><br><sub>图片来源：项目 [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-survivors))</sub> | 8 个带动画的低多边形幸存者与丧尸角色，适合 3D 原型，2019-11-05 发布。 |
 | [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)<br><img src="https://kenney.nl/media/pages/assets/cube-pets/c97e02d815-1774520248/preview.png" alt="Kenney Cube Pets" width="160"><br><sub>图片来源：项目 [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/cube-pets))</sub> | 24 个带动画的方块风宠物（狗、猫等）；2026-03-13 发布，2.0 更新于 2026-03-26。 |
 | [Quaternius Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html)<br><img src="https://quaternius.com/assets/images/fullres/universalanimationlibrary2.jpg" alt="Quaternius Universal Animation Library 2" width="160"><br><sub>图片来源：项目 [Quaternius Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/universalanimationlibrary2.html))</sub> | 130+ 段额外人形动画（近战连击、跑酷、农作、钓鱼、僵尸步态），可用于 Unity、Unreal 与 Godot；免费子集为 CC0，完整集需付费。 |
+| [LuizMelo Monsters Creatures Fantasy](https://luizmelo.itch.io/monsters-creatures-fantasy)<br><img src="https://img.itch.zone/aW1nLzI5Njc3MzAuZ2lm/original/aYv6md.gif" alt="LuizMelo Monsters Creatures Fantasy" width="160"><br><sub>图片来源：项目 [LuizMelo Monsters Creatures Fantasy](https://luizmelo.itch.io/monsters-creatures-fantasy)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://luizmelo.itch.io/monsters-creatures-fantasy))</sub> | LuizMelo 四套横版怪物动画（骷髅、蘑菇、哥布林、飞眼），含待机、走／跑、攻击、受击与死亡图集。itch 素材授权为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
+| [LuizMelo Monsters Creatures Fantasy 2](https://luizmelo.itch.io/monsters-creatures-fantasy-2)<br><img src="https://img.itch.zone/aW1nLzI2OTc1NDc1LmdpZg==/original/Wlggsb.gif" alt="LuizMelo Monsters Creatures Fantasy 2" width="160"><br><sub>图片来源：项目 [LuizMelo Monsters Creatures Fantasy 2](https://luizmelo.itch.io/monsters-creatures-fantasy-2)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://luizmelo.itch.io/monsters-creatures-fantasy-2))</sub> | LuizMelo 续包：宝箱怪、老鼠、史莱姆与蝙蝠，含变形、撕咬、舌头与飞行图集。页面写明 CC0（Creative Commons Zero）。未使用生成式 AI。 |
 
 </details>
 
