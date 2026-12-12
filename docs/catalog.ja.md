@@ -12,18 +12,18 @@
 
 **[素材の表を見る](#3d-モデル2d-スプライト)** · [貢献する](../CONTRIBUTING.md)
 
-各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-07 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
+各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-12 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
 
 スマートフォンでは表を左右にスワイプして、プロジェクト・利用条件・用途を比較できます。
 
-- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (107)
-- [UI・アイコン・HUD](#uiアイコンhud) (25)
+- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (117)
+- [UI・アイコン・HUD](#uiアイコンhud) (29)
 - [テクスチャ・マテリアル](#テクスチャマテリアル) (17)
-- [効果音・オーディオ](#効果音オーディオ) (27)
+- [効果音・オーディオ](#効果音オーディオ) (29)
 - [フォント](#フォント) (15)
-- [VFX・パーティクル・シェーダー](#vfxパーティクルシェーダー) (23)
+- [VFX・パーティクル・シェーダー](#vfxパーティクルシェーダー) (25)
 - [アビリティ・詠唱・戦闘デモ](#アビリティ詠唱戦闘デモ) (15)
-- [アニメーション・モーションキャプチャー](#アニメーションモーションキャプチャー) (30)
+- [アニメーション・モーションキャプチャー](#アニメーションモーションキャプチャー) (32)
 - [物理](#物理) (21)
 - [ゲーム AI・経路探索](#ゲーム-ai経路探索) (13)
 - [プロシージャル生成](#プロシージャル生成) (21)
@@ -37,7 +37,7 @@
 - プロジェクトまたは公式サイトにライセンスが明記された公開元のみ掲載します。素材ごとのライセンスはその旨を表示しているため、使用前に個別に確認してください。
 - 海賊版、クラック、スターの不正獲得が見られるリポジトリは掲載しません。スター、フォーク、活動状況を確認し、アーカイブ済みまたは利用不能なものも除外します。
 - 自動チェックではリンク切れ、ボット対策による遮断、タイムアウトを報告します。警告があることは、アクセスできると確認済みであることを意味しません。
-- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-07 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
+- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-12 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
 - プレビューは元のプロジェクトの画像を出典付きで参照しています。ここでの表示は再利用の許諾ではありません。リンク先の素材利用条件を確認してください。ヘッダー・分類用イラストは生成画像です。原画像が見つからない場合は明記し、架空の成果画像で代用しません。
 
 ## 3D モデル・2D スプライト
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>画像の出典： [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 装備や衣装を含む、16x16 ピクセルのローグライク用キャラクタースプライト。 |
 
 <details>
-<summary>残り 92 件を表示</summary>
+<summary>残り 102 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -158,6 +158,16 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>画像の出典： [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 木、岩、植生を含む大型ローポリ自然パック。FBX／OBJ／glTF。パックページは CC0 と明記。 |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>画像の出典： [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 3D ダンジョンクローラー向けのモジュール式壁、床、小物。パックページは CC0 と明記。 |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>画像の出典： [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>比較可能な人気指標なし</sub> | ゲームや製品への商用利用可。素材単体の再販は不可<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | ヒューマノイドのファンタジー種族プレイヤーモデル 12 体。色違い付きで Universal Animation Library に対応。QAL（製品への商用利用可、素材単体の再販不可）。 |
+| [Kenney Rune Pack](https://kenney.nl/assets/rune-pack)<br><img src="https://kenney.nl/media/pages/assets/rune-pack/1af2851319-1702144003/preview.png" alt="Kenney Rune Pack" width="160"><br><sub>画像の出典： [Kenney Rune Pack](https://kenney.nl/assets/rune-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/rune-pack))</sub> | ルーン、石、パズル用タイル 640 枚。マッチ3やダンジョン銘文向け。パックページに CC0 License と表示。 |
+| [Kenney Roguelike Modern City](https://kenney.nl/assets/roguelike-modern-city)<br><img src="https://kenney.nl/media/pages/assets/roguelike-modern-city/69c121b8ae-1677694738/sample.png" alt="Kenney Roguelike Modern City" width="160"><br><sub>画像の出典： [Kenney Roguelike Modern City](https://kenney.nl/assets/roguelike-modern-city)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-modern-city))</sub> | 俯瞰の都市ローグライクタイル 1,036 枚（街路、建物、車両）。Tiny City や City Kit とは別。パックページに CC0 License と表示。 |
+| [Kenney Roguelike/RPG Pack](https://kenney.nl/assets/roguelike-rpg-pack)<br><img src="https://kenney.nl/media/pages/assets/roguelike-rpg-pack/6b88b8d663-1677697411/sample1.png" alt="Kenney Roguelike/RPG Pack" width="160"><br><sub>画像の出典： [Kenney Roguelike/RPG Pack](https://kenney.nl/assets/roguelike-rpg-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-rpg-pack))</sub> | Kenney の 2D ローグライク／RPG タイル 1,700 枚（床、壁、家具、キャラクター）。既存の Roguelike Characters とは別。パックページに CC0 License と表示。 |
+| [Kenney Roguelike Caves & Dungeons](https://kenney.nl/assets/roguelike-caves-dungeons)<br><img src="https://kenney.nl/media/pages/assets/roguelike-caves-dungeons/154aef76de-1677694827/sample.png" alt="Kenney Roguelike Caves & Dungeons" width="160"><br><sub>画像の出典： [Kenney Roguelike Caves & Dungeons](https://kenney.nl/assets/roguelike-caves-dungeons)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-caves-dungeons))</sub> | 洞窟とダンジョンのローグライクタイル 520 枚。Tiny Dungeon／Mini Dungeon と組み合わせ可能。パックページに CC0 License と表示。 |
+| [Kenney City Kit (Commercial)](https://kenney.nl/assets/city-kit-commercial)<br><img src="https://kenney.nl/media/pages/assets/city-kit-commercial/ca60ea54ef-1747481474/sample.png" alt="Kenney City Kit (Commercial)" width="160"><br><sub>画像の出典： [Kenney City Kit (Commercial)](https://kenney.nl/assets/city-kit-commercial)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/city-kit-commercial))</sub> | 低ポリ 3D 商業都市ビル 50 点（店舗、オフィス）。既存の City Kit Roads／Industrial／Suburban を補完。パックページに CC0 License と表示。 |
+| [Kenney Tiny Battle](https://kenney.nl/assets/tiny-battle)<br><img src="https://kenney.nl/media/pages/assets/tiny-battle/a33076fa44-1691487572/sample.png" alt="Kenney Tiny Battle" width="160"><br><sub>画像の出典： [Kenney Tiny Battle](https://kenney.nl/assets/tiny-battle)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/tiny-battle))</sub> | Kenney Tiny シリーズの俯瞰バトルスプライト（ユニット、タイル、HUD 190）。パックページに CC0 License と表示。 |
+| [Kenney Space Shooter Remastered](https://kenney.nl/assets/space-shooter-remastered)<br><img src="https://kenney.nl/media/pages/assets/space-shooter-remastered/3a292e0d18-1677669436/sample.png" alt="Kenney Space Shooter Remastered" width="160"><br><sub>画像の出典： [Kenney Space Shooter Remastered](https://kenney.nl/assets/space-shooter-remastered)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/space-shooter-remastered))</sub> | リマスターの 2D スペースシューター用機体、武器、レーザー 295。Pixel Shmup や Space Kit とは別。パックページに CC0 License と表示。 |
+| [Kenney Animal Pack Remastered](https://kenney.nl/assets/animal-pack-remastered)<br><img src="https://kenney.nl/media/pages/assets/animal-pack-remastered/e08024dab7-1677666930/preview.png" alt="Kenney Animal Pack Remastered" width="160"><br><sub>画像の出典： [Kenney Animal Pack Remastered](https://kenney.nl/assets/animal-pack-remastered)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/animal-pack-remastered))</sub> | リマスターの 2D 動物フェイス／トークン 240。8 スタイル。ペット、アバター、ボードゲーム向け。パックページに CC0 License と表示。 |
+| [Kenney Medieval RTS](https://kenney.nl/assets/medieval-rts)<br><img src="https://kenney.nl/media/pages/assets/medieval-rts/fdf8b5d6e5-1677693585/sample.png" alt="Kenney Medieval RTS" width="160"><br><sub>画像の出典： [Kenney Medieval RTS](https://kenney.nl/assets/medieval-rts)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/medieval-rts))</sub> | 俯瞰の中世 RTS タイルとユニット 120。Sci-Fi RTS や Tower Defense Kit とは別。パックページに CC0 License と表示。 |
+| [Ansimuz Spaceship Shooter Environment](https://ansimuz.itch.io/spaceship-shooter-environment)<br><img src="https://img.itch.zone/aW1nLzI1NTAwMTgwLnBuZw==/original/BvIo2o.png" alt="Ansimuz Spaceship Shooter Environment" width="160"><br><sub>画像の出典： [Ansimuz Spaceship Shooter Environment](https://ansimuz.itch.io/spaceship-shooter-environment)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://ansimuz.itch.io/spaceship-shooter-environment))</sub> | Ansimuz のシューティングキット：ループする宇宙背景、自機／敵機、レーザー、爆発、パワーアップ。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。 |
 
 </details>
 
@@ -184,7 +194,7 @@
 | [Kenney UI Pack](https://kenney.nl/assets/ui-pack)<br><img src="https://kenney.nl/media/pages/assets/ui-pack/ab9e396e4d-1718203978/preview.png" alt="Kenney UI Pack" width="160"><br><sub>画像の出典： [Kenney UI Pack](https://kenney.nl/assets/ui-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack))</sub> | ボタン、スライダー、パネルなど 430 点の UI 素材を複数色で収録。メニューや HUD に。 |
 
 <details>
-<summary>残り 10 件を表示</summary>
+<summary>残り 14 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -198,6 +208,10 @@
 | [Fantasy UI Elements by Ravenmore](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore)<br><img src="https://opengameart.org/sites/default/files/ADOM-OGA-UI-Preview.png" alt="Fantasy UI Elements by Ravenmore" width="160"><br><sub>画像の出典： [Fantasy UI Elements by Ravenmore](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用可。クレジット表記が必要<br><sub>([CC-BY-3.0](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore))</sub> | Ravenmore のファンタジー UI 案（ボタン、枠、バー）。元は ADOM 試作用。クレジット必須。 |
 | [Kenney Game Icons](https://kenney.nl/assets/game-icons)<br><img src="https://kenney.nl/media/pages/assets/game-icons/349f36a54d-1677661575/preview.png" alt="Kenney Game Icons" width="160"><br><sub>画像の出典： [Kenney Game Icons](https://kenney.nl/assets/game-icons)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/game-icons))</sub> | アイテム、アクション、HUD 用の Kenney ゲームアイコン。既存の Game-icons.net とは別。 |
 | [Kenney UI Pack Adventure](https://kenney.nl/assets/ui-pack-adventure)<br><img src="https://kenney.nl/media/pages/assets/ui-pack-adventure/6ee19514ca-1723597272/sample.png" alt="Kenney UI Pack Adventure" width="160"><br><sub>画像の出典： [Kenney UI Pack Adventure](https://kenney.nl/assets/ui-pack-adventure)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack-adventure))</sub> | 冒険風のパネル、バー、ボタン。既存の Kenney UI Pack および RPG 拡張とは別。 |
+| [Kenney Pixel UI Pack](https://kenney.nl/assets/pixel-ui-pack)<br><img src="https://kenney.nl/media/pages/assets/pixel-ui-pack/0ac499be0d-1677661504/preview.png" alt="Kenney Pixel UI Pack" width="160"><br><sub>画像の出典： [Kenney Pixel UI Pack](https://kenney.nl/assets/pixel-ui-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/pixel-ui-pack))</sub> | Kenney のピクセル UI キット（750）：パネル、ボタン、HUD 矢印。既存のベクター Kenney UI Pack とは別。パックページに CC0 License と表示。 |
+| [Kenney Letter Tiles](https://kenney.nl/assets/letter-tiles)<br><img src="https://kenney.nl/media/pages/assets/letter-tiles/6f5e0d27e7-1677670600/sample.png" alt="Kenney Letter Tiles" width="160"><br><sub>画像の出典： [Kenney Letter Tiles](https://kenney.nl/assets/letter-tiles)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/letter-tiles))</sub> | 文字ゲーム、スコア、HUD ラベル向けの文字・数字タイル 215。パックページに CC0 License と表示。 |
+| [Kenney Mobile Controls](https://kenney.nl/assets/mobile-controls)<br><img src="https://kenney.nl/media/pages/assets/mobile-controls/616d64eeba-1754738447/sample.png" alt="Kenney Mobile Controls" width="160"><br><sub>画像の出典： [Kenney Mobile Controls](https://kenney.nl/assets/mobile-controls)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/mobile-controls))</sub> | 汎用の画面上モバイル HUD 操作（仮想スティック、パッド、ボタン、8 スタイル）900。コンソール商標のプロンプト絵ではない。パックページに CC0 License と表示。 |
+| [Cole Foster Hearthmark RPG UI](https://colefoster.itch.io/hearthmark-rpg-ui)<br><img src="https://img.itch.zone/aW1nLzMzMzk4NzA5LnBuZw==/original/ck8roa.png" alt="Cole Foster Hearthmark RPG UI" width="160"><br><sub>画像の出典： [Cole Foster Hearthmark RPG UI](https://colefoster.itch.io/hearthmark-rpg-ui)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://colefoster.itch.io/hearthmark-rpg-ui))</sub> | Cole Foster のピクセル RPG UI。木／石／羊皮紙の 9-slice ウィンドウ、アイテムアイコン 96、5x7 ビットマップフォント、インベントリ／会話／ミニマップキット。ページに CC0 1.0 Universal と記載。生成 AI 不使用。 |
 
 </details>
 
@@ -242,7 +256,7 @@
 | [goldfire/howler.js](https://github.com/goldfire/howler.js)<br><img src="https://s3.amazonaws.com/howler.js/howler-logo.png" alt="goldfire/howler.js" width="160"><br><sub>画像の出典： [goldfire/howler.js](https://github.com/goldfire/howler.js)</sub><br><sub>プロジェクトのロゴ等であり、素材の完成例ではありません</sub><br><sub>GitHub ★ 25,443</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/goldfire/howler.js))</sub> | Web ゲーム向け JavaScript 音声ライブラリ。オーディオスプライト、空間音響、ブラウザー間互換再生に対応。 |
 | [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/Tonejs/Tone.js)<br><sub>GitHub ★ 14,897</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/Tonejs/Tone.js))</sub> | ブラウザーでシンセサイザー、エフェクト、再生スケジュールを扱う、インタラクティブ音楽向け Web Audio フレームワーク。 |
 | [mackron/miniaudio](https://github.com/mackron/miniaudio)<br><img src="https://miniaud.io/img/miniaudio_wide.png" alt="mackron/miniaudio" width="160"><br><sub>画像の出典： [mackron/miniaudio](https://github.com/mackron/miniaudio)</sub><br><sub>プロジェクトのロゴ等であり、素材の完成例ではありません</sub><br><sub>GitHub ★ 7,615</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([Unlicense or MIT-0 (your choice)](https://github.com/mackron/miniaudio))</sub> | ミキシングとエフェクトを備えた単一ファイルの C 音声再生・録音ライブラリ。エンジンに組み込みやすい。 |
-| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br><img src="https://surge-synthesizer.github.io/images/hero_dark.png" alt="surge-synthesizer/surge" width="160"><br><sub>画像の出典： [surge-synthesizer/surge](https://surge-synthesizer.github.io/)</sub><br><sub>GitHub ★ 4,116</sub> | 商用利用可。対象コードの配布時は条件に従いソースを公開<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | ゲーム音楽や効果音の制作に使える高機能なオープンソースシンセサイザー Surge XT。 |
+| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br><img src="https://surge-synth-team.org/_astro/hero_dark.2Wkht2LJ_26qkeH.webp" alt="surge-synthesizer/surge" width="160"><br><sub>画像の出典： [surge-synthesizer/surge](https://surge-synth-team.org/surge-xt/)</sub><br><sub>GitHub ★ 4,116</sub> | 商用利用可。対象コードの配布時は条件に従いソースを公開<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | ゲーム音楽や効果音の制作に使える高機能なオープンソースシンセサイザー Surge XT。 |
 | [tildearrow/furnace](https://github.com/tildearrow/furnace)<br><img src="https://raw.githubusercontent.com/tildearrow/furnace/master/papers/screenshot3.png" alt="tildearrow/furnace" width="160"><br><sub>画像の出典： [tildearrow/furnace](https://github.com/tildearrow/furnace)</sub><br><sub>GitHub ★ 3,912</sub> | 商用利用可。対象コードの配布時は条件に従いソースを公開<br><sub>([GPL-2.0-or-later](https://github.com/tildearrow/furnace))</sub> | 数十種の往年の音源チップをエミュレートする、複数システム対応のチップチューントラッカー。 |
 | [ValveSoftware/steam-audio](https://github.com/ValveSoftware/steam-audio)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/ValveSoftware/steam-audio)<br><sub>GitHub ★ 3,006</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([Apache-2.0](https://github.com/ValveSoftware/steam-audio))</sub> | HRTF、遮蔽、物理ベースの残響を備えた空間音響 SDK。Unity、Unreal、FMOD 用プラグインを提供。 |
 | [kcat/openal-soft](https://github.com/kcat/openal-soft)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/kcat/openal-soft)<br><sub>GitHub ★ 2,775</sub> | 商用利用可。配布時はライブラリの変更・ソース提供等の条件を守る<br><sub>([LGPL-2.0-or-later](https://github.com/kcat/openal-soft))</sub> | OpenAL 3D オーディオ API のソフトウェア実装。HRTF とサラウンド出力に対応。 |
@@ -256,7 +270,7 @@
 | [chr15m/jsfxr](https://github.com/chr15m/jsfxr)<br><img src="https://raw.githubusercontent.com/chr15m/jsfxr/master/screenshot.png" alt="chr15m/jsfxr" width="160"><br><sub>画像の出典： [chr15m/jsfxr](https://github.com/chr15m/jsfxr)</sub><br><sub>GitHub ★ 464</sub> | 商用利用・改変可。クレジット不要<br><sub>([Unlicense](https://github.com/chr15m/jsfxr))</sub> | ジャンプ、コイン、ヒット、レーザーなどのレトロな効果音をブラウザーで生成。sfxr の移植版。 |
 
 <details>
-<summary>残り 12 件を表示</summary>
+<summary>残り 14 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -272,6 +286,8 @@
 | [Kenney Music Jingles](https://kenney.nl/assets/music-jingles)<br><img src="https://kenney.nl/media/pages/assets/music-jingles/ef8668e122-1677590390/preview-5.png" alt="Kenney Music Jingles" width="160"><br><sub>画像の出典： [Kenney Music Jingles](https://kenney.nl/assets/music-jingles)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/music-jingles))</sub> | クリア、ゲームオーバー、勝利、タイトル用の短い Kenney ジングル。 |
 | [Kenney Voiceover Pack (Fighter)](https://kenney.nl/assets/voiceover-pack-fighter)<br><img src="https://kenney.nl/media/pages/assets/voiceover-pack-fighter/3ba8f3be6e-1677589824/preview.png" alt="Kenney Voiceover Pack (Fighter)" width="160"><br><sub>画像の出典： [Kenney Voiceover Pack (Fighter)](https://kenney.nl/assets/voiceover-pack-fighter)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/voiceover-pack-fighter))</sub> | ラウンド開始、KO、コンボコール向けの Kenney 格闘アナウンス音声。 |
 | [ChipTone](https://sfbgames.itch.io/chiptone)<br><img src="https://img.itch.zone/aW1nLzM3NzY1NDIucG5n/original/yFTn8t.png" alt="ChipTone" width="160"><br><sub>画像の出典： [ChipTone](https://sfbgames.itch.io/chiptone)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://sfbgames.itch.io/chiptone))</sub> | SFBGames の HTML5／デスクトップ 8-bit 効果音ジェネレーター。作成した音は CC0 で、商用ゲームを含む任意用途に利用可。 |
+| [Kenney Sci-fi Sounds](https://kenney.nl/assets/sci-fi-sounds)<br><img src="https://kenney.nl/media/pages/assets/sci-fi-sounds/112ea5fed7-1677589328/audiopreview_scifi.png" alt="Kenney Sci-fi Sounds" width="160"><br><sub>画像の出典： [Kenney Sci-fi Sounds](https://kenney.nl/assets/sci-fi-sounds)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/sci-fi-sounds))</sub> | Kenney の SF インターフェース／武器効果音 70。Digital Audio や Interface Sounds とは別。パックページに CC0 License と表示。 |
+| [Kenney UI Audio](https://kenney.nl/assets/ui-audio)<br><img src="https://kenney.nl/media/pages/assets/ui-audio/2dbeff8f75-1677590482/preview-6.png" alt="Kenney UI Audio" width="160"><br><sub>画像の出典： [Kenney UI Audio](https://kenney.nl/assets/ui-audio)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-audio))</sub> | Kenney の UI クリック、トグル、通知ジングル 50。Interface Sounds とは別。パックページに CC0 License と表示。 |
 
 </details>
 
@@ -319,10 +335,11 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>画像の出典： [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>プロジェクトのロゴ等であり、素材の完成例ではありません</sub><br><sub>GitHub ★ 311</sub> | 対象コンテンツ・重みは非商用限定。クレジット必須、改変物も同条件<br><sub>([MIT (code) / CC-BY-NC-SA-4.0 (art)](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | 太陽、月、雲、星を備えた Godot 4 用のオープンソースなスタイライズド空シェーダー。 |
 
 <details>
-<summary>残り 8 件を表示</summary>
+<summary>残り 10 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
+| [paddy-exe/GodotVisualShader-Extras](https://github.com/paddy-exe/GodotVisualShader-Extras)<br><img src="https://raw.githubusercontent.com/paddy-exe/GodotVisualShader-Extras/v4.x/readme/blend_modes-showcase.png" alt="paddy-exe/GodotVisualShader-Extras" width="160"><br><sub>画像の出典： [paddy-exe/GodotVisualShader-Extras](https://github.com/paddy-exe/GodotVisualShader-Extras)</sub><br><sub>GitHub ★ 207</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/paddy-exe/GodotVisualShader-Extras))</sub> | Godot 4 のビジュアルシェーダーノードライブラリ（ブレンドモード、プロシージャル、UV）。GitHub API の SPDX は MIT、LICENSE.md は MIT License。 |
 | [Chrisknyfe/boujie_water_shader](https://github.com/Chrisknyfe/boujie_water_shader)<br><img src="https://github.com/Chrisknyfe/boujie_water_shader/assets/652027/0be34247-e32e-48a9-972c-65302e06bbe3" alt="Chrisknyfe/boujie_water_shader" width="160"><br><sub>画像の出典： [Chrisknyfe/boujie_water_shader](https://github.com/Chrisknyfe/boujie_water_shader)</sub><br><sub>GitHub ★ 189</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/Chrisknyfe/boujie_water_shader))</sub> | 波、泡、屈折を備えた Godot 4 用のスタイライズド水面シェーダー。 |
 | [Kenney Particle Pack](https://kenney.nl/assets/particle-pack)<br><img src="https://kenney.nl/media/pages/assets/particle-pack/d50c7fc9b6-1677578655/preview.png" alt="Kenney Particle Pack" width="160"><br><sub>画像の出典： [Kenney Particle Pack](https://kenney.nl/assets/particle-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/particle-pack))</sub> | 煙、炎、火花、魔法など 80 点のパーティクル用スプライト。各種パーティクルシステムに組み込める。 |
 | [JangaFX Free VDB Animations](https://jangafx.com/software/embergen/download/free-vdb-animations/)<br><img src="https://jangafx.com/opengraph-image.png?opengraph-image.2xwmfd9hv7l5u.png" alt="JangaFX Free VDB Animations" width="160"><br><sub>画像の出典： [JangaFX Free VDB Animations](https://jangafx.com/)</sub><br><sub>参考一覧： [madjin/awesome-cc0](https://github.com/madjin/awesome-cc0)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://jangafx.com/software/embergen/download/free-vdb-animations/))</sub> | 炎、煙、爆発の無料ボリュームシミュレーション素材（OpenVDB）。Blender、Houdini、オフラインレンダリングに。 |
@@ -331,6 +348,7 @@
 | [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)<br><img src="https://opengameart.org/sites/default/files/i1kMVZ.png" alt="2D Explosion Animations" width="160"><br><sub>画像の出典： [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://opengameart.org/content/2d-explosion-animations-frame-by-frame))</sub> | Sinestesia のコマ撮り 2D 爆発シート。4 種のアニメ、512px フレーム、透明 PNG アトラス。 |
 | [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)<br><img src="https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png" alt="PVFX Foundry" width="160"><br><sub>画像の出典： [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://nerijs.itch.io/pvfx-foundry))</sub> | JSON メタデータと Godot／Unity インポーター付きの無料ピクセルアート VFX 353 点（v1.3）。スプライトシートとメタデータは CC0 1.0 で、商用・非商用ゲームに利用でき、クレジット不要。 |
 | [Kenney Light Masks](https://kenney.nl/assets/light-masks)<br><img src="https://kenney.nl/media/pages/assets/light-masks/718ab296a1-1775631590/preview.png" alt="Kenney Light Masks" width="160"><br><sub>画像の出典： [Kenney Light Masks](https://kenney.nl/assets/light-masks)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/light-masks))</sub> | シェーダーや VFX 向けの 2D ライト／クッキーマスク 150 点。2026-04-08 公開。 |
+| [Ansimuz Explosion Animations Pack](https://ansimuz.itch.io/explosion-animations-pack)<br><img src="https://img.itch.zone/aW1nLzI1NTUwMDIxLnBuZw==/original/tO96En.png" alt="Ansimuz Explosion Animations Pack" width="160"><br><sub>画像の出典： [Ansimuz Explosion Animations Pack](https://ansimuz.itch.io/explosion-animations-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://ansimuz.itch.io/explosion-animations-pack))</sub> | Ansimuz のピクセル爆発スプライトシート 7 種。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。無料パックのみ。有料ボーナスは対象外。 |
 
 </details>
 
@@ -378,7 +396,7 @@
 | [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)<br><img src="https://dragonbones.github.io/demo/demos.jpg" alt="DragonBones/DragonBonesJS" width="160"><br><sub>画像の出典： [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)</sub><br><sub>GitHub ★ 862</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/DragonBones/DragonBonesJS))</sub> | DragonBones の 2D スケルタルアニメーション向け JavaScript ランタイム。Pixi、Phaser、Egret などに対応。 |
 
 <details>
-<summary>残り 15 件を表示</summary>
+<summary>残り 17 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -397,6 +415,8 @@
 | [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-survivors/de34934a09-1674931680/preview.png" alt="Kenney Animated Characters Survivors" width="160"><br><sub>画像の出典： [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-survivors))</sub> | アニメ付きローポリの生存者・ゾンビキャラクター 8 体。3D 試作向け。2019-11-05 公開。 |
 | [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)<br><img src="https://kenney.nl/media/pages/assets/cube-pets/c97e02d815-1774520248/preview.png" alt="Kenney Cube Pets" width="160"><br><sub>画像の出典： [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/cube-pets))</sub> | アニメ付きのキューブ風ペット 24 体（犬、猫など）。2026-03-13 公開、2.0 更新は 2026-03-26。 |
 | [Quaternius Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html)<br><img src="https://quaternius.com/assets/images/fullres/universalanimationlibrary2.jpg" alt="Quaternius Universal Animation Library 2" width="160"><br><sub>画像の出典： [Quaternius Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://quaternius.com/packs/universalanimationlibrary2.html))</sub> | 近接コンボ、パルクール、農作業、釣り、ゾンビ歩行など追加ヒューマノイドクリップ 130 以上。Unity／Unreal／Godot 向け。無料分は CC0、全セットは有料。 |
+| [LuizMelo Monsters Creatures Fantasy](https://luizmelo.itch.io/monsters-creatures-fantasy)<br><img src="https://img.itch.zone/aW1nLzI5Njc3MzAuZ2lm/original/aYv6md.gif" alt="LuizMelo Monsters Creatures Fantasy" width="160"><br><sub>画像の出典： [LuizMelo Monsters Creatures Fantasy](https://luizmelo.itch.io/monsters-creatures-fantasy)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/monsters-creatures-fantasy))</sub> | LuizMelo の横スクロールモンスター 4 体（スケルトン、キノコ、ゴブリン、飛行眼）。待機、歩行／走行、攻撃、被弾、死亡シート。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。 |
+| [LuizMelo Monsters Creatures Fantasy 2](https://luizmelo.itch.io/monsters-creatures-fantasy-2)<br><img src="https://img.itch.zone/aW1nLzI2OTc1NDc1LmdpZg==/original/Wlggsb.gif" alt="LuizMelo Monsters Creatures Fantasy 2" width="160"><br><sub>画像の出典： [LuizMelo Monsters Creatures Fantasy 2](https://luizmelo.itch.io/monsters-creatures-fantasy-2)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/monsters-creatures-fantasy-2))</sub> | LuizMelo 続編：ミミック、ネズミ、スライム、コウモリ。変形、噛みつき、舌、飛行シート。ページに CC0（Creative Commons Zero）と記載。生成 AI 不使用。 |
 
 </details>
 

@@ -1,6 +1,6 @@
 {
   "verified_on": "2026-11-12",
-  "additions_verified_on": "2026-12-07",
+  "additions_verified_on": "2026-12-12",
   "categories": [
     {
       "id": "models",
@@ -859,12 +859,12 @@
       "zh": "Surge XT，强大的开源合成器，做游戏音乐和音效。",
       "image": {
         "type": "original",
-        "src": "https://surge-synthesizer.github.io/images/hero_dark.png",
-        "source": "https://surge-synthesizer.github.io/",
+        "src": "https://surge-synth-team.org/_astro/hero_dark.2Wkht2LJ_26qkeH.webp",
+        "source": "https://surge-synth-team.org/surge-xt/",
         "kind": "official-screenshot",
         "display_status": "verified",
-        "checked_on": "2026-11-12",
-        "provenance": "Pixel-inspected contact sheet: Surge XT actual dark synthesizer interface with oscillator/filter controls (includes award overlay)"
+        "checked_on": "2026-12-12",
+        "provenance": "Official Surge XT site screenshot (dark synthesizer UI with oscillator/filter controls and award overlay). Replaced 404 on surge-synthesizer.github.io/images/hero_dark.png. Display is a hotlinked reference, not a license grant."
       },
       "popularity": {
         "metric": "github_stars",
@@ -10847,6 +10847,545 @@
         "source": "https://quaternius.com/packs/universalanimationlibrary2.html"
       },
       "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-pixel-ui-pack",
+      "category": "ui",
+      "name": "Kenney Pixel UI Pack",
+      "url": "https://kenney.nl/assets/pixel-ui-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/pixel-ui-pack",
+      "en": "Kenney pixel-art UI kit (750): panels, buttons and HUD arrows, distinct from the vector Kenney UI Pack. Pack page shows “CC0 License”.",
+      "zh": "Kenney 像素风 UI 套件（750）：面板、按钮与 HUD 箭头，有别于已收录的矢量 Kenney UI Pack。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/pixel-ui-pack/0ac499be0d-1677661504/preview.png",
+        "source": "https://kenney.nl/assets/pixel-ui-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/pixel-ui-pack"
+      }
+    },
+    {
+      "id": "kenney-rune-pack",
+      "category": "models",
+      "name": "Kenney Rune Pack",
+      "url": "https://kenney.nl/assets/rune-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/rune-pack",
+      "en": "640 rune, stone and puzzle tiles for match-3 or dungeon inscriptions. Pack page shows “CC0 License”.",
+      "zh": "640 张符文、石砖与解谜图块，适合三消或地城铭文。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/rune-pack/1af2851319-1702144003/preview.png",
+        "source": "https://kenney.nl/assets/rune-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/rune-pack"
+      }
+    },
+    {
+      "id": "kenney-roguelike-modern-city",
+      "category": "models",
+      "name": "Kenney Roguelike Modern City",
+      "url": "https://kenney.nl/assets/roguelike-modern-city",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/roguelike-modern-city",
+      "en": "1,036 top-down urban roguelike tiles (streets, buildings, vehicles). Distinct from Kenney Tiny City and City Kit. Pack page shows “CC0 License”.",
+      "zh": "1,036 张俯视都市 roguelike 图块（街道、建筑、车辆），有别于 Tiny City 与 City Kit。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/roguelike-modern-city/69c121b8ae-1677694738/sample.png",
+        "source": "https://kenney.nl/assets/roguelike-modern-city",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/roguelike-modern-city"
+      }
+    },
+    {
+      "id": "kenney-roguelike-rpg-pack",
+      "category": "models",
+      "name": "Kenney Roguelike/RPG Pack",
+      "url": "https://kenney.nl/assets/roguelike-rpg-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/roguelike-rpg-pack",
+      "en": "Kenney’s large 1,700-tile 2D roguelike/RPG set (floors, walls, furniture, characters). Distinct from Roguelike Characters. Pack page shows “CC0 License”.",
+      "zh": "Kenney 的 1,700 张 2D roguelike／RPG 图块（地面、墙、家具、角色），有别于已收录的 Roguelike Characters。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/roguelike-rpg-pack/6b88b8d663-1677697411/sample1.png",
+        "source": "https://kenney.nl/assets/roguelike-rpg-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/roguelike-rpg-pack"
+      }
+    },
+    {
+      "id": "kenney-roguelike-caves-dungeons",
+      "category": "models",
+      "name": "Kenney Roguelike Caves & Dungeons",
+      "url": "https://kenney.nl/assets/roguelike-caves-dungeons",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/roguelike-caves-dungeons",
+      "en": "520 cave and dungeon roguelike tiles, complementary to Tiny Dungeon and Mini Dungeon. Pack page shows “CC0 License”.",
+      "zh": "520 张洞穴与地城 roguelike 图块，可与 Tiny Dungeon／Mini Dungeon 搭配。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/roguelike-caves-dungeons/154aef76de-1677694827/sample.png",
+        "source": "https://kenney.nl/assets/roguelike-caves-dungeons",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/roguelike-caves-dungeons"
+      }
+    },
+    {
+      "id": "kenney-city-kit-commercial",
+      "category": "models",
+      "name": "Kenney City Kit (Commercial)",
+      "url": "https://kenney.nl/assets/city-kit-commercial",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/city-kit-commercial",
+      "en": "50 low-poly 3D commercial-city buildings (shops, offices). Complements City Kit Roads, Industrial and Suburban. Pack page shows “CC0 License”.",
+      "zh": "50 个低多边形 3D 商业城区建筑（店铺、办公），补充已收录的 City Kit Roads／Industrial／Suburban。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/city-kit-commercial/ca60ea54ef-1747481474/sample.png",
+        "source": "https://kenney.nl/assets/city-kit-commercial",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/city-kit-commercial"
+      }
+    },
+    {
+      "id": "kenney-tiny-battle",
+      "category": "models",
+      "name": "Kenney Tiny Battle",
+      "url": "https://kenney.nl/assets/tiny-battle",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/tiny-battle",
+      "en": "Kenney Tiny series top-down battle sprites (190 units, tiles and HUD). Pack page shows “CC0 License”.",
+      "zh": "Kenney Tiny 系列俯视战斗精灵（190 个单位、图块与 HUD）。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/tiny-battle/a33076fa44-1691487572/sample.png",
+        "source": "https://kenney.nl/assets/tiny-battle",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/tiny-battle"
+      }
+    },
+    {
+      "id": "kenney-space-shooter-remastered",
+      "category": "models",
+      "name": "Kenney Space Shooter Remastered",
+      "url": "https://kenney.nl/assets/space-shooter-remastered",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/space-shooter-remastered",
+      "en": "295 remastered 2D space-shooter ships, weapons and lasers. Distinct from Pixel Shmup and Space Kit. Pack page shows “CC0 License”.",
+      "zh": "295 个重制版 2D 太空射击飞船、武器与激光，有别于 Pixel Shmup 与 Space Kit。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/space-shooter-remastered/3a292e0d18-1677669436/sample.png",
+        "source": "https://kenney.nl/assets/space-shooter-remastered",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/space-shooter-remastered"
+      }
+    },
+    {
+      "id": "kenney-animal-pack-remastered",
+      "category": "models",
+      "name": "Kenney Animal Pack Remastered",
+      "url": "https://kenney.nl/assets/animal-pack-remastered",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/animal-pack-remastered",
+      "en": "240 remastered 2D animal faces and tokens in 8 styles, for pets, avatars or board tokens. Pack page shows “CC0 License”.",
+      "zh": "240 个重制版 2D 动物头像与棋子，8 种风格，适合宠物、头像或桌游标记。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/animal-pack-remastered/e08024dab7-1677666930/preview.png",
+        "source": "https://kenney.nl/assets/animal-pack-remastered",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/animal-pack-remastered"
+      }
+    },
+    {
+      "id": "kenney-sci-fi-sounds",
+      "category": "audio",
+      "name": "Kenney Sci-fi Sounds",
+      "url": "https://kenney.nl/assets/sci-fi-sounds",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/sci-fi-sounds",
+      "en": "70 Kenney sci-fi interface and weapon sound effects. Distinct from Digital Audio and Interface Sounds. Pack page shows “CC0 License”.",
+      "zh": "70 个 Kenney 科幻界面与武器音效，有别于 Digital Audio／Interface Sounds。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/sci-fi-sounds/112ea5fed7-1677589328/audiopreview_scifi.png",
+        "source": "https://kenney.nl/assets/sci-fi-sounds",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/sci-fi-sounds"
+      }
+    },
+    {
+      "id": "kenney-ui-audio",
+      "category": "audio",
+      "name": "Kenney UI Audio",
+      "url": "https://kenney.nl/assets/ui-audio",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/ui-audio",
+      "en": "50 Kenney UI clicks, toggles and notification stingers. Distinct from Interface Sounds. Pack page shows “CC0 License”.",
+      "zh": "50 个 Kenney UI 点击、开关与提示短音，有别于 Interface Sounds。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/ui-audio/2dbeff8f75-1677590482/preview-6.png",
+        "source": "https://kenney.nl/assets/ui-audio",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/ui-audio"
+      }
+    },
+    {
+      "id": "kenney-letter-tiles",
+      "category": "ui",
+      "name": "Kenney Letter Tiles",
+      "url": "https://kenney.nl/assets/letter-tiles",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/letter-tiles",
+      "en": "215 letter and number tiles for word games, scores and HUD labels. Pack page shows “CC0 License”.",
+      "zh": "215 张字母与数字图块，适合文字游戏、分数与 HUD 标签。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/letter-tiles/6f5e0d27e7-1677670600/sample.png",
+        "source": "https://kenney.nl/assets/letter-tiles",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/letter-tiles"
+      }
+    },
+    {
+      "id": "kenney-medieval-rts",
+      "category": "models",
+      "name": "Kenney Medieval RTS",
+      "url": "https://kenney.nl/assets/medieval-rts",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/medieval-rts",
+      "en": "120 top-down medieval RTS tiles and units. Distinct from Sci-Fi RTS and Tower Defense Kit. Pack page shows “CC0 License”.",
+      "zh": "120 张俯视中世纪 RTS 图块与单位，有别于 Sci-Fi RTS 与 Tower Defense Kit。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/medieval-rts/fdf8b5d6e5-1677693585/sample.png",
+        "source": "https://kenney.nl/assets/medieval-rts",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/medieval-rts"
+      }
+    },
+    {
+      "id": "kenney-mobile-controls",
+      "category": "ui",
+      "name": "Kenney Mobile Controls",
+      "url": "https://kenney.nl/assets/mobile-controls",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/mobile-controls",
+      "en": "900 generic on-screen mobile HUD controls (virtual sticks, pads, buttons in 8 styles). Not console trademark prompt art. Pack page shows “CC0 License”.",
+      "zh": "900 个通用手机屏幕操作控件（虚拟摇杆、方向键、按钮，8 种风格），不是主机商标按键提示图。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/mobile-controls/616d64eeba-1754738447/sample.png",
+        "source": "https://kenney.nl/assets/mobile-controls",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/mobile-controls"
+      }
+    },
+    {
+      "id": "luizmelo-monsters-creatures-fantasy",
+      "category": "animation",
+      "name": "LuizMelo Monsters Creatures Fantasy",
+      "url": "https://luizmelo.itch.io/monsters-creatures-fantasy",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/monsters-creatures-fantasy",
+      "en": "Four LuizMelo animated side-view monsters (skeleton, mushroom, goblin, flying eye) with idle, walk/run, attack, hit and death sheets. itch Asset license Creative Commons Zero v1.0 Universal. No generative AI.",
+      "zh": "LuizMelo 四套横版怪物动画（骷髅、蘑菇、哥布林、飞眼），含待机、走／跑、攻击、受击与死亡图集。itch 素材授权为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI5Njc3MzAuZ2lm/original/aYv6md.gif",
+        "source": "https://luizmelo.itch.io/monsters-creatures-fantasy",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/monsters-creatures-fantasy"
+      }
+    },
+    {
+      "id": "luizmelo-monsters-creatures-fantasy-2",
+      "category": "animation",
+      "name": "LuizMelo Monsters Creatures Fantasy 2",
+      "url": "https://luizmelo.itch.io/monsters-creatures-fantasy-2",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/monsters-creatures-fantasy-2",
+      "en": "LuizMelo sequel: mimic, rat, slime and bat with transform, bite, tongue and flight sheets. Page states CC0 (Creative Commons Zero). No generative AI.",
+      "zh": "LuizMelo 续包：宝箱怪、老鼠、史莱姆与蝙蝠，含变形、撕咬、舌头与飞行图集。页面写明 CC0（Creative Commons Zero）。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI2OTc1NDc1LmdpZg==/original/Wlggsb.gif",
+        "source": "https://luizmelo.itch.io/monsters-creatures-fantasy-2",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/monsters-creatures-fantasy-2"
+      }
+    },
+    {
+      "id": "ansimuz-spaceship-shooter",
+      "category": "models",
+      "name": "Ansimuz Spaceship Shooter Environment",
+      "url": "https://ansimuz.itch.io/spaceship-shooter-environment",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://ansimuz.itch.io/spaceship-shooter-environment",
+      "en": "Ansimuz shmup kit: looping space background, player and enemy ships, lasers, explosions and power-ups. itch Asset license Creative Commons Zero v1.0 Universal. No generative AI.",
+      "zh": "Ansimuz 射击卷轴套件：循环太空背景、玩家／敌机、激光、爆炸与道具。itch 素材授权为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI1NTAwMTgwLnBuZw==/original/BvIo2o.png",
+        "source": "https://ansimuz.itch.io/spaceship-shooter-environment",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://ansimuz.itch.io/spaceship-shooter-environment"
+      }
+    },
+    {
+      "id": "ansimuz-explosion-animations",
+      "category": "vfx",
+      "name": "Ansimuz Explosion Animations Pack",
+      "url": "https://ansimuz.itch.io/explosion-animations-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://ansimuz.itch.io/explosion-animations-pack",
+      "en": "Seven Ansimuz pixel explosion spritesheets. itch Asset license Creative Commons Zero v1.0 Universal. No generative AI. Free pack only; bonus zip is paid.",
+      "zh": "七套 Ansimuz 像素爆炸精灵图集。itch 素材授权为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。只收录免费包，付费附赠另计。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI1NTUwMDIxLnBuZw==/original/tO96En.png",
+        "source": "https://ansimuz.itch.io/explosion-animations-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://ansimuz.itch.io/explosion-animations-pack"
+      }
+    },
+    {
+      "id": "colefoster-hearthmark-rpg-ui",
+      "category": "ui",
+      "name": "Cole Foster Hearthmark RPG UI",
+      "url": "https://colefoster.itch.io/hearthmark-rpg-ui",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://colefoster.itch.io/hearthmark-rpg-ui",
+      "en": "Cole Foster pixel RPG UI: 9-slice wood/stone/parchment windows, 96 item icons, 5x7 bitmap font, inventory/dialogue/minimap kits. Page states CC0 1.0 Universal. No generative AI.",
+      "zh": "Cole Foster 像素 RPG 界面：木／石／羊皮纸九宫格窗口、96 个物品图标、5x7 点阵字体，含背包、对话与小地图套件。页面写明 CC0 1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzMzk4NzA5LnBuZw==/original/ck8roa.png",
+        "source": "https://colefoster.itch.io/hearthmark-rpg-ui",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-12",
+        "status": "no_comparable_metric",
+        "source": "https://colefoster.itch.io/hearthmark-rpg-ui"
+      }
+    },
+    {
+      "id": "godot-visual-shader-extras",
+      "category": "vfx",
+      "name": "paddy-exe/GodotVisualShader-Extras",
+      "url": "https://github.com/paddy-exe/GodotVisualShader-Extras",
+      "license": "MIT",
+      "license_zh": "MIT",
+      "license_source": "https://github.com/paddy-exe/GodotVisualShader-Extras",
+      "en": "Godot 4 visual-shader node library (blend modes, procedural, UV). GitHub API SPDX MIT; LICENSE.md “MIT License”.",
+      "zh": "Godot 4 可视化着色器节点库（混合模式、程序化、UV）。GitHub API SPDX 为 MIT，LICENSE.md 为 MIT License。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/paddy-exe/GodotVisualShader-Extras/v4.x/readme/blend_modes-showcase.png",
+        "source": "https://github.com/paddy-exe/GodotVisualShader-Extras",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-12",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-12. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 207,
+        "source": "https://github.com/paddy-exe/GodotVisualShader-Extras",
+        "observed_at": "2026-12-12"
+      }
     }
   ],
   "credits": [

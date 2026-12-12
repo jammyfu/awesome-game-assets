@@ -1,5 +1,16 @@
 # WORKLOG.md
 
+## 2026-12-12（日更目录采集）
+
+- 基线：main `d47cb91`（412 条）。不改、不关、不合、不评论 PR #14（12-08）、#15（12-09）、#16（12-10）、#17（12-11）；其新增条目按已收集处理，本轮未再加。
+- 新增 20 条（核验日 2026-12-12）：Kenney Pixel UI / Rune / Roguelike Modern City / Roguelike RPG / Roguelike Caves & Dungeons / City Kit Commercial / Tiny Battle / Space Shooter Remastered / Animal Pack Remastered / Sci-fi Sounds / UI Audio / Letter Tiles / Medieval RTS / Mobile Controls；LuizMelo Monsters Creatures Fantasy 1–2；Ansimuz Spaceship Shooter / Explosion Animations；Cole Foster Hearthmark RPG UI；paddy-exe/GodotVisualShader-Extras。清单 **432** 条、仍 15 类。
+- 许可证：Kenney 各包页可见 “CC0 License” 与 “Download this package … for free, CC0 licensed!”；itch 用 Asset license 或页面正文 CC0；GitHub API SPDX MIT 与 LICENSE.md “MIT License” 一致，**207** 星（2026-12-12）。
+- 配图：Kenney 热链该 slug 下 sample/preview PNG；itch 热链 itch.zone 官方 GIF/PNG；Godot 热链 README blend-modes 展示图。不复制进仓。展示不等于再分发授权。
+- 未收：#14–#17 已列条目；Kenney Input Prompts（主机商标）、Flag Pack、Pirate Kit（`pirat` 禁用词）；Abstract Platformer / Tappy Plane（与既有行重叠）；LuizMelo Knight Pack（禁止作为素材再分发）；生成式 AI 包（agentonair TRELLIS、Fantasy Forge 等）；Acidlemon 五件促销采样；hearthmark 旧址 404（改收 hearthmark-rpg-ui）。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。
+- 既有行修正：`surge` 预览 `surge-synthesizer.github.io/images/hero_dark.png` 已 404；改为官网 `surge-synth-team.org` 当前暗色合成器界面图。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）887 URLs、**0 errors**、13 warnings（既有 pixabay/blender/itch.zone 403、GitHub 未识别许可证条目）。未推 main、未合并。
+
 ## 2026-12-07（合入 current main，使 PR #11 可合并）
 
 - 基线：PR #11 头 `4841494`（相对旧 main `a103063` 的 320→379）与 current main `ff0e918`（353 条，已合 PR #12/#13）。按 maintainer 要求合并进既有分支 `cursor/catalog-expansion-9e11`，不新开 PR。不改、不关、不转向 PR #10。
