@@ -467,7 +467,27 @@
     "kenney-music-jingles": "Kenney 的短過場音樂，適合過關、失敗、勝利與標題提示。",
     "kenney-voiceover-fighter": "Kenney 的格鬥解說語音，適合回合開始、KO 與連招提示。",
     "chiptone": "SFBGames 的 HTML5／桌面 8-bit 音效產生器；用它做出的聲音依 CC0，可用於包括商業遊戲在內的任意用途。",
-    "quaternius-ual-2": "130+ 段額外人形動畫（近戰連擊、跑酷、農作、釣魚、殭屍步態），可用於 Unity、Unreal 與 Godot；免費子集為 CC0，完整集需付費。"
+    "quaternius-ual-2": "130+ 段額外人形動畫（近戰連擊、跑酷、農作、釣魚、殭屍步態），可用於 Unity、Unreal 與 Godot；免費子集為 CC0，完整集需付費。",
+    "kenney-brick-kit": "290 件玩具磚風格 3D 積木建築部件，2024-05-29 發布。",
+    "kenney-foliage-pack": "100 個 3D 樹木與植栽網格，2016-11-04 發布。有別於 2D Foliage Sprites 及 Nature Kit。",
+    "kenney-foliage-sprites": "50 張 2D 植栽與草地精靈圖，適合場景與視覺特效，2020-02-08 發布。",
+    "kenney-playing-cards-pack": "270 張像素撲克牌及相關桌遊精靈圖，2020-12-01 發布。",
+    "kenney-isometric-blocks": "130 張等距方塊圖塊，適合 2.5D 場景，2016-02-17 發布。",
+    "kenney-puzzle-pack-2": "795 張益智／彈珠台精靈圖，含磚塊、管道、金幣與粒子，2015-04-14 發布。有別於 Puzzle Pack 1。",
+    "kenney-pixel-platformer-food": "110 張食物圖塊，擴充已收錄的 Kenney Pixel Platformer，2023-10-06 發布。有別於 Food Kit。",
+    "kenney-pixel-platformer-industrial": "110 張 18x18 工業金屬與工廠圖塊，擴充已收錄的 Kenney Pixel Platformer，2022-11-05 發布。",
+    "kenney-retro-urban-kit": "120 件復古都市 3D 建築，適合城市場景，2021-03-20 發布。有別於 City Kit 系列。",
+    "kenney-alien-ufo-pack": "50 個帶動畫的外星人和 UFO 角色與載具，2015-05-03 發布。",
+    "kenney-minimap-pack": "150 張 8x8 像素小地圖圖塊，適合類銀河戰士惡魔城與地圖 HUD，2024-11-06 發布。",
+    "kenney-monochrome-rpg": "130 張 16x16 單色 RPG 與 roguelike 圖塊，2021-11-01 發布。",
+    "kenney-planets": "50 張行星與星系精靈圖，適合太空場景，2022-07-28 發布。",
+    "luizmelo-16x16-dungeon": "16x16 地牢平台圖塊包，含背景道具、動畫寶箱／火把／尖刺以及 4 個角色。itch 素材授權為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "luizmelo-medieval-warrior-2": "帶動畫的中世紀戰士，含待機、跑、跳、受擊、死亡及四種武器攻擊。itch 素材授權為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "luizmelo-fantasy-creatures-2": "4 個冒險平台生物，含行走、多段攻擊、受擊與死亡圖集。itch 素材授權為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "luizmelo-ghost-warrior-2": "幽靈幻想角色，含待機、走、跑、攻擊、受擊與死亡（6 張圖集）。itch 素材授權為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "luizmelo-ghost-warrior-3": "33x59 幽靈戰士，含待機、移動、三段攻擊、受擊與死亡。itch 素材授權為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "luizmelo-fantasy-zombie": "50x42 奇幻喪屍，含待機、走、攻擊、拾斧、舉盾格擋與死亡。itch 素材授權為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "colefoster-frostmark-ui": "冬季像素 UI 套件：9 宮格鋼鐵／冰／符文石視窗、96 個兩種描邊的 16x16 圖示，以及 Godot 4 主題。頁面寫明 CC0 1.0；未使用生成式 AI。有別於 Hearthmark。"
   },
   "license_summaries": {
     "CC0-1.0": "可商用、可修改，免署名",
@@ -536,5 +556,5 @@
     "pixabay-sfx": "網站對自動檢查回傳 403；授權已人工核對",
     "blender": "官方網站對自動檢查回傳 403；授權已人工核對"
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "254a9dad91be3b157366e88d9634b7da438b7e7c6583ad6a1518ba520074932d"
 }

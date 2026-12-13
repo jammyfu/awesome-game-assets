@@ -6,11 +6,11 @@
 
 자체 제작 일러스트: 시작은 나무 검 한 자루, 에셋은 전리품으로!
 
-**리소스 412개 · 분류 15개 · 5개 언어.** 인디 게임 개발에 필요한 원본 프로젝트 미리보기, 실제 이용 조건, 출처를 비교하세요. 에셋 팩, 도구, 코드 예제가 포함되며 모든 항목이 바로 다운로드 가능하거나 무료 상업 이용 가능한 것은 아닙니다.
+**리소스 432개 · 분류 15개 · 5개 언어.** 인디 게임 개발에 필요한 원본 프로젝트 미리보기, 실제 이용 조건, 출처를 비교하세요. 에셋 팩, 도구, 코드 예제가 포함되며 모든 항목이 바로 다운로드 가능하거나 무료 상업 이용 가능한 것은 아닙니다.
 
 ## 개발 목적에 맞는 에셋 찾기
 
-[2D 스프라이트·픽셀 아트·3D 모델 (107)](#3d-모델과-2d-스프라이트) · [게임 UI·아이콘·HUD (25)](#ui아이콘hud) · [PBR 텍스처·머티리얼 (17)](#텍스처와-머티리얼) · [효과음·게임 오디오 (27)](#효과음과-오디오) · [VFX·파티클·셰이더 (23)](#vfx파티클셰이더) · [리깅·애니메이션·모션 캡처 (30)](#애니메이션과-모션-캡처)
+[2D 스프라이트·픽셀 아트·3D 모델 (124)](#3d-모델과-2d-스프라이트) · [게임 UI·아이콘·HUD (27)](#ui아이콘hud) · [PBR 텍스처·머티리얼 (17)](#텍스처와-머티리얼) · [효과음·게임 오디오 (27)](#효과음과-오디오) · [VFX·파티클·셰이더 (24)](#vfx파티클셰이더) · [리깅·애니메이션·모션 캡처 (30)](#애니메이션과-모션-캡처)
 
 > ⚠️ 불법 복제, 크랙, 유료 에셋 재배포, 스타 조작, 악성 코드가 의심되는 저장소는 피해를 피할 수 있도록 [주의 목록](WARNING.md)에 따로 정리했습니다. 사용하지 마세요.
 
@@ -18,16 +18,16 @@
 
 **[에셋 표 둘러보기](#3d-모델과-2d-스프라이트)** · [기여하기](CONTRIBUTING.md)
 
-분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-07까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](docs/discovery.md).
+분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-13까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](docs/discovery.md).
 
 휴대폰에서는 표를 좌우로 밀어 프로젝트, 사용 조건, 용도를 비교하세요.
 
-- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (107)
-- [UI·아이콘·HUD](#ui아이콘hud) (25)
+- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (124)
+- [UI·아이콘·HUD](#ui아이콘hud) (27)
 - [텍스처와 머티리얼](#텍스처와-머티리얼) (17)
 - [효과음과 오디오](#효과음과-오디오) (27)
 - [글꼴](#글꼴) (15)
-- [VFX·파티클·셰이더](#vfx파티클셰이더) (23)
+- [VFX·파티클·셰이더](#vfx파티클셰이더) (24)
 - [스킬·시전·전투 예제](#스킬시전전투-예제) (15)
 - [애니메이션과 모션 캡처](#애니메이션과-모션-캡처) (30)
 - [물리](#물리) (21)
@@ -43,7 +43,7 @@
 - 프로젝트나 공식 사이트에 라이선스가 명확히 기재된 자료만 수록합니다. 에셋별 라이선스는 따로 표시하므로 사용 전에 개별 조건을 확인하세요.
 - 불법 복제, 크랙, 스타 조작 저장소는 제외합니다. 스타, 포크, 활동 내역을 확인하며 보관 처리되었거나 사용할 수 없는 저장소도 제외합니다.
 - 자동 검사는 끊어진 링크, 봇 차단, 시간 초과를 보고합니다. 경고가 있다고 해서 해당 자료에 정상적으로 접속할 수 있음이 확인된 것은 아닙니다.
-- 라이선스는 목록 스냅샷 2026-11-12에 확인했으며, 이후 추가는 2026-12-07까지입니다. 기존 항목을 그 이후 날짜에 다시 확인한 것은 아닙니다. GitHub API의 `license` 필드 또는 각 행에 연결된 공식 라이선스 페이지에서 확인했습니다.
+- 라이선스는 목록 스냅샷 2026-11-12에 확인했으며, 이후 추가는 2026-12-13까지입니다. 기존 항목을 그 이후 날짜에 다시 확인한 것은 아닙니다. GitHub API의 `license` 필드 또는 각 행에 연결된 공식 라이선스 페이지에서 확인했습니다.
 - 미리보기는 원본 프로젝트의 이미지를 링크하고 출처를 표기합니다. 여기서의 전시는 재사용 권한을 부여하지 않으므로 원본 에셋의 조건을 확인하세요. 대표·분류 이미지는 생성 이미지이며, 원본 미리보기가 없는 경우 이를 명시하고 가상의 결과물로 대체하지 않습니다.
 
 ## 3D 모델과 2D 스프라이트
@@ -68,7 +68,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 장비와 의상을 갖춘 16x16 픽셀 로그라이크 캐릭터 스프라이트입니다. |
 
 <details>
-<summary>나머지 92개 펼치기</summary>
+<summary>나머지 109개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -164,6 +164,23 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 나무·바위·식생이 든 대형 로우폴리 자연 팩. FBX/OBJ/glTF. 팩 페이지에 여전히 CC0로 적혀 있습니다. |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 3D 던전 크롤러용 모듈형 벽·바닥·소품. 팩 페이지에 여전히 CC0로 적혀 있습니다. |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>이미지 출처: 프로젝트 [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 게임·완성 제품 상업 이용 가능. 에셋 단독 재판매 금지<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | 리깅된 휴머노이드 판타지 종족 플레이어 모델 12개. 색 변형 포함, Universal Animation Library와 호환. QAL(완성 제품 상업 이용 가능, 에셋 단독 재판매 금지). |
+| [Kenney Brick Kit](https://kenney.nl/assets/brick-kit)<br><img src="https://kenney.nl/media/pages/assets/brick-kit/9127eb4267-1716980998/sample.png" alt="Kenney Brick Kit" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Brick Kit](https://kenney.nl/assets/brick-kit)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/brick-kit))</sub> | 장난감 브릭 스타일 3D 건축 부품 290개입니다. 2024-05-29 공개. |
+| [Kenney Foliage Pack](https://kenney.nl/assets/foliage-pack)<br><img src="https://kenney.nl/media/pages/assets/foliage-pack/2041042bf7-1677693469/sample.png" alt="Kenney Foliage Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Foliage Pack](https://kenney.nl/assets/foliage-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/foliage-pack))</sub> | 3D 나무·식생 메시 100개입니다. 2016-11-04 공개. 2D Foliage Sprites 및 Nature Kit과 다른 팩입니다. |
+| [Kenney Playing Cards Pack](https://kenney.nl/assets/playing-cards-pack)<br><img src="https://kenney.nl/media/pages/assets/playing-cards-pack/449d7612dc-1677495902/preview-a.png" alt="Kenney Playing Cards Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Playing Cards Pack](https://kenney.nl/assets/playing-cards-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/playing-cards-pack))</sub> | 픽셀 플레잉 카드와 관련 보드게임 스프라이트 270장입니다. 2020-12-01 공개. |
+| [Kenney Isometric Blocks](https://kenney.nl/assets/isometric-blocks)<br><img src="https://kenney.nl/media/pages/assets/isometric-blocks/80ab4e78eb-1677662255/sample.png" alt="Kenney Isometric Blocks" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Isometric Blocks](https://kenney.nl/assets/isometric-blocks)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/isometric-blocks))</sub> | 2.5D 장면용 등각 블록 타일 130장입니다. 2016-02-17 공개. |
+| [Kenney Puzzle Pack 2](https://kenney.nl/assets/puzzle-pack-2)<br><img src="https://kenney.nl/media/pages/assets/puzzle-pack-2/8b9c51463a-1677667469/sample1.png" alt="Kenney Puzzle Pack 2" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Puzzle Pack 2](https://kenney.nl/assets/puzzle-pack-2)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/puzzle-pack-2))</sub> | 벽돌·파이프·동전·파티클을 포함한 퍼즐/패들 스프라이트 795장입니다. 2015-04-14 공개. Puzzle Pack 1과 다릅니다. |
+| [Kenney Pixel Platformer Food Expansion](https://kenney.nl/assets/pixel-platformer-food-expansion)<br><img src="https://kenney.nl/media/pages/assets/pixel-platformer-food-expansion/5180b9af94-1696596505/sample.png" alt="Kenney Pixel Platformer Food Expansion" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Pixel Platformer Food Expansion](https://kenney.nl/assets/pixel-platformer-food-expansion)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/pixel-platformer-food-expansion))</sub> | 기존 Kenney Pixel Platformer를 확장하는 음식 타일 110장입니다. 2023-10-06 공개. Food Kit과 다릅니다. |
+| [Kenney Pixel Platformer Industrial Expansion](https://kenney.nl/assets/pixel-platformer-industrial-expansion)<br><img src="https://kenney.nl/media/pages/assets/pixel-platformer-industrial-expansion/f2ac43e198-1668793437/sample.png" alt="Kenney Pixel Platformer Industrial Expansion" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Pixel Platformer Industrial Expansion](https://kenney.nl/assets/pixel-platformer-industrial-expansion)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/pixel-platformer-industrial-expansion))</sub> | 기존 Kenney Pixel Platformer를 확장하는 18x18 산업·금속·공장 타일 110장입니다. 2022-11-05 공개. |
+| [Kenney Retro Urban Kit](https://kenney.nl/assets/retro-urban-kit)<br><img src="https://kenney.nl/media/pages/assets/retro-urban-kit/b9c649752d-1738147501/sample.png" alt="Kenney Retro Urban Kit" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Retro Urban Kit](https://kenney.nl/assets/retro-urban-kit)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/retro-urban-kit))</sub> | 복고 도시 장면용 3D 건물 120개입니다. 2021-03-20 공개. City Kit 시리즈와 다릅니다. |
+| [Kenney Alien UFO Pack](https://kenney.nl/assets/alien-ufo-pack)<br><img src="https://kenney.nl/media/pages/assets/alien-ufo-pack/ead33b4106-1677667394/sample.png" alt="Kenney Alien UFO Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Alien UFO Pack](https://kenney.nl/assets/alien-ufo-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/alien-ufo-pack))</sub> | 애니메이션이 있는 외계인·UFO 캐릭터와 탈것 50개입니다. 2015-05-03 공개. |
+| [Kenney Monochrome RPG](https://kenney.nl/assets/monochrome-rpg)<br><img src="https://kenney.nl/media/pages/assets/monochrome-rpg/eec112fdaa-1674742616/sample.png" alt="Kenney Monochrome RPG" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Monochrome RPG](https://kenney.nl/assets/monochrome-rpg)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/monochrome-rpg))</sub> | 16x16 단색 RPG·로그라이크 타일 130장입니다. 2021-11-01 공개. |
+| [Kenney Planets](https://kenney.nl/assets/planets)<br><img src="https://kenney.nl/media/pages/assets/planets/97e63fa6c0-1677495384/sample.png" alt="Kenney Planets" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Planets](https://kenney.nl/assets/planets)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/planets))</sub> | 우주 장면용 행성·은하 스프라이트 50장입니다. 2022-07-28 공개. |
+| [LuizMelo 16x16 Dungeon Pixel Art Platformer](https://luizmelo.itch.io/16x16-dungeon-pixel-art-platformer)<br><img src="https://img.itch.zone/aW1nLzU2NTg4NDYuZ2lm/original/lZCLL%2F.gif" alt="LuizMelo 16x16 Dungeon Pixel Art Platformer" width="160"><br><sub>이미지 출처: 프로젝트 [LuizMelo 16x16 Dungeon Pixel Art Platformer](https://luizmelo.itch.io/16x16-dungeon-pixel-art-platformer)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://luizmelo.itch.io/16x16-dungeon-pixel-art-platformer))</sub> | 16x16 던전 플랫포머 타일셋. 배경 소품, 상자/횃불/가시 애니메이션과 캐릭터 4명. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. |
+| [LuizMelo Medieval Warrior Pack 2](https://luizmelo.itch.io/medieval-warrior-pack-2)<br><img src="https://img.itch.zone/aW1nLzM3Mjk2NzAuZ2lm/original/AeqNuz.gif" alt="LuizMelo Medieval Warrior Pack 2" width="160"><br><sub>이미지 출처: 프로젝트 [LuizMelo Medieval Warrior Pack 2](https://luizmelo.itch.io/medieval-warrior-pack-2)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://luizmelo.itch.io/medieval-warrior-pack-2))</sub> | 중세 전사 애니메이션. 대기, 달리기, 점프, 피격, 사망, 무기 공격 4종. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. |
+| [LuizMelo Fantasy Creatures 2](https://luizmelo.itch.io/fantasy-creatures-2)<br><img src="https://img.itch.zone/aW1nLzY1NTgyODMuZ2lm/original/EiKHxl.gif" alt="LuizMelo Fantasy Creatures 2" width="160"><br><sub>이미지 출처: 프로젝트 [LuizMelo Fantasy Creatures 2](https://luizmelo.itch.io/fantasy-creatures-2)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://luizmelo.itch.io/fantasy-creatures-2))</sub> | 모험 플랫포머용 생물 4종. 걷기, 연속 공격, 피격, 사망 시트. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. |
+| [LuizMelo Ghost Warrior 2](https://luizmelo.itch.io/ghost-warrior-2)<br><img src="https://img.itch.zone/aW1nLzM5MzUxNDkuZ2lm/original/8prLeP.gif" alt="LuizMelo Ghost Warrior 2" width="160"><br><sub>이미지 출처: 프로젝트 [LuizMelo Ghost Warrior 2](https://luizmelo.itch.io/ghost-warrior-2)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://luizmelo.itch.io/ghost-warrior-2))</sub> | 유령 판타지 캐릭터. 대기, 걷기, 달리기, 공격, 피격, 사망 시트 6장. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. |
+| [LuizMelo Ghost Warrior 3](https://luizmelo.itch.io/ghost-warrior-3)<br><img src="https://img.itch.zone/aW1nLzQ5NjM4NjMuZ2lm/original/uv4nn%2B.gif" alt="LuizMelo Ghost Warrior 3" width="160"><br><sub>이미지 출처: 프로젝트 [LuizMelo Ghost Warrior 3](https://luizmelo.itch.io/ghost-warrior-3)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://luizmelo.itch.io/ghost-warrior-3))</sub> | 33x59 유령 전사. 대기, 이동, 공격 3종, 피격, 사망. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. |
+| [LuizMelo Fantasy Zombie](https://luizmelo.itch.io/fantasy-zombie)<br><img src="https://img.itch.zone/aW1nLzUzNzk2MzYuZ2lm/original/FhM8dm.gif" alt="LuizMelo Fantasy Zombie" width="160"><br><sub>이미지 출처: 프로젝트 [LuizMelo Fantasy Zombie](https://luizmelo.itch.io/fantasy-zombie)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://luizmelo.itch.io/fantasy-zombie))</sub> | 50x42 판타지 좀비. 대기, 걷기, 공격, 도끼 줍기, 방패 막기, 사망. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. |
 
 </details>
 
@@ -190,7 +207,7 @@
 | [Kenney UI Pack](https://kenney.nl/assets/ui-pack)<br><img src="https://kenney.nl/media/pages/assets/ui-pack/ab9e396e4d-1718203978/preview.png" alt="Kenney UI Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney UI Pack](https://kenney.nl/assets/ui-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack))</sub> | 메뉴와 HUD에 쓰는 버튼, 슬라이더, 패널 등 UI 요소 430개를 여러 색상으로 제공합니다. |
 
 <details>
-<summary>나머지 10개 펼치기</summary>
+<summary>나머지 12개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -204,6 +221,8 @@
 | [Fantasy UI Elements by Ravenmore](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore)<br><img src="https://opengameart.org/sites/default/files/ADOM-OGA-UI-Preview.png" alt="Fantasy UI Elements by Ravenmore" width="160"><br><sub>이미지 출처: 프로젝트 [Fantasy UI Elements by Ravenmore](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용 가능, 출처 표기 필요<br><sub>([CC-BY-3.0](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore))</sub> | Ravenmore의 판타지 UI 시안(버튼, 프레임, 바)으로 원래 ADOM 프로토타입용이며 출처 표기가 필요합니다. |
 | [Kenney Game Icons](https://kenney.nl/assets/game-icons)<br><img src="https://kenney.nl/media/pages/assets/game-icons/349f36a54d-1677661575/preview.png" alt="Kenney Game Icons" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Game Icons](https://kenney.nl/assets/game-icons)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/game-icons))</sub> | 아이템·행동·HUD용 Kenney 게임 아이콘. 기존 Game-icons.net과는 별개입니다. |
 | [Kenney UI Pack Adventure](https://kenney.nl/assets/ui-pack-adventure)<br><img src="https://kenney.nl/media/pages/assets/ui-pack-adventure/6ee19514ca-1723597272/sample.png" alt="Kenney UI Pack Adventure" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney UI Pack Adventure](https://kenney.nl/assets/ui-pack-adventure)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack-adventure))</sub> | 모험풍 패널·바·버튼. 기존 Kenney UI Pack 및 RPG 확장과 다른 팩입니다. |
+| [Kenney Minimap Pack](https://kenney.nl/assets/minimap-pack)<br><img src="https://kenney.nl/media/pages/assets/minimap-pack/a9ddfeb545-1730884731/sample.png" alt="Kenney Minimap Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Minimap Pack](https://kenney.nl/assets/minimap-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/minimap-pack))</sub> | 메트로바니아·맵 HUD용 8x8 픽셀 미니맵 타일 150장입니다. 2024-11-06 공개. |
+| [Cole Foster Frostmark Pixel UI](https://colefoster.itch.io/frostmark-pixel-ui)<br><img src="https://img.itch.zone/aW1hZ2UvNTUzNDQ1NC8zMzQwMjY5OS5wbmc=/original/MWciu3.png" alt="Cole Foster Frostmark Pixel UI" width="160"><br><sub>이미지 출처: 프로젝트 [Cole Foster Frostmark Pixel UI](https://colefoster.itch.io/frostmark-pixel-ui)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://colefoster.itch.io/frostmark-pixel-ui))</sub> | 겨울 픽셀 UI 키트. 9-슬라이스 강철/얼음/룬스톤 창, 두 가지 외곽선의 16x16 아이콘 96개, Godot 4 테마. 페이지에 CC0 1.0 명시. 생성형 AI 미사용. Hearthmark와 다릅니다. |
 
 </details>
 
@@ -248,7 +267,7 @@
 | [goldfire/howler.js](https://github.com/goldfire/howler.js)<br><img src="https://s3.amazonaws.com/howler.js/howler-logo.png" alt="goldfire/howler.js" width="160"><br><sub>이미지 출처: 프로젝트 [goldfire/howler.js](https://github.com/goldfire/howler.js)</sub><br><sub>프로젝트 식별 이미지이며 에셋 결과 미리보기가 아닙니다</sub><br><sub>GitHub ★ 25,443</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/goldfire/howler.js))</sub> | 오디오 스프라이트, 공간 음향, 여러 브라우저에서의 재생을 지원하는 웹 게임용 JavaScript 오디오 라이브러리입니다. |
 | [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://github.com/Tonejs/Tone.js)<br><sub>GitHub ★ 14,897</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/Tonejs/Tone.js))</sub> | 브라우저에서 신시사이저, 효과, 재생 일정 제어로 인터랙티브 음악을 만드는 Web Audio 프레임워크입니다. |
 | [mackron/miniaudio](https://github.com/mackron/miniaudio)<br><img src="https://miniaud.io/img/miniaudio_wide.png" alt="mackron/miniaudio" width="160"><br><sub>이미지 출처: 프로젝트 [mackron/miniaudio](https://github.com/mackron/miniaudio)</sub><br><sub>프로젝트 식별 이미지이며 에셋 결과 미리보기가 아닙니다</sub><br><sub>GitHub ★ 7,615</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([Unlicense or MIT-0 (your choice)](https://github.com/mackron/miniaudio))</sub> | 믹싱과 효과를 지원하는 단일 파일 C 오디오 재생·녹음 라이브러리로 엔진에 쉽게 내장할 수 있습니다. |
-| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br><img src="https://surge-synthesizer.github.io/images/hero_dark.png" alt="surge-synthesizer/surge" width="160"><br><sub>이미지 출처: 프로젝트 [surge-synthesizer/surge](https://surge-synthesizer.github.io/)</sub><br><sub>GitHub ★ 4,116</sub> | 상업적 이용 가능; 배포하는 해당 코드는 조건에 따라 공개<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | 게임 음악과 효과음 제작에 쓰는 강력한 오픈 소스 신시사이저 Surge XT입니다. |
+| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br><img src="https://surge-synth-team.org/_astro/hero_dark.2Wkht2LJ_26qkeH.webp" alt="surge-synthesizer/surge" width="160"><br><sub>이미지 출처: 프로젝트 [surge-synthesizer/surge](https://surge-synth-team.org/surge-xt/)</sub><br><sub>GitHub ★ 4,116</sub> | 상업적 이용 가능; 배포하는 해당 코드는 조건에 따라 공개<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | 게임 음악과 효과음 제작에 쓰는 강력한 오픈 소스 신시사이저 Surge XT입니다. |
 | [tildearrow/furnace](https://github.com/tildearrow/furnace)<br><img src="https://raw.githubusercontent.com/tildearrow/furnace/master/papers/screenshot3.png" alt="tildearrow/furnace" width="160"><br><sub>이미지 출처: 프로젝트 [tildearrow/furnace](https://github.com/tildearrow/furnace)</sub><br><sub>GitHub ★ 3,912</sub> | 상업적 이용 가능; 배포하는 해당 코드는 조건에 따라 공개<br><sub>([GPL-2.0-or-later](https://github.com/tildearrow/furnace))</sub> | 수십 종의 고전 사운드 칩을 에뮬레이션하여 레트로 음악을 만드는 멀티시스템 칩튠 트래커입니다. |
 | [ValveSoftware/steam-audio](https://github.com/ValveSoftware/steam-audio)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://github.com/ValveSoftware/steam-audio)<br><sub>GitHub ★ 3,006</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([Apache-2.0](https://github.com/ValveSoftware/steam-audio))</sub> | HRTF, 차폐, 물리 기반 잔향을 지원하는 공간 음향 SDK로 Unity, Unreal, FMOD 플러그인을 제공합니다. |
 | [kcat/openal-soft](https://github.com/kcat/openal-soft)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://github.com/kcat/openal-soft)<br><sub>GitHub ★ 2,775</sub> | 상업적 이용 가능; 라이브러리 수정·소스 배포 의무 준수<br><sub>([LGPL-2.0-or-later](https://github.com/kcat/openal-soft))</sub> | HRTF와 서라운드 출력을 지원하는 OpenAL 3D 오디오 API의 소프트웨어 구현입니다. |
@@ -325,7 +344,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>이미지 출처: 프로젝트 [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>프로젝트 식별 이미지이며 에셋 결과 미리보기가 아닙니다</sub><br><sub>GitHub ★ 311</sub> | 해당 콘텐츠·가중치는 비상업적 이용만 가능; 출처 표기, 변경물은 동일 조건 적용<br><sub>([MIT (code) / CC-BY-NC-SA-4.0 (art)](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | 해, 달, 구름, 별을 표현하는 Godot 4용 오픈 소스 스타일화 하늘 셰이더입니다. |
 
 <details>
-<summary>나머지 8개 펼치기</summary>
+<summary>나머지 9개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -337,6 +356,7 @@
 | [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)<br><img src="https://opengameart.org/sites/default/files/i1kMVZ.png" alt="2D Explosion Animations" width="160"><br><sub>이미지 출처: 프로젝트 [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://opengameart.org/content/2d-explosion-animations-frame-by-frame))</sub> | Sinestesia의 프레임별 2D 폭발 시트입니다. 애니메이션 4종, 512px 프레임, 투명 PNG 아틀라스입니다. |
 | [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)<br><img src="https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png" alt="PVFX Foundry" width="160"><br><sub>이미지 출처: 프로젝트 [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://nerijs.itch.io/pvfx-foundry))</sub> | JSON 메타데이터와 Godot/Unity 임포터가 있는 무료 픽셀아트 VFX 353개(v1.3)입니다. 스프라이트 시트와 메타데이터는 CC0 1.0이며 상업·비상업 게임에 쓸 수 있고 출처 표기는 필요 없습니다. |
 | [Kenney Light Masks](https://kenney.nl/assets/light-masks)<br><img src="https://kenney.nl/media/pages/assets/light-masks/718ab296a1-1775631590/preview.png" alt="Kenney Light Masks" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Light Masks](https://kenney.nl/assets/light-masks)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/light-masks))</sub> | 셰이더와 VFX용 2D 라이트/쿠키 마스크 150장입니다. 2026-04-08 공개. |
+| [Kenney Foliage Sprites](https://kenney.nl/assets/foliage-sprites)<br><img src="https://kenney.nl/media/pages/assets/foliage-sprites/634189118b-1677495976/sample.png" alt="Kenney Foliage Sprites" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Foliage Sprites](https://kenney.nl/assets/foliage-sprites)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/foliage-sprites))</sub> | 장면과 VFX용 2D 식생·잔디 스프라이트 50장입니다. 2020-02-08 공개. |
 
 </details>
 
