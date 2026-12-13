@@ -1,6 +1,6 @@
 {
   "verified_on": "2026-11-12",
-  "additions_verified_on": "2026-12-07",
+  "additions_verified_on": "2026-12-13",
   "categories": [
     {
       "id": "models",
@@ -859,12 +859,12 @@
       "zh": "Surge XT，强大的开源合成器，做游戏音乐和音效。",
       "image": {
         "type": "original",
-        "src": "https://surge-synthesizer.github.io/images/hero_dark.png",
-        "source": "https://surge-synthesizer.github.io/",
+        "src": "https://surge-synth-team.org/_astro/hero_dark.2Wkht2LJ_26qkeH.webp",
+        "source": "https://surge-synth-team.org/surge-xt/",
         "kind": "official-screenshot",
         "display_status": "verified",
-        "checked_on": "2026-11-12",
-        "provenance": "Pixel-inspected contact sheet: Surge XT actual dark synthesizer interface with oscillator/filter controls (includes award overlay)"
+        "checked_on": "2026-12-13",
+        "provenance": "Official Surge XT dark-UI screenshot from surge-synth-team.org; replaces 404 hero_dark.png on surge-synthesizer.github.io. URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
       },
       "popularity": {
         "metric": "github_stars",
@@ -10847,6 +10847,546 @@
         "source": "https://quaternius.com/packs/universalanimationlibrary2.html"
       },
       "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-brick-kit",
+      "category": "models",
+      "name": "Kenney Brick Kit",
+      "url": "https://kenney.nl/assets/brick-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/brick-kit",
+      "en": "290 toy-brick 3D building pieces in a plastic-brick style, released 2024-05-29.",
+      "zh": "290 件玩具砖风格 3D 积木建筑部件，2024-05-29 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/brick-kit/9127eb4267-1716980998/sample.png",
+        "source": "https://kenney.nl/assets/brick-kit",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/brick-kit"
+      }
+    },
+    {
+      "id": "kenney-foliage-pack",
+      "category": "models",
+      "name": "Kenney Foliage Pack",
+      "url": "https://kenney.nl/assets/foliage-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/foliage-pack",
+      "en": "100 3D tree and foliage meshes, released 2016-11-04. Distinct from 2D Foliage Sprites and Nature Kit.",
+      "zh": "100 个 3D 树木与植被网格，2016-11-04 发布。有别于 2D Foliage Sprites 及 Nature Kit。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/foliage-pack/2041042bf7-1677693469/sample.png",
+        "source": "https://kenney.nl/assets/foliage-pack",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/foliage-pack"
+      }
+    },
+    {
+      "id": "kenney-foliage-sprites",
+      "category": "vfx",
+      "name": "Kenney Foliage Sprites",
+      "url": "https://kenney.nl/assets/foliage-sprites",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/foliage-sprites",
+      "en": "50 2D nature foliage and grass sprites for scenery and VFX, released 2020-02-08.",
+      "zh": "50 张 2D 植被与草地精灵图，适合场景与视觉特效，2020-02-08 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/foliage-sprites/634189118b-1677495976/sample.png",
+        "source": "https://kenney.nl/assets/foliage-sprites",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/foliage-sprites"
+      }
+    },
+    {
+      "id": "kenney-playing-cards-pack",
+      "category": "models",
+      "name": "Kenney Playing Cards Pack",
+      "url": "https://kenney.nl/assets/playing-cards-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/playing-cards-pack",
+      "en": "270 pixel playing-card and related board-game sprites, released 2020-12-01.",
+      "zh": "270 张像素扑克牌及相关桌游精灵图，2020-12-01 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/playing-cards-pack/449d7612dc-1677495902/preview-a.png",
+        "source": "https://kenney.nl/assets/playing-cards-pack",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/playing-cards-pack"
+      }
+    },
+    {
+      "id": "kenney-isometric-blocks",
+      "category": "models",
+      "name": "Kenney Isometric Blocks",
+      "url": "https://kenney.nl/assets/isometric-blocks",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/isometric-blocks",
+      "en": "130 isometric block tiles for 2.5D scenes, released 2016-02-17.",
+      "zh": "130 张等距方块图块，适合 2.5D 场景，2016-02-17 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/isometric-blocks/80ab4e78eb-1677662255/sample.png",
+        "source": "https://kenney.nl/assets/isometric-blocks",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/isometric-blocks"
+      }
+    },
+    {
+      "id": "kenney-puzzle-pack-2",
+      "category": "models",
+      "name": "Kenney Puzzle Pack 2",
+      "url": "https://kenney.nl/assets/puzzle-pack-2",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/puzzle-pack-2",
+      "en": "795 puzzle and paddle sprites including bricks, pipes, coins and particles, released 2015-04-14. Distinct from Puzzle Pack 1.",
+      "zh": "795 张益智／弹球精灵图，含砖块、管道、金币与粒子，2015-04-14 发布。有别于 Puzzle Pack 1。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/puzzle-pack-2/8b9c51463a-1677667469/sample1.png",
+        "source": "https://kenney.nl/assets/puzzle-pack-2",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/puzzle-pack-2"
+      }
+    },
+    {
+      "id": "kenney-pixel-platformer-food",
+      "category": "models",
+      "name": "Kenney Pixel Platformer Food Expansion",
+      "url": "https://kenney.nl/assets/pixel-platformer-food-expansion",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/pixel-platformer-food-expansion",
+      "en": "110 food tiles expanding Kenney Pixel Platformer, released 2023-10-06. Distinct from Food Kit.",
+      "zh": "110 张食物图块，扩展已收录的 Kenney Pixel Platformer，2023-10-06 发布。有别于 Food Kit。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/pixel-platformer-food-expansion/5180b9af94-1696596505/sample.png",
+        "source": "https://kenney.nl/assets/pixel-platformer-food-expansion",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/pixel-platformer-food-expansion"
+      }
+    },
+    {
+      "id": "kenney-pixel-platformer-industrial",
+      "category": "models",
+      "name": "Kenney Pixel Platformer Industrial Expansion",
+      "url": "https://kenney.nl/assets/pixel-platformer-industrial-expansion",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/pixel-platformer-industrial-expansion",
+      "en": "110 18x18 industrial metal and factory tiles expanding Kenney Pixel Platformer, released 2022-11-05.",
+      "zh": "110 张 18x18 工业金属与工厂图块，扩展已收录的 Kenney Pixel Platformer，2022-11-05 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/pixel-platformer-industrial-expansion/f2ac43e198-1668793437/sample.png",
+        "source": "https://kenney.nl/assets/pixel-platformer-industrial-expansion",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/pixel-platformer-industrial-expansion"
+      }
+    },
+    {
+      "id": "kenney-retro-urban-kit",
+      "category": "models",
+      "name": "Kenney Retro Urban Kit",
+      "url": "https://kenney.nl/assets/retro-urban-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/retro-urban-kit",
+      "en": "120 retro urban 3D buildings for city scenes, released 2021-03-20. Distinct from City Kit packs.",
+      "zh": "120 件复古都市 3D 建筑，适合城市场景，2021-03-20 发布。有别于 City Kit 系列。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/retro-urban-kit/b9c649752d-1738147501/sample.png",
+        "source": "https://kenney.nl/assets/retro-urban-kit",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/retro-urban-kit"
+      }
+    },
+    {
+      "id": "kenney-alien-ufo-pack",
+      "category": "models",
+      "name": "Kenney Alien UFO Pack",
+      "url": "https://kenney.nl/assets/alien-ufo-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/alien-ufo-pack",
+      "en": "50 animated alien and UFO characters and vehicles, released 2015-05-03.",
+      "zh": "50 个带动画的外星人和 UFO 角色与载具，2015-05-03 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/alien-ufo-pack/ead33b4106-1677667394/sample.png",
+        "source": "https://kenney.nl/assets/alien-ufo-pack",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/alien-ufo-pack"
+      }
+    },
+    {
+      "id": "kenney-minimap-pack",
+      "category": "ui",
+      "name": "Kenney Minimap Pack",
+      "url": "https://kenney.nl/assets/minimap-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/minimap-pack",
+      "en": "150 8x8 pixel minimap tiles for Metroidvania and map HUD, released 2024-11-06.",
+      "zh": "150 张 8x8 像素小地图图块，适合类银河战士恶魔城与地图 HUD，2024-11-06 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/minimap-pack/a9ddfeb545-1730884731/sample.png",
+        "source": "https://kenney.nl/assets/minimap-pack",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/minimap-pack"
+      }
+    },
+    {
+      "id": "kenney-monochrome-rpg",
+      "category": "models",
+      "name": "Kenney Monochrome RPG",
+      "url": "https://kenney.nl/assets/monochrome-rpg",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/monochrome-rpg",
+      "en": "130 16x16 monochrome RPG and roguelike tiles, released 2021-11-01.",
+      "zh": "130 张 16x16 单色 RPG 与 roguelike 图块，2021-11-01 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/monochrome-rpg/eec112fdaa-1674742616/sample.png",
+        "source": "https://kenney.nl/assets/monochrome-rpg",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/monochrome-rpg"
+      }
+    },
+    {
+      "id": "kenney-planets",
+      "category": "models",
+      "name": "Kenney Planets",
+      "url": "https://kenney.nl/assets/planets",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/planets",
+      "en": "50 planet and galaxy sprites for space scenes, released 2022-07-28.",
+      "zh": "50 张行星与星系精灵图，适合太空场景，2022-07-28 发布。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/planets/97e63fa6c0-1677495384/sample.png",
+        "source": "https://kenney.nl/assets/planets",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/planets"
+      }
+    },
+    {
+      "id": "luizmelo-16x16-dungeon",
+      "category": "models",
+      "name": "LuizMelo 16x16 Dungeon Pixel Art Platformer",
+      "url": "https://luizmelo.itch.io/16x16-dungeon-pixel-art-platformer",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/16x16-dungeon-pixel-art-platformer",
+      "en": "16x16 dungeon platformer tileset with background props, animated chest/torch/spikes and 4 characters. itch Asset license Creative Commons Zero v1.0 Universal. No generative AI was used.",
+      "zh": "16x16 地牢平台图块包，含背景道具、动画宝箱／火把／尖刺以及 4 个角色。itch 素材许可为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzU2NTg4NDYuZ2lm/original/lZCLL%2F.gif",
+        "source": "https://luizmelo.itch.io/16x16-dungeon-pixel-art-platformer",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/16x16-dungeon-pixel-art-platformer"
+      }
+    },
+    {
+      "id": "luizmelo-medieval-warrior-2",
+      "category": "models",
+      "name": "LuizMelo Medieval Warrior Pack 2",
+      "url": "https://luizmelo.itch.io/medieval-warrior-pack-2",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/medieval-warrior-pack-2",
+      "en": "Animated medieval warrior with idle, run, jump, hit, death and four weapon attacks. itch Asset license Creative Commons Zero v1.0 Universal. No generative AI was used.",
+      "zh": "带动画的中世纪战士，含待机、跑、跳、受击、死亡及四种武器攻击。itch 素材许可为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzM3Mjk2NzAuZ2lm/original/AeqNuz.gif",
+        "source": "https://luizmelo.itch.io/medieval-warrior-pack-2",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/medieval-warrior-pack-2"
+      }
+    },
+    {
+      "id": "luizmelo-fantasy-creatures-2",
+      "category": "models",
+      "name": "LuizMelo Fantasy Creatures 2",
+      "url": "https://luizmelo.itch.io/fantasy-creatures-2",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/fantasy-creatures-2",
+      "en": "Four adventure-platformer creatures with walk, multi-hit attacks, hit and death sheets. itch Asset license Creative Commons Zero v1.0 Universal. No generative AI was used.",
+      "zh": "4 个冒险平台生物，含行走、多段攻击、受击与死亡图集。itch 素材许可为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzY1NTgyODMuZ2lm/original/EiKHxl.gif",
+        "source": "https://luizmelo.itch.io/fantasy-creatures-2",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/fantasy-creatures-2"
+      }
+    },
+    {
+      "id": "luizmelo-ghost-warrior-2",
+      "category": "models",
+      "name": "LuizMelo Ghost Warrior 2",
+      "url": "https://luizmelo.itch.io/ghost-warrior-2",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/ghost-warrior-2",
+      "en": "Ghost fantasy character with idle, walk, run, attack, hit and death (6 sheets). itch Asset license Creative Commons Zero v1.0 Universal. No generative AI was used.",
+      "zh": "幽灵幻想角色，含待机、走、跑、攻击、受击与死亡（6 张图集）。itch 素材许可为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzM5MzUxNDkuZ2lm/original/8prLeP.gif",
+        "source": "https://luizmelo.itch.io/ghost-warrior-2",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/ghost-warrior-2"
+      }
+    },
+    {
+      "id": "luizmelo-ghost-warrior-3",
+      "category": "models",
+      "name": "LuizMelo Ghost Warrior 3",
+      "url": "https://luizmelo.itch.io/ghost-warrior-3",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/ghost-warrior-3",
+      "en": "33x59 ghost warrior with idle, move, three attacks, hit and death. itch Asset license Creative Commons Zero v1.0 Universal. No generative AI was used.",
+      "zh": "33x59 幽灵战士，含待机、移动、三段攻击、受击与死亡。itch 素材许可为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzQ5NjM4NjMuZ2lm/original/uv4nn%2B.gif",
+        "source": "https://luizmelo.itch.io/ghost-warrior-3",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/ghost-warrior-3"
+      }
+    },
+    {
+      "id": "luizmelo-fantasy-zombie",
+      "category": "models",
+      "name": "LuizMelo Fantasy Zombie",
+      "url": "https://luizmelo.itch.io/fantasy-zombie",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/fantasy-zombie",
+      "en": "50x42 fantasy zombie with idle, walk, attack, axe pickup, shield block and death. itch Asset license Creative Commons Zero v1.0 Universal. No generative AI was used.",
+      "zh": "50x42 奇幻丧尸，含待机、走、攻击、拾斧、举盾格挡与死亡。itch 素材许可为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzUzNzk2MzYuZ2lm/original/FhM8dm.gif",
+        "source": "https://luizmelo.itch.io/fantasy-zombie",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://luizmelo.itch.io/fantasy-zombie"
+      }
+    },
+    {
+      "id": "colefoster-frostmark-ui",
+      "category": "ui",
+      "name": "Cole Foster Frostmark Pixel UI",
+      "url": "https://colefoster.itch.io/frostmark-pixel-ui",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://colefoster.itch.io/frostmark-pixel-ui",
+      "en": "Winter pixel UI kit: 9-slice steel/ice/runestone windows, 96 16x16 icons in two outline styles, and a Godot 4 theme. Page states CC0 1.0; no generative AI was used. Distinct from Hearthmark.",
+      "zh": "冬季像素 UI 套件：9 宫格钢铁／冰／符文石窗口、96 个两种描边的 16x16 图标，以及 Godot 4 主题。页面写明 CC0 1.0；未使用生成式 AI。有别于 Hearthmark。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1hZ2UvNTUzNDQ1NC8zMzQwMjY5OS5wbmc=/original/MWciu3.png",
+        "source": "https://colefoster.itch.io/frostmark-pixel-ui",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-13",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-13",
+        "status": "no_comparable_metric",
+        "source": "https://colefoster.itch.io/frostmark-pixel-ui"
+      }
     }
   ],
   "credits": [
