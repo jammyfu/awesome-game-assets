@@ -6,11 +6,11 @@
 
 原創頭圖：開局一把木劍，素材全靠撿。
 
-**412 項資源 · 15 個分類 · 5 種語言。** 為獨立遊戲開發者整理原專案預覽、實際使用條件與來源。內容包含素材包、工具及程式碼範例，並非每項都可直接下載或免費商用。
+**428 項資源 · 15 個分類 · 5 種語言。** 為獨立遊戲開發者整理原專案預覽、實際使用條件與來源。內容包含素材包、工具及程式碼範例，並非每項都可直接下載或免費商用。
 
 ## 依開發需求找素材
 
-[2D 精靈圖、像素美術與 3D 模型 (107)](#3d-模型與-2d-精靈圖) · [遊戲 UI、圖示與 HUD (25)](#ui圖示與-hud) · [PBR 紋理與材質 (17)](#貼圖與材質) · [音效與遊戲音訊 (27)](#音效與音訊) · [VFX、粒子與著色器 (23)](#視覺特效粒子與著色器) · [骨架綁定、動畫與動作捕捉 (30)](#動畫與動作擷取)
+[2D 精靈圖、像素美術與 3D 模型 (116)](#3d-模型與-2d-精靈圖) · [遊戲 UI、圖示與 HUD (28)](#ui圖示與-hud) · [PBR 紋理與材質 (18)](#貼圖與材質) · [音效與遊戲音訊 (27)](#音效與音訊) · [VFX、粒子與著色器 (23)](#視覺特效粒子與著色器) · [骨架綁定、動畫與動作捕捉 (30)](#動畫與動作擷取)
 
 > ⚠️ 疑似盜版、破解、付費素材違規轉散布、灌星或含惡意軟體的儲存庫，另列於 [WARNING.md](WARNING.md)，協助辨識風險，請勿使用。
 
@@ -18,19 +18,19 @@
 
 **[瀏覽素材表格](#3d-模型與-2d-精靈圖)** · [參與貢獻](CONTRIBUTING.md)
 
-每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-12-07 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](docs/discovery.md)。
+每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-12-14 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](docs/discovery.md)。
 
 使用手機時可左右滑動表格，比較專案、授權與用途。
 
-- [3D 模型與 2D 精靈圖](#3d-模型與-2d-精靈圖) (107)
-- [UI、圖示與 HUD](#ui圖示與-hud) (25)
-- [貼圖與材質](#貼圖與材質) (17)
+- [3D 模型與 2D 精靈圖](#3d-模型與-2d-精靈圖) (116)
+- [UI、圖示與 HUD](#ui圖示與-hud) (28)
+- [貼圖與材質](#貼圖與材質) (18)
 - [音效與音訊](#音效與音訊) (27)
-- [字型](#字型) (15)
+- [字型](#字型) (17)
 - [視覺特效、粒子與著色器](#視覺特效粒子與著色器) (23)
 - [技能、施法與戰鬥範例](#技能施法與戰鬥範例) (15)
 - [動畫與動作擷取](#動畫與動作擷取) (30)
-- [物理模擬](#物理模擬) (21)
+- [物理模擬](#物理模擬) (22)
 - [遊戲 AI 與路徑搜尋](#遊戲-ai-與路徑搜尋) (13)
 - [程序生成](#程序生成) (21)
 - [引擎與框架](#引擎與框架) (29)
@@ -43,7 +43,7 @@
 - 只收錄在專案或官方網站明確標示授權的來源。逐項授權的素材會特別註明，使用前請逐一確認。
 - 不收錄盜版、破解或灌星儲存庫；已檢查星標、Fork 與活動情形，也排除已封存或無法使用的來源。
 - 自動檢查會回報失效連結、阻擋機器人或逾時的來源；警告不代表來源已確認可正常存取。
-- 授權依清單快照 2026-11-12 核對；後續新增至 2026-12-07。較舊項目未在該較晚日期重新核驗。GitHub 專案看 API 的 `license` 欄位，網站看各列連結的官方授權頁。
+- 授權依清單快照 2026-11-12 核對；後續新增至 2026-12-14。較舊項目未在該較晚日期重新核驗。GitHub 專案看 API 的 `license` 欄位，網站看各列連結的官方授權頁。
 - 預覽圖連結至原專案並標示出處。此處展示不代表授予再利用權，請確認連結中的素材條款。頭圖與分類插畫為生成圖；缺少原始預覽時會明確標示，不以虛構效果替代。
 
 ## 3D 模型與 2D 精靈圖
@@ -68,7 +68,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>圖片出處：專案 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16×16 像素 Roguelike 角色精靈圖，附裝備與服裝。 |
 
 <details>
-<summary>展開其餘 92 項</summary>
+<summary>展開其餘 101 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
@@ -164,6 +164,15 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>圖片出處：專案 [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 大型低多邊形自然套裝（樹木、岩石、植栽），FBX／OBJ／glTF；素材頁仍寫明 CC0。 |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>圖片出處：專案 [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 模組化地城牆、地板與道具，適合 3D 爬行遊戲；素材頁仍寫明 CC0。 |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>圖片出處：專案 [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用進遊戲或成品；不可作為素材單獨轉售<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | 12 個已綁定的人形奇幻種族玩家模型，含配色變體，可搭配通用動畫庫。採用 QAL（可商用進成品，不可作為素材單獨轉售）。 |
+| [Voxel Vehicles](https://kytric.itch.io/voxel-vehicles)<br><img src="https://img.itch.zone/aW1nLzIwNzcxNTgzLmpwZw==/original/%2BbSdfy.jpg" alt="Voxel Vehicles" width="160"><br><sub>圖片出處：專案 [Voxel Vehicles](https://kytric.itch.io/voxel-vehicles)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kytric.itch.io/voxel-vehicles))</sub> | Kytric 的 277 個體素載具（轎車、卡車、火車、巴士、拖車），VOX／OBJ／glTF，附 Godot 演示場景。未使用生成式 AI。 |
+| [Bountiful Bits](https://v3x3d.itch.io/bountiful-bits)<br><img src="https://img.itch.zone/aW1nLzMzNjgzNzk4LnBuZw==/original/Jp9hV7.png" alt="Bountiful Bits" width="160"><br><sub>圖片出處：專案 [Bountiful Bits](https://v3x3d.itch.io/bountiful-bits)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://v3x3d.itch.io/bountiful-bits))</sub> | VEXED 的 1-bit 10x10 俯視 RPG 圖塊（角色、怪物、道具、場景、UI）。本條只收免費包，Premium 為付費檔。未使用生成式 AI。 |
+| [Void Main Ship](https://foozlecc.itch.io/void-main-ship)<br><img src="https://img.itch.zone/aW1nLzk4MjA2MDIucG5n/original/rUks2x.png" alt="Void Main Ship" width="160"><br><sub>圖片出處：專案 [Void Main Ship](https://foozlecc.itch.io/void-main-ship)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://foozlecc.itch.io/void-main-ship))</sub> | Foozle Void 主艦：模組化動畫飛船（引擎、護盾、武器），含精靈圖集與 Aseprite 原始檔。委託繪製，CC0。未使用生成式 AI。 |
+| [Gothicvania Town](https://ansimuz.itch.io/gothicvania-town)<br><img src="https://img.itch.zone/aW1hZ2UvMTc2NzYzLzgyNTI3My5wbmc=/original/DffIPv.png" alt="Gothicvania Town" width="160"><br><sub>圖片出處：專案 [Gothicvania Town](https://ansimuz.itch.io/gothicvania-town)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://ansimuz.itch.io/gothicvania-town))</sub> | Ansimuz 哥德像素城鎮包：雙層視差、圖塊、道具、4 個動畫 NPC、Phaser 演示。只收免費 zip，Plus 為付費檔。未使用生成式 AI。 |
+| [Warped City](https://ansimuz.itch.io/warped-city)<br><img src="https://img.itch.zone/aW1nLzE4MDU5NDgucG5n/original/1bZeNw.png" alt="Warped City" width="160"><br><sub>圖片出處：專案 [Warped City](https://ansimuz.itch.io/warped-city)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://ansimuz.itch.io/warped-city))</sub> | Ansimuz 賽博龐克像素城市包：三層視差、16x16 圖塊、帶動畫主角、敵人、載具，含 Phaser 與 Godot 4 演示。只收免費檔，附加 zip 需付費。未使用生成式 AI。 |
+| [Seasonal Tilesets](https://grafxkid.itch.io/seasonal-tilesets)<br><img src="https://img.itch.zone/aW1hZ2UvNzA0MzYwLzM4OTIwMTIucG5n/original/zoiJHs.png" alt="Seasonal Tilesets" width="160"><br><sub>圖片出處：專案 [Seasonal Tilesets](https://grafxkid.itch.io/seasonal-tilesets)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://grafxkid.itch.io/seasonal-tilesets))</sub> | GrafxKid 四季 16x16 平台圖塊（草原、秋林、熱帶、冬景），含視差層與可動畫水面。未使用生成式 AI。 |
+| [RPG Nature Tileset](https://stealthix.itch.io/rpg-nature-tileset)<br><img src="https://img.itch.zone/aW1nLzExMDEzMzI2LnBuZw==/original/dcB56s.png" alt="RPG Nature Tileset" width="160"><br><sub>圖片出處：專案 [RPG Nature Tileset](https://stealthix.itch.io/rpg-nature-tileset)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://stealthix.itch.io/rpg-nature-tileset))</sub> | Stealthix 的 32x32 RPG 自然圖塊，含季節戶外地塊（含雪景與秋季）。未使用生成式 AI。 |
+| [Generic RPG pack](https://bakudas.itch.io/generic-rpg-pack)<br><img src="https://img.itch.zone/aW1hZ2UvMjI3NTkzLzEzMDYyNzQucG5n/original/fSJBmu.png" alt="Generic RPG pack" width="160"><br><sub>圖片出處：專案 [Generic RPG pack](https://bakudas.itch.io/generic-rpg-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://bakudas.itch.io/generic-rpg-pack))</sub> | Bakudas／Vaca Roxa 俯視 RPG 入門包：圖塊、兩名動畫角色、道具、背包 UI、頭像、六隻怪物與配樂。素材為 CC0，程式碼為 MIT。未使用生成式 AI。 |
+| [EverFace](https://efilheim.itch.io/everface)<br><img src="https://img.itch.zone/aW1nLzI0OTUzMTI0LnBuZw==/original/a3vv%2Bk.png" alt="EverFace" width="160"><br><sub>圖片出處：專案 [EverFace](https://efilheim.itch.io/everface)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://efilheim.itch.io/everface))</sub> | Efilheim 的 18 張奇幻 24x24 像素頭像，透明背景。未使用生成式 AI。 |
 
 </details>
 
@@ -185,15 +194,16 @@
 | [CedricGuillemet/ImGuizmo](https://github.com/CedricGuillemet/ImGuizmo)<br><img src="https://raw.githubusercontent.com/CedricGuillemet/ImGuizmo/master/images/ImViewGizmo.gif" alt="CedricGuillemet/ImGuizmo" width="160"><br><sub>圖片出處：專案 [CedricGuillemet/ImGuizmo](https://github.com/CedricGuillemet/ImGuizmo)</sub><br><sub>收錄於 [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev)</sub><br><sub>GitHub ★ 4,061</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/CedricGuillemet/ImGuizmo))</sub> | Dear ImGui 用的立即模式 3D 操作控件，包含移動、旋轉、縮放與其他編輯器控制項。 |
 | [vladbat00/bevy_egui](https://github.com/vladbat00/bevy_egui)<br><img src="https://raw.githubusercontent.com/vladbat00/bevy_egui/main/bevy_egui.png" alt="vladbat00/bevy_egui" width="160"><br><sub>圖片出處：專案 [vladbat00/bevy_egui](https://github.com/vladbat00/bevy_egui)</sub><br><sub>GitHub ★ 1,440</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/vladbat00/bevy_egui))</sub> | 將 egui 整合至 Bevy，引入除錯面板與遊戲內編輯器。 |
 | [ebitenui/ebitenui](https://github.com/ebitenui/ebitenui)<br><img src="https://raw.githubusercontent.com/ebitenui/ebitenui/master/_media/ebitenui.gif" alt="ebitenui/ebitenui" width="160"><br><sub>圖片出處：專案 [ebitenui/ebitenui](https://github.com/ebitenui/ebitenui)</sub><br><sub>GitHub ★ 947</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/ebitenui/ebitenui))</sub> | Go 語言 Ebitengine 遊戲的 UI 引擎與控制項函式庫。 |
+| [Nieobie/game-icon-pack](https://github.com/Nieobie/game-icon-pack)<br><img src="https://img.itch.zone/aW1nLzI3OTY4MTE3LnBuZw==/original/QhgiSi.png" alt="Nieobie/game-icon-pack" width="160"><br><sub>圖片出處：專案 [Nieobie/game-icon-pack](https://nieobie.itch.io/free-icons)</sub><br><sub>GitHub ★ 746</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://github.com/Nieobie/game-icon-pack))</sub> | Nieobie 的 800+ 圓角 SVG／PNG 遊戲圖示，12 個分類，含留白與無留白匯出。 |
 | [Game-icons.net](https://game-icons.net/)<br><img src="https://game-icons.net/icons/ffffff/000000/1x1/caro-asercion/tarot-21-the-world.svg" alt="Game-icons.net" width="160"><br><sub>圖片出處：專案 [Game-icons.net](https://game-icons.net/)</sub><br><sub>收錄於 [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用，須署名<br><sub>([CC-BY-3.0](https://game-icons.net/about.html))</sub> | 超過 4,000 個免費 SVG／PNG 遊戲圖示，涵蓋技能、道具與狀態效果；須標示各圖示作者。 |
 | [Those Awesome Guys: Controller & Keyboard Prompts](https://thoseawesomeguys.com/prompts/)<br>[尚未找到可用原始預覽圖 · 查看專案](https://thoseawesomeguys.com/prompts/)<br><sub>收錄於 [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://thoseawesomeguys.com/prompts/))</sub> | 鍵盤、滑鼠與常見控制器的按鍵提示圖示，適合教學與操作提示。 |
-| [Kenney UI Pack](https://kenney.nl/assets/ui-pack)<br><img src="https://kenney.nl/media/pages/assets/ui-pack/ab9e396e4d-1718203978/preview.png" alt="Kenney UI Pack" width="160"><br><sub>圖片出處：專案 [Kenney UI Pack](https://kenney.nl/assets/ui-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack))</sub> | 430 個多色 UI 元件，含按鈕、滑桿與面板，適合選單及 HUD。 |
 
 <details>
-<summary>展開其餘 10 項</summary>
+<summary>展開其餘 13 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
+| [Kenney UI Pack](https://kenney.nl/assets/ui-pack)<br><img src="https://kenney.nl/media/pages/assets/ui-pack/ab9e396e4d-1718203978/preview.png" alt="Kenney UI Pack" width="160"><br><sub>圖片出處：專案 [Kenney UI Pack](https://kenney.nl/assets/ui-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack))</sub> | 430 個多色 UI 元件，含按鈕、滑桿與面板，適合選單及 HUD。 |
 | [Kenney Crosshair Pack](https://kenney.nl/assets/crosshair-pack)<br><img src="https://kenney.nl/media/pages/assets/crosshair-pack/6aac591d3a-1677697135/preview.png" alt="Kenney Crosshair Pack" width="160"><br><sub>圖片出處：專案 [Kenney Crosshair Pack](https://kenney.nl/assets/crosshair-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/crosshair-pack))</sub> | 供射擊遊戲與瞄準介面使用的準星精靈圖。 |
 | [Kenney Cursor Pack](https://kenney.nl/assets/cursor-pack)<br><img src="https://kenney.nl/media/pages/assets/cursor-pack/20a4fec3b6-1717599288/preview.png" alt="Kenney Cursor Pack" width="160"><br><sub>圖片出處：專案 [Kenney Cursor Pack](https://kenney.nl/assets/cursor-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/cursor-pack))</sub> | 滑鼠游標與指標圖示，適合遊戲選單及策略遊戲。 |
 | [Kenney UI Pack (RPG Expansion)](https://kenney.nl/assets/ui-pack-rpg-expansion)<br><img src="https://kenney.nl/media/pages/assets/ui-pack-rpg-expansion/3cbd16d800-1677661820/sample.png" alt="Kenney UI Pack (RPG Expansion)" width="160"><br><sub>圖片出處：專案 [Kenney UI Pack (RPG Expansion)](https://kenney.nl/assets/ui-pack-rpg-expansion)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack-rpg-expansion))</sub> | RPG 風格 UI 元件，包含面板、狀態條、按鈕與邊框。 |
@@ -204,6 +214,8 @@
 | [Fantasy UI Elements by Ravenmore](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore)<br><img src="https://opengameart.org/sites/default/files/ADOM-OGA-UI-Preview.png" alt="Fantasy UI Elements by Ravenmore" width="160"><br><sub>圖片出處：專案 [Fantasy UI Elements by Ravenmore](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用，須署名<br><sub>([CC-BY-3.0](https://opengameart.org/content/fantasy-ui-elements-by-ravenmore))</sub> | Ravenmore 的奇幻介面稿（按鈕、邊框、條）最初給 ADOM 做原型；使用須署名。 |
 | [Kenney Game Icons](https://kenney.nl/assets/game-icons)<br><img src="https://kenney.nl/media/pages/assets/game-icons/349f36a54d-1677661575/preview.png" alt="Kenney Game Icons" width="160"><br><sub>圖片出處：專案 [Kenney Game Icons](https://kenney.nl/assets/game-icons)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/game-icons))</sub> | Kenney 的遊戲風格圖示，用於道具、行動與 HUD 標記，有別於已收錄的 Game-icons.net。 |
 | [Kenney UI Pack Adventure](https://kenney.nl/assets/ui-pack-adventure)<br><img src="https://kenney.nl/media/pages/assets/ui-pack-adventure/6ee19514ca-1723597272/sample.png" alt="Kenney UI Pack Adventure" width="160"><br><sub>圖片出處：專案 [Kenney UI Pack Adventure](https://kenney.nl/assets/ui-pack-adventure)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack-adventure))</sub> | 冒險風格面板、條與按鈕，有別於已收錄的 Kenney UI Pack 及 RPG 擴充。 |
+| [1-bit Pixel Icons](https://nikoichu.itch.io/pixel-icons)<br><img src="https://img.itch.zone/aW1nLzIyMTIyODU3LnBuZw==/original/oAfdv5.png" alt="1-bit Pixel Icons" width="160"><br><sub>圖片出處：專案 [1-bit Pixel Icons](https://nikoichu.itch.io/pixel-icons)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://nikoichu.itch.io/pixel-icons))</sub> | Nikoichu 的 1400+ 手工 16x16 1-bit 像素圖示，涵蓋 RPG、UI、平台與表情。未使用生成式 AI。 |
+| [UI assets pack 2](https://dogobongocat.itch.io/ui-assets-pack-2)<br><img src="https://img.itch.zone/aW1nLzEwOTgyODMyLmdpZg==/original/mfGWI8.gif" alt="UI assets pack 2" width="160"><br><sub>圖片出處：專案 [UI assets pack 2](https://dogobongocat.itch.io/ui-assets-pack-2)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://dogobongocat.itch.io/ui-assets-pack-2))</sub> | Dogobongocat 的 16x16 UI 邊框、信紙、紙張、烹飪控件與天氣圖示。未使用生成式 AI。 |
 
 </details>
 
@@ -216,6 +228,7 @@
 | [armory3d/armorpaint](https://github.com/armory3d/armorpaint)<br><img src="https://armorpaint.org/img/git.jpg" alt="armory3d/armorpaint" width="160"><br><sub>圖片出處：專案 [armory3d/armorpaint](https://github.com/armory3d/armorpaint)</sub><br><sub>GitHub ★ 5,485</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([Zlib](https://github.com/armory3d/armorpaint))</sub> | 為 3D 模型繪製 PBR 貼圖的工具；提供原始碼，預先編譯的執行檔另售。 |
 | [kmkolasinski/AwesomeBump](https://github.com/kmkolasinski/AwesomeBump)<br><img src="https://raw.githubusercontent.com/kmkolasinski/AwesomeBump/Release/Sources/resources/promo/githubimage5.jpg" alt="kmkolasinski/AwesomeBump" width="160"><br><sub>圖片出處：專案 [kmkolasinski/AwesomeBump](https://github.com/kmkolasinski/AwesomeBump)</sub><br><sub>收錄於 [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev)</sub><br><sub>收錄於 [madjin/awesome-cc0](https://github.com/madjin/awesome-cc0)</sub><br><sub>GitHub ★ 1,785</sub> | 可商用；散布受授權涵蓋的程式碼時須依規定開放原始碼<br><sub>([GPL-3.0](https://github.com/kmkolasinski/AwesomeBump))</sub> | 從單張圖片產生法線、高度、鏡面反射、AO、粗糙度與金屬度貼圖；最後更新於 2023 年。 |
 | [azagaya/laigter](https://github.com/azagaya/laigter)<br><img src="https://user-images.githubusercontent.com/46932830/90258696-4c14b780-de1f-11ea-8e33-33dbfc9fd86c.png" alt="azagaya/laigter" width="160"><br><sub>圖片出處：專案 [azagaya/laigter](https://raw.githubusercontent.com/azagaya/laigter/master/README.md)</sub><br><sub>GitHub ★ 1,402</sub> | 可商用；散布受授權涵蓋的程式碼時須依規定開放原始碼<br><sub>([GPL-3.0](https://github.com/azagaya/laigter))</sub> | 為 2D 精靈圖產生法線、鏡面反射與遮蔽貼圖，製作動態光照效果。 |
+| [ace-dent/8x8.me](https://github.com/ace-dent/8x8.me)<br><img src="https://raw.githubusercontent.com/ace-dent/8x8.me/main/01-Dither/dither.png" alt="ace-dent/8x8.me" width="160"><br><sub>圖片出處：專案 [ace-dent/8x8.me](https://github.com/ace-dent/8x8.me)</sub><br><sub>GitHub ★ 127</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://github.com/ace-dent/8x8.me))</sub> | 單色 8x8 填充圖案（抖動、點、網格、編織），提供 PNG 圖塊與程式碼片段，適合復古遊戲與 UI。 |
 | [Poly Haven](https://polyhaven.com/)<br><img src="https://cdn.polyhaven.com/site_images/home/window_rend.jpg?width=630&quality=95" alt="Poly Haven" width="160"><br><sub>圖片出處：專案 [Poly Haven](https://polyhaven.com/)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://polyhaven.com/license))</sub> | 高品質 PBR 貼圖、HDRI 與攝影掃描模型，適合寫實場景及打光。 |
 | [ambientCG](https://ambientcg.com/)<br>[尚未找到可用原始預覽圖 · 查看專案](https://ambientcg.com/)<br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://docs.ambientcg.com/license/))</sub> | 大型 CC0 素材庫，提供多種解析度的 PBR 材質、HDRI 與模型。 |
 | [cgbookcase](https://www.cgbookcase.com/textures)<br><img src="https://cgbookcase.b-cdn.net/textures/renders/2024_b/BirchBark01_render_default.jpg" alt="cgbookcase" width="160"><br><sub>圖片出處：專案 [cgbookcase](https://www.cgbookcase.com/textures)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://www.cgbookcase.com/textures))</sub> | Dorian Zgraggen 的攝影測量、程序化與近似 PBR 貼圖（常見 4K–8K），含樹皮、石材、織物、地磚等，適合寫實場景。 |
@@ -227,13 +240,13 @@
 | [Kenney Pattern Pack Extra](https://kenney.nl/assets/pattern-pack-extra)<br><img src="https://kenney.nl/media/pages/assets/pattern-pack-extra/f17ae7862d-1786358091/preview.png" alt="Kenney Pattern Pack Extra" width="160"><br><sub>圖片出處：專案 [Kenney Pattern Pack Extra](https://kenney.nl/assets/pattern-pack-extra)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/pattern-pack-extra))</sub> | 80 張無縫 256x256 圖案貼圖，適合視覺特效與材質；2026-08-10 發布，1.1 更新於 2026-08-13。 |
 | [Kenney Skyboxes](https://kenney.nl/assets/skyboxes)<br><img src="https://kenney.nl/media/pages/assets/skyboxes/d32d55b81b-1784123468/sample-day.png" alt="Kenney Skyboxes" width="160"><br><sub>圖片出處：專案 [Kenney Skyboxes](https://kenney.nl/assets/skyboxes)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/skyboxes))</sub> | 5 套天空盒貼圖（天空、雲、太空、星空），2026-07-15 發布。 |
 | [Kenney Skyboxes Space](https://kenney.nl/assets/skyboxes-space)<br><img src="https://kenney.nl/media/pages/assets/skyboxes-space/ca125d51be-1790850365/sample-galaxy.png" alt="Kenney Skyboxes Space" width="160"><br><sub>圖片出處：專案 [Kenney Skyboxes Space](https://kenney.nl/assets/skyboxes-space)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/skyboxes-space))</sub> | 5 套太空、星系與星雲天空盒，2026-10-01 發布。與 Kenney Skyboxes 不是同一包。 |
-| [Tiny Texture Pack 1](https://screamingbrainstudios.itch.io/tiny-texture-pack)<br><img src="https://img.itch.zone/aW1nLzU4OTc4NDMucG5n/original/N5PRcr.png" alt="Tiny Texture Pack 1" width="160"><br><sub>圖片出處：專案 [Tiny Texture Pack 1](https://screamingbrainstudios.itch.io/tiny-texture-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://screamingbrainstudios.itch.io/tiny-texture-pack))</sub> | Screaming Brain Studios 的微型低解析度無縫貼圖，適合復古 3D 與像素風材質，CC0／公有領域。 |
 
 <details>
-<summary>展開其餘 2 項</summary>
+<summary>展開其餘 3 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
+| [Tiny Texture Pack 1](https://screamingbrainstudios.itch.io/tiny-texture-pack)<br><img src="https://img.itch.zone/aW1nLzU4OTc4NDMucG5n/original/N5PRcr.png" alt="Tiny Texture Pack 1" width="160"><br><sub>圖片出處：專案 [Tiny Texture Pack 1](https://screamingbrainstudios.itch.io/tiny-texture-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://screamingbrainstudios.itch.io/tiny-texture-pack))</sub> | Screaming Brain Studios 的微型低解析度無縫貼圖，適合復古 3D 與像素風材質，CC0／公有領域。 |
 | [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)<br><img src="https://img.itch.zone/aW1nLzc4NjgyMDcucG5n/original/D8nZsP.png" alt="Tiny Texture Pack 2" width="160"><br><sub>圖片出處：專案 [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://screamingbrainstudios.itch.io/tiny-texture-pack-2))</sub> | Screaming Brain Studios 另 480 張微型低解析度遊戲貼圖，以 CC0／公有領域發布。 |
 | [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)<br><img src="https://img.itch.zone/aW1nLzI4NDI3NTU1LnBuZw==/original/nyCdUT.png" alt="300+ CC0 Low-Res Textures" width="160"><br><sub>圖片出處：專案 [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://luke100000.itch.io/textures))</sub> | Luke100000 的像素風 PBR 貼圖（32／64px），源自 ambientCG、Poly Haven 與 cgbookcase，含反照率、法線、AO、粗糙度與金屬度。 |
 
@@ -248,7 +261,7 @@
 | [goldfire/howler.js](https://github.com/goldfire/howler.js)<br><img src="https://s3.amazonaws.com/howler.js/howler-logo.png" alt="goldfire/howler.js" width="160"><br><sub>圖片出處：專案 [goldfire/howler.js](https://github.com/goldfire/howler.js)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 25,443</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/goldfire/howler.js))</sub> | 網頁遊戲用 JavaScript 音訊函式庫，支援音效片段集、空間音訊與跨瀏覽器播放。 |
 | [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/Tonejs/Tone.js)<br><sub>GitHub ★ 14,897</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/Tonejs/Tone.js))</sub> | 互動音樂用 Web Audio 框架，可在瀏覽器中使用合成器、音效與排程。 |
 | [mackron/miniaudio](https://github.com/mackron/miniaudio)<br><img src="https://miniaud.io/img/miniaudio_wide.png" alt="mackron/miniaudio" width="160"><br><sub>圖片出處：專案 [mackron/miniaudio](https://github.com/mackron/miniaudio)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 7,615</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([Unlicense or MIT-0 (your choice)](https://github.com/mackron/miniaudio))</sub> | 單檔 C 音訊播放與擷取函式庫，具混音及效果處理，容易嵌入引擎。 |
-| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br><img src="https://surge-synthesizer.github.io/images/hero_dark.png" alt="surge-synthesizer/surge" width="160"><br><sub>圖片出處：專案 [surge-synthesizer/surge](https://surge-synthesizer.github.io/)</sub><br><sub>GitHub ★ 4,116</sub> | 可商用；散布受授權涵蓋的程式碼時須依規定開放原始碼<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | Surge XT 開放原始碼合成器，功能強大，可設計遊戲音樂與音效。 |
+| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br><img src="https://surge-synth-team.org/_astro/hero_dark.2Wkht2LJ_26qkeH.webp" alt="surge-synthesizer/surge" width="160"><br><sub>圖片出處：專案 [surge-synthesizer/surge](https://surge-synth-team.org/surge-xt/)</sub><br><sub>GitHub ★ 4,116</sub> | 可商用；散布受授權涵蓋的程式碼時須依規定開放原始碼<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | Surge XT 開放原始碼合成器，功能強大，可設計遊戲音樂與音效。 |
 | [tildearrow/furnace](https://github.com/tildearrow/furnace)<br><img src="https://raw.githubusercontent.com/tildearrow/furnace/master/papers/screenshot3.png" alt="tildearrow/furnace" width="160"><br><sub>圖片出處：專案 [tildearrow/furnace](https://github.com/tildearrow/furnace)</sub><br><sub>GitHub ★ 3,912</sub> | 可商用；散布受授權涵蓋的程式碼時須依規定開放原始碼<br><sub>([GPL-2.0-or-later](https://github.com/tildearrow/furnace))</sub> | 支援多系統的晶片音樂編曲工具，模擬數十種經典音效晶片以製作復古音樂。 |
 | [ValveSoftware/steam-audio](https://github.com/ValveSoftware/steam-audio)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/ValveSoftware/steam-audio)<br><sub>GitHub ★ 3,006</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([Apache-2.0](https://github.com/ValveSoftware/steam-audio))</sub> | 空間音訊 SDK，支援 HRTF、遮蔽與物理混響，提供 Unity、Unreal 及 FMOD 外掛。 |
 | [kcat/openal-soft](https://github.com/kcat/openal-soft)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/kcat/openal-soft)<br><sub>GitHub ★ 2,775</sub> | 可商用；散布時須依規定提供函式庫修改內容與原始碼<br><sub>([LGPL-2.0-or-later](https://github.com/kcat/openal-soft))</sub> | OpenAL 3D 音訊 API 的軟體實作，支援 HRTF 與環繞音效輸出。 |
@@ -302,6 +315,17 @@
 | [m5x7](https://managore.itch.io/m5x7)<br><img src="https://img.itch.zone/aW1hZ2UvNTcwNzgvMjU2MzI2LnBuZw==/original/Lhy9L2.png" alt="m5x7" width="160"><br><sub>圖片出處：專案 [m5x7](https://managore.itch.io/m5x7)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://managore.itch.io/m5x7))</sub> | m5x7：Daniel Linssen 製作的小巧易讀像素字型。 |
 | [Pixeloid](https://ggbot.itch.io/pixeloid-font)<br><img src="https://img.itch.zone/aW1nLzIzNTc4MjM5LnBuZw==/original/CWrjzy.png" alt="Pixeloid" width="160"><br><sub>圖片出處：專案 [Pixeloid](https://ggbot.itch.io/pixeloid-font)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用及嵌入；保留字型授權，不可單獨販售字型<br><sub>([OFL-1.1](https://ggbot.itch.io/pixeloid-font))</sub> | Pixeloid 像素字型家族，提供無襯線、等寬與粗體樣式。 |
 | [The League of Moveable Type](https://www.theleagueofmoveabletype.com/)<br><img src="https://www.theleagueofmoveabletype.com/opengraph-image?352406f8afac03ca" alt="The League of Moveable Type" width="160"><br><sub>圖片出處：專案 [The League of Moveable Type](https://www.theleagueofmoveabletype.com/)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用及嵌入；保留字型授權，不可單獨販售字型<br><sub>([OFL-1.1](https://www.theleagueofmoveabletype.com/))</sub> | 開放原始碼展示字型製作團隊，全部字型採 SIL Open Font License。 |
+
+<details>
+<summary>展開其餘 2 項</summary>
+
+| 專案／預覽 | 授權與使用方式 | 適合用途 |
+| --- | --- | --- |
+| [Public Pixel Font](https://ggbot.itch.io/public-pixel-font)<br><img src="https://img.itch.zone/aW1nLzc3OTI3MzQucG5n/original/daDjRs.png" alt="Public Pixel Font" width="160"><br><sub>圖片出處：專案 [Public Pixel Font](https://ggbot.itch.io/public-pixel-font)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://ggbot.itch.io/public-pixel-font))</sub> | GGBotNet Public Pixel：等寬 8x8 像素字型，1324 個字形，涵蓋 98 種語言。未使用生成式 AI。 |
+| [Pixelzone Font](https://ggbot.itch.io/pixelzone-font)<br><img src="https://img.itch.zone/aW1nLzIxNDgzMzM2LnBuZw==/original/6Wliqk.png" alt="Pixelzone Font" width="160"><br><sub>圖片出處：專案 [Pixelzone Font](https://ggbot.itch.io/pixelzone-font)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://ggbot.itch.io/pixelzone-font))</sub> | GGBotNet Pixelzone：像素字型，1403 個字形，涵蓋 10 套書寫系統（拉丁、西里爾、希臘、希伯來等）。未使用生成式 AI。 |
+
+</details>
+
 
 ## 視覺特效、粒子與著色器
 
@@ -423,16 +447,17 @@
 | [projectchrono/chrono](https://github.com/projectchrono/chrono)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/projectchrono/chrono)<br><sub>GitHub ★ 3,151</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([BSD-3-Clause](https://github.com/projectchrono/chrono))</sub> | C++ 多物理場與多體動力學函式庫，適用載具、顆粒地形及機器人。 |
 | [bepu/bepuphysics2](https://github.com/bepu/bepuphysics2)<br><img src="https://raw.githubusercontent.com/bepu/bepuphysics1/master/Documentation/images/readme/angelduck.png" alt="bepu/bepuphysics2" width="160"><br><sub>圖片出處：專案 [bepu/bepuphysics2](https://github.com/bepu/bepuphysics2)</sub><br><sub>GitHub ★ 2,980</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([Apache-2.0](https://github.com/bepu/bepuphysics2))</sub> | 以效能為目標的純 C# 即時 3D 物理函式庫。 |
 | [schteppe/p2.js](https://github.com/schteppe/p2.js)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/schteppe/p2.js)<br><sub>GitHub ★ 2,694</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/schteppe/p2.js))</sub> | JavaScript 2D 物理函式庫，含彈簧、約束與互動示範場。 |
+| [godot-jolt/godot-jolt](https://github.com/godot-jolt/godot-jolt)<br><img src="https://raw.githubusercontent.com/godot-jolt/godot-jolt/master/docs/logo.svg" alt="godot-jolt/godot-jolt" width="160"><br><sub>圖片出處：專案 [godot-jolt/godot-jolt](https://github.com/godot-jolt/godot-jolt)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 2,614</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/godot-jolt/godot-jolt))</sub> | Godot 4 的 Jolt Physics 整合。可與清單中的 JoltPhysics 引擎條目搭配使用。 |
 | [slembcke/Chipmunk2D](https://github.com/slembcke/Chipmunk2D)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/slembcke/Chipmunk2D)<br><sub>收錄於 [ellisonleao/magictools](https://github.com/ellisonleao/magictools)</sub><br><sub>GitHub ★ 2,411</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/slembcke/Chipmunk2D))</sub> | 快速輕量的 C 語言 2D 剛體物理函式庫。 |
 | [InteractiveComputerGraphics/PositionBasedDynamics](https://github.com/InteractiveComputerGraphics/PositionBasedDynamics)<br><img src="https://raw.githubusercontent.com/InteractiveComputerGraphics/PositionBasedDynamics/master/doc/images/PBD1.jpg" alt="InteractiveComputerGraphics/PositionBasedDynamics" width="160"><br><sub>圖片出處：專案 [InteractiveComputerGraphics/PositionBasedDynamics](https://github.com/InteractiveComputerGraphics/PositionBasedDynamics)</sub><br><sub>GitHub ★ 2,293</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/InteractiveComputerGraphics/PositionBasedDynamics))</sub> | 以位置為基礎模擬剛體、布料、軟體與流體的 C++ 函式庫。 |
 | [pmndrs/cannon-es](https://github.com/pmndrs/cannon-es)<br><img src="https://raw.githubusercontent.com/pmndrs/cannon-es/master/screenshots/docs.png" alt="pmndrs/cannon-es" width="160"><br><sub>圖片出處：專案 [pmndrs/cannon-es](https://github.com/pmndrs/cannon-es)</sub><br><sub>GitHub ★ 2,090</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/pmndrs/cannon-es))</sub> | 輕量網頁 3D 物理引擎，常與 three.js 搭配。 |
-| [InteractiveComputerGraphics/SPlisHSPlasH](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH)<br><img src="https://raw.githubusercontent.com/InteractiveComputerGraphics/SPlisHSPlasH/master/doc/images/logo.jpg" alt="InteractiveComputerGraphics/SPlisHSPlasH" width="160"><br><sub>圖片出處：專案 [InteractiveComputerGraphics/SPlisHSPlasH](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 1,960</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH))</sub> | 開放原始碼的 SPH 流體模擬函式庫，適合烘焙水與液體特效。 |
 
 <details>
-<summary>展開其餘 6 項</summary>
+<summary>展開其餘 7 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
+| [InteractiveComputerGraphics/SPlisHSPlasH](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH)<br><img src="https://raw.githubusercontent.com/InteractiveComputerGraphics/SPlisHSPlasH/master/doc/images/logo.jpg" alt="InteractiveComputerGraphics/SPlisHSPlasH" width="160"><br><sub>圖片出處：專案 [InteractiveComputerGraphics/SPlisHSPlasH](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 1,960</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH))</sub> | 開放原始碼的 SPH 流體模擬函式庫，適合烘焙水與液體特效。 |
 | [DanielChappuis/reactphysics3d](https://github.com/DanielChappuis/reactphysics3d)<br><img src="https://raw.githubusercontent.com/DanielChappuis/reactphysics3d/62e17155e3fc187f4a90f7328c1154fc47e41d69/documentation/UserManual/images/ReactPhysics3DLogo.png" alt="DanielChappuis/reactphysics3d" width="160"><br><sub>圖片出處：專案 [DanielChappuis/reactphysics3d](https://github.com/DanielChappuis/reactphysics3d)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 1,774</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([Zlib](https://github.com/DanielChappuis/reactphysics3d))</sub> | C++ 遊戲用 3D 物理引擎，支援剛體、關節與碰撞偵測。 |
 | [saharan/OimoPhysics](https://github.com/saharan/OimoPhysics)<br><img src="https://el-ement.com/etc/oimo/demos/thumbnail.png" alt="saharan/OimoPhysics" width="160"><br><sub>圖片出處：專案 [saharan/OimoPhysics](https://github.com/saharan/OimoPhysics)</sub><br><sub>GitHub ★ 960</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/saharan/OimoPhysics))</sub> | 以 Haxe 編寫的輕量跨平台 3D 物理引擎，提供 JavaScript 版本。 |
 | [lo-th/phy](https://github.com/lo-th/phy)<br><img src="https://raw.githubusercontent.com/lo-th/phy/main/assets/icons/phy_map.png" alt="lo-th/phy" width="160"><br><sub>圖片出處：專案 [lo-th/phy](https://github.com/lo-th/phy)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 744</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/lo-th/phy))</sub> | three.js 的物理介接層，以單一 API 包裝 Oimo、Ammo、Rapier、Jolt、Havok、PhysX 等引擎。 |
