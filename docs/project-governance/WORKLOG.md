@@ -1,5 +1,16 @@
 # WORKLOG.md
 
+## 2026-12-14（日更目录采集）
+
+- 基线：main `d47cb91`（412 条）。不改、不评论、不关、不合 PR #14–#19；以其 `data/entries.json` 新增视为已收集，按 id／URL／资源包去重。
+- 新增 16 条（核验日 2026-12-14）：Kytric Voxel Vehicles；VEXED Bountiful Bits（仅免费档）；Foozle Void Main Ship；Ansimuz Gothicvania Town／Warped City（仅免费档）；GrafxKid Seasonal Tilesets；Stealthix RPG Nature Tileset；Bakudas Generic RPG pack；Efilheim EverFace；Nieobie/game-icon-pack；Nikoichu 1-bit Pixel Icons；Dogobongocat UI assets pack 2；GGBotNet Public Pixel／Pixelzone；ace-dent/8x8.me；godot-jolt/godot-jolt。清单 **428** 条、仍 15 类。
+- 既有行修正：`surge` 预览 `surge-synthesizer.github.io/images/hero_dark.png` HTTP 404，改为官方站 `surge-synth-team.org` 的 `hero_dark` WebP（HTTP 200，合成器界面实拍）。
+- 许可证：itch 各页可见 Asset license「Creative Commons Zero v1.0 Universal」，Bakudas 另标 Code license MIT；GitHub 条目核 API `license`（Nieobie／8x8.me = CC0-1.0，godot-jolt = MIT）。付费档（Bountiful Premium、Gothicvania Plus、Warped City addon）写明不在本条范围。
+- 配图：热链 itch.zone 官方图、GitHub raw PNG／SVG。不复制进仓。展示不等于再分发授权。
+- 未收：Kenney／LuizMelo 继续堆叠；Input Prompts／Flag Pack／Pirate Kit；Tiny Swords；生成式 AI 图包；HydroGene 8-bit（页上无 Asset license 字段）；OpenToonz（API NOASSERTION 且第三方许可证混杂）；Aseprite 专有；控制台商标按键图；#14–#19 已列条目。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。
+- 验证：见本轮 PR。未推 main、未合并。
+
 ## 2026-12-07（合入 current main，使 PR #11 可合并）
 
 - 基线：PR #11 头 `4841494`（相对旧 main `a103063` 的 320→379）与 current main `ff0e918`（353 条，已合 PR #12/#13）。按 maintainer 要求合并进既有分支 `cursor/catalog-expansion-9e11`，不新开 PR。不改、不关、不转向 PR #10。

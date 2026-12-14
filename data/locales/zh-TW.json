@@ -467,7 +467,23 @@
     "kenney-music-jingles": "Kenney 的短過場音樂，適合過關、失敗、勝利與標題提示。",
     "kenney-voiceover-fighter": "Kenney 的格鬥解說語音，適合回合開始、KO 與連招提示。",
     "chiptone": "SFBGames 的 HTML5／桌面 8-bit 音效產生器；用它做出的聲音依 CC0，可用於包括商業遊戲在內的任意用途。",
-    "quaternius-ual-2": "130+ 段額外人形動畫（近戰連擊、跑酷、農作、釣魚、殭屍步態），可用於 Unity、Unreal 與 Godot；免費子集為 CC0，完整集需付費。"
+    "quaternius-ual-2": "130+ 段額外人形動畫（近戰連擊、跑酷、農作、釣魚、殭屍步態），可用於 Unity、Unreal 與 Godot；免費子集為 CC0，完整集需付費。",
+    "kytric-voxel-vehicles": "Kytric 的 277 個體素載具（轎車、卡車、火車、巴士、拖車），VOX／OBJ／glTF，附 Godot 演示場景。未使用生成式 AI。",
+    "v3x3d-bountiful-bits": "VEXED 的 1-bit 10x10 俯視 RPG 圖塊（角色、怪物、道具、場景、UI）。本條只收免費包，Premium 為付費檔。未使用生成式 AI。",
+    "foozle-void-main-ship": "Foozle Void 主艦：模組化動畫飛船（引擎、護盾、武器），含精靈圖集與 Aseprite 原始檔。委託繪製，CC0。未使用生成式 AI。",
+    "ansimuz-gothicvania-town": "Ansimuz 哥德像素城鎮包：雙層視差、圖塊、道具、4 個動畫 NPC、Phaser 演示。只收免費 zip，Plus 為付費檔。未使用生成式 AI。",
+    "ansimuz-warped-city": "Ansimuz 賽博龐克像素城市包：三層視差、16x16 圖塊、帶動畫主角、敵人、載具，含 Phaser 與 Godot 4 演示。只收免費檔，附加 zip 需付費。未使用生成式 AI。",
+    "grafxkid-seasonal-tilesets": "GrafxKid 四季 16x16 平台圖塊（草原、秋林、熱帶、冬景），含視差層與可動畫水面。未使用生成式 AI。",
+    "stealthix-rpg-nature": "Stealthix 的 32x32 RPG 自然圖塊，含季節戶外地塊（含雪景與秋季）。未使用生成式 AI。",
+    "bakudas-generic-rpg-pack": "Bakudas／Vaca Roxa 俯視 RPG 入門包：圖塊、兩名動畫角色、道具、背包 UI、頭像、六隻怪物與配樂。素材為 CC0，程式碼為 MIT。未使用生成式 AI。",
+    "efilheim-everface": "Efilheim 的 18 張奇幻 24x24 像素頭像，透明背景。未使用生成式 AI。",
+    "nieobie-game-icon-pack": "Nieobie 的 800+ 圓角 SVG／PNG 遊戲圖示，12 個分類，含留白與無留白匯出。",
+    "nikoichu-pixel-icons": "Nikoichu 的 1400+ 手工 16x16 1-bit 像素圖示，涵蓋 RPG、UI、平台與表情。未使用生成式 AI。",
+    "dogobongocat-ui-pack-2": "Dogobongocat 的 16x16 UI 邊框、信紙、紙張、烹飪控件與天氣圖示。未使用生成式 AI。",
+    "ggbot-public-pixel-font": "GGBotNet Public Pixel：等寬 8x8 像素字型，1324 個字形，涵蓋 98 種語言。未使用生成式 AI。",
+    "ggbot-pixelzone-font": "GGBotNet Pixelzone：像素字型，1403 個字形，涵蓋 10 套書寫系統（拉丁、西里爾、希臘、希伯來等）。未使用生成式 AI。",
+    "ace-dent-8x8-me": "單色 8x8 填充圖案（抖動、點、網格、編織），提供 PNG 圖塊與程式碼片段，適合復古遊戲與 UI。",
+    "godot-jolt": "Godot 4 的 Jolt Physics 整合。可與清單中的 JoltPhysics 引擎條目搭配使用。"
   },
   "license_summaries": {
     "CC0-1.0": "可商用、可修改，免署名",
@@ -536,5 +552,5 @@
     "pixabay-sfx": "網站對自動檢查回傳 403；授權已人工核對",
     "blender": "官方網站對自動檢查回傳 403；授權已人工核對"
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "4f011c492dd4456de9541e422471b98bdeda27b2f581df7d9eb8a9f1a5af740c"
 }
