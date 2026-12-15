@@ -467,7 +467,27 @@
     "kenney-music-jingles": "Kenney 的短過場音樂，適合過關、失敗、勝利與標題提示。",
     "kenney-voiceover-fighter": "Kenney 的格鬥解說語音，適合回合開始、KO 與連招提示。",
     "chiptone": "SFBGames 的 HTML5／桌面 8-bit 音效產生器；用它做出的聲音依 CC0，可用於包括商業遊戲在內的任意用途。",
-    "quaternius-ual-2": "130+ 段額外人形動畫（近戰連擊、跑酷、農作、釣魚、殭屍步態），可用於 Unity、Unreal 與 Godot；免費子集為 CC0，完整集需付費。"
+    "quaternius-ual-2": "130+ 段額外人形動畫（近戰連擊、跑酷、農作、釣魚、殭屍步態），可用於 Unity、Unreal 與 Godot；免費子集為 CC0，完整集需付費。",
+    "kenney-medals": "27 枚 2D 獎牌與綬帶圖示，適合獎項、段位和 HUD；素材頁標明 CC0 License。",
+    "kenney-map-pack": "180 張 2D 大地圖圖塊（地形、道路、城鎮），適合簡易世界地圖；素材頁標明 CC0 License。",
+    "kenney-marble-kit": "160 件模組化 3D 彈珠軌道、坡道與障礙；素材頁標明 CC0 License。",
+    "kenney-minigolf-kit": "125 件模組化 3D 迷你高爾夫組件（果嶺、護欄、球洞、障礙）；素材頁標明 CC0 License。",
+    "kenney-watercraft-kit": "45 個低多邊形 3D 船隻，適合港口與水面關卡；素材頁標明 CC0 License。",
+    "kenney-fantasy-ui-borders": "140 套奇幻風裝飾 UI 面板、按鈕與邊框，適合 RPG 選單；素材頁標明 CC0 License。",
+    "kenney-1-bit-platformer-pack": "400 件 1-bit 平台遊戲圖塊、角色與地形，適合高對比 2D 關卡；素材頁標明 CC0 License。",
+    "grafxkid-cave-tileset": "16x16 洞穴圖塊（棕／灰）及循環背景，適合平台遊戲。itch 素材授權為 CC0 1.0，署名可選。",
+    "grafxkid-mini-pixel-pack-2": "俯視街機競速套件：車輛、路面標線、障礙、UI 與四套場景。itch 素材授權為 CC0 1.0。",
+    "grafxkid-mini-fx-items-ui": "小型平台遊戲包：閃光、煙塵、食物道具與基礎 HUD（金幣、血量）。itch 素材授權為 CC0 1.0。",
+    "foozle-void-environment-pack": "分層太空視差背景，含動畫行星與小行星，適合射擊遊戲。頁面寫明 License (Creative Commons Zero, CC0)，itch 素材授權 CC0 1.0。與 Void 主機包不同。",
+    "foozle-void-fleet-pack-1": "8 艘帶動畫的 Kla'ed 飛船，含引擎、護盾、武器、摧毀及 5 種彈體。頁面寫明 License (Creative Commons Zero, CC0)，itch 素材授權 CC0 1.0。與 Void 主機包不同。",
+    "foozle-trap-pack": "30 個帶動畫的 32x32 陷阱（10 種樣式、3 檔），含出現／升級過渡及 Aseprite 原始檔。頁面寫明 License (Creative Commons Zero, CC0)，itch 素材授權 CC0 1.0。",
+    "foozle-rpg-ui-set-1": "暗色奇幻 RPG UI（登入、按鈕、寶箱、金幣），由 OpenGameArt 的 CC0 素材擴充。頁面寫明 License (Creative Commons Zero, CC0)，itch 素材授權 CC0 1.0。",
+    "myobln-mini-meadow": "75 張無縫 16x16 自然圖塊，適合俯視 RPG：草地、泥土、沙、石、動畫水面、自動海岸與 10 個道具。頁面寫明 CC0-1.0 公有領域；未使用生成式 AI。",
+    "v3x3d-paper-pixels": "風格化 8x8 平台遊戲圖塊、動畫玩家與敵人。本條僅收錄免費 zip；Premium 為付費檔。itch 素材授權 CC0 1.0；未使用生成式 AI。",
+    "wareya-versatile-255": "255 張原創 16x16 圖塊，適合俯視或橫版原型（地城、RPG、平台）。itch 素材授權 CC0 1.0；頁面寫明公有領域、無需署名。",
+    "ansimuz-gothicvania-cemetery": "16x16 墓地圖塊、視差背景、道具、動畫英雄與敵人，適合哥特平台遊戲。itch 素材授權 CC0 1.0；僅免費 zip，Addon 為付費檔。與 GothicVania Town 不同。",
+    "kevins-moms-four-seasons": "四季橫版圖塊，另含地城、尖刺、鎖鏈與岩漿。改編自 RottingPixels 套件並以 CC0 釋出。itch 素材授權 CC0 1.0；未使用生成式 AI。",
+    "dialogic-godot": "Godot 4.5+ 對話、視覺小說與角色時間軸外掛；GitHub API 與 LICENSE 皆為 MIT。作者希望署名，但 MIT 並不強制。"
   },
   "license_summaries": {
     "CC0-1.0": "可商用、可修改，免署名",
@@ -536,5 +556,5 @@
     "pixabay-sfx": "網站對自動檢查回傳 403；授權已人工核對",
     "blender": "官方網站對自動檢查回傳 403；授權已人工核對"
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "ed0c1c1728263d35024483883480ec082311bdde9ef3ffe3c2e224bcb838a677"
 }

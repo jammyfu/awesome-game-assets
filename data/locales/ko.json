@@ -467,7 +467,27 @@
     "kenney-music-jingles": "클리어·게임 오버·승리·타이틀용 짧은 Kenney 징글.",
     "kenney-voiceover-fighter": "라운드 시작·KO·콤보 콜용 Kenney 격투 아나운서 보이스.",
     "chiptone": "SFBGames의 HTML5/데스크톱 8비트 효과음 생성기. 만든 소리는 CC0이며 상업 게임을 포함한 어떤 용도로도 쓸 수 있습니다.",
-    "quaternius-ual-2": "근접 콤보·파쿠르·농사·낚시·좀비 보행 등 추가 휴머노이드 클립 130개 이상. Unity/Unreal/Godot용. 무료 일부는 CC0, 전체 세트는 유료입니다."
+    "quaternius-ual-2": "근접 콤보·파쿠르·농사·낚시·좀비 보행 등 추가 휴머노이드 클립 130개 이상. Unity/Unreal/Godot용. 무료 일부는 CC0, 전체 세트는 유료입니다.",
+    "kenney-medals": "보상·랭크·HUD용 2D 메달·리본 아이콘 27개. 팩 페이지에 CC0 License로 표시.",
+    "kenney-map-pack": "지형·도로·마을이 담긴 2D 오버월드 타일 180장. 간단한 월드맵용. 팩 페이지에 CC0 License.",
+    "kenney-marble-kit": "모듈형 3D 마블런 트랙·램프·장애물 160개. 팩 페이지에 CC0 License.",
+    "kenney-minigolf-kit": "그린·레일·홀·장애물 등 모듈형 3D 미니골프 부품 125개. 팩 페이지에 CC0 License.",
+    "kenney-watercraft-kit": "항구·수면 스테이지용 로우폴리 3D 선박 45척. 팩 페이지에 CC0 License.",
+    "kenney-fantasy-ui-borders": "RPG 메뉴용 판타지풍 패널·버튼·테두리 140점. 팩 페이지에 CC0 License.",
+    "kenney-1-bit-platformer-pack": "강한 대비의 2D용 1비트 플랫포머 타일·캐릭터·지형 400점. 팩 페이지에 CC0 License.",
+    "grafxkid-cave-tileset": "갈색/회색 16x16 동굴 타일과 루프 배경. 플랫포머용. itch Asset license는 CC0 1.0이며 크레딧은 선택.",
+    "grafxkid-mini-pixel-pack-2": "탑다운 아케이드 레이싱 키트: 차량, 노면 표시, 장애물, UI, 풍경 4종. itch Asset license는 CC0 1.0.",
+    "grafxkid-mini-fx-items-ui": "반짝임·연기, 음식 아이템, 코인/체력 HUD가 있는 작은 플랫포머 팩. itch Asset license는 CC0 1.0.",
+    "foozle-void-environment-pack": "슈터용 다층 우주 시차 배경과 애니메이션 행성·소행성. 페이지에 License (Creative Commons Zero, CC0). Void Main Ship과 다른 팩.",
+    "foozle-void-fleet-pack-1": "엔진·실드·무장·파괴 연출과 발사체 5종이 있는 Kla'ed 함선 8척. 페이지에 License (Creative Commons Zero, CC0). Void Main Ship과 다른 팩.",
+    "foozle-trap-pack": "32x32 애니메이션 함정 30개(스타일 10종×3단계), 등장/강화 전환과 Aseprite 소스. 페이지에 License (Creative Commons Zero, CC0).",
+    "foozle-rpg-ui-set-1": "로그인·버튼·상자·동전 등 다크 판타지 RPG UI. OpenGameArt CC0 소재를 확장. 페이지에 License (Creative Commons Zero, CC0).",
+    "myobln-mini-meadow": "탑다운 RPG용 심리스 16x16 자연 타일 75장(풀, 흙, 모래, 돌, 물 애니메이션, 해안 오토타일, 소품 10). 페이지에 CC0-1.0 퍼블릭 도메인. 생성형 AI 없음.",
+    "v3x3d-paper-pixels": "8x8 종이풍 플랫포머 타일, 애니메이션 플레이어와 적. 이 항목은 무료 zip만. Premium은 유료. itch Asset license는 CC0 1.0.",
+    "wareya-versatile-255": "탑다운/사이드스크롤 프로토타입용 원작 16x16 타일 255장. itch Asset license는 CC0 1.0. 크레딧 불필요 퍼블릭 도메인으로 표기.",
+    "ansimuz-gothicvania-cemetery": "16x16 묘지 타일, 시차 배경, 소품, 애니메이션 주인공과 적. itch Asset license는 CC0 1.0. 무료 zip만, Addon은 유료. GothicVania Town과 별개.",
+    "kevins-moms-four-seasons": "사계절 사이드스크롤 타일에 던전, 가시, 사슬, 용암 추가. RottingPixels 세트를 각색해 CC0로 공개. itch Asset license는 CC0 1.0.",
+    "dialogic-godot": "Godot 4.5+용 대화·비주얼노벨·캐릭터 타임라인 플러그인. GitHub API와 LICENSE는 MIT. 크레딧을 부탁하지만 MIT상 필수는 아님."
   },
   "license_summaries": {
     "CC0-1.0": "상업적 이용·수정 가능, 출처 표기 불필요",
@@ -536,5 +556,5 @@
     "pixabay-sfx": "자동 검사에 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다.",
     "blender": "자동 검사에 공식 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다."
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "ed0c1c1728263d35024483883480ec082311bdde9ef3ffe3c2e224bcb838a677"
 }
