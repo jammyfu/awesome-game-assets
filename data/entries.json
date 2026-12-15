@@ -1,6 +1,6 @@
 {
   "verified_on": "2026-11-12",
-  "additions_verified_on": "2026-12-07",
+  "additions_verified_on": "2026-12-15",
   "categories": [
     {
       "id": "models",
@@ -859,12 +859,12 @@
       "zh": "Surge XT，强大的开源合成器，做游戏音乐和音效。",
       "image": {
         "type": "original",
-        "src": "https://surge-synthesizer.github.io/images/hero_dark.png",
-        "source": "https://surge-synthesizer.github.io/",
+        "src": "https://surge-synth-team.org/_astro/hero_dark.2Wkht2LJ_26qkeH.webp",
+        "source": "https://surge-synth-team.org/surge-xt/",
         "kind": "official-screenshot",
         "display_status": "verified",
-        "checked_on": "2026-11-12",
-        "provenance": "Pixel-inspected contact sheet: Surge XT actual dark synthesizer interface with oscillator/filter controls (includes award overlay)"
+        "checked_on": "2026-12-15",
+        "provenance": "Official Surge XT site screenshot; replaces 404 https://surge-synthesizer.github.io/images/hero_dark.png. URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
       },
       "popularity": {
         "metric": "github_stars",
@@ -10847,6 +10847,545 @@
         "source": "https://quaternius.com/packs/universalanimationlibrary2.html"
       },
       "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "kenney-medals",
+      "category": "ui",
+      "name": "Kenney Medals",
+      "url": "https://kenney.nl/assets/medals",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/medals",
+      "en": "27 2D medal and ribbon icons for awards, ranks and HUD; pack page shows CC0 License.",
+      "zh": "27 枚 2D 奖牌与绶带图标，适合奖项、段位和 HUD；素材页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/medals/547993004d-1677699967/preview.png",
+        "source": "https://kenney.nl/assets/medals",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/medals"
+      }
+    },
+    {
+      "id": "kenney-map-pack",
+      "category": "models",
+      "name": "Kenney Map Pack",
+      "url": "https://kenney.nl/assets/map-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/map-pack",
+      "en": "180 2D overworld map tiles (terrain, roads, towns) for simple world maps; pack page shows CC0 License.",
+      "zh": "180 张 2D 大地图图块（地形、道路、城镇），适合简易世界地图；素材页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/map-pack/675a439a24-1677662159/sample.png",
+        "source": "https://kenney.nl/assets/map-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/map-pack"
+      }
+    },
+    {
+      "id": "kenney-marble-kit",
+      "category": "models",
+      "name": "Kenney Marble Kit",
+      "url": "https://kenney.nl/assets/marble-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/marble-kit",
+      "en": "160 modular 3D marble-run tracks, ramps and obstacles; pack page shows CC0 License.",
+      "zh": "160 件模块化 3D 弹珠轨道、坡道与障碍；素材页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/marble-kit/625f0d5435-1716385096/sample.png",
+        "source": "https://kenney.nl/assets/marble-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/marble-kit"
+      }
+    },
+    {
+      "id": "kenney-minigolf-kit",
+      "category": "models",
+      "name": "Kenney Minigolf Kit",
+      "url": "https://kenney.nl/assets/minigolf-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/minigolf-kit",
+      "en": "125 modular 3D mini-golf pieces (greens, rails, holes, obstacles); pack page shows CC0 License.",
+      "zh": "125 件模块化 3D 迷你高尔夫组件（果岭、护栏、球洞、障碍）；素材页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/minigolf-kit/a3692bcf7b-1741163840/sample.png",
+        "source": "https://kenney.nl/assets/minigolf-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/minigolf-kit"
+      }
+    },
+    {
+      "id": "kenney-watercraft-kit",
+      "category": "models",
+      "name": "Kenney Watercraft Kit",
+      "url": "https://kenney.nl/assets/watercraft-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/watercraft-kit",
+      "en": "45 low-poly 3D boats and ships for harbours and water levels; pack page shows CC0 License.",
+      "zh": "45 个低多边形 3D 船只，适合港口与水面关卡；素材页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/watercraft-kit/0a7953e9b7-1713354133/preview.png",
+        "source": "https://kenney.nl/assets/watercraft-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/watercraft-kit"
+      }
+    },
+    {
+      "id": "kenney-fantasy-ui-borders",
+      "category": "ui",
+      "name": "Kenney Fantasy UI Borders",
+      "url": "https://kenney.nl/assets/fantasy-ui-borders",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/fantasy-ui-borders",
+      "en": "140 decorative fantasy UI panels, buttons and borders for RPG menus; pack page shows CC0 License.",
+      "zh": "140 套奇幻风装饰 UI 面板、按钮与边框，适合 RPG 菜单；素材页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/fantasy-ui-borders/ac36214d33-1701602364/sample.png",
+        "source": "https://kenney.nl/assets/fantasy-ui-borders",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/fantasy-ui-borders"
+      }
+    },
+    {
+      "id": "kenney-1-bit-platformer-pack",
+      "category": "models",
+      "name": "Kenney 1-Bit Platformer Pack",
+      "url": "https://kenney.nl/assets/1-bit-platformer-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/1-bit-platformer-pack",
+      "en": "400 1-bit platformer tiles, characters and terrain for stark 2D levels; pack page shows CC0 License.",
+      "zh": "400 件 1-bit 平台游戏图块、角色与地形，适合高对比 2D 关卡；素材页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/1-bit-platformer-pack/99c0d1a156-1677693069/sample.png",
+        "source": "https://kenney.nl/assets/1-bit-platformer-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://kenney.nl/assets/1-bit-platformer-pack"
+      }
+    },
+    {
+      "id": "grafxkid-cave-tileset",
+      "category": "models",
+      "name": "GrafxKid Cave Tileset",
+      "url": "https://grafxkid.itch.io/cave-tileset",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://grafxkid.itch.io/cave-tileset",
+      "en": "16x16 cave tiles in brown and gray plus looping backgrounds for platformers. itch Asset license CC0 1.0; credit optional.",
+      "zh": "16x16 洞穴图块（棕/灰）及循环背景，适合平台游戏。itch 素材授权为 CC0 1.0，署名可选。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzQ1NTY1ODYucG5n/original/awL0NX.png",
+        "source": "https://grafxkid.itch.io/cave-tileset",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://grafxkid.itch.io/cave-tileset"
+      }
+    },
+    {
+      "id": "grafxkid-mini-pixel-pack-2",
+      "category": "models",
+      "name": "GrafxKid Mini Pixel Pack 2",
+      "url": "https://grafxkid.itch.io/mini-pixel-pack-2",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://grafxkid.itch.io/mini-pixel-pack-2",
+      "en": "Top-down arcade racing kit: cars, road markings, obstacles, UI and four scenery themes. itch Asset license CC0 1.0.",
+      "zh": "俯视街机竞速套件：车辆、路面标线、障碍、UI 与四套场景。itch 素材授权为 CC0 1.0。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzc1ODk0MjYucG5n/original/hG5bxv.png",
+        "source": "https://grafxkid.itch.io/mini-pixel-pack-2",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://grafxkid.itch.io/mini-pixel-pack-2"
+      }
+    },
+    {
+      "id": "grafxkid-mini-fx-items-ui",
+      "category": "vfx",
+      "name": "GrafxKid Mini FX, Items & UI",
+      "url": "https://grafxkid.itch.io/mini-fx-items-ui",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://grafxkid.itch.io/mini-fx-items-ui",
+      "en": "Small platformer pack: sparkles, poofs, food items and basic HUD (coins, health). itch Asset license CC0 1.0.",
+      "zh": "小型平台游戏包：闪光、烟尘、食物道具与基础 HUD（金币、血量）。itch 素材授权为 CC0 1.0。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzM4MTU5ODAucG5n/original/82AVfu.png",
+        "source": "https://grafxkid.itch.io/mini-fx-items-ui",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://grafxkid.itch.io/mini-fx-items-ui"
+      }
+    },
+    {
+      "id": "foozle-void-environment-pack",
+      "category": "models",
+      "name": "Foozle Void Environment Pack",
+      "url": "https://foozlecc.itch.io/void-environment-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://foozlecc.itch.io/void-environment-pack",
+      "en": "Layered space parallax backgrounds plus animated planet and asteroid for shooters. Page: License (Creative Commons Zero, CC0); itch Asset license CC0 1.0. Distinct from Void Main Ship.",
+      "zh": "分层太空视差背景，含动画行星与小行星，适合射击游戏。页面写明 License (Creative Commons Zero, CC0)，itch 素材授权 CC0 1.0。与 Void 主机包不同。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzk4MjE5MDMucG5n/original/42IGLb.png",
+        "source": "https://foozlecc.itch.io/void-environment-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://foozlecc.itch.io/void-environment-pack"
+      }
+    },
+    {
+      "id": "foozle-void-fleet-pack-1",
+      "category": "models",
+      "name": "Foozle Void Fleet Pack 1 (Kla'ed)",
+      "url": "https://foozlecc.itch.io/void-fleet-pack-1",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://foozlecc.itch.io/void-fleet-pack-1",
+      "en": "Eight animated Kla'ed ships with engines, shields, weapons, destruction and five projectiles. Page: License (Creative Commons Zero, CC0); itch Asset license CC0 1.0. Distinct from Void Main Ship.",
+      "zh": "8 艘带动画的 Kla'ed 飞船，含引擎、护盾、武器、摧毁及 5 种弹体。页面写明 License (Creative Commons Zero, CC0)，itch 素材授权 CC0 1.0。与 Void 主机包不同。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzk4MjA5OTEucG5n/original/zceJJ%2F.png",
+        "source": "https://foozlecc.itch.io/void-fleet-pack-1",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://foozlecc.itch.io/void-fleet-pack-1"
+      }
+    },
+    {
+      "id": "foozle-trap-pack",
+      "category": "models",
+      "name": "Foozle Pixel Trap Pack",
+      "url": "https://foozlecc.itch.io/trap-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://foozlecc.itch.io/trap-pack",
+      "en": "30 animated 32x32 traps (10 styles, 3 levels) plus appear/upgrade transitions and Aseprite sources. Page: License (Creative Commons Zero, CC0); itch Asset license CC0 1.0.",
+      "zh": "30 个带动画的 32x32 陷阱（10 种样式、3 档），含出现/升级过渡及 Aseprite 源文件。页面写明 License (Creative Commons Zero, CC0)，itch 素材授权 CC0 1.0。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzk3NTcxNDUucG5n/original/MLOPa9.png",
+        "source": "https://foozlecc.itch.io/trap-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://foozlecc.itch.io/trap-pack"
+      }
+    },
+    {
+      "id": "foozle-rpg-ui-set-1",
+      "category": "ui",
+      "name": "Foozle RPG UI Set 1",
+      "url": "https://foozlecc.itch.io/rpg-ui-set-1",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://foozlecc.itch.io/rpg-ui-set-1",
+      "en": "Dark fantasy RPG UI (login, buttons, chests, coins) extended from CC0 OpenGameArt sources. Page: License (Creative Commons Zero, CC0); itch Asset license CC0 1.0.",
+      "zh": "暗色奇幻 RPG UI（登录、按钮、宝箱、金币），由 OpenGameArt 的 CC0 素材扩展。页面写明 License (Creative Commons Zero, CC0)，itch 素材授权 CC0 1.0。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzk3NTI4MDIucG5n/original/15wCIx.png",
+        "source": "https://foozlecc.itch.io/rpg-ui-set-1",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://foozlecc.itch.io/rpg-ui-set-1"
+      }
+    },
+    {
+      "id": "myobln-mini-meadow",
+      "category": "models",
+      "name": "Mini Meadow",
+      "url": "https://myobln.itch.io/game-assets",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://myobln.itch.io/game-assets",
+      "en": "75 seamless 16x16 nature tiles for top-down RPGs: grass, dirt, sand, stone, animated water, autotile shores and 10 props. Page states CC0-1.0 public domain; no generative AI.",
+      "zh": "75 张无缝 16x16 自然图块，适合俯视 RPG：草地、泥土、沙、石、动画水面、自动海岸与 10 个道具。页面写明 CC0-1.0 公有领域；未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI5OTUwODc4LnBuZw==/original/nFuBxS.png",
+        "source": "https://myobln.itch.io/game-assets",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://myobln.itch.io/game-assets"
+      }
+    },
+    {
+      "id": "v3x3d-paper-pixels",
+      "category": "models",
+      "name": "Paper Pixels",
+      "url": "https://v3x3d.itch.io/paper-pixels",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://v3x3d.itch.io/paper-pixels",
+      "en": "Stylized 8x8 platformer tiles, animated player and enemies. This row is the free zip only; Premium is paid. itch Asset license CC0 1.0; no generative AI.",
+      "zh": "风格化 8x8 平台游戏图块、动画玩家与敌人。本条仅收录免费 zip；Premium 为付费档。itch 素材授权 CC0 1.0；未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzIwMjUyNTQwLnBuZw==/original/2ep8bZ.png",
+        "source": "https://v3x3d.itch.io/paper-pixels",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://v3x3d.itch.io/paper-pixels"
+      }
+    },
+    {
+      "id": "wareya-versatile-255",
+      "category": "models",
+      "name": "Versatile 255-Tile Pixel Art Pack",
+      "url": "https://wareya.itch.io/versatile-255-tile-pixel-art-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://wareya.itch.io/versatile-255-tile-pixel-art-pack",
+      "en": "255 original 16x16 tiles for top-down or side-scroll prototypes (dungeon, RPG, platformer). itch Asset license CC0 1.0; page says public domain, no credit needed.",
+      "zh": "255 张原创 16x16 图块，适合俯视或横版原型（地城、RPG、平台）。itch 素材授权 CC0 1.0；页面写明公有领域、无需署名。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzEyNTUwODE1LnBuZw==/original/fVyIYQ.png",
+        "source": "https://wareya.itch.io/versatile-255-tile-pixel-art-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://wareya.itch.io/versatile-255-tile-pixel-art-pack"
+      }
+    },
+    {
+      "id": "ansimuz-gothicvania-cemetery",
+      "category": "models",
+      "name": "GothicVania Cemetery",
+      "url": "https://ansimuz.itch.io/gothicvania-cemetery",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://ansimuz.itch.io/gothicvania-cemetery",
+      "en": "16x16 cemetery tiles, parallax backgrounds, props, animated hero and enemies for gothic platformers. itch Asset license CC0 1.0; free zip only, addon is paid. Distinct from GothicVania Town.",
+      "zh": "16x16 墓地图块、视差背景、道具、动画英雄与敌人，适合哥特平台游戏。itch 素材授权 CC0 1.0；仅免费 zip，Addon 为付费档。与 GothicVania Town 不同。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI2MjE3NjMyLnBuZw==/original/t1C6Vg.png",
+        "source": "https://ansimuz.itch.io/gothicvania-cemetery",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://ansimuz.itch.io/gothicvania-cemetery"
+      }
+    },
+    {
+      "id": "kevins-moms-four-seasons",
+      "category": "models",
+      "name": "Four Seasons Platformer Tileset",
+      "url": "https://kevins-moms-house.itch.io/four-seasons-platformer-tileset",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kevins-moms-house.itch.io/four-seasons-platformer-tileset",
+      "en": "Seasonal side-scrolling tiles plus dungeon, spikes, chains and lava. Adapted from a RottingPixels set and released CC0. itch Asset license CC0 1.0; no generative AI.",
+      "zh": "四季横版图块，另含地城、尖刺、锁链与岩浆。改编自 RottingPixels 套件并以 CC0 发布。itch 素材授权 CC0 1.0；未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzExMTEzMTE2LmdpZg==/original/wzr0Kf.gif",
+        "source": "https://kevins-moms-house.itch.io/four-seasons-platformer-tileset",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-15",
+        "status": "no_comparable_metric",
+        "source": "https://kevins-moms-house.itch.io/four-seasons-platformer-tileset"
+      }
+    },
+    {
+      "id": "dialogic-godot",
+      "category": "tools",
+      "name": "dialogic-godot/dialogic",
+      "url": "https://github.com/dialogic-godot/dialogic",
+      "license": "MIT",
+      "license_zh": "MIT",
+      "license_source": "https://github.com/dialogic-godot/dialogic",
+      "en": "Godot 4.5+ plugin for dialogues, visual novels and character timelines; MIT per GitHub API and LICENSE. Credit requested but not required by MIT.",
+      "zh": "Godot 4.5+ 对话、视觉小说与角色时间线插件；GitHub API 与 LICENSE 均为 MIT。作者希望署名，但 MIT 并不强制。",
+      "image": {
+        "type": "original",
+        "src": "https://user-images.githubusercontent.com/2206700/189457799-6327bab0-b085-4421-8640-6a18e395d17d.png",
+        "source": "https://github.com/dialogic-godot/dialogic",
+        "kind": "identity",
+        "display_status": "verified",
+        "checked_on": "2026-12-15",
+        "provenance": "Official project README/site image; URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 6227,
+        "source": "https://github.com/dialogic-godot/dialogic",
+        "observed_at": "2026-12-15"
+      }
     }
   ],
   "credits": [

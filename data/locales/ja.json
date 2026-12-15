@@ -467,7 +467,27 @@
     "kenney-music-jingles": "クリア、ゲームオーバー、勝利、タイトル用の短い Kenney ジングル。",
     "kenney-voiceover-fighter": "ラウンド開始、KO、コンボコール向けの Kenney 格闘アナウンス音声。",
     "chiptone": "SFBGames の HTML5／デスクトップ 8-bit 効果音ジェネレーター。作成した音は CC0 で、商用ゲームを含む任意用途に利用可。",
-    "quaternius-ual-2": "近接コンボ、パルクール、農作業、釣り、ゾンビ歩行など追加ヒューマノイドクリップ 130 以上。Unity／Unreal／Godot 向け。無料分は CC0、全セットは有料。"
+    "quaternius-ual-2": "近接コンボ、パルクール、農作業、釣り、ゾンビ歩行など追加ヒューマノイドクリップ 130 以上。Unity／Unreal／Godot 向け。無料分は CC0、全セットは有料。",
+    "kenney-medals": "賞、ランク、HUD 向けの 2D メダル／リボンアイコン 27 点。パックページに CC0 License と表示。",
+    "kenney-map-pack": "地形・道路・街を含む 2D オーバーワールドタイル 180 点。簡易ワールドマップ向け。パックページに CC0 License。",
+    "kenney-marble-kit": "モジュール式 3D マーブルラン用トラック、ランプ、障害物 160 点。パックページに CC0 License。",
+    "kenney-minigolf-kit": "グリーン、レール、ホール、障害物などモジュール式 3D ミニゴルフ部品 125 点。パックページに CC0 License。",
+    "kenney-watercraft-kit": "港や水面ステージ向けのローポリ 3D 船 45 点。パックページに CC0 License。",
+    "kenney-fantasy-ui-borders": "RPG メニュー向けのファンタジー風パネル、ボタン、枠 140 点。パックページに CC0 License。",
+    "kenney-1-bit-platformer-pack": "コントラストの強い 2D 向け 1-bit プラットフォーマータイル、キャラ、地形 400 点。パックページに CC0 License。",
+    "grafxkid-cave-tileset": "茶／灰色の 16x16 洞窟タイルとループ背景。プラットフォーマー向け。itch の Asset license は CC0 1.0、クレジット任意。",
+    "grafxkid-mini-pixel-pack-2": "トップダウンのアーケードレーシング素材。車、路面標示、障害物、UI、4 種の風景。itch の Asset license は CC0 1.0。",
+    "grafxkid-mini-fx-items-ui": "キラキラや煙、食べ物アイテム、コイン／体力 HUD を含む小型プラットフォーマーパック。itch の Asset license は CC0 1.0。",
+    "foozle-void-environment-pack": "シューター向けの多層スペース視差背景、アニメ付き惑星と小惑星。ページ表記は License (Creative Commons Zero, CC0)。Void Main Ship とは別パック。",
+    "foozle-void-fleet-pack-1": "エンジン、シールド、武装、破壊、弾 5 種付きの Kla'ed 艦 8 隻。ページ表記は License (Creative Commons Zero, CC0)。Void Main Ship とは別パック。",
+    "foozle-trap-pack": "32x32 のアニメートされた罠 30 個（10 系統×3 段階）と出現／強化トランジション、Aseprite ソース。ページ表記は License (Creative Commons Zero, CC0)。",
+    "foozle-rpg-ui-set-1": "ログイン、ボタン、宝箱、コインなどのダークファンタジー RPG UI。OpenGameArt の CC0 素材を拡張。ページ表記は License (Creative Commons Zero, CC0)。",
+    "myobln-mini-meadow": "トップダウン RPG 向けの継ぎ目なし 16x16 自然タイル 75 枚（草、土、砂、石、水アニメ、岸オートタイル、小物 10）。ページは CC0-1.0 パブリックドメインと明記。生成 AI 不使用。",
+    "v3x3d-paper-pixels": "8x8 の紙風プラットフォーマータイル、アニメ付きプレイヤーと敵。本行は無料 zip のみ。Premium は有料。itch の Asset license は CC0 1.0。",
+    "wareya-versatile-255": "トップダウン／サイドビュー試作向けのオリジナル 16x16 タイル 255 枚。itch の Asset license は CC0 1.0。クレジット不要のパブリックドメインと記載。",
+    "ansimuz-gothicvania-cemetery": "16x16 墓地タイル、視差背景、小物、アニメ付き主人公と敵。itch の Asset license は CC0 1.0。無料 zip のみ、Addon は有料。GothicVania Town とは別。",
+    "kevins-moms-four-seasons": "四季のサイドスクロールタイルに加えてダンジョン、トゲ、鎖、溶岩。RottingPixels セットを改変し CC0 で公開。itch の Asset license は CC0 1.0。",
+    "dialogic-godot": "Godot 4.5+ 向けの会話、ビジュアルノベル、キャラクタータイムライン用プラグイン。GitHub API と LICENSE は MIT。クレジット希望だが MIT では必須ではない。"
   },
   "license_summaries": {
     "CC0-1.0": "商用利用・改変可。クレジット不要",
@@ -536,5 +556,5 @@
     "pixabay-sfx": "自動チェックではサイトが 403 を返します。ライセンスは手動で確認済み",
     "blender": "自動チェックでは公式サイトが 403 を返します。ライセンスは手動で確認済み"
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "ed0c1c1728263d35024483883480ec082311bdde9ef3ffe3c2e224bcb838a677"
 }

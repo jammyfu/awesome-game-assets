@@ -1,5 +1,16 @@
 # WORKLOG.md
 
+## 2026-12-15（日更目录采集）
+
+- 基线：main `d47cb91`（412 条）。不改、不评论、不关、不合 PR #14–#20；按其 entries.json 对 id / URL / 同一资源包去重（合集 120 条新 id，彼此无重叠）。
+- 新增 20 条（核验日 2026-12-15）：Kenney Medals / Map Pack / Marble Kit / Minigolf Kit / Watercraft Kit / Fantasy UI Borders / 1-Bit Platformer Pack；GrafxKid Cave Tileset / Mini Pixel Pack 2 / Mini FX, Items & UI；Foozle Void Environment / Void Fleet Pack 1 / Pixel Trap Pack / RPG UI Set 1；Mini Meadow；Paper Pixels（仅免费 zip）；Versatile 255-Tile；GothicVania Cemetery（仅免费 zip）；Four Seasons Platformer Tileset；dialogic-godot。清单 **432** 条、仍 15 类。
+- 既有修正：`surge` 预览 `surge-synthesizer.github.io/images/hero_dark.png` 为 HTTP 404，改为官方 `surge-synth-team.org` Surge XT 界面截图（WebP，HTTP 200）。许可证仍为 GPL-3.0。
+- 许可证：Kenney 各包页可见 “CC0 License”；itch 以当时可见的 Asset license「Creative Commons Zero v1.0 Universal」或页面正文 CC0 引句为准（Mini Meadow 页写 CC0-1.0 public domain）；dialogic GitHub API SPDX MIT，LICENSE 为 MIT。付费档（Paper Pixels Premium、GothicVania Cemetery Addon）写明不在本条范围。
+- 配图：Kenney 热链 kenney.nl/media；itch 热链 img.itch.zone；dialogic 用 README 官方图并标 `identity`。不复制进仓。展示不等于再分发授权。
+- 未收：PR #14–#20 已列 120 条；Kenney Input Prompts / Flag Pack（主机商标）；Pirate Kit / Pirate Pack / Monochrome Pirates（`pirat` 禁用词）；Tiny Swords；生成式 AI 图形包（如 ArslanEren-Dev nature tileset）；Foozle Scallywag（海盗主题）；HydroGene 8-bit（无 Asset license）；其余 80+ 个尚未收录的 Kenney 包本轮未整批堆叠。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog/`llms.txt`，不手改。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）887 URLs、**0 errors**、34 warnings（既有 pixabay/blender 403、旧 KayKit itch.zone 403、GitHub 未识别许可证，以及 itch.io 对机器人 429；本轮新条目先前已用浏览器抓取核到 200 与 CC0/MIT 原文）。未推 main、未合并。
+
 ## 2026-12-07（合入 current main，使 PR #11 可合并）
 
 - 基线：PR #11 头 `4841494`（相对旧 main `a103063` 的 320→379）与 current main `ff0e918`（353 条，已合 PR #12/#13）。按 maintainer 要求合并进既有分支 `cursor/catalog-expansion-9e11`，不新开 PR。不改、不关、不转向 PR #10。
