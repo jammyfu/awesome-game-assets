@@ -12,11 +12,11 @@
 
 **[瀏覽素材表格](#3d-模型與-2d-精靈圖)** · [參與貢獻](../CONTRIBUTING.md)
 
-每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-12-07 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](discovery.md)。
+每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-12-16 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](discovery.md)。
 
 使用手機時可左右滑動表格，比較專案、授權與用途。
 
-- [3D 模型與 2D 精靈圖](#3d-模型與-2d-精靈圖) (107)
+- [3D 模型與 2D 精靈圖](#3d-模型與-2d-精靈圖) (108)
 - [UI、圖示與 HUD](#ui圖示與-hud) (25)
 - [貼圖與材質](#貼圖與材質) (17)
 - [音效與音訊](#音效與音訊) (27)
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>圖片出處：專案 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16×16 像素 Roguelike 角色精靈圖，附裝備與服裝。 |
 
 <details>
-<summary>展開其餘 92 項</summary>
+<summary>展開其餘 93 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
@@ -158,6 +158,7 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>圖片出處：專案 [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 大型低多邊形自然套裝（樹木、岩石、植栽），FBX／OBJ／glTF；素材頁仍寫明 CC0。 |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>圖片出處：專案 [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 模組化地城牆、地板與道具，適合 3D 爬行遊戲；素材頁仍寫明 CC0。 |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>圖片出處：專案 [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用進遊戲或成品；不可作為素材單獨轉售<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | 12 個已綁定的人形奇幻種族玩家模型，含配色變體，可搭配通用動畫庫。採用 QAL（可商用進成品，不可作為素材單獨轉售）。 |
+| [Réussite Carte Playing Cards](https://reussite-carte.com/ressources-cartes/)<br><img src="https://reussite-carte.com/ressources-cartes/classique.svg" alt="Réussite Carte Playing Cards" width="160"><br><sub>圖片出處：專案 [Réussite Carte Playing Cards](https://reussite-carte.com/ressources-cartes/)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用，須署名<br><sub>([CC-BY-4.0](https://reussite-carte.com/ressources-cartes/))</sub> | 七套以 AI 輔助製作的法式角標（V/D/R）撲克牌，適合紙牌遊戲與教學原型。內含 413 款 PNG 與 SVG 圖案、精靈圖集及 JSON 資料。須標示作者並註明修改內容。 |
 
 </details>
 
@@ -242,7 +243,7 @@
 | [goldfire/howler.js](https://github.com/goldfire/howler.js)<br><img src="https://s3.amazonaws.com/howler.js/howler-logo.png" alt="goldfire/howler.js" width="160"><br><sub>圖片出處：專案 [goldfire/howler.js](https://github.com/goldfire/howler.js)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 25,443</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/goldfire/howler.js))</sub> | 網頁遊戲用 JavaScript 音訊函式庫，支援音效片段集、空間音訊與跨瀏覽器播放。 |
 | [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/Tonejs/Tone.js)<br><sub>GitHub ★ 14,897</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/Tonejs/Tone.js))</sub> | 互動音樂用 Web Audio 框架，可在瀏覽器中使用合成器、音效與排程。 |
 | [mackron/miniaudio](https://github.com/mackron/miniaudio)<br><img src="https://miniaud.io/img/miniaudio_wide.png" alt="mackron/miniaudio" width="160"><br><sub>圖片出處：專案 [mackron/miniaudio](https://github.com/mackron/miniaudio)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 7,615</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([Unlicense or MIT-0 (your choice)](https://github.com/mackron/miniaudio))</sub> | 單檔 C 音訊播放與擷取函式庫，具混音及效果處理，容易嵌入引擎。 |
-| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br><img src="https://surge-synthesizer.github.io/images/hero_dark.png" alt="surge-synthesizer/surge" width="160"><br><sub>圖片出處：專案 [surge-synthesizer/surge](https://surge-synthesizer.github.io/)</sub><br><sub>GitHub ★ 4,116</sub> | 可商用；散布受授權涵蓋的程式碼時須依規定開放原始碼<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | Surge XT 開放原始碼合成器，功能強大，可設計遊戲音樂與音效。 |
+| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br>[查看原始來源](https://surge-synth-team.org/surge-xt/)<br><sub>GitHub ★ 4,116</sub> | 可商用；散布受授權涵蓋的程式碼時須依規定開放原始碼<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | Surge XT 開放原始碼合成器，功能強大，可設計遊戲音樂與音效。 |
 | [tildearrow/furnace](https://github.com/tildearrow/furnace)<br><img src="https://raw.githubusercontent.com/tildearrow/furnace/master/papers/screenshot3.png" alt="tildearrow/furnace" width="160"><br><sub>圖片出處：專案 [tildearrow/furnace](https://github.com/tildearrow/furnace)</sub><br><sub>GitHub ★ 3,912</sub> | 可商用；散布受授權涵蓋的程式碼時須依規定開放原始碼<br><sub>([GPL-2.0-or-later](https://github.com/tildearrow/furnace))</sub> | 支援多系統的晶片音樂編曲工具，模擬數十種經典音效晶片以製作復古音樂。 |
 | [ValveSoftware/steam-audio](https://github.com/ValveSoftware/steam-audio)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/ValveSoftware/steam-audio)<br><sub>GitHub ★ 3,006</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([Apache-2.0](https://github.com/ValveSoftware/steam-audio))</sub> | 空間音訊 SDK，支援 HRTF、遮蔽與物理混響，提供 Unity、Unreal 及 FMOD 外掛。 |
 | [kcat/openal-soft](https://github.com/kcat/openal-soft)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/kcat/openal-soft)<br><sub>GitHub ★ 2,775</sub> | 可商用；散布時須依規定提供函式庫修改內容與原始碼<br><sub>([LGPL-2.0-or-later](https://github.com/kcat/openal-soft))</sub> | OpenAL 3D 音訊 API 的軟體實作，支援 HRTF 與環繞音效輸出。 |

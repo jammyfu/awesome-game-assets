@@ -467,7 +467,8 @@
     "kenney-music-jingles": "클리어·게임 오버·승리·타이틀용 짧은 Kenney 징글.",
     "kenney-voiceover-fighter": "라운드 시작·KO·콤보 콜용 Kenney 격투 아나운서 보이스.",
     "chiptone": "SFBGames의 HTML5/데스크톱 8비트 효과음 생성기. 만든 소리는 CC0이며 상업 게임을 포함한 어떤 용도로도 쓸 수 있습니다.",
-    "quaternius-ual-2": "근접 콤보·파쿠르·농사·낚시·좀비 보행 등 추가 휴머노이드 클립 130개 이상. Unity/Unreal/Godot용. 무료 일부는 CC0, 전체 세트는 유료입니다."
+    "quaternius-ual-2": "근접 콤보·파쿠르·농사·낚시·좀비 보행 등 추가 휴머노이드 클립 130개 이상. Unity/Unreal/Godot용. 무료 일부는 CC0, 전체 세트는 유료입니다.",
+    "reussite-carte-playing-cards": "카드 게임과 교육용 프로토타입에 쓸 수 있는 프랑스식 표기(V/D/R)의 카드 덱 7종. AI의 도움으로 제작한 PNG 및 SVG 디자인 413개와 스프라이트 시트, JSON 아틀라스를 제공한다. 제작자와 변경 사항을 표시해야 한다."
   },
   "license_summaries": {
     "CC0-1.0": "상업적 이용·수정 가능, 출처 표기 불필요",
@@ -536,5 +537,5 @@
     "pixabay-sfx": "자동 검사에 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다.",
     "blender": "자동 검사에 공식 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다."
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "9364a2e23bb8e52066e10fa2e343e924e3ee85187a1d30fdbae6942c0dc3889d"
 }

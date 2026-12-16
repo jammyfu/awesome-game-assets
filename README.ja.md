@@ -6,11 +6,11 @@
 
 オリジナルイラスト：最初の剣を装備。素材のお宝をアンロック。
 
-**412 件のリソース · 15 カテゴリ · 5 言語。** インディーゲーム開発向けに、元プロジェクトのプレビュー、利用条件、出典を比較できます。素材パック、ツール、コード例を含み、すべてが直接ダウンロード可能または無料で商用利用可能とは限りません。
+**413 件のリソース · 15 カテゴリ · 5 言語。** インディーゲーム開発向けに、元プロジェクトのプレビュー、利用条件、出典を比較できます。素材パック、ツール、コード例を含み、すべてが直接ダウンロード可能または無料で商用利用可能とは限りません。
 
 ## 作りたいものから素材を探す
 
-[2Dスプライト・ピクセルアート・3Dモデル (107)](#3d-モデル2d-スプライト) · [ゲームUI・アイコン・HUD (25)](#uiアイコンhud) · [PBRテクスチャ・マテリアル (17)](#テクスチャマテリアル) · [効果音・ゲームオーディオ (27)](#効果音オーディオ) · [VFX・パーティクル・シェーダー (23)](#vfxパーティクルシェーダー) · [リギング・アニメーション・モーションキャプチャ (30)](#アニメーションモーションキャプチャー)
+[2Dスプライト・ピクセルアート・3Dモデル (108)](#3d-モデル2d-スプライト) · [ゲームUI・アイコン・HUD (25)](#uiアイコンhud) · [PBRテクスチャ・マテリアル (17)](#テクスチャマテリアル) · [効果音・ゲームオーディオ (27)](#効果音オーディオ) · [VFX・パーティクル・シェーダー (23)](#vfxパーティクルシェーダー) · [リギング・アニメーション・モーションキャプチャ (30)](#アニメーションモーションキャプチャー)
 
 > ⚠️ 海賊版、クラック、有料素材の無断再配布、スターの不正獲得、マルウェアが疑われるリポジトリは、回避のため [警告一覧（英語）](WARNING.md) に分けて掲載しています。利用しないでください。
 
@@ -18,11 +18,11 @@
 
 **[素材の表を見る](#3d-モデル2d-スプライト)** · [貢献する](CONTRIBUTING.md)
 
-各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-07 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](docs/discovery.md)。
+各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-16 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](docs/discovery.md)。
 
 スマートフォンでは表を左右にスワイプして、プロジェクト・利用条件・用途を比較できます。
 
-- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (107)
+- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (108)
 - [UI・アイコン・HUD](#uiアイコンhud) (25)
 - [テクスチャ・マテリアル](#テクスチャマテリアル) (17)
 - [効果音・オーディオ](#効果音オーディオ) (27)
@@ -68,7 +68,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>画像の出典： [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 装備や衣装を含む、16x16 ピクセルのローグライク用キャラクタースプライト。 |
 
 <details>
-<summary>残り 92 件を表示</summary>
+<summary>残り 93 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -164,6 +164,7 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>画像の出典： [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 木、岩、植生を含む大型ローポリ自然パック。FBX／OBJ／glTF。パックページは CC0 と明記。 |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>画像の出典： [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 3D ダンジョンクローラー向けのモジュール式壁、床、小物。パックページは CC0 と明記。 |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>画像の出典： [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>比較可能な人気指標なし</sub> | ゲームや製品への商用利用可。素材単体の再販は不可<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | ヒューマノイドのファンタジー種族プレイヤーモデル 12 体。色違い付きで Universal Animation Library に対応。QAL（製品への商用利用可、素材単体の再販不可）。 |
+| [Réussite Carte Playing Cards](https://reussite-carte.com/ressources-cartes/)<br><img src="https://reussite-carte.com/ressources-cartes/classique.svg" alt="Réussite Carte Playing Cards" width="160"><br><sub>画像の出典： [Réussite Carte Playing Cards](https://reussite-carte.com/ressources-cartes/)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用可。クレジット表記が必要<br><sub>([CC-BY-4.0](https://reussite-carte.com/ressources-cartes/))</sub> | カードゲームや教材の試作向けに、AI を活用して制作したフランス式表記（V/D/R）のトランプ 7 組。PNG と SVG の絵柄 413 点、スプライトシート、JSON アトラスを収録。作者の表示と変更点の明記が必要。 |
 
 </details>
 
@@ -248,7 +249,7 @@
 | [goldfire/howler.js](https://github.com/goldfire/howler.js)<br><img src="https://s3.amazonaws.com/howler.js/howler-logo.png" alt="goldfire/howler.js" width="160"><br><sub>画像の出典： [goldfire/howler.js](https://github.com/goldfire/howler.js)</sub><br><sub>プロジェクトのロゴ等であり、素材の完成例ではありません</sub><br><sub>GitHub ★ 25,443</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/goldfire/howler.js))</sub> | Web ゲーム向け JavaScript 音声ライブラリ。オーディオスプライト、空間音響、ブラウザー間互換再生に対応。 |
 | [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/Tonejs/Tone.js)<br><sub>GitHub ★ 14,897</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/Tonejs/Tone.js))</sub> | ブラウザーでシンセサイザー、エフェクト、再生スケジュールを扱う、インタラクティブ音楽向け Web Audio フレームワーク。 |
 | [mackron/miniaudio](https://github.com/mackron/miniaudio)<br><img src="https://miniaud.io/img/miniaudio_wide.png" alt="mackron/miniaudio" width="160"><br><sub>画像の出典： [mackron/miniaudio](https://github.com/mackron/miniaudio)</sub><br><sub>プロジェクトのロゴ等であり、素材の完成例ではありません</sub><br><sub>GitHub ★ 7,615</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([Unlicense or MIT-0 (your choice)](https://github.com/mackron/miniaudio))</sub> | ミキシングとエフェクトを備えた単一ファイルの C 音声再生・録音ライブラリ。エンジンに組み込みやすい。 |
-| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br><img src="https://surge-synthesizer.github.io/images/hero_dark.png" alt="surge-synthesizer/surge" width="160"><br><sub>画像の出典： [surge-synthesizer/surge](https://surge-synthesizer.github.io/)</sub><br><sub>GitHub ★ 4,116</sub> | 商用利用可。対象コードの配布時は条件に従いソースを公開<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | ゲーム音楽や効果音の制作に使える高機能なオープンソースシンセサイザー Surge XT。 |
+| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br>[公開元で見る](https://surge-synth-team.org/surge-xt/)<br><sub>GitHub ★ 4,116</sub> | 商用利用可。対象コードの配布時は条件に従いソースを公開<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | ゲーム音楽や効果音の制作に使える高機能なオープンソースシンセサイザー Surge XT。 |
 | [tildearrow/furnace](https://github.com/tildearrow/furnace)<br><img src="https://raw.githubusercontent.com/tildearrow/furnace/master/papers/screenshot3.png" alt="tildearrow/furnace" width="160"><br><sub>画像の出典： [tildearrow/furnace](https://github.com/tildearrow/furnace)</sub><br><sub>GitHub ★ 3,912</sub> | 商用利用可。対象コードの配布時は条件に従いソースを公開<br><sub>([GPL-2.0-or-later](https://github.com/tildearrow/furnace))</sub> | 数十種の往年の音源チップをエミュレートする、複数システム対応のチップチューントラッカー。 |
 | [ValveSoftware/steam-audio](https://github.com/ValveSoftware/steam-audio)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/ValveSoftware/steam-audio)<br><sub>GitHub ★ 3,006</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([Apache-2.0](https://github.com/ValveSoftware/steam-audio))</sub> | HRTF、遮蔽、物理ベースの残響を備えた空間音響 SDK。Unity、Unreal、FMOD 用プラグインを提供。 |
 | [kcat/openal-soft](https://github.com/kcat/openal-soft)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/kcat/openal-soft)<br><sub>GitHub ★ 2,775</sub> | 商用利用可。配布時はライブラリの変更・ソース提供等の条件を守る<br><sub>([LGPL-2.0-or-later](https://github.com/kcat/openal-soft))</sub> | OpenAL 3D オーディオ API のソフトウェア実装。HRTF とサラウンド出力に対応。 |

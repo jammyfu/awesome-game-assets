@@ -859,12 +859,13 @@
       "zh": "Surge XT，强大的开源合成器，做游戏音乐和音效。",
       "image": {
         "type": "original",
-        "src": "https://surge-synthesizer.github.io/images/hero_dark.png",
-        "source": "https://surge-synthesizer.github.io/",
+        "src": "https://surge-synth-team.org/_astro/hero_dark.2Wkht2LJ_26qkeH.webp",
+        "source": "https://surge-synth-team.org/surge-xt/",
         "kind": "official-screenshot",
-        "display_status": "verified",
-        "checked_on": "2026-11-12",
-        "provenance": "Pixel-inspected contact sheet: Surge XT actual dark synthesizer interface with oscillator/filter controls (includes award overlay)"
+        "display_status": "source_only",
+        "checked_on": "2026-12-16",
+        "provenance": "Official Surge XT page, dark interface screenshot. The previous GitHub Pages site redirects here.",
+        "review_note": "Link to the official page because a separate screenshot reuse license has not been verified."
       },
       "popularity": {
         "metric": "github_stars",
@@ -10847,6 +10848,35 @@
         "source": "https://quaternius.com/packs/universalanimationlibrary2.html"
       },
       "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "reussite-carte-playing-cards",
+      "category": "models",
+      "name": "Réussite Carte Playing Cards",
+      "url": "https://reussite-carte.com/ressources-cartes/",
+      "license": "CC-BY-4.0",
+      "license_zh": "CC-BY-4.0",
+      "license_source": "https://reussite-carte.com/ressources-cartes/",
+      "en": "Seven AI-assisted French-indexed decks (V/D/R) for card games and educational prototypes. Includes 413 PNG and SVG designs, sprite sheets and JSON atlases. Credit the creator and indicate changes.",
+      "zh": "七套由 AI 辅助制作的法式角标（V/D/R）扑克牌，适用于纸牌游戏和教学原型。包含 413 种 PNG 和 SVG 图形、精灵图集及 JSON 数据。需署名并注明修改。",
+      "image": {
+        "type": "original",
+        "src": "https://reussite-carte.com/ressources-cartes/classique.svg",
+        "source": "https://reussite-carte.com/ressources-cartes/",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-16",
+        "provenance": "official-site-or-readme",
+        "reuse_license": "CC-BY-4.0",
+        "license_source": "https://reussite-carte.com/ressources-cartes/"
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://reussite-carte.com/ressources-cartes/",
+        "observed_at": "2026-12-16",
+        "status": "no_comparable_metric"
+      }
     }
   ],
   "credits": [

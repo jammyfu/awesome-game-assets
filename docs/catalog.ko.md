@@ -12,11 +12,11 @@
 
 **[에셋 표 둘러보기](#3d-모델과-2d-스프라이트)** · [기여하기](../CONTRIBUTING.md)
 
-분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-07까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](discovery.md).
+분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-16까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](discovery.md).
 
 휴대폰에서는 표를 좌우로 밀어 프로젝트, 사용 조건, 용도를 비교하세요.
 
-- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (107)
+- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (108)
 - [UI·아이콘·HUD](#ui아이콘hud) (25)
 - [텍스처와 머티리얼](#텍스처와-머티리얼) (17)
 - [효과음과 오디오](#효과음과-오디오) (27)
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 장비와 의상을 갖춘 16x16 픽셀 로그라이크 캐릭터 스프라이트입니다. |
 
 <details>
-<summary>나머지 92개 펼치기</summary>
+<summary>나머지 93개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -158,6 +158,7 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 나무·바위·식생이 든 대형 로우폴리 자연 팩. FBX/OBJ/glTF. 팩 페이지에 여전히 CC0로 적혀 있습니다. |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 3D 던전 크롤러용 모듈형 벽·바닥·소품. 팩 페이지에 여전히 CC0로 적혀 있습니다. |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>이미지 출처: 프로젝트 [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 게임·완성 제품 상업 이용 가능. 에셋 단독 재판매 금지<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | 리깅된 휴머노이드 판타지 종족 플레이어 모델 12개. 색 변형 포함, Universal Animation Library와 호환. QAL(완성 제품 상업 이용 가능, 에셋 단독 재판매 금지). |
+| [Réussite Carte Playing Cards](https://reussite-carte.com/ressources-cartes/)<br><img src="https://reussite-carte.com/ressources-cartes/classique.svg" alt="Réussite Carte Playing Cards" width="160"><br><sub>이미지 출처: 프로젝트 [Réussite Carte Playing Cards](https://reussite-carte.com/ressources-cartes/)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용 가능, 출처 표기 필요<br><sub>([CC-BY-4.0](https://reussite-carte.com/ressources-cartes/))</sub> | 카드 게임과 교육용 프로토타입에 쓸 수 있는 프랑스식 표기(V/D/R)의 카드 덱 7종. AI의 도움으로 제작한 PNG 및 SVG 디자인 413개와 스프라이트 시트, JSON 아틀라스를 제공한다. 제작자와 변경 사항을 표시해야 한다. |
 
 </details>
 
@@ -242,7 +243,7 @@
 | [goldfire/howler.js](https://github.com/goldfire/howler.js)<br><img src="https://s3.amazonaws.com/howler.js/howler-logo.png" alt="goldfire/howler.js" width="160"><br><sub>이미지 출처: 프로젝트 [goldfire/howler.js](https://github.com/goldfire/howler.js)</sub><br><sub>프로젝트 식별 이미지이며 에셋 결과 미리보기가 아닙니다</sub><br><sub>GitHub ★ 25,443</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/goldfire/howler.js))</sub> | 오디오 스프라이트, 공간 음향, 여러 브라우저에서의 재생을 지원하는 웹 게임용 JavaScript 오디오 라이브러리입니다. |
 | [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://github.com/Tonejs/Tone.js)<br><sub>GitHub ★ 14,897</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/Tonejs/Tone.js))</sub> | 브라우저에서 신시사이저, 효과, 재생 일정 제어로 인터랙티브 음악을 만드는 Web Audio 프레임워크입니다. |
 | [mackron/miniaudio](https://github.com/mackron/miniaudio)<br><img src="https://miniaud.io/img/miniaudio_wide.png" alt="mackron/miniaudio" width="160"><br><sub>이미지 출처: 프로젝트 [mackron/miniaudio](https://github.com/mackron/miniaudio)</sub><br><sub>프로젝트 식별 이미지이며 에셋 결과 미리보기가 아닙니다</sub><br><sub>GitHub ★ 7,615</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([Unlicense or MIT-0 (your choice)](https://github.com/mackron/miniaudio))</sub> | 믹싱과 효과를 지원하는 단일 파일 C 오디오 재생·녹음 라이브러리로 엔진에 쉽게 내장할 수 있습니다. |
-| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br><img src="https://surge-synthesizer.github.io/images/hero_dark.png" alt="surge-synthesizer/surge" width="160"><br><sub>이미지 출처: 프로젝트 [surge-synthesizer/surge](https://surge-synthesizer.github.io/)</sub><br><sub>GitHub ★ 4,116</sub> | 상업적 이용 가능; 배포하는 해당 코드는 조건에 따라 공개<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | 게임 음악과 효과음 제작에 쓰는 강력한 오픈 소스 신시사이저 Surge XT입니다. |
+| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br>[원본에서 보기](https://surge-synth-team.org/surge-xt/)<br><sub>GitHub ★ 4,116</sub> | 상업적 이용 가능; 배포하는 해당 코드는 조건에 따라 공개<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | 게임 음악과 효과음 제작에 쓰는 강력한 오픈 소스 신시사이저 Surge XT입니다. |
 | [tildearrow/furnace](https://github.com/tildearrow/furnace)<br><img src="https://raw.githubusercontent.com/tildearrow/furnace/master/papers/screenshot3.png" alt="tildearrow/furnace" width="160"><br><sub>이미지 출처: 프로젝트 [tildearrow/furnace](https://github.com/tildearrow/furnace)</sub><br><sub>GitHub ★ 3,912</sub> | 상업적 이용 가능; 배포하는 해당 코드는 조건에 따라 공개<br><sub>([GPL-2.0-or-later](https://github.com/tildearrow/furnace))</sub> | 수십 종의 고전 사운드 칩을 에뮬레이션하여 레트로 음악을 만드는 멀티시스템 칩튠 트래커입니다. |
 | [ValveSoftware/steam-audio](https://github.com/ValveSoftware/steam-audio)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://github.com/ValveSoftware/steam-audio)<br><sub>GitHub ★ 3,006</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([Apache-2.0](https://github.com/ValveSoftware/steam-audio))</sub> | HRTF, 차폐, 물리 기반 잔향을 지원하는 공간 음향 SDK로 Unity, Unreal, FMOD 플러그인을 제공합니다. |
 | [kcat/openal-soft](https://github.com/kcat/openal-soft)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://github.com/kcat/openal-soft)<br><sub>GitHub ★ 2,775</sub> | 상업적 이용 가능; 라이브러리 수정·소스 배포 의무 준수<br><sub>([LGPL-2.0-or-later](https://github.com/kcat/openal-soft))</sub> | HRTF와 서라운드 출력을 지원하는 OpenAL 3D 오디오 API의 소프트웨어 구현입니다. |

@@ -12,11 +12,11 @@
 
 **[开始浏览素材](#3d-模型与-2d-素材)** · [参与贡献](../CONTRIBUTING.md)
 
-每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-07 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](discovery.md)。
+每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-16 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](discovery.md)。
 
 手机浏览：表格可左右滑动，保留项目、许可与用途对照。
 
-- [3D 模型与 2D 素材](#3d-模型与-2d-素材) (107)
+- [3D 模型与 2D 素材](#3d-模型与-2d-素材) (108)
 - [UI、图标与 HUD](#ui图标与-hud) (25)
 - [贴图与材质](#贴图与材质) (17)
 - [音效与音频](#音效与音频) (27)
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>图片来源：项目 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16x16 像素 Roguelike 角色精灵，含装备和服饰。 |
 
 <details>
-<summary>展开其余 92 项</summary>
+<summary>展开其余 93 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -158,6 +158,7 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>图片来源：项目 [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 大型低多边形自然套装（树木、岩石、植被），FBX/OBJ/glTF；素材页仍写明 CC0。 |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>图片来源：项目 [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 模块化地城墙、地板与道具，适合 3D 爬行游戏；素材页仍写明 CC0。 |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>图片来源：项目 [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>热度暂无可比数据</sub> | 可商用进游戏或成品；不可作为素材单独转售<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | 12 个已绑定的人形奇幻种族玩家模型，含配色变体，可搭配通用动画库。采用 QAL（可商用进成品，不可作为素材单独转售）。 |
+| [Réussite Carte Playing Cards](https://reussite-carte.com/ressources-cartes/)<br><img src="https://reussite-carte.com/ressources-cartes/classique.svg" alt="Réussite Carte Playing Cards" width="160"><br><sub>图片来源：项目 [Réussite Carte Playing Cards](https://reussite-carte.com/ressources-cartes/)</sub><br><sub>热度暂无可比数据</sub> | 可商用，须署名<br><sub>([CC-BY-4.0](https://reussite-carte.com/ressources-cartes/))</sub> | 七套由 AI 辅助制作的法式角标（V/D/R）扑克牌，适用于纸牌游戏和教学原型。包含 413 种 PNG 和 SVG 图形、精灵图集及 JSON 数据。需署名并注明修改。 |
 
 </details>
 
@@ -242,7 +243,7 @@
 | [goldfire/howler.js](https://github.com/goldfire/howler.js)<br><img src="https://s3.amazonaws.com/howler.js/howler-logo.png" alt="goldfire/howler.js" width="160"><br><sub>图片来源：项目 [goldfire/howler.js](https://github.com/goldfire/howler.js)</sub><br><sub>项目标识，非素材效果</sub><br><sub>GitHub ★ 25,443</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/goldfire/howler.js))</sub> | 网页游戏音频库：音频精灵、空间音效、跨浏览器播放。 |
 | [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js)<br>[未找到可用原图 · 查看项目](https://github.com/Tonejs/Tone.js)<br><sub>GitHub ★ 14,897</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/Tonejs/Tone.js))</sub> | Web Audio 交互音乐框架：浏览器里的合成器、效果器和节拍调度。 |
 | [mackron/miniaudio](https://github.com/mackron/miniaudio)<br><img src="https://miniaud.io/img/miniaudio_wide.png" alt="mackron/miniaudio" width="160"><br><sub>图片来源：项目 [mackron/miniaudio](https://github.com/mackron/miniaudio)</sub><br><sub>项目标识，非素材效果</sub><br><sub>GitHub ★ 7,615</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([Unlicense 或 MIT-0（二选一）](https://github.com/mackron/miniaudio))</sub> | 单文件 C 音频播放 / 录音库，带混音和效果，好嵌进引擎。 |
-| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br><img src="https://surge-synthesizer.github.io/images/hero_dark.png" alt="surge-synthesizer/surge" width="160"><br><sub>图片来源：项目 [surge-synthesizer/surge](https://surge-synthesizer.github.io/)</sub><br><sub>GitHub ★ 4,116</sub> | 可商用；分发受许可代码须按要求开源<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | Surge XT，强大的开源合成器，做游戏音乐和音效。 |
+| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br>[查看原始来源](https://surge-synth-team.org/surge-xt/)<br><sub>GitHub ★ 4,116</sub> | 可商用；分发受许可代码须按要求开源<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | Surge XT，强大的开源合成器，做游戏音乐和音效。 |
 | [tildearrow/furnace](https://github.com/tildearrow/furnace)<br><img src="https://raw.githubusercontent.com/tildearrow/furnace/master/papers/screenshot3.png" alt="tildearrow/furnace" width="160"><br><sub>图片来源：项目 [tildearrow/furnace](https://github.com/tildearrow/furnace)</sub><br><sub>GitHub ★ 3,912</sub> | 可商用；分发受许可代码须按要求开源<br><sub>([GPL-2.0-or-later](https://github.com/tildearrow/furnace))</sub> | 多系统芯片音乐编曲器，模拟几十种经典音源芯片，做复古音乐。 |
 | [ValveSoftware/steam-audio](https://github.com/ValveSoftware/steam-audio)<br>[未找到可用原图 · 查看项目](https://github.com/ValveSoftware/steam-audio)<br><sub>GitHub ★ 3,006</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([Apache-2.0](https://github.com/ValveSoftware/steam-audio))</sub> | 空间音频 SDK：HRTF、遮挡和基于物理的混响，提供 Unity、Unreal、FMOD 插件。 |
 | [kcat/openal-soft](https://github.com/kcat/openal-soft)<br>[未找到可用原图 · 查看项目](https://github.com/kcat/openal-soft)<br><sub>GitHub ★ 2,775</sub> | 可商用；分发时履行库源码及替换义务<br><sub>([LGPL-2.0-or-later](https://github.com/kcat/openal-soft))</sub> | OpenAL 3D 音频 API 的软件实现，支持 HRTF 和环绕声输出。 |
