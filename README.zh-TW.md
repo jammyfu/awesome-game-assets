@@ -6,11 +6,11 @@
 
 原創頭圖：開局一把木劍，素材全靠撿。
 
-**412 項資源 · 15 個分類 · 5 種語言。** 為獨立遊戲開發者整理原專案預覽、實際使用條件與來源。內容包含素材包、工具及程式碼範例，並非每項都可直接下載或免費商用。
+**430 項資源 · 15 個分類 · 5 種語言。** 為獨立遊戲開發者整理原專案預覽、實際使用條件與來源。內容包含素材包、工具及程式碼範例，並非每項都可直接下載或免費商用。
 
 ## 依開發需求找素材
 
-[2D 精靈圖、像素美術與 3D 模型 (107)](#3d-模型與-2d-精靈圖) · [遊戲 UI、圖示與 HUD (25)](#ui圖示與-hud) · [PBR 紋理與材質 (17)](#貼圖與材質) · [音效與遊戲音訊 (27)](#音效與音訊) · [VFX、粒子與著色器 (23)](#視覺特效粒子與著色器) · [骨架綁定、動畫與動作捕捉 (30)](#動畫與動作擷取)
+[2D 精靈圖、像素美術與 3D 模型 (117)](#3d-模型與-2d-精靈圖) · [遊戲 UI、圖示與 HUD (25)](#ui圖示與-hud) · [PBR 紋理與材質 (17)](#貼圖與材質) · [音效與遊戲音訊 (27)](#音效與音訊) · [VFX、粒子與著色器 (24)](#視覺特效粒子與著色器) · [骨架綁定、動畫與動作捕捉 (32)](#動畫與動作擷取)
 
 > ⚠️ 疑似盜版、破解、付費素材違規轉散布、灌星或含惡意軟體的儲存庫，另列於 [WARNING.md](WARNING.md)，協助辨識風險，請勿使用。
 
@@ -18,22 +18,22 @@
 
 **[瀏覽素材表格](#3d-模型與-2d-精靈圖)** · [參與貢獻](CONTRIBUTING.md)
 
-每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-12-07 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](docs/discovery.md)。
+每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-12-19 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](docs/discovery.md)。
 
 使用手機時可左右滑動表格，比較專案、授權與用途。
 
-- [3D 模型與 2D 精靈圖](#3d-模型與-2d-精靈圖) (107)
+- [3D 模型與 2D 精靈圖](#3d-模型與-2d-精靈圖) (117)
 - [UI、圖示與 HUD](#ui圖示與-hud) (25)
 - [貼圖與材質](#貼圖與材質) (17)
 - [音效與音訊](#音效與音訊) (27)
-- [字型](#字型) (15)
-- [視覺特效、粒子與著色器](#視覺特效粒子與著色器) (23)
-- [技能、施法與戰鬥範例](#技能施法與戰鬥範例) (15)
-- [動畫與動作擷取](#動畫與動作擷取) (30)
+- [字型](#字型) (16)
+- [視覺特效、粒子與著色器](#視覺特效粒子與著色器) (24)
+- [技能、施法與戰鬥範例](#技能施法與戰鬥範例) (16)
+- [動畫與動作擷取](#動畫與動作擷取) (32)
 - [物理模擬](#物理模擬) (21)
-- [遊戲 AI 與路徑搜尋](#遊戲-ai-與路徑搜尋) (13)
+- [遊戲 AI 與路徑搜尋](#遊戲-ai-與路徑搜尋) (14)
 - [程序生成](#程序生成) (21)
-- [引擎與框架](#引擎與框架) (29)
+- [引擎與框架](#引擎與框架) (31)
 - [工具與製作流程](#工具與製作流程) (29)
 - [AI 素材生成與代理技能](#ai-素材生成與代理技能) (23)
 - [精選清單與設計參考](#精選清單與設計參考) (17)
@@ -43,7 +43,7 @@
 - 只收錄在專案或官方網站明確標示授權的來源。逐項授權的素材會特別註明，使用前請逐一確認。
 - 不收錄盜版、破解或灌星儲存庫；已檢查星標、Fork 與活動情形，也排除已封存或無法使用的來源。
 - 自動檢查會回報失效連結、阻擋機器人或逾時的來源；警告不代表來源已確認可正常存取。
-- 授權依清單快照 2026-11-12 核對；後續新增至 2026-12-07。較舊項目未在該較晚日期重新核驗。GitHub 專案看 API 的 `license` 欄位，網站看各列連結的官方授權頁。
+- 授權依清單快照 2026-11-12 核對；後續新增至 2026-12-19。較舊項目未在該較晚日期重新核驗。GitHub 專案看 API 的 `license` 欄位，網站看各列連結的官方授權頁。
 - 預覽圖連結至原專案並標示出處。此處展示不代表授予再利用權，請確認連結中的素材條款。頭圖與分類插畫為生成圖；缺少原始預覽時會明確標示，不以虛構效果替代。
 
 ## 3D 模型與 2D 精靈圖
@@ -68,7 +68,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>圖片出處：專案 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16×16 像素 Roguelike 角色精靈圖，附裝備與服裝。 |
 
 <details>
-<summary>展開其餘 92 項</summary>
+<summary>展開其餘 102 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
@@ -164,6 +164,16 @@
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>圖片出處：專案 [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | 大型低多邊形自然套裝（樹木、岩石、植栽），FBX／OBJ／glTF；素材頁仍寫明 CC0。 |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>圖片出處：專案 [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | 模組化地城牆、地板與道具，適合 3D 爬行遊戲；素材頁仍寫明 CC0。 |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>圖片出處：專案 [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用進遊戲或成品；不可作為素材單獨轉售<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | 12 個已綁定的人形奇幻種族玩家模型，含配色變體，可搭配通用動畫庫。採用 QAL（可商用進成品，不可作為素材單獨轉售）。 |
+| [Kenney Jumper Pack](https://kenney.nl/assets/jumper-pack)<br><img src="https://kenney.nl/media/pages/assets/jumper-pack/fafcb50fc8-1677666692/sample.png" alt="Kenney Jumper Pack" width="160"><br><sub>圖片出處：專案 [Kenney Jumper Pack](https://kenney.nl/assets/jumper-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/jumper-pack))</sub> | 110 張 2D 跳躍／平台精靈：兔子、彈簧、雲、金幣與障礙。包頁標明 CC0 License；有別於 Kenney Pixel Platformer 與 New Platformer Pack。 |
+| [Kenney Shooting Gallery](https://kenney.nl/assets/shooting-gallery)<br><img src="https://kenney.nl/media/pages/assets/shooting-gallery/dcd0ff0bca-1677662383/sample.png" alt="Kenney Shooting Gallery" width="160"><br><sub>圖片出處：專案 [Kenney Shooting Gallery](https://kenney.nl/assets/shooting-gallery)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/shooting-gallery))</sub> | 110 張 2D 嘉年華射擊場精靈：鴨子靶、帷幕、水面、HUD 與玩具槍。包頁標明 CC0 License。 |
+| [Foozle Void Fleet Pack 2 (Nairan)](https://foozlecc.itch.io/void-fleet-pack-2)<br><img src="https://img.itch.zone/aW1nLzk4MjE0ODAucG5n/original/KXS%2BDW.png" alt="Foozle Void Fleet Pack 2 (Nairan)" width="160"><br><sub>圖片出處：專案 [Foozle Void Fleet Pack 2 (Nairan)](https://foozlecc.itch.io/void-fleet-pack-2)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://foozlecc.itch.io/void-fleet-pack-2))</sub> | 8 艘 Nairan 像素飛船，含引擎、護盾、武器與摧毀動畫，另有 4 種彈體；附 Aseprite 原始檔。頁面寫明 Creative Commons Zero, CC0；itch Asset license 為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有別於 Void Fleet Pack 1。 |
+| [Foozle Void Fleet Pack 3 (Nautolan)](https://foozlecc.itch.io/void-fleet-pack-3)<br><img src="https://img.itch.zone/aW1nLzk4MjE2MTEucG5n/original/GVyLzJ.png" alt="Foozle Void Fleet Pack 3 (Nautolan)" width="160"><br><sub>圖片出處：專案 [Foozle Void Fleet Pack 3 (Nautolan)](https://foozlecc.itch.io/void-fleet-pack-3)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://foozlecc.itch.io/void-fleet-pack-3))</sub> | 8 艘 Nautolan 像素飛船，含引擎、護盾、武器與摧毀動畫，另有 5 種彈體；附 Aseprite 原始檔。頁面寫明 Creative Commons Zero, CC0；itch Asset license 為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有別於 Void Fleet Pack 1 與 2。 |
+| [Foozle Cave and Desert Tileset](https://foozlecc.itch.io/cave-and-desert-tileset)<br><img src="https://img.itch.zone/aW1nLzk3NTEyMDkucG5n/original/ANMm6I.png" alt="Foozle Cave and Desert Tileset" width="160"><br><sub>圖片出處：專案 [Foozle Cave and Desert Tileset](https://foozlecc.itch.io/cave-and-desert-tileset)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://foozlecc.itch.io/cave-and-desert-tileset))</sub> | 32×32 洞穴與沙漠平台圖塊，含裝飾、動畫陷阱與背景；附 Aseprite 原始檔。頁面寫明 Creative Commons Zero, CC0；itch Asset license 為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
+| [Foozle Green Valley Tileset](https://foozlecc.itch.io/green-valley-tileset)<br><img src="https://img.itch.zone/aW1nLzk3NTEwOTkucG5n/original/pCiqmj.png" alt="Foozle Green Valley Tileset" width="160"><br><sub>圖片出處：專案 [Foozle Green Valley Tileset](https://foozlecc.itch.io/green-valley-tileset)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://foozlecc.itch.io/green-valley-tileset))</sub> | 簡潔的 16×16 草地平台圖塊，含平台與裝飾，適合原型與 Game Jam。頁面寫明 Creative Commons Zero, CC0；itch Asset license 為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
+| [GrafxKid Mini Pixel Pack 1](https://grafxkid.itch.io/mini-pixel-pack-1)<br><img src="https://img.itch.zone/aW1nLzc1Mjc0NjkucG5n/original/BA7o5T.png" alt="GrafxKid Mini Pixel Pack 1" width="160"><br><sub>圖片出處：專案 [GrafxKid Mini Pixel Pack 1](https://grafxkid.itch.io/mini-pixel-pack-1)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-pixel-pack-1))</sub> | 迷你機器人精靈（Capp、Tanker、Binny、Ant），適合街機／平台遊戲。itch Asset license 為 Creative Commons Zero v1.0 Universal；署名可選。未使用生成式 AI。有別於 Mini Pixel Pack 2。 |
+| [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)<br><img src="https://img.itch.zone/aW1nLzc4NTgwNTMucG5n/original/JX0UcB.png" alt="GrafxKid Mini Pixel Pack 3" width="160"><br><sub>圖片出處：專案 [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-pixel-pack-3))</sub> | 迷你射擊套件：玩家飛船、三種敵人、彈體、拾取物、HUD 元件與循環太空背景。itch Asset license 為 Creative Commons Zero v1.0 Universal；署名可選。未使用生成式 AI。有別於 Mini Pixel Pack 1 與 2。 |
+| [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)<br><img src="https://img.itch.zone/aW1nLzE5ODAxMDQ0LnBuZw==/original/ONTanw.png" alt="VEXED Retro Lines (free)" width="160"><br><sub>圖片出處：專案 [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://v3x3d.itch.io/retro-lines))</sub> | 免費 16×16 霓虹線稿平台圖塊，含帶動畫的玩家與敵人。itch Asset license 為 Creative Commons Zero v1.0 Universal。本條只收錄免費 zip；Premium 為付費檔。未使用生成式 AI。 |
+| [VEXED Deep Night](https://v3x3d.itch.io/deep-night)<br><img src="https://img.itch.zone/aW1nLzI5NjUwMzgucG5n/original/v61XRf.png" alt="VEXED Deep Night" width="160"><br><sub>圖片出處：專案 [VEXED Deep Night](https://v3x3d.itch.io/deep-night)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://v3x3d.itch.io/deep-night))</sub> | 8×8 暗黑奇幻平台包，400+ 圖塊，含帶動畫的玩家與敵人。itch Asset license 為 Creative Commons Zero v1.0 Universal；可商用。未使用生成式 AI。 |
 
 </details>
 
@@ -248,7 +258,7 @@
 | [goldfire/howler.js](https://github.com/goldfire/howler.js)<br><img src="https://s3.amazonaws.com/howler.js/howler-logo.png" alt="goldfire/howler.js" width="160"><br><sub>圖片出處：專案 [goldfire/howler.js](https://github.com/goldfire/howler.js)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 25,443</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/goldfire/howler.js))</sub> | 網頁遊戲用 JavaScript 音訊函式庫，支援音效片段集、空間音訊與跨瀏覽器播放。 |
 | [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/Tonejs/Tone.js)<br><sub>GitHub ★ 14,897</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/Tonejs/Tone.js))</sub> | 互動音樂用 Web Audio 框架，可在瀏覽器中使用合成器、音效與排程。 |
 | [mackron/miniaudio](https://github.com/mackron/miniaudio)<br><img src="https://miniaud.io/img/miniaudio_wide.png" alt="mackron/miniaudio" width="160"><br><sub>圖片出處：專案 [mackron/miniaudio](https://github.com/mackron/miniaudio)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 7,615</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([Unlicense or MIT-0 (your choice)](https://github.com/mackron/miniaudio))</sub> | 單檔 C 音訊播放與擷取函式庫，具混音及效果處理，容易嵌入引擎。 |
-| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br><img src="https://surge-synthesizer.github.io/images/hero_dark.png" alt="surge-synthesizer/surge" width="160"><br><sub>圖片出處：專案 [surge-synthesizer/surge](https://surge-synthesizer.github.io/)</sub><br><sub>GitHub ★ 4,116</sub> | 可商用；散布受授權涵蓋的程式碼時須依規定開放原始碼<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | Surge XT 開放原始碼合成器，功能強大，可設計遊戲音樂與音效。 |
+| [surge-synthesizer/surge](https://github.com/surge-synthesizer/surge)<br><img src="https://surge-synth-team.org/_astro/hero_dark.2Wkht2LJ_26qkeH.webp" alt="surge-synthesizer/surge" width="160"><br><sub>圖片出處：專案 [surge-synthesizer/surge](https://surge-synth-team.org/surge-xt/)</sub><br><sub>GitHub ★ 4,116</sub> | 可商用；散布受授權涵蓋的程式碼時須依規定開放原始碼<br><sub>([GPL-3.0](https://github.com/surge-synthesizer/surge))</sub> | Surge XT 開放原始碼合成器，功能強大，可設計遊戲音樂與音效。 |
 | [tildearrow/furnace](https://github.com/tildearrow/furnace)<br><img src="https://raw.githubusercontent.com/tildearrow/furnace/master/papers/screenshot3.png" alt="tildearrow/furnace" width="160"><br><sub>圖片出處：專案 [tildearrow/furnace](https://github.com/tildearrow/furnace)</sub><br><sub>GitHub ★ 3,912</sub> | 可商用；散布受授權涵蓋的程式碼時須依規定開放原始碼<br><sub>([GPL-2.0-or-later](https://github.com/tildearrow/furnace))</sub> | 支援多系統的晶片音樂編曲工具，模擬數十種經典音效晶片以製作復古音樂。 |
 | [ValveSoftware/steam-audio](https://github.com/ValveSoftware/steam-audio)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/ValveSoftware/steam-audio)<br><sub>GitHub ★ 3,006</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([Apache-2.0](https://github.com/ValveSoftware/steam-audio))</sub> | 空間音訊 SDK，支援 HRTF、遮蔽與物理混響，提供 Unity、Unreal 及 FMOD 外掛。 |
 | [kcat/openal-soft](https://github.com/kcat/openal-soft)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/kcat/openal-soft)<br><sub>GitHub ★ 2,775</sub> | 可商用；散布時須依規定提供函式庫修改內容與原始碼<br><sub>([LGPL-2.0-or-later](https://github.com/kcat/openal-soft))</sub> | OpenAL 3D 音訊 API 的軟體實作，支援 HRTF 與環繞音效輸出。 |
@@ -303,6 +313,16 @@
 | [Pixeloid](https://ggbot.itch.io/pixeloid-font)<br><img src="https://img.itch.zone/aW1nLzIzNTc4MjM5LnBuZw==/original/CWrjzy.png" alt="Pixeloid" width="160"><br><sub>圖片出處：專案 [Pixeloid](https://ggbot.itch.io/pixeloid-font)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用及嵌入；保留字型授權，不可單獨販售字型<br><sub>([OFL-1.1](https://ggbot.itch.io/pixeloid-font))</sub> | Pixeloid 像素字型家族，提供無襯線、等寬與粗體樣式。 |
 | [The League of Moveable Type](https://www.theleagueofmoveabletype.com/)<br><img src="https://www.theleagueofmoveabletype.com/opengraph-image?352406f8afac03ca" alt="The League of Moveable Type" width="160"><br><sub>圖片出處：專案 [The League of Moveable Type](https://www.theleagueofmoveabletype.com/)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用及嵌入；保留字型授權，不可單獨販售字型<br><sub>([OFL-1.1](https://www.theleagueofmoveabletype.com/))</sub> | 開放原始碼展示字型製作團隊，全部字型採 SIL Open Font License。 |
 
+<details>
+<summary>展開其餘 1 項</summary>
+
+| 專案／預覽 | 授權與使用方式 | 適合用途 |
+| --- | --- | --- |
+| [GrafxKid at01 Pixel Font](https://grafxkid.itch.io/at01)<br><img src="https://img.itch.zone/aW1nLzM5MTIyOTEucG5n/original/Jo6%2BYC.png" alt="GrafxKid at01 Pixel Font" width="160"><br><sub>圖片出處：專案 [GrafxKid at01 Pixel Font](https://grafxkid.itch.io/at01)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://grafxkid.itch.io/at01))</sub> | 公有領域像素 TTF（at01），含完整拉丁字元；粗體／描邊取決於宿主程式。頁面寫明 CC0 1.0；itch Asset license 為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
+
+</details>
+
+
 ## 視覺特效、粒子與著色器
 
 
@@ -325,7 +345,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>圖片出處：專案 [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 311</sub> | 所列內容／權重僅限非商用，須署名；改作須沿用相同授權<br><sub>([MIT (code) / CC-BY-NC-SA-4.0 (art)](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | 開放原始碼的 Godot 4 風格化天空著色器，含太陽、月亮、雲層與星星。 |
 
 <details>
-<summary>展開其餘 8 項</summary>
+<summary>展開其餘 9 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
@@ -337,6 +357,7 @@
 | [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)<br><img src="https://opengameart.org/sites/default/files/i1kMVZ.png" alt="2D Explosion Animations" width="160"><br><sub>圖片出處：專案 [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://opengameart.org/content/2d-explosion-animations-frame-by-frame))</sub> | Sinestesia 的逐幀 2D 爆炸圖集：4 組動畫，512px 幀，含透明通道的 PNG 圖集。 |
 | [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)<br><img src="https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png" alt="PVFX Foundry" width="160"><br><sub>圖片出處：專案 [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://nerijs.itch.io/pvfx-foundry))</sub> | 353 套免費像素風特效，附 JSON 中繼資料及 Godot／Unity 匯入器（v1.3）。圖集與中繼資料為 CC0 1.0，可用於商業與非商業遊戲，免署名。 |
 | [Kenney Light Masks](https://kenney.nl/assets/light-masks)<br><img src="https://kenney.nl/media/pages/assets/light-masks/718ab296a1-1775631590/preview.png" alt="Kenney Light Masks" width="160"><br><sub>圖片出處：專案 [Kenney Light Masks](https://kenney.nl/assets/light-masks)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/light-masks))</sub> | 150 張 2D 燈光與 cookie 遮罩，適合著色器與視覺特效，2026-04-08 發布。 |
+| [Foozle Pixel Magic Effects](https://foozlecc.itch.io/pixel-magic-effects)<br><img src="https://img.itch.zone/aW1nLzk3NTcyNDcucG5n/original/hFFbSn.png" alt="Foozle Pixel Magic Effects" width="160"><br><sub>圖片出處：專案 [Foozle Pixel Magic Effects](https://foozlecc.itch.io/pixel-magic-effects)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://foozlecc.itch.io/pixel-magic-effects))</sub> | 10 組 32×32 像素法術動畫及圖示：火、水、土、風，外加傳送門與爆炸。頁面寫明 Creative Commons Zero, CC0；itch Asset license 為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
 
 </details>
 
@@ -357,10 +378,20 @@
 | [PhysaliaStudio/Flexi](https://github.com/PhysaliaStudio/Flexi)<br><img src="https://raw.githubusercontent.com/wiki/PhysaliaStudio/Flexi/images/flexi-scope.png" alt="PhysaliaStudio/Flexi" width="160"><br><sub>圖片出處：專案 [PhysaliaStudio/Flexi](https://github.com/PhysaliaStudio/Flexi)</sub><br><sub>GitHub ★ 245</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/PhysaliaStudio/Flexi))</sub> | Unity 遊戲技能框架，附技能與效果用的節點圖編輯器。 |
 | [Relintai/entity_spell_system](https://github.com/Relintai/entity_spell_system)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/Relintai/entity_spell_system)<br><sub>收錄於 [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot)</sub><br><sub>GitHub ★ 202</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/Relintai/entity_spell_system))</sub> | C++ Godot 模組，提供複雜 RPG 的實體、法術、光環與數值系統，可選擇支援多人。 |
 | [panthavma/castagne](https://github.com/panthavma/castagne)<br><img src="https://castagneengine.com/games/kronian-titans/clip.gif" alt="panthavma/castagne" width="160"><br><sub>圖片出處：專案 [panthavma/castagne](https://castagneengine.com/)</sub><br><sub>GitHub ★ 156</sub> | 可商用；散布時須提供受授權涵蓋檔案的修改原始碼<br><sub>([MPL-2.0](https://github.com/panthavma/castagne))</sub> | Godot 格鬥遊戲引擎與工具組，附角色腳本系統及影格資料工具。 |
+| [DarkRewar/SurvivorsStarterKit](https://github.com/DarkRewar/SurvivorsStarterKit)<br><img src="https://raw.githubusercontent.com/DarkRewar/SurvivorsStarterKit/main/.img/enemies.png" alt="DarkRewar/SurvivorsStarterKit" width="160"><br><sub>圖片出處：專案 [DarkRewar/SurvivorsStarterKit](https://github.com/DarkRewar/SurvivorsStarterKit)</sub><br><sub>GitHub ★ 114</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/DarkRewar/SurvivorsStarterKit))</sub> | Godot 4 C# 倖存者-like 套件：玩家屬性、四種示例法術、敵人／Boss 生成、升級與精簡 HUD。附帶的 KayKit 模型仍按其自身 CC0 條款使用。GitHub API 授權為 MIT。 |
 | [Leafwing-Studios/leafwing_abilities](https://github.com/Leafwing-Studios/leafwing_abilities)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/Leafwing-Studios/leafwing_abilities)<br><sub>GitHub ★ 86</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT OR Apache-2.0](https://github.com/Leafwing-Studios/leafwing_abilities))</sub> | Bevy 技能管理工具，將冷卻時間、充能次數及資源池與輸入動作連結。 |
 | [OctoD/godot-gameplay-abilities](https://github.com/OctoD/godot-gameplay-abilities)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/OctoD/godot-gameplay-abilities)<br><sub>GitHub ★ 79</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/OctoD/godot-gameplay-abilities))</sub> | Godot 遊戲技能系統，支援技能、屬性、效果與冷卻時間。 |
 | [homemech/unity-pattern-combo](https://github.com/homemech/unity-pattern-combo)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/homemech/unity-pattern-combo)<br><sub>GitHub ★ 68</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/homemech/unity-pattern-combo))</sub> | 以命令模式實作動作／格鬥遊戲連段系統的 Unity 範例。 |
+
+<details>
+<summary>展開其餘 1 項</summary>
+
+| 專案／預覽 | 授權與使用方式 | 適合用途 |
+| --- | --- | --- |
 | [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)<br><img src="https://raw.githubusercontent.com/jammyfu/open-game-skills/main/docs/showcase/punchbox-fighter-finisher-flame.gif" alt="jammyfu/open-game-skills" width="160"><br><sub>圖片出處：專案 [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)</sub><br><sub>GitHub ★ 13</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/jammyfu/open-game-skills))</sub> | 供程式設計代理製作遊戲的技能集，涵蓋操作手感、戰鬥、攝影機與引擎介接，附可執行範例。 |
+
+</details>
+
 
 ## 動畫與動作擷取
 
@@ -384,7 +415,7 @@
 | [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)<br><img src="https://dragonbones.github.io/demo/demos.jpg" alt="DragonBones/DragonBonesJS" width="160"><br><sub>圖片出處：專案 [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)</sub><br><sub>GitHub ★ 862</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/DragonBones/DragonBonesJS))</sub> | DragonBones 2D 骨骼動畫的 JavaScript 執行環境，支援 Pixi、Phaser、Egret 等。 |
 
 <details>
-<summary>展開其餘 15 項</summary>
+<summary>展開其餘 17 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
@@ -403,6 +434,8 @@
 | [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-survivors/de34934a09-1674931680/preview.png" alt="Kenney Animated Characters Survivors" width="160"><br><sub>圖片出處：專案 [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-survivors))</sub> | 8 個帶動畫的低多邊形倖存者與喪屍角色，適合 3D 原型，2019-11-05 發布。 |
 | [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)<br><img src="https://kenney.nl/media/pages/assets/cube-pets/c97e02d815-1774520248/preview.png" alt="Kenney Cube Pets" width="160"><br><sub>圖片出處：專案 [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/cube-pets))</sub> | 24 個帶動畫的方塊風寵物（狗、貓等）；2026-03-13 發布，2.0 更新於 2026-03-26。 |
 | [Quaternius Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html)<br><img src="https://quaternius.com/assets/images/fullres/universalanimationlibrary2.jpg" alt="Quaternius Universal Animation Library 2" width="160"><br><sub>圖片出處：專案 [Quaternius Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/universalanimationlibrary2.html))</sub> | 130+ 段額外人形動畫（近戰連擊、跑酷、農作、釣魚、殭屍步態），可用於 Unity、Unreal 與 Godot；免費子集為 CC0，完整集需付費。 |
+| [Kenney Animated Characters Retro](https://kenney.nl/assets/animated-characters-retro)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-retro/496fa923c2-1797425574/sample.png" alt="Kenney Animated Characters Retro" width="160"><br><sub>圖片出處：專案 [Kenney Animated Characters Retro](https://kenney.nl/assets/animated-characters-retro)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-retro))</sub> | 10 個復古 3D 人形基底，含 Small／Medium／Large／Feminine 體型以及行走與待機動畫。包頁標明 CC0 License；1.2 版更新於 2026-12-16。有別於 Animated Characters Protagonists 與 Survivors。 |
+| [GrafxKid Sprite Pack 1](https://grafxkid.itch.io/sprite-pack-1)<br><img src="https://img.itch.zone/aW1nLzM3OTA1NTAucG5n/original/PvOd9k.png" alt="GrafxKid Sprite Pack 1" width="160"><br><sub>圖片出處：專案 [GrafxKid Sprite Pack 1](https://grafxkid.itch.io/sprite-pack-1)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://grafxkid.itch.io/sprite-pack-1))</sub> | 13 個帶動畫的橫版角色（英雄、公主、機器人、敵人與史萊姆一家）。itch Asset license 為 Creative Commons Zero v1.0 Universal；署名可選。未使用生成式 AI。 |
 
 </details>
 
@@ -455,6 +488,7 @@
 | [BehaviorTree/BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP)<br><img src="https://raw.githubusercontent.com/BehaviorTree/BehaviorTree.CPP/master/docs/groot-screenshot.png" alt="BehaviorTree/BehaviorTree.CPP" width="160"><br><sub>圖片出處：專案 [BehaviorTree/BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP)</sub><br><sub>GitHub ★ 4,294</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/BehaviorTree/BehaviorTree.CPP))</sub> | C++ 行為樹函式庫，使用 XML 定義樹狀結構，並提供 Groot 視覺化編輯器。 |
 | [bitbrain/beehave](https://github.com/bitbrain/beehave)<br><img src="https://raw.githubusercontent.com/bitbrain/beehave/godot-4.x/docs/assets/example.png" alt="bitbrain/beehave" width="160"><br><sub>圖片出處：專案 [bitbrain/beehave](https://github.com/bitbrain/beehave)</sub><br><sub>GitHub ★ 3,326</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/bitbrain/beehave))</sub> | Godot 行為樹擴充套件，附 NPC 邏輯除錯檢視。 |
 | [limbonaut/limboai](https://github.com/limbonaut/limboai)<br><img src="https://raw.githubusercontent.com/limbonaut/limboai/master/doc/images/behavior-tree-editor-debugger.png" alt="limbonaut/limboai" width="160"><br><sub>圖片出處：專案 [limbonaut/limboai](https://github.com/limbonaut/limboai)</sub><br><sub>GitHub ★ 3,119</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/limbonaut/limboai))</sub> | Godot 4 行為樹與狀態機工具，附視覺化編輯器及除錯工具。 |
+| [GDQuest/godot-steering-ai-framework](https://github.com/GDQuest/godot-steering-ai-framework)<br><img src="https://raw.githubusercontent.com/GDQuest/godot-steering-ai-framework/master/assets/banner.svg" alt="GDQuest/godot-steering-ai-framework" width="160"><br><sub>圖片出處：專案 [GDQuest/godot-steering-ai-framework](https://github.com/GDQuest/godot-steering-ai-framework)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 1,603</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/GDQuest/godot-steering-ai-framework))</sub> | Godot 2D／3D 轉向行為函式庫：靠近、逃離、追擊、沿路徑、群體分離與混合智能體。GitHub API 授權為 MIT。 |
 | [Mugen87/yuka](https://github.com/Mugen87/yuka)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/Mugen87/yuka)<br><sub>GitHub ★ 1,466</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/Mugen87/yuka))</sub> | JavaScript 遊戲 AI 函式庫，包含轉向、狀態機、目標、導航網格與感知。 |
 | [donmccurdy/three-pathfinding](https://github.com/donmccurdy/three-pathfinding)<br><img src="https://user-images.githubusercontent.com/1848368/34424850-d79e5a24-ebf4-11e7-87c4-afc75cdc41bd.png" alt="donmccurdy/three-pathfinding" width="160"><br><sub>圖片出處：專案 [donmccurdy/three-pathfinding](https://github.com/donmccurdy/three-pathfinding)</sub><br><sub>GitHub ★ 1,378</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/donmccurdy/three-pathfinding))</sub> | three.js 場景用導航網格路徑搜尋工具。 |
 | [libgdx/gdx-ai](https://github.com/libgdx/gdx-ai)<br><img src="https://cloud.githubusercontent.com/assets/2366334/4677025/64ae592a-55e2-11e4-8a31-31c2941ff995.png" alt="libgdx/gdx-ai" width="160"><br><sub>圖片出處：專案 [libgdx/gdx-ai](https://github.com/libgdx/gdx-ai)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 1,305</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([Apache-2.0](https://github.com/libgdx/gdx-ai))</sub> | libGDX 遊戲 AI 框架，支援轉向行為、狀態機、行為樹、路徑搜尋與訊息傳遞。 |
@@ -520,7 +554,7 @@
 | [FyroxEngine/Fyrox](https://github.com/FyroxEngine/Fyrox)<br><img src="https://raw.githubusercontent.com/FyroxEngine/Fyrox/master/pics/logo.png" alt="FyroxEngine/Fyrox" width="160"><br><sub>圖片出處：專案 [FyroxEngine/Fyrox](https://github.com/FyroxEngine/Fyrox)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 9,671</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/FyroxEngine/Fyrox))</sub> | Rust 編寫的 3D／2D 遊戲引擎，附場景編輯器。 |
 
 <details>
-<summary>展開其餘 14 項</summary>
+<summary>展開其餘 16 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
@@ -538,6 +572,8 @@
 | [liballeg/allegro5](https://github.com/liballeg/allegro5)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/liballeg/allegro5)<br><sub>GitHub ★ 2,133</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([Zlib](https://github.com/liballeg/allegro5))</sub> | 長期發展的跨平台 C 函式庫，適合 2D 遊戲與多媒體。 |
 | [kaplayjs/kaplay](https://github.com/kaplayjs/kaplay)<br><img src="https://raw.githubusercontent.com/kaplayjs/kaplay/master/kaplay.webp" alt="kaplayjs/kaplay" width="160"><br><sub>圖片出處：專案 [kaplayjs/kaplay](https://github.com/kaplayjs/kaplay)</sub><br><sub>專案識別圖，非素材效果預覽</sub><br><sub>GitHub ★ 1,827</sub> | 可商用、可修改；保留必要的著作權與授權聲明<br><sub>([MIT](https://github.com/kaplayjs/kaplay))</sub> | 適合新手的 JavaScript 遊戲函式庫，是 Kaboom.js 的後繼專案。 |
 | [pygame-community/pygame-ce](https://github.com/pygame-community/pygame-ce)<br>[尚未找到可用原始預覽圖 · 查看專案](https://github.com/pygame-community/pygame-ce)<br><sub>GitHub ★ 1,720</sub> | 可商用；散布時須依規定提供函式庫修改內容與原始碼<br><sub>([LGPL-2.1-or-later](https://github.com/pygame-community/pygame-ce#license))</sub> | pygame 社群版：基於 SDL 的 Python 函式庫，用於 2D 遊戲與多媒體。 |
+| [KenneyNL/Starter-Kit-3D-Platformer](https://github.com/KenneyNL/Starter-Kit-3D-Platformer)<br><img src="https://raw.githubusercontent.com/KenneyNL/Starter-Kit-3D-Platformer/main/screenshots/screenshot.png" alt="KenneyNL/Starter-Kit-3D-Platformer" width="160"><br><sub>圖片出處：專案 [KenneyNL/Starter-Kit-3D-Platformer](https://github.com/KenneyNL/Starter-Kit-3D-Platformer)</sub><br><sub>GitHub ★ 1,295</sub> | 素材可商用、免署名；程式碼須保留 MIT 聲明<br><sub>([CC0-1.0 (assets) / MIT (code)](https://github.com/KenneyNL/Starter-Kit-3D-Platformer))</sub> | Godot 4.6 三維平台範本：二段跳、金幣、下落平台、相機環繞與手把。GitHub API 授權為 MIT；附帶精靈、模型與音效為 CC0。 |
+| [KenneyNL/Starter-Kit-FPS](https://github.com/KenneyNL/Starter-Kit-FPS)<br><img src="https://raw.githubusercontent.com/KenneyNL/Starter-Kit-FPS/main/screenshots/screenshot.png" alt="KenneyNL/Starter-Kit-FPS" width="160"><br><sub>圖片出處：專案 [KenneyNL/Starter-Kit-FPS](https://github.com/KenneyNL/Starter-Kit-FPS)</sub><br><sub>GitHub ★ 1,034</sub> | 素材可商用、免署名；程式碼須保留 MIT 聲明<br><sub>([CC0-1.0 (assets) / MIT (code)](https://github.com/KenneyNL/Starter-Kit-FPS))</sub> | Godot 4.6 第一人稱射擊範本：移動、切槍、敵人，以及 CC0 精靈與模型。GitHub API 授權為 MIT。 |
 
 </details>
 

@@ -1,5 +1,12 @@
 # CHANGELOG.md
 
+## 2026-12-19（日更目录采集）
+
+- 新增 18 条已核验素材，清单共 430 条、仍为 15 类五语表格。
+- 修正 Surge XT 官方预览死链（github.io `hero_dark.png` 404 → surge-synth-team.org 现行 WebP）。
+- Kenney 跳跃／射击／复古动画角色、Foozle 舰队与图块／法术、GrafxKid 迷你像素与 at01 字体、VEXED 线稿／暗夜、Kenney Godot 起步模板、GDQuest 转向 AI、DarkRewar 幸存者-like 套件均热链官方预览。
+- 不改、不关、不合已开 PR #14–#22。
+
 ## 2026-12-07（合入 current main，使 PR #11 可合并）
 
 - 将 main `ff0e918`（353 条，已合 PR #12 / #13）合并进 `cursor/catalog-expansion-9e11`，解决冲突后保持单一既有 PR。

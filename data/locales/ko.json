@@ -467,7 +467,25 @@
     "kenney-music-jingles": "클리어·게임 오버·승리·타이틀용 짧은 Kenney 징글.",
     "kenney-voiceover-fighter": "라운드 시작·KO·콤보 콜용 Kenney 격투 아나운서 보이스.",
     "chiptone": "SFBGames의 HTML5/데스크톱 8비트 효과음 생성기. 만든 소리는 CC0이며 상업 게임을 포함한 어떤 용도로도 쓸 수 있습니다.",
-    "quaternius-ual-2": "근접 콤보·파쿠르·농사·낚시·좀비 보행 등 추가 휴머노이드 클립 130개 이상. Unity/Unreal/Godot용. 무료 일부는 CC0, 전체 세트는 유료입니다."
+    "quaternius-ual-2": "근접 콤보·파쿠르·농사·낚시·좀비 보행 등 추가 휴머노이드 클립 130개 이상. Unity/Unreal/Godot용. 무료 일부는 CC0, 전체 세트는 유료입니다.",
+    "kenney-jumper-pack": "토끼·스프링·구름·코인·함정 등 2D 점프/플랫폼 스프라이트 110장. 팩 페이지에 CC0 License로 적혀 있습니다. Kenney Pixel Platformer 및 New Platformer Pack과는 별개입니다.",
+    "kenney-shooting-gallery": "오리 표적·커튼·수면·HUD·장난감 총 등 2D 사격장 스프라이트 110장. 팩 페이지에 CC0 License로 적혀 있습니다.",
+    "foozle-void-fleet-pack-2": "Nairan 픽셀 함선 8척. 엔진·실드·무기·파괴 애니메이션과 탄체 4종 포함. Aseprite 소스 동봉. 페이지에 Creative Commons Zero, CC0. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. Void Fleet Pack 1과는 별개입니다.",
+    "foozle-void-fleet-pack-3": "Nautolan 픽셀 함선 8척. 엔진·실드·무기·파괴 애니메이션과 탄체 5종 포함. Aseprite 소스 동봉. 페이지에 Creative Commons Zero, CC0. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. Void Fleet Pack 1·2와는 별개입니다.",
+    "foozle-cave-and-desert-tileset": "32×32 동굴·사막 플랫폼 타일. 장식·움직이는 함정·배경 포함. Aseprite 소스 동봉. 페이지에 Creative Commons Zero, CC0. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "foozle-green-valley-tileset": "프로토타입과 게임잼용 깔끔한 16×16 잔디 플랫폼 타일셋. 발판과 장식 포함. 페이지에 Creative Commons Zero, CC0. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "grafxkid-mini-pixel-pack-1": "Capp·Tanker·Binny·Ant 미니 로봇 스프라이트. 아케이드/플랫폼용. itch Asset license는 Creative Commons Zero v1.0 Universal. 크레딧은 선택. 생성형 AI 미사용. Mini Pixel Pack 2와는 별개입니다.",
+    "grafxkid-mini-pixel-pack-3": "플레이어 함선·적 3종·탄체·픽업·HUD·루프 우주 배경이 든 미니 슈팅 키트. itch Asset license는 Creative Commons Zero v1.0 Universal. 크레딧은 선택. 생성형 AI 미사용. Mini Pixel Pack 1·2와는 별개입니다.",
+    "v3x3d-retro-lines": "무료 16×16 네온 선화 플랫폼 타일. 애니메이션 플레이어와 적 포함. itch Asset license는 Creative Commons Zero v1.0 Universal. 이 항목은 무료 zip만 수록하며 Premium은 유료입니다. 생성형 AI 미사용.",
+    "v3x3d-deep-night": "8×8 다크 판타지 플랫폼 팩. 타일 400개 이상, 애니메이션 플레이어와 적 포함. itch Asset license는 Creative Commons Zero v1.0 Universal. 상업 이용 가능. 생성형 AI 미사용.",
+    "grafxkid-at01-font": "퍼블릭 도메인 픽셀 TTF(at01). 라틴 문자 전체. 굵게/외곽선은 호스트 앱에 따름. 페이지에 CC0 1.0. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "foozle-pixel-magic-effects": "불·물·땅·바람과 포탈·폭발이 든 32×32 픽셀 주문 애니메이션 10종과 아이콘. 페이지에 Creative Commons Zero, CC0. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "darkrewar-survivors-kit": "Godot 4 C# 서바이버라이크 키트. 플레이어 스탯, 주문 4종, 적/보스 스폰, 강화, 얇은 HUD. 동봉 KayKit 모델은 각 CC0 조건 그대로입니다. GitHub API 라이선스는 MIT.",
+    "kenney-animated-characters-retro": "Small/Medium/Large/Feminine 체형의 레트로 3D 휴머노이드 베이스 10개. 걷기·대기 클립 포함. 팩 페이지에 CC0 License. 1.2는 2026-12-16 업데이트. Animated Characters Protagonists 및 Survivors와는 별개입니다.",
+    "grafxkid-sprite-pack-1": "히어로·공주·로봇·적·슬라임 가족 등 사이드스크롤 애니메이션 캐릭터 13개. itch Asset license는 Creative Commons Zero v1.0 Universal. 크레딧은 선택. 생성형 AI 미사용.",
+    "gdquest-steering-ai": "Godot 2D/3D 스티어링 행동 라이브러리. 추적·도주·추격·경로 따라가기·군집 분리·혼합 에이전트. GitHub API 라이선스는 MIT.",
+    "kenney-starter-3d-platformer": "Godot 4.6 3D 플랫폼 템플릿. 더블 점프·코인·낙하 발판·카메라 궤도·게임패드. GitHub API 라이선스는 MIT. 동봉 스프라이트·모델·효과음은 CC0.",
+    "kenney-starter-fps": "Godot 4.6 1인칭 슈터 템플릿. 이동·무기 전환·적, CC0 스프라이트와 모델 포함. GitHub API 라이선스는 MIT."
   },
   "license_summaries": {
     "CC0-1.0": "상업적 이용·수정 가능, 출처 표기 불필요",
@@ -536,5 +554,5 @@
     "pixabay-sfx": "자동 검사에 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다.",
     "blender": "자동 검사에 공식 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다."
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "9e17d12bac0a5fdfce2c449096b81a34b92894da50cc78137aa984800c89a628"
 }

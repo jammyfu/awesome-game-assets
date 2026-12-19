@@ -467,7 +467,25 @@
     "kenney-music-jingles": "クリア、ゲームオーバー、勝利、タイトル用の短い Kenney ジングル。",
     "kenney-voiceover-fighter": "ラウンド開始、KO、コンボコール向けの Kenney 格闘アナウンス音声。",
     "chiptone": "SFBGames の HTML5／デスクトップ 8-bit 効果音ジェネレーター。作成した音は CC0 で、商用ゲームを含む任意用途に利用可。",
-    "quaternius-ual-2": "近接コンボ、パルクール、農作業、釣り、ゾンビ歩行など追加ヒューマノイドクリップ 130 以上。Unity／Unreal／Godot 向け。無料分は CC0、全セットは有料。"
+    "quaternius-ual-2": "近接コンボ、パルクール、農作業、釣り、ゾンビ歩行など追加ヒューマノイドクリップ 130 以上。Unity／Unreal／Godot 向け。無料分は CC0、全セットは有料。",
+    "kenney-jumper-pack": "ウサギ、バネ、雲、コイン、ギミックなど 2D ジャンパー／プラットフォーマー用スプライト 110 点。パックページに CC0 License と明記。Kenney Pixel Platformer および New Platformer Pack とは別。",
+    "kenney-shooting-gallery": "的のアヒル、カーテン、水面、HUD、玩具の銃など 2D 射的ゲーム用スプライト 110 点。パックページに CC0 License と明記。",
+    "foozle-void-fleet-pack-2": "Nairan ピクセル艦 8 隻。エンジン、シールド、武装、破壊アニメと弾 4 種付き。Aseprite ソース同梱。ページは Creative Commons Zero, CC0。itch Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。Void Fleet Pack 1 とは別。",
+    "foozle-void-fleet-pack-3": "Nautolan ピクセル艦 8 隻。エンジン、シールド、武装、破壊アニメと弾 5 種付き。Aseprite ソース同梱。ページは Creative Commons Zero, CC0。itch Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。Void Fleet Pack 1・2 とは別。",
+    "foozle-cave-and-desert-tileset": "32×32 の洞窟・砂漠プラットフォーマー用タイル。装飾、動く罠、背景付き。Aseprite ソース同梱。ページは Creative Commons Zero, CC0。itch Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。",
+    "foozle-green-valley-tileset": "試作やゲームジャム向けのすっきりした 16×16 草地プラットフォーマー用タイルセット。足場と装飾付き。ページは Creative Commons Zero, CC0。itch Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。",
+    "grafxkid-mini-pixel-pack-1": "Capp、Tanker、Binny、Ant の小さなロボットスプライト。アーケード／プラットフォーマー向け。itch Asset license は Creative Commons Zero v1.0 Universal。クレジット任意。生成 AI 不使用。Mini Pixel Pack 2 とは別。",
+    "grafxkid-mini-pixel-pack-3": "自機、敵 3 種、弾、アイテム、HUD、ループする宇宙背景の小さなシューティングキット。itch Asset license は Creative Commons Zero v1.0 Universal。クレジット任意。生成 AI 不使用。Mini Pixel Pack 1・2 とは別。",
+    "v3x3d-retro-lines": "無料の 16×16 ネオン線画プラットフォーマー用タイル。アニメ付きプレイヤーと敵あり。itch Asset license は Creative Commons Zero v1.0 Universal。この行は無料 zip のみ。Premium は有料。生成 AI 不使用。",
+    "v3x3d-deep-night": "8×8 ダークファンタジー向けプラットフォーマーパック。タイル 400 点以上、アニメ付きプレイヤーと敵あり。itch Asset license は Creative Commons Zero v1.0 Universal。商用利用可。生成 AI 不使用。",
+    "grafxkid-at01-font": "パブリックドメインのピクセル TTF（at01）。ラテン一式。太字／アウトラインはホストアプリ次第。ページは CC0 1.0。itch Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。",
+    "foozle-pixel-magic-effects": "火、水、土、風にポータルと爆発を加えた 32×32 ピクセル呪文アニメ 10 種とアイコン。ページは Creative Commons Zero, CC0。itch Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。",
+    "darkrewar-survivors-kit": "Godot 4 C# のサバイバーライクキット。プレイヤーステータス、呪文 4 種、敵／ボス出現、強化、薄い HUD。同梱 KayKit モデルはそれぞれの CC0 条項のまま。GitHub API のライセンスは MIT。",
+    "kenney-animated-characters-retro": "Small／Medium／Large／Feminine 体型のレトロ 3D ヒューマノイド素体 10 体。歩行と待機クリップ付き。パックページに CC0 License と明記。1.2 は 2026-12-16 更新。Animated Characters Protagonists および Survivors とは別。",
+    "grafxkid-sprite-pack-1": "ヒーロー、姫、ロボット、敵、スライム一家など横スクロール用アニメキャラ 13 体。itch Asset license は Creative Commons Zero v1.0 Universal。クレジット任意。生成 AI 不使用。",
+    "gdquest-steering-ai": "Godot 向け 2D／3D ステアリング行動ライブラリ。接近、逃走、追跡、経路追従、群れの分離、合成エージェント。GitHub API のライセンスは MIT。",
+    "kenney-starter-3d-platformer": "Godot 4.6 の 3D プラットフォーマー雛形。二段ジャンプ、コイン、落下足場、カメラ周回、ゲームパッド。GitHub API のライセンスは MIT。同梱スプライト、モデル、効果音は CC0。",
+    "kenney-starter-fps": "Godot 4.6 の一人称シューター雛形。移動、武器切替、敵、CC0 スプライトとモデル。GitHub API のライセンスは MIT。"
   },
   "license_summaries": {
     "CC0-1.0": "商用利用・改変可。クレジット不要",
@@ -536,5 +554,5 @@
     "pixabay-sfx": "自動チェックではサイトが 403 を返します。ライセンスは手動で確認済み",
     "blender": "自動チェックでは公式サイトが 403 を返します。ライセンスは手動で確認済み"
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "9e17d12bac0a5fdfce2c449096b81a34b92894da50cc78137aa984800c89a628"
 }

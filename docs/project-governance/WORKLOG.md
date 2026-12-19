@@ -1,5 +1,16 @@
 # WORKLOG.md
 
+## 2026-12-19（日更目录采集）
+
+- 基线：main `d47cb91`（412 条，已合 PR #11）。新开 `cursor/daily-catalog-2026-12-19-05f1`。不改、不关、不合已开 PR #14–#22（含外部 PR #22 法式扑克牌组）。对本轮 18 条与 main 412 条及 #14–#22 已提 id/URL 去重，无重叠。
+- 既有行：`surge` 官方预览 `surge-synthesizer.github.io/images/hero_dark.png` 返回 HTTP 404，改为热链 `surge-synth-team.org` 现行 Surge XT 深色界面图（`hero_dark.2Wkht2LJ_26qkeH.webp`），出处 `https://surge-synth-team.org/surge-xt/`。其余主清单 URL 本轮未改。
+- 新增 18 条（核验日 2026-12-19）：Kenney Jumper Pack / Shooting Gallery / Animated Characters Retro；Foozle Void Fleet Pack 2（Nairan）/ Pack 3（Nautolan）/ Cave and Desert / Green Valley / Pixel Magic Effects；GrafxKid Mini Pixel Pack 1 / Pack 3 / Sprite Pack 1 / at01 字体；VEXED Retro Lines（仅免费 zip）/ Deep Night；KenneyNL Starter-Kit-3D-Platformer / Starter-Kit-FPS；GDQuest godot-steering-ai-framework；DarkRewar SurvivorsStarterKit。清单 **430** 条、仍 15 类。分类：models 117、fonts 16、vfx 24、abilities 16、animation 32、ai 14、engines 31，其余未变。
+- 许可证：Kenney 各包页可见 CC0 License。itch 条目 Asset license 均为 Creative Commons Zero v1.0 Universal（页面另有 CC0 正文）；Retro Lines 只写免费 zip，Premium 付费档不在本条。GitHub：Steering AI 与 SurvivorsStarterKit 的 API `license` 为 MIT；两个 Kenney 起步模板 API 为 MIT，附带精灵／模型／音效为 CC0，记 `CC0-1.0 (assets) / MIT (code)`。未把限制性许可证写成 CC0。文案避开 `pirat*` 与 Vampire Survivors 商标。
+- 配图：全部热链官方预览（kenney.nl/media、itch.zone、GitHub raw 截图／banner）。HTTP 200 且已看过像素内容；不复制进仓。展示不等于再分发授权。
+- 未收：Kenney Input Prompts / Flag Pack / Tiny Swords；Ansimuz church/swamp（itch 无 Asset license 字段）；m3x6（仅要求署名、无标准许可证）；chiptune-title-card（封面仅为喇叭图标）；TMHS og-card（封面含第三方枪模缩略图）；生成式 AI 包；PR #14–#22 已列 Kenney/LuizMelo/KayKit/Cole Foster/Ansimuz/Foozle Void 1/GrafxKid seasonal-cave-mini2-fx/v3x3d paper-pixels+bountiful-bits/Dialogic/godot-jolt/Réussite 扑克等。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 审阅并刷新 `source_sha256`。生成 README/catalog/`llms.txt`，不手改。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）883 URLs、**0 errors**、18 warnings（既有 pixabay/blender 403、若干 itch.zone/itch 页 403/429、GitHub 未识别许可证条目）。Surge 404 已消。未推 main、未合并。
+
 ## 2026-12-07（合入 current main，使 PR #11 可合并）
 
 - 基线：PR #11 头 `4841494`（相对旧 main `a103063` 的 320→379）与 current main `ff0e918`（353 条，已合 PR #12/#13）。按 maintainer 要求合并进既有分支 `cursor/catalog-expansion-9e11`，不新开 PR。不改、不关、不转向 PR #10。
