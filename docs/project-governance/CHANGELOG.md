@@ -1,5 +1,11 @@
 # CHANGELOG.md
 
+## 2026-12-08（日更目录采集）
+
+- 新增 6 条已核验来源，清单共 418 条、仍为 15 类五语表格。
+- Kenney Road Block Kit、Benchmoth 免费像素角色、cs5475 爆炸/受击/魔法特效与枪械特效热链官方预览；Forge for Godot 热链官方编辑器截图；sajad Unity GAS 无内容预览，标为缺预览。
+- 不改、不关、不合 PR #10。
+
 ## 2026-12-07（合入 current main，使 PR #11 可合并）
 
 - 将 main `ff0e918`（353 条，已合 PR #12 / #13）合并进 `cursor/catalog-expansion-9e11`，解决冲突后保持单一既有 PR。

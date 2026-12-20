@@ -6,11 +6,11 @@
 
 Original illustration: starter sword equipped. Asset loot unlocked.
 
-**412 resources · 15 categories · 5 languages.** Compare original project previews, practical use conditions and source links for indie game development. Includes asset packs, tools and code examples; not every entry is a downloadable asset or free for commercial use.
+**418 resources · 15 categories · 5 languages.** Compare original project previews, practical use conditions and source links for indie game development. Includes asset packs, tools and code examples; not every entry is a downloadable asset or free for commercial use.
 
 ## Find assets for your next game
 
-[2D sprites, pixel art & 3D models (107)](#3d-models--2d-sprites) · [Game UI, icons & HUD (25)](#ui-icons--hud) · [PBR textures & materials (17)](#textures--materials) · [Sound effects & game audio (27)](#sound-effects--audio) · [VFX, particles & shaders (23)](#vfx-particles--shaders) · [Rigging, animation & motion capture (30)](#animation--motion-capture)
+[2D sprites, pixel art & 3D models (108)](#3d-models--2d-sprites) · [Game UI, icons & HUD (25)](#ui-icons--hud) · [PBR textures & materials (17)](#textures--materials) · [Sound effects & game audio (27)](#sound-effects--audio) · [VFX, particles & shaders (25)](#vfx-particles--shaders) · [Rigging, animation & motion capture (31)](#animation--motion-capture)
 
 > ⚠️ Repositories we found that look like piracy, cracks, paid-asset redistribution, star farming or malware are listed separately in [WARNING.md](WARNING.md) so you can avoid them. Do not use them.
 
@@ -18,18 +18,18 @@ Original illustration: starter sword equipped. Asset loot unlocked.
 
 **[Browse the asset tables](#3d-models--2d-sprites)** · [Contribute](CONTRIBUTING.md)
 
-First 15 resources per category; expand for the rest. GitHub repos sort by total stars (dated snapshots; most from 2026-11-12, later additions keep their own date through 2026-12-07); sites without comparable data follow. This is not recent growth. [Ordering notes](docs/discovery.md).
+First 15 resources per category; expand for the rest. GitHub repos sort by total stars (dated snapshots; most from 2026-11-12, later additions keep their own date through 2026-12-08); sites without comparable data follow. This is not recent growth. [Ordering notes](docs/discovery.md).
 
 On phones, swipe tables sideways to compare projects, licenses and uses.
 
-- [3D Models & 2D Sprites](#3d-models--2d-sprites) (107)
+- [3D Models & 2D Sprites](#3d-models--2d-sprites) (108)
 - [UI, Icons & HUD](#ui-icons--hud) (25)
 - [Textures & Materials](#textures--materials) (17)
 - [Sound Effects & Audio](#sound-effects--audio) (27)
 - [Fonts](#fonts) (15)
-- [VFX, Particles & Shaders](#vfx-particles--shaders) (23)
-- [Ability, Casting & Combat Demos](#ability-casting--combat-demos) (15)
-- [Animation & Motion Capture](#animation--motion-capture) (30)
+- [VFX, Particles & Shaders](#vfx-particles--shaders) (25)
+- [Ability, Casting & Combat Demos](#ability-casting--combat-demos) (17)
+- [Animation & Motion Capture](#animation--motion-capture) (31)
 - [Physics](#physics) (21)
 - [Game AI & Pathfinding](#game-ai--pathfinding) (13)
 - [Procedural Generation](#procedural-generation) (21)
@@ -43,7 +43,7 @@ On phones, swipe tables sideways to compare projects, licenses and uses.
 - Only sources whose license is stated clearly on the project or its official site. Per-asset licenses are marked as such; check each asset before use.
 - No pirated, cracked or star-farmed repositories (stars, forks and activity are checked), and no archived or unusable ones.
 - Automated checks report broken links and bot-blocked or timed-out sources; a warning is not proof that a source is reachable.
-- Licenses were checked on the catalog snapshot 2026-11-12; later additions through 2026-12-07. Older rows were not rechecked on the later date. GitHub repos use the API `license` field; websites use the official license page linked in each row.
+- Licenses were checked on the catalog snapshot 2026-11-12; later additions through 2026-12-08. Older rows were not rechecked on the later date. GitHub repos use the API `license` field; websites use the official license page linked in each row.
 - Preview images are linked from the original project and credited. Display here does not grant reuse rights: check the linked asset terms. The hero/category art is generated; missing original previews are labelled, never replaced with invented results.
 
 ## 3D Models & 2D Sprites
@@ -68,7 +68,7 @@ On phones, swipe tables sideways to compare projects, licenses and uses.
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>image: project [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16x16 pixel roguelike character sprites with gear and outfits. |
 
 <details>
-<summary>Show remaining 92 resources</summary>
+<summary>Show remaining 93 resources</summary>
 
 | Project / Preview | License | Good for |
 | --- | --- | --- |
@@ -164,6 +164,7 @@ On phones, swipe tables sideways to compare projects, licenses and uses.
 | [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)<br><img src="https://quaternius.com/assets/images/fullres/ultimatenature.jpg" alt="Quaternius Ultimate Nature Pack" width="160"><br><sub>image: project [Quaternius Ultimate Nature Pack](https://quaternius.com/packs/ultimatenature.html)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://quaternius.com/packs/ultimatenature.html))</sub> | Large low-poly nature set (trees, rocks, foliage) in FBX/OBJ/glTF; pack page still states CC0. |
 | [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)<br><img src="https://quaternius.com/assets/images/fullres/updatedmodulardungeon.jpg" alt="Quaternius Modular Dungeon Pack" width="160"><br><sub>image: project [Quaternius Modular Dungeon Pack](https://quaternius.com/packs/modulardungeon.html)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://quaternius.com/packs/modulardungeon.html))</sub> | Modular dungeon walls, floors and props for 3D crawlers; pack page still states CC0. |
 | [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)<br><img src="https://quaternius.com/assets/images/fullres/charactersfantasyraces.jpg" alt="Quaternius Characters: Fantasy Races" width="160"><br><sub>image: project [Quaternius Characters: Fantasy Races](https://quaternius.com/packs/charactersfantasyraces.html)</sub><br><sub>No comparable popularity data</sub> | Commercial use in games/products; no standalone asset resale<br><sub>([QAL v1.0 (commercial use in products; no standalone asset resale)](https://quaternius.com/license.html))</sub> | 12 rigged humanoid fantasy-race player models with colour variants, compatible with the Universal Animation Library. Released under QAL (commercial products OK, no standalone asset resale). |
+| [Kenney Road Block Kit](https://kenney.nl/assets/road-block-kit)<br><img src="https://kenney.nl/media/pages/assets/road-block-kit/e5c405674e-1796645455/sample.png" alt="Kenney Road Block Kit" width="160"><br><sub>image: project [Kenney Road Block Kit](https://kenney.nl/assets/road-block-kit)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://kenney.nl/assets/road-block-kit))</sub> | 310-asset 3D road-tile kit with variations. Released 2015-09-25, last update 2.0 on 2026-12-07. Previously listed as 3D Road Tiles. Distinct from Kenney City Kit (Roads). |
 
 </details>
 
@@ -325,7 +326,7 @@ On phones, swipe tables sideways to compare projects, licenses and uses.
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>image: project [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>Project identity, not an asset preview</sub><br><sub>GitHub ★ 311</sub> | Listed content/weights: non-commercial only; credit required; adaptations use same terms<br><sub>([MIT (code) / CC-BY-NC-SA-4.0 (art)](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | Open-source stylized sky shader for Godot 4 with sun, moon, clouds and stars. |
 
 <details>
-<summary>Show remaining 8 resources</summary>
+<summary>Show remaining 10 resources</summary>
 
 | Project / Preview | License | Good for |
 | --- | --- | --- |
@@ -337,6 +338,8 @@ On phones, swipe tables sideways to compare projects, licenses and uses.
 | [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)<br><img src="https://opengameart.org/sites/default/files/i1kMVZ.png" alt="2D Explosion Animations" width="160"><br><sub>image: project [2D Explosion Animations](https://opengameart.org/content/2d-explosion-animations-frame-by-frame)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://opengameart.org/content/2d-explosion-animations-frame-by-frame))</sub> | Sinestesia frame-by-frame 2D explosion sheets: 4 animations, 512px frames, PNG atlas with transparency. |
 | [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)<br><img src="https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png" alt="PVFX Foundry" width="160"><br><sub>image: project [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://nerijs.itch.io/pvfx-foundry))</sub> | 353 free pixel-art VFX with JSON metadata and Godot/Unity importers (v1.3). Sprite sheets and metadata are CC0 1.0 for commercial and non-commercial games; no attribution required. |
 | [Kenney Light Masks](https://kenney.nl/assets/light-masks)<br><img src="https://kenney.nl/media/pages/assets/light-masks/718ab296a1-1775631590/preview.png" alt="Kenney Light Masks" width="160"><br><sub>image: project [Kenney Light Masks](https://kenney.nl/assets/light-masks)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://kenney.nl/assets/light-masks))</sub> | 150 2D light and cookie masks for shaders and VFX, released 2026-04-08. |
+| [Free Pixel Effects: 30 Explosions, Hits & Magic](https://cs5475.itch.io/free-pixel-effects)<br><img src="https://img.itch.zone/aW1nLzMzMzYzNDI5LmdpZg==/original/gEsE3g.gif" alt="Free Pixel Effects: 30 Explosions, Hits & Magic" width="160"><br><sub>image: project [Free Pixel Effects: 30 Explosions, Hits & Magic](https://cs5475.itch.io/free-pixel-effects)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://cs5475.itch.io/free-pixel-effects))</sub> | 30 free pixel VFX (12 explosions, 10 hits, 8 magic bursts) as PNG sheets with JSON, Godot 4 SpriteFrames, Unity prefabs and RPG Maker animations. Page states CC0 for any use including commercial; credit welcome, not required. AI disclosure is code and text, not graphics. This row covers the free 30 only. |
+| [Free Pixel Gun Effects](https://cs5475.itch.io/free-pixel-gun-effects)<br><img src="https://img.itch.zone/aW1nLzMyNTk1Mjc5LmdpZg==/original/8vFAhE.gif" alt="Free Pixel Gun Effects" width="160"><br><sub>image: project [Free Pixel Gun Effects](https://cs5475.itch.io/free-pixel-gun-effects)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://cs5475.itch.io/free-pixel-gun-effects))</sub> | 8 free pixel gun effects (muzzle flashes, tracer, impact, dirt kick, laser, shell casing) in 3 colors and 3 sizes, plus JSON and Godot 4 scenes. Page states CC0 for any use including commercial. Pictures are drawn by code; AI helped with code and text, not image generation. This row covers the free pack only. |
 
 </details>
 
@@ -357,10 +360,21 @@ On phones, swipe tables sideways to compare projects, licenses and uses.
 | [PhysaliaStudio/Flexi](https://github.com/PhysaliaStudio/Flexi)<br><img src="https://raw.githubusercontent.com/wiki/PhysaliaStudio/Flexi/images/flexi-scope.png" alt="PhysaliaStudio/Flexi" width="160"><br><sub>image: project [PhysaliaStudio/Flexi](https://github.com/PhysaliaStudio/Flexi)</sub><br><sub>GitHub ★ 245</sub> | Commercial use and modification; keep required notices<br><sub>([MIT](https://github.com/PhysaliaStudio/Flexi))</sub> | Unity gameplay ability framework with a node-graph editor for skills and effects. |
 | [Relintai/entity_spell_system](https://github.com/Relintai/entity_spell_system)<br>[No usable original preview found · open project](https://github.com/Relintai/entity_spell_system)<br><sub>listed in [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot)</sub><br><sub>GitHub ★ 202</sub> | Commercial use and modification; keep required notices<br><sub>([MIT](https://github.com/Relintai/entity_spell_system))</sub> | C++ Godot module for entities, spells, auras and stats in complex (optionally multiplayer) RPGs. |
 | [panthavma/castagne](https://github.com/panthavma/castagne)<br><img src="https://castagneengine.com/games/kronian-titans/clip.gif" alt="panthavma/castagne" width="160"><br><sub>image: project [panthavma/castagne](https://castagneengine.com/)</sub><br><sub>GitHub ★ 156</sub> | Commercial use; distribute changes to covered files as source<br><sub>([MPL-2.0](https://github.com/panthavma/castagne))</sub> | Fighting game engine and toolkit for Godot with its own character scripting and frame-data tools. |
+| [gamesmiths-guild/forge-godot](https://github.com/gamesmiths-guild/forge-godot)<br><img src="https://raw.githubusercontent.com/gamesmiths-guild/forge-godot/main/docs/images/quick-start/editor-overview.png" alt="gamesmiths-guild/forge-godot" width="160"><br><sub>image: project [gamesmiths-guild/forge-godot](https://github.com/gamesmiths-guild/forge-godot)</sub><br><sub>GitHub ★ 98</sub> | Commercial use and modification; keep required notices<br><sub>([MIT](https://github.com/gamesmiths-guild/forge-godot))</sub> | Unreal GAS-like gameplay framework plugin for Godot 4.7+ .NET (C#): attributes, effects, abilities, gameplay tags, cues and visual Statescript graphs. MIT. Work in progress; API may change. |
 | [Leafwing-Studios/leafwing_abilities](https://github.com/Leafwing-Studios/leafwing_abilities)<br>[No usable original preview found · open project](https://github.com/Leafwing-Studios/leafwing_abilities)<br><sub>GitHub ★ 86</sub> | Commercial use and modification; keep required notices<br><sub>([MIT OR Apache-2.0](https://github.com/Leafwing-Studios/leafwing_abilities))</sub> | Ability management for Bevy: cooldowns, charges and resource pools tied to input actions. |
 | [OctoD/godot-gameplay-abilities](https://github.com/OctoD/godot-gameplay-abilities)<br>[No usable original preview found · open project](https://github.com/OctoD/godot-gameplay-abilities)<br><sub>GitHub ★ 79</sub> | Commercial use and modification; keep required notices<br><sub>([MIT](https://github.com/OctoD/godot-gameplay-abilities))</sub> | Gameplay ability system for Godot: abilities, attributes, effects and cooldowns. |
 | [homemech/unity-pattern-combo](https://github.com/homemech/unity-pattern-combo)<br>[No usable original preview found · open project](https://github.com/homemech/unity-pattern-combo)<br><sub>GitHub ★ 68</sub> | Commercial use and modification; keep required notices<br><sub>([MIT](https://github.com/homemech/unity-pattern-combo))</sub> | Unity example of an action/fighting-game combo system built with the command pattern. |
+
+<details>
+<summary>Show remaining 2 resources</summary>
+
+| Project / Preview | License | Good for |
+| --- | --- | --- |
+| [sajad0131/Unity-Gameplay-Ability-System](https://github.com/sajad0131/Unity-Gameplay-Ability-System)<br>[View at source](https://github.com/sajad0131/Unity-Gameplay-Ability-System)<br><sub>GitHub ★ 39</sub> | Commercial use and modification; keep required notices<br><sub>([MIT](https://github.com/sajad0131/Unity-Gameplay-Ability-System))</sub> | Unity gameplay ability system inspired by Unreal GAS: attributes, abilities with costs, cooldowns and targeting, duration effects, stacking and gameplay tags, with custom inspectors. MIT. |
 | [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)<br><img src="https://raw.githubusercontent.com/jammyfu/open-game-skills/main/docs/showcase/punchbox-fighter-finisher-flame.gif" alt="jammyfu/open-game-skills" width="160"><br><sub>image: project [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)</sub><br><sub>GitHub ★ 13</sub> | Commercial use and modification; keep required notices<br><sub>([MIT](https://github.com/jammyfu/open-game-skills))</sub> | Agent skills for building games with coding agents: game feel, combat, camera and engine adapters, with runnable examples. |
+
+</details>
+
 
 ## Animation & Motion Capture
 
@@ -384,7 +398,7 @@ On phones, swipe tables sideways to compare projects, licenses and uses.
 | [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)<br><img src="https://dragonbones.github.io/demo/demos.jpg" alt="DragonBones/DragonBonesJS" width="160"><br><sub>image: project [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)</sub><br><sub>GitHub ★ 862</sub> | Commercial use and modification; keep required notices<br><sub>([MIT](https://github.com/DragonBones/DragonBonesJS))</sub> | JavaScript runtimes for DragonBones 2D skeletal animation (Pixi, Phaser, Egret and more). |
 
 <details>
-<summary>Show remaining 15 resources</summary>
+<summary>Show remaining 16 resources</summary>
 
 | Project / Preview | License | Good for |
 | --- | --- | --- |
@@ -403,6 +417,7 @@ On phones, swipe tables sideways to compare projects, licenses and uses.
 | [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-survivors/de34934a09-1674931680/preview.png" alt="Kenney Animated Characters Survivors" width="160"><br><sub>image: project [Kenney Animated Characters Survivors](https://kenney.nl/assets/animated-characters-survivors)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-survivors))</sub> | 8 animated low-poly survivor and zombie characters for 3D prototypes, released 2019-11-05. |
 | [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)<br><img src="https://kenney.nl/media/pages/assets/cube-pets/c97e02d815-1774520248/preview.png" alt="Kenney Cube Pets" width="160"><br><sub>image: project [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://kenney.nl/assets/cube-pets))</sub> | 24 animated cube-style pets (dog, cat and others); released 2026-03-13, update 2.0 on 2026-03-26. |
 | [Quaternius Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html)<br><img src="https://quaternius.com/assets/images/fullres/universalanimationlibrary2.jpg" alt="Quaternius Universal Animation Library 2" width="160"><br><sub>image: project [Quaternius Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://quaternius.com/packs/universalanimationlibrary2.html))</sub> | 130+ extra humanoid clips (melee combos, parkour, farming, fishing, zombie locomotion) for Unity, Unreal and Godot; free subset is CC0, full set is paid. |
+| [Free Pixel Art Characters (CC0)](https://benchmoth.itch.io/free-pixel-art-characters-cc0)<br><img src="https://img.itch.zone/aW1nLzMzMjUxNTY1LnBuZw==/original/kPg6yj.png" alt="Free Pixel Art Characters (CC0)" width="160"><br><sub>image: project [Free Pixel Art Characters (CC0)](https://benchmoth.itch.io/free-pixel-art-characters-cc0)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://benchmoth.itch.io/free-pixel-art-characters-cc0))</sub> | 16 free pixel-art characters with Idle and Walk in 8 directions at 32 and 64 px, plus JSON and Godot 4 scenes. Sprites are renders of CC0 3D models by Quaternius, KayKit and Kenney; page states CC0 1.0 and no image-generating AI. This row covers the free pack only; Sprite Maker is paid. |
 
 </details>
 

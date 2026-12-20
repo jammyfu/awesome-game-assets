@@ -467,7 +467,13 @@
     "kenney-music-jingles": "クリア、ゲームオーバー、勝利、タイトル用の短い Kenney ジングル。",
     "kenney-voiceover-fighter": "ラウンド開始、KO、コンボコール向けの Kenney 格闘アナウンス音声。",
     "chiptone": "SFBGames の HTML5／デスクトップ 8-bit 効果音ジェネレーター。作成した音は CC0 で、商用ゲームを含む任意用途に利用可。",
-    "quaternius-ual-2": "近接コンボ、パルクール、農作業、釣り、ゾンビ歩行など追加ヒューマノイドクリップ 130 以上。Unity／Unreal／Godot 向け。無料分は CC0、全セットは有料。"
+    "quaternius-ual-2": "近接コンボ、パルクール、農作業、釣り、ゾンビ歩行など追加ヒューマノイドクリップ 130 以上。Unity／Unreal／Godot 向け。無料分は CC0、全セットは有料。",
+    "kenney-road-block-kit": "バリエーション付きの 3D 道路タイルキット 310 点。2015-09-25 公開、2.0 更新は 2026-12-07。旧称は 3D Road Tiles。Kenney City Kit (Roads) とは別パック。",
+    "benchmoth-free-pixel-characters": "無料のピクセルアートキャラクター 16 体。8 方向の Idle／Walk、32 と 64 ピクセル、JSON と Godot 4 シーン付き。スプライトは Quaternius、KayKit、Kenney の CC0 3D モデルをレンダリングしたもの。ページは CC0 1.0、画像生成 AI 未使用と明記。本項目は無料パックのみ。Sprite Maker は有料。",
+    "cs5475-free-pixel-effects": "無料のピクセル VFX 30 点（爆発 12、ヒット 10、魔法 8）。PNG シート、JSON、Godot 4 SpriteFrames、Unity プレハブ、RPG Maker アニメを収録。ページは商用を含むあらゆる用途で CC0、クレジットは任意と明記。AI 開示はコードとテキストで、グラフィックではない。本項目は無料の 30 点のみ。",
+    "cs5475-free-pixel-gun-effects": "無料のピクセル銃エフェクト 8 点（マズルフラッシュ、トレーサー、着弾、土煙、レーザー、薬莢）を 3 色・3 サイズで収録。JSON と Godot 4 シーン付き。ページは商用を含むあらゆる用途で CC0 と明記。絵はコードで描画。AI はコードとテキストの補助で、画像生成ではない。本項目は無料パックのみ。",
+    "forge-godot": "Godot 4.7+ .NET（C#）向けの Unreal GAS 風ゲームプレイフレームワーク。属性、効果、アビリティ、Gameplay Tag、キュー、視覚的な Statescript グラフを提供。MIT。開発中で API は変わる可能性あり。",
+    "sajad-unity-gas": "Unreal GAS に着想した Unity のゲームプレイアビリティシステム。属性、コスト／クールダウン／ターゲット付きアビリティ、持続効果、スタック、Gameplay Tag、カスタムインスペクタを備える。MIT。"
   },
   "license_summaries": {
     "CC0-1.0": "商用利用・改変可。クレジット不要",
@@ -536,5 +542,5 @@
     "pixabay-sfx": "自動チェックではサイトが 403 を返します。ライセンスは手動で確認済み",
     "blender": "自動チェックでは公式サイトが 403 を返します。ライセンスは手動で確認済み"
   },
-  "source_sha256": "4f0cf1bd5ee14a87c795d8612d5bb7f8a481b50ad46f7c162917f155ff24e3b6"
+  "source_sha256": "910225ba6efa2ed50759ddebfc0e5762e29a9ef9ff200329003becf194bf29af"
 }
