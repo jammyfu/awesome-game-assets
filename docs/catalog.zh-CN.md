@@ -12,13 +12,13 @@
 
 **[开始浏览素材](#3d-模型与-2d-素材)** · [参与贡献](../CONTRIBUTING.md)
 
-每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-07 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](discovery.md)。
+每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-20 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](discovery.md)。
 
 手机浏览：表格可左右滑动，保留项目、许可与用途对照。
 
 - [3D 模型与 2D 素材](#3d-模型与-2d-素材) (107)
 - [UI、图标与 HUD](#ui图标与-hud) (25)
-- [贴图与材质](#贴图与材质) (17)
+- [贴图与材质](#贴图与材质) (18)
 - [音效与音频](#音效与音频) (27)
 - [字体](#字体) (15)
 - [特效、粒子与着色器](#特效粒子与着色器) (23)
@@ -224,12 +224,13 @@
 | [Tiny Texture Pack 1](https://screamingbrainstudios.itch.io/tiny-texture-pack)<br><img src="https://img.itch.zone/aW1nLzU4OTc4NDMucG5n/original/N5PRcr.png" alt="Tiny Texture Pack 1" width="160"><br><sub>图片来源：项目 [Tiny Texture Pack 1](https://screamingbrainstudios.itch.io/tiny-texture-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://screamingbrainstudios.itch.io/tiny-texture-pack))</sub> | Screaming Brain Studios 的微型低分辨率无缝贴图，适合复古 3D 与像素风材质，CC0／公有领域。 |
 
 <details>
-<summary>展开其余 2 项</summary>
+<summary>展开其余 3 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
 | [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)<br><img src="https://img.itch.zone/aW1nLzc4NjgyMDcucG5n/original/D8nZsP.png" alt="Tiny Texture Pack 2" width="160"><br><sub>图片来源：项目 [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://screamingbrainstudios.itch.io/tiny-texture-pack-2))</sub> | Screaming Brain Studios 另 480 张微型低分辨率游戏贴图，以 CC0／公有领域发布。 |
 | [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)<br><img src="https://img.itch.zone/aW1nLzI4NDI3NTU1LnBuZw==/original/nyCdUT.png" alt="300+ CC0 Low-Res Textures" width="160"><br><sub>图片来源：项目 [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://luke100000.itch.io/textures))</sub> | Luke100000 的像素风 PBR 贴图（32/64px），源自 ambientCG、Poly Haven 与 cgbookcase，含反照率、法线、AO、粗糙度与金属度。 |
+| [Seamless Texture CC0 Pack](https://seamlesstexture.com/cc0-seamless-texture-pack)<br><img src="https://img.seamlesstexture.com/s_682q1l09281b51/share.bb94b0b6cb.png" alt="Seamless Texture CC0 Pack" width="160"><br><sub>图片来源：项目 [Seamless Texture CC0 Pack](https://seamlesstexture.com/cc0-seamless-texture-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://seamlesstexture.com/cc0-seamless-texture-pack))</sub> | 38 张免费 CC0 无缝 PBR 反照率贴图（1024px WebP），支持在线 2×2 拼缝预览与 Blender/Three.js UV 比例参考，免注册下载。 |
 
 </details>
 

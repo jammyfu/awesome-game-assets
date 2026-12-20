@@ -6,11 +6,11 @@
 
 原創頭圖：開局一把木劍，素材全靠撿。
 
-**412 項資源 · 15 個分類 · 5 種語言。** 為獨立遊戲開發者整理原專案預覽、實際使用條件與來源。內容包含素材包、工具及程式碼範例，並非每項都可直接下載或免費商用。
+**413 項資源 · 15 個分類 · 5 種語言。** 為獨立遊戲開發者整理原專案預覽、實際使用條件與來源。內容包含素材包、工具及程式碼範例，並非每項都可直接下載或免費商用。
 
 ## 依開發需求找素材
 
-[2D 精靈圖、像素美術與 3D 模型 (107)](#3d-模型與-2d-精靈圖) · [遊戲 UI、圖示與 HUD (25)](#ui圖示與-hud) · [PBR 紋理與材質 (17)](#貼圖與材質) · [音效與遊戲音訊 (27)](#音效與音訊) · [VFX、粒子與著色器 (23)](#視覺特效粒子與著色器) · [骨架綁定、動畫與動作捕捉 (30)](#動畫與動作擷取)
+[2D 精靈圖、像素美術與 3D 模型 (107)](#3d-模型與-2d-精靈圖) · [遊戲 UI、圖示與 HUD (25)](#ui圖示與-hud) · [PBR 紋理與材質 (18)](#貼圖與材質) · [音效與遊戲音訊 (27)](#音效與音訊) · [VFX、粒子與著色器 (23)](#視覺特效粒子與著色器) · [骨架綁定、動畫與動作捕捉 (30)](#動畫與動作擷取)
 
 > ⚠️ 疑似盜版、破解、付費素材違規轉散布、灌星或含惡意軟體的儲存庫，另列於 [WARNING.md](WARNING.md)，協助辨識風險，請勿使用。
 
@@ -18,13 +18,13 @@
 
 **[瀏覽素材表格](#3d-模型與-2d-精靈圖)** · [參與貢獻](CONTRIBUTING.md)
 
-每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-12-07 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](docs/discovery.md)。
+每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-12-20 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](docs/discovery.md)。
 
 使用手機時可左右滑動表格，比較專案、授權與用途。
 
 - [3D 模型與 2D 精靈圖](#3d-模型與-2d-精靈圖) (107)
 - [UI、圖示與 HUD](#ui圖示與-hud) (25)
-- [貼圖與材質](#貼圖與材質) (17)
+- [貼圖與材質](#貼圖與材質) (18)
 - [音效與音訊](#音效與音訊) (27)
 - [字型](#字型) (15)
 - [視覺特效、粒子與著色器](#視覺特效粒子與著色器) (23)
@@ -230,12 +230,13 @@
 | [Tiny Texture Pack 1](https://screamingbrainstudios.itch.io/tiny-texture-pack)<br><img src="https://img.itch.zone/aW1nLzU4OTc4NDMucG5n/original/N5PRcr.png" alt="Tiny Texture Pack 1" width="160"><br><sub>圖片出處：專案 [Tiny Texture Pack 1](https://screamingbrainstudios.itch.io/tiny-texture-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://screamingbrainstudios.itch.io/tiny-texture-pack))</sub> | Screaming Brain Studios 的微型低解析度無縫貼圖，適合復古 3D 與像素風材質，CC0／公有領域。 |
 
 <details>
-<summary>展開其餘 2 項</summary>
+<summary>展開其餘 3 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
 | [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)<br><img src="https://img.itch.zone/aW1nLzc4NjgyMDcucG5n/original/D8nZsP.png" alt="Tiny Texture Pack 2" width="160"><br><sub>圖片出處：專案 [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://screamingbrainstudios.itch.io/tiny-texture-pack-2))</sub> | Screaming Brain Studios 另 480 張微型低解析度遊戲貼圖，以 CC0／公有領域發布。 |
 | [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)<br><img src="https://img.itch.zone/aW1nLzI4NDI3NTU1LnBuZw==/original/nyCdUT.png" alt="300+ CC0 Low-Res Textures" width="160"><br><sub>圖片出處：專案 [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://luke100000.itch.io/textures))</sub> | Luke100000 的像素風 PBR 貼圖（32／64px），源自 ambientCG、Poly Haven 與 cgbookcase，含反照率、法線、AO、粗糙度與金屬度。 |
+| [Seamless Texture CC0 Pack](https://seamlesstexture.com/cc0-seamless-texture-pack)<br><img src="https://img.seamlesstexture.com/s_682q1l09281b51/share.bb94b0b6cb.png" alt="Seamless Texture CC0 Pack" width="160"><br><sub>圖片出處：專案 [Seamless Texture CC0 Pack](https://seamlesstexture.com/cc0-seamless-texture-pack)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://seamlesstexture.com/cc0-seamless-texture-pack))</sub> | 38 張免費 CC0 無縫 PBR 反照率材質貼圖（1024px WebP），提供線上 2×2 拼縫檢查與 Blender／Three.js UV 比例參考，免註冊即可下載。 |
 
 </details>
 

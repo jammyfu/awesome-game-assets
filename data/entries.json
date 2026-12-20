@@ -10687,6 +10687,33 @@
       "license_zh": "CC0-1.0"
     },
     {
+      "id": "seamless-texture-cc0",
+      "category": "textures",
+      "name": "Seamless Texture CC0 Pack",
+      "url": "https://seamlesstexture.com/cc0-seamless-texture-pack",
+      "license": "CC0-1.0",
+      "license_source": "https://seamlesstexture.com/cc0-seamless-texture-pack",
+      "en": "38 free CC0 seamless PBR albedo textures (1024px WebP) with live 2x2 tileability checks and Blender/Three.js UV scale references, no sign-up required.",
+      "zh": "38 张免费 CC0 无缝 PBR 反照率贴图（1024px WebP），支持在线 2×2 拼缝预览与 Blender/Three.js UV 比例参考，免注册下载。",
+      "image": {
+        "type": "original",
+        "src": "https://img.seamlesstexture.com/s_682q1l09281b51/share.bb94b0b6cb.png",
+        "source": "https://seamlesstexture.com/cc0-seamless-texture-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-20",
+        "provenance": "Official project preview image (og:image); URL and image bytes reviewed 2026-12-20. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-20",
+        "status": "no_comparable_metric",
+        "source": "https://seamlesstexture.com/cc0-seamless-texture-pack"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
       "id": "kenney-rpg-audio",
       "category": "audio",
       "name": "Kenney RPG Audio",
