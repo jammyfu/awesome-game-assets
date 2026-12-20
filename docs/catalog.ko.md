@@ -12,23 +12,23 @@
 
 **[에셋 표 둘러보기](#3d-모델과-2d-스프라이트)** · [기여하기](../CONTRIBUTING.md)
 
-분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-14까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](discovery.md).
+분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-15까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](discovery.md).
 
 휴대폰에서는 표를 좌우로 밀어 프로젝트, 사용 조건, 용도를 비교하세요.
 
-- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (188)
-- [UI·아이콘·HUD](#ui아이콘hud) (36)
+- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (203)
+- [UI·아이콘·HUD](#ui아이콘hud) (39)
 - [텍스처와 머티리얼](#텍스처와-머티리얼) (19)
 - [효과음과 오디오](#효과음과-오디오) (30)
 - [글꼴](#글꼴) (17)
-- [VFX·파티클·셰이더](#vfx파티클셰이더) (30)
+- [VFX·파티클·셰이더](#vfx파티클셰이더) (31)
 - [스킬·시전·전투 예제](#스킬시전전투-예제) (23)
 - [애니메이션과 모션 캡처](#애니메이션과-모션-캡처) (35)
 - [물리](#물리) (22)
 - [게임 AI와 경로 탐색](#게임-ai와-경로-탐색) (13)
 - [절차적 생성](#절차적-생성) (21)
 - [엔진과 프레임워크](#엔진과-프레임워크) (29)
-- [도구와 파이프라인](#도구와-파이프라인) (29)
+- [도구와 파이프라인](#도구와-파이프라인) (30)
 - [AI 에셋 생성과 에이전트 스킬](#ai-에셋-생성과-에이전트-스킬) (23)
 - [엄선 자료와 디자인 참고](#엄선-자료와-디자인-참고) (17)
 
@@ -37,7 +37,7 @@
 - 프로젝트나 공식 사이트에 라이선스가 명확히 기재된 자료만 수록합니다. 에셋별 라이선스는 따로 표시하므로 사용 전에 개별 조건을 확인하세요.
 - 불법 복제, 크랙, 스타 조작 저장소는 제외합니다. 스타, 포크, 활동 내역을 확인하며 보관 처리되었거나 사용할 수 없는 저장소도 제외합니다.
 - 자동 검사는 끊어진 링크, 봇 차단, 시간 초과를 보고합니다. 경고가 있다고 해서 해당 자료에 정상적으로 접속할 수 있음이 확인된 것은 아닙니다.
-- 라이선스는 목록 스냅샷 2026-11-12에 확인했으며, 이후 추가는 2026-12-14까지입니다. 기존 항목을 그 이후 날짜에 다시 확인한 것은 아닙니다. GitHub API의 `license` 필드 또는 각 행에 연결된 공식 라이선스 페이지에서 확인했습니다.
+- 라이선스는 목록 스냅샷 2026-11-12에 확인했으며, 이후 추가는 2026-12-15까지입니다. 기존 항목을 그 이후 날짜에 다시 확인한 것은 아닙니다. GitHub API의 `license` 필드 또는 각 행에 연결된 공식 라이선스 페이지에서 확인했습니다.
 - 미리보기는 원본 프로젝트의 이미지를 링크하고 출처를 표기합니다. 여기서의 전시는 재사용 권한을 부여하지 않으므로 원본 에셋의 조건을 확인하세요. 대표·분류 이미지는 생성 이미지이며, 원본 미리보기가 없는 경우 이를 명시하고 가상의 결과물로 대체하지 않습니다.
 
 ## 3D 모델과 2D 스프라이트
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 장비와 의상을 갖춘 16x16 픽셀 로그라이크 캐릭터 스프라이트입니다. |
 
 <details>
-<summary>나머지 173개 펼치기</summary>
+<summary>나머지 188개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -239,6 +239,21 @@
 | [RPG Nature Tileset](https://stealthix.itch.io/rpg-nature-tileset)<br><img src="https://img.itch.zone/aW1nLzExMDEzMzI2LnBuZw==/original/dcB56s.png" alt="RPG Nature Tileset" width="160"><br><sub>이미지 출처: 프로젝트 [RPG Nature Tileset](https://stealthix.itch.io/rpg-nature-tileset)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://stealthix.itch.io/rpg-nature-tileset))</sub> | Stealthix 32x32 RPG 자연 타일셋. 눈과 가을을 포함한 계절 야외 타일. 생성형 AI 미사용. |
 | [Generic RPG pack](https://bakudas.itch.io/generic-rpg-pack)<br><img src="https://img.itch.zone/aW1hZ2UvMjI3NTkzLzEzMDYyNzQucG5n/original/fSJBmu.png" alt="Generic RPG pack" width="160"><br><sub>이미지 출처: 프로젝트 [Generic RPG pack](https://bakudas.itch.io/generic-rpg-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://bakudas.itch.io/generic-rpg-pack))</sub> | Bakudas/Vaca Roxa 탑다운 RPG 입문 팩: 타일, 애니메이션 캐릭터 2명, 소품, 인벤토리 UI, 초상, 몬스터 6종, 사운드트랙. 에셋은 CC0, 코드는 MIT. 생성형 AI 미사용. |
 | [EverFace](https://efilheim.itch.io/everface)<br><img src="https://img.itch.zone/aW1nLzI0OTUzMTI0LnBuZw==/original/a3vv%2Bk.png" alt="EverFace" width="160"><br><sub>이미지 출처: 프로젝트 [EverFace](https://efilheim.itch.io/everface)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://efilheim.itch.io/everface))</sub> | Efilheim 환상 24x24 픽셀 초상 18장. 투명 배경. 생성형 AI 미사용. |
+| [Kenney Map Pack](https://kenney.nl/assets/map-pack)<br><img src="https://kenney.nl/media/pages/assets/map-pack/675a439a24-1677662159/sample.png" alt="Kenney Map Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Map Pack](https://kenney.nl/assets/map-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/map-pack))</sub> | 지형·도로·마을이 담긴 2D 오버월드 타일 180장. 간단한 월드맵용. 팩 페이지에 CC0 License. |
+| [Kenney Marble Kit](https://kenney.nl/assets/marble-kit)<br><img src="https://kenney.nl/media/pages/assets/marble-kit/625f0d5435-1716385096/sample.png" alt="Kenney Marble Kit" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Marble Kit](https://kenney.nl/assets/marble-kit)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/marble-kit))</sub> | 모듈형 3D 마블런 트랙·램프·장애물 160개. 팩 페이지에 CC0 License. |
+| [Kenney Minigolf Kit](https://kenney.nl/assets/minigolf-kit)<br><img src="https://kenney.nl/media/pages/assets/minigolf-kit/a3692bcf7b-1741163840/sample.png" alt="Kenney Minigolf Kit" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Minigolf Kit](https://kenney.nl/assets/minigolf-kit)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/minigolf-kit))</sub> | 그린·레일·홀·장애물 등 모듈형 3D 미니골프 부품 125개. 팩 페이지에 CC0 License. |
+| [Kenney Watercraft Kit](https://kenney.nl/assets/watercraft-kit)<br><img src="https://kenney.nl/media/pages/assets/watercraft-kit/0a7953e9b7-1713354133/preview.png" alt="Kenney Watercraft Kit" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Watercraft Kit](https://kenney.nl/assets/watercraft-kit)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/watercraft-kit))</sub> | 항구·수면 스테이지용 로우폴리 3D 선박 45척. 팩 페이지에 CC0 License. |
+| [Kenney 1-Bit Platformer Pack](https://kenney.nl/assets/1-bit-platformer-pack)<br><img src="https://kenney.nl/media/pages/assets/1-bit-platformer-pack/99c0d1a156-1677693069/sample.png" alt="Kenney 1-Bit Platformer Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney 1-Bit Platformer Pack](https://kenney.nl/assets/1-bit-platformer-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/1-bit-platformer-pack))</sub> | 강한 대비의 2D용 1비트 플랫포머 타일·캐릭터·지형 400점. 팩 페이지에 CC0 License. |
+| [GrafxKid Cave Tileset](https://grafxkid.itch.io/cave-tileset)<br><img src="https://img.itch.zone/aW1nLzQ1NTY1ODYucG5n/original/awL0NX.png" alt="GrafxKid Cave Tileset" width="160"><br><sub>이미지 출처: 프로젝트 [GrafxKid Cave Tileset](https://grafxkid.itch.io/cave-tileset)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://grafxkid.itch.io/cave-tileset))</sub> | 갈색/회색 16x16 동굴 타일과 루프 배경. 플랫포머용. itch Asset license는 CC0 1.0이며 크레딧은 선택. |
+| [GrafxKid Mini Pixel Pack 2](https://grafxkid.itch.io/mini-pixel-pack-2)<br><img src="https://img.itch.zone/aW1nLzc1ODk0MjYucG5n/original/hG5bxv.png" alt="GrafxKid Mini Pixel Pack 2" width="160"><br><sub>이미지 출처: 프로젝트 [GrafxKid Mini Pixel Pack 2](https://grafxkid.itch.io/mini-pixel-pack-2)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-pixel-pack-2))</sub> | 탑다운 아케이드 레이싱 키트: 차량, 노면 표시, 장애물, UI, 풍경 4종. itch Asset license는 CC0 1.0. |
+| [Foozle Void Environment Pack](https://foozlecc.itch.io/void-environment-pack)<br><img src="https://img.itch.zone/aW1nLzk4MjE5MDMucG5n/original/42IGLb.png" alt="Foozle Void Environment Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Foozle Void Environment Pack](https://foozlecc.itch.io/void-environment-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://foozlecc.itch.io/void-environment-pack))</sub> | 슈터용 다층 우주 시차 배경과 애니메이션 행성·소행성. 페이지에 License (Creative Commons Zero, CC0). Void Main Ship과 다른 팩. |
+| [Foozle Void Fleet Pack 1 (Kla'ed)](https://foozlecc.itch.io/void-fleet-pack-1)<br><img src="https://img.itch.zone/aW1nLzk4MjA5OTEucG5n/original/zceJJ%2F.png" alt="Foozle Void Fleet Pack 1 (Kla'ed)" width="160"><br><sub>이미지 출처: 프로젝트 [Foozle Void Fleet Pack 1 (Kla'ed)](https://foozlecc.itch.io/void-fleet-pack-1)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://foozlecc.itch.io/void-fleet-pack-1))</sub> | 엔진·실드·무장·파괴 연출과 발사체 5종이 있는 Kla'ed 함선 8척. 페이지에 License (Creative Commons Zero, CC0). Void Main Ship과 다른 팩. |
+| [Foozle Pixel Trap Pack](https://foozlecc.itch.io/trap-pack)<br><img src="https://img.itch.zone/aW1nLzk3NTcxNDUucG5n/original/MLOPa9.png" alt="Foozle Pixel Trap Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Foozle Pixel Trap Pack](https://foozlecc.itch.io/trap-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://foozlecc.itch.io/trap-pack))</sub> | 32x32 애니메이션 함정 30개(스타일 10종×3단계), 등장/강화 전환과 Aseprite 소스. 페이지에 License (Creative Commons Zero, CC0). |
+| [Mini Meadow](https://myobln.itch.io/game-assets)<br><img src="https://img.itch.zone/aW1nLzI5OTUwODc4LnBuZw==/original/nFuBxS.png" alt="Mini Meadow" width="160"><br><sub>이미지 출처: 프로젝트 [Mini Meadow](https://myobln.itch.io/game-assets)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://myobln.itch.io/game-assets))</sub> | 탑다운 RPG용 심리스 16x16 자연 타일 75장(풀, 흙, 모래, 돌, 물 애니메이션, 해안 오토타일, 소품 10). 페이지에 CC0-1.0 퍼블릭 도메인. 생성형 AI 없음. |
+| [Paper Pixels](https://v3x3d.itch.io/paper-pixels)<br><img src="https://img.itch.zone/aW1nLzIwMjUyNTQwLnBuZw==/original/2ep8bZ.png" alt="Paper Pixels" width="160"><br><sub>이미지 출처: 프로젝트 [Paper Pixels](https://v3x3d.itch.io/paper-pixels)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://v3x3d.itch.io/paper-pixels))</sub> | 8x8 종이풍 플랫포머 타일, 애니메이션 플레이어와 적. 이 항목은 무료 zip만. Premium은 유료. itch Asset license는 CC0 1.0. |
+| [Versatile 255-Tile Pixel Art Pack](https://wareya.itch.io/versatile-255-tile-pixel-art-pack)<br><img src="https://img.itch.zone/aW1nLzEyNTUwODE1LnBuZw==/original/fVyIYQ.png" alt="Versatile 255-Tile Pixel Art Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Versatile 255-Tile Pixel Art Pack](https://wareya.itch.io/versatile-255-tile-pixel-art-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://wareya.itch.io/versatile-255-tile-pixel-art-pack))</sub> | 탑다운/사이드스크롤 프로토타입용 원작 16x16 타일 255장. itch Asset license는 CC0 1.0. 크레딧 불필요 퍼블릭 도메인으로 표기. |
+| [GothicVania Cemetery](https://ansimuz.itch.io/gothicvania-cemetery)<br><img src="https://img.itch.zone/aW1nLzI2MjE3NjMyLnBuZw==/original/t1C6Vg.png" alt="GothicVania Cemetery" width="160"><br><sub>이미지 출처: 프로젝트 [GothicVania Cemetery](https://ansimuz.itch.io/gothicvania-cemetery)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://ansimuz.itch.io/gothicvania-cemetery))</sub> | 16x16 묘지 타일, 시차 배경, 소품, 애니메이션 주인공과 적. itch Asset license는 CC0 1.0. 무료 zip만, Addon은 유료. GothicVania Town과 별개. |
+| [Four Seasons Platformer Tileset](https://kevins-moms-house.itch.io/four-seasons-platformer-tileset)<br><img src="https://img.itch.zone/aW1nLzExMTEzMTE2LmdpZg==/original/wzr0Kf.gif" alt="Four Seasons Platformer Tileset" width="160"><br><sub>이미지 출처: 프로젝트 [Four Seasons Platformer Tileset](https://kevins-moms-house.itch.io/four-seasons-platformer-tileset)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kevins-moms-house.itch.io/four-seasons-platformer-tileset))</sub> | 사계절 사이드스크롤 타일에 던전, 가시, 사슬, 용암 추가. RottingPixels 세트를 각색해 CC0로 공개. itch Asset license는 CC0 1.0. |
 
 </details>
 
@@ -265,7 +280,7 @@
 | [Those Awesome Guys: Controller & Keyboard Prompts](https://thoseawesomeguys.com/prompts/)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://thoseawesomeguys.com/prompts/)<br><sub>참고 목록 [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://thoseawesomeguys.com/prompts/))</sub> | 튜토리얼과 입력 안내에 쓰는 키보드, 마우스, 주요 컨트롤러의 버튼 아이콘입니다. |
 
 <details>
-<summary>나머지 21개 펼치기</summary>
+<summary>나머지 24개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -290,6 +305,9 @@
 | [Cole Foster Frostmark Pixel UI](https://colefoster.itch.io/frostmark-pixel-ui)<br><img src="https://img.itch.zone/aW1hZ2UvNTUzNDQ1NC8zMzQwMjY5OS5wbmc=/original/MWciu3.png" alt="Cole Foster Frostmark Pixel UI" width="160"><br><sub>이미지 출처: 프로젝트 [Cole Foster Frostmark Pixel UI](https://colefoster.itch.io/frostmark-pixel-ui)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://colefoster.itch.io/frostmark-pixel-ui))</sub> | 겨울 픽셀 UI 키트. 9-슬라이스 강철/얼음/룬스톤 창, 두 가지 외곽선의 16x16 아이콘 96개, Godot 4 테마. 페이지에 CC0 1.0 명시. 생성형 AI 미사용. Hearthmark와 다릅니다. |
 | [1-bit Pixel Icons](https://nikoichu.itch.io/pixel-icons)<br><img src="https://img.itch.zone/aW1nLzIyMTIyODU3LnBuZw==/original/oAfdv5.png" alt="1-bit Pixel Icons" width="160"><br><sub>이미지 출처: 프로젝트 [1-bit Pixel Icons](https://nikoichu.itch.io/pixel-icons)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://nikoichu.itch.io/pixel-icons))</sub> | Nikoichu 수작업 16x16 1비트 픽셀 아이콘 1400개 이상. RPG, UI, 플랫폼, 이모지용. 생성형 AI 미사용. |
 | [UI assets pack 2](https://dogobongocat.itch.io/ui-assets-pack-2)<br><img src="https://img.itch.zone/aW1nLzEwOTgyODMyLmdpZg==/original/mfGWI8.gif" alt="UI assets pack 2" width="160"><br><sub>이미지 출처: 프로젝트 [UI assets pack 2](https://dogobongocat.itch.io/ui-assets-pack-2)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://dogobongocat.itch.io/ui-assets-pack-2))</sub> | Dogobongocat 16x16 UI 테두리, 편지, 종이, 요리 위젯, 날씨 아이콘. 생성형 AI 미사용. |
+| [Kenney Medals](https://kenney.nl/assets/medals)<br><img src="https://kenney.nl/media/pages/assets/medals/547993004d-1677699967/preview.png" alt="Kenney Medals" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Medals](https://kenney.nl/assets/medals)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/medals))</sub> | 보상·랭크·HUD용 2D 메달·리본 아이콘 27개. 팩 페이지에 CC0 License로 표시. |
+| [Kenney Fantasy UI Borders](https://kenney.nl/assets/fantasy-ui-borders)<br><img src="https://kenney.nl/media/pages/assets/fantasy-ui-borders/ac36214d33-1701602364/sample.png" alt="Kenney Fantasy UI Borders" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Fantasy UI Borders](https://kenney.nl/assets/fantasy-ui-borders)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/fantasy-ui-borders))</sub> | RPG 메뉴용 판타지풍 패널·버튼·테두리 140점. 팩 페이지에 CC0 License. |
+| [Foozle RPG UI Set 1](https://foozlecc.itch.io/rpg-ui-set-1)<br><img src="https://img.itch.zone/aW1nLzk3NTI4MDIucG5n/original/15wCIx.png" alt="Foozle RPG UI Set 1" width="160"><br><sub>이미지 출처: 프로젝트 [Foozle RPG UI Set 1](https://foozlecc.itch.io/rpg-ui-set-1)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://foozlecc.itch.io/rpg-ui-set-1))</sub> | 로그인·버튼·상자·동전 등 다크 판타지 RPG UI. OpenGameArt CC0 소재를 확장. 페이지에 License (Creative Commons Zero, CC0). |
 
 </details>
 
@@ -427,7 +445,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>이미지 출처: 프로젝트 [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>프로젝트 식별 이미지이며 에셋 결과 미리보기가 아닙니다</sub><br><sub>GitHub ★ 311</sub> | 해당 콘텐츠·가중치는 비상업적 이용만 가능; 출처 표기, 변경물은 동일 조건 적용<br><sub>([MIT (code) / CC-BY-NC-SA-4.0 (art)](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | 해, 달, 구름, 별을 표현하는 Godot 4용 오픈 소스 스타일화 하늘 셰이더입니다. |
 
 <details>
-<summary>나머지 15개 펼치기</summary>
+<summary>나머지 16개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -446,6 +464,7 @@
 | [Impact VFX](https://colefoster.itch.io/impact-vfx)<br><img src="https://img.itch.zone/aW1nLzMzNDA0NjU3LnBuZw==/original/3Hse9D.png" alt="Impact VFX" width="160"><br><sub>이미지 출처: 프로젝트 [Impact VFX](https://colefoster.itch.io/impact-vfx)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://colefoster.itch.io/impact-vfx))</sub> | 폭발, 번개, 불, 얼음, 독, 방패, 베기, 투사체 등 픽셀 이펙트 애니메이션 49개. 48x48 PNG 시트, atlas JSON, Godot 4 예제. 페이지에 CC0 1.0 Universal. Python으로 그렸으며 이미지 생성 모델 미사용. |
 | [Ansimuz Explosion Animations Pack](https://ansimuz.itch.io/explosion-animations-pack)<br><img src="https://img.itch.zone/aW1nLzI1NTUwMDIxLnBuZw==/original/tO96En.png" alt="Ansimuz Explosion Animations Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Ansimuz Explosion Animations Pack](https://ansimuz.itch.io/explosion-animations-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://ansimuz.itch.io/explosion-animations-pack))</sub> | Ansimuz 픽셀 폭발 스프라이트시트 7종. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. 무료 팩만 수록, 유료 보너스는 제외. |
 | [Kenney Foliage Sprites](https://kenney.nl/assets/foliage-sprites)<br><img src="https://kenney.nl/media/pages/assets/foliage-sprites/634189118b-1677495976/sample.png" alt="Kenney Foliage Sprites" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Foliage Sprites](https://kenney.nl/assets/foliage-sprites)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/foliage-sprites))</sub> | 장면과 VFX용 2D 식생·잔디 스프라이트 50장입니다. 2020-02-08 공개. |
+| [GrafxKid Mini FX, Items & UI](https://grafxkid.itch.io/mini-fx-items-ui)<br><img src="https://img.itch.zone/aW1nLzM4MTU5ODAucG5n/original/82AVfu.png" alt="GrafxKid Mini FX, Items & UI" width="160"><br><sub>이미지 출처: 프로젝트 [GrafxKid Mini FX, Items & UI](https://grafxkid.itch.io/mini-fx-items-ui)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-fx-items-ui))</sub> | 반짝임·연기, 음식 아이템, 코인/체력 HUD가 있는 작은 플랫포머 팩. itch Asset license는 CC0 1.0. |
 
 </details>
 
@@ -690,16 +709,17 @@
 | [LibreSprite/LibreSprite](https://github.com/LibreSprite/LibreSprite)<br>[원본에서 보기](https://github.com/LibreSprite/LibreSprite)<br><sub>GitHub ★ 8,783</sub> | 상업적 이용 가능; 배포하는 해당 코드는 조건에 따라 공개<br><sub>([GPL-2.0](https://github.com/LibreSprite/LibreSprite))</sub> | 마지막 GPL 버전 Aseprite에서 분기한 무료 픽셀 아트·스프라이트 애니메이션 에디터입니다. |
 | [google/draco](https://github.com/google/draco)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://github.com/google/draco)<br><sub>GitHub ★ 7,549</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([Apache-2.0](https://github.com/google/draco))</sub> | 3D 메시와 포인트 클라우드를 압축·해제해 다운로드 크기를 줄이는 라이브러리입니다. |
 | [RodZill4/material-maker](https://github.com/RodZill4/material-maker)<br><img src="https://raw.githubusercontent.com/RodZill4/material-maker/master/material_maker/doc/images/screenshot.png" alt="RodZill4/material-maker" width="160"><br><sub>이미지 출처: 프로젝트 [RodZill4/material-maker](https://github.com/RodZill4/material-maker)</sub><br><sub>GitHub ★ 6,253</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/RodZill4/material-maker))</sub> | Godot 기반의 노드형 절차적 텍스처·머티리얼 제작 도구입니다. |
+| [dialogic-godot/dialogic](https://github.com/dialogic-godot/dialogic)<br><img src="https://user-images.githubusercontent.com/2206700/189457799-6327bab0-b085-4421-8640-6a18e395d17d.png" alt="dialogic-godot/dialogic" width="160"><br><sub>이미지 출처: 프로젝트 [dialogic-godot/dialogic](https://github.com/dialogic-godot/dialogic)</sub><br><sub>프로젝트 식별 이미지이며 에셋 결과 미리보기가 아닙니다</sub><br><sub>GitHub ★ 6,227</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/dialogic-godot/dialogic))</sub> | Godot 4.5+용 대화·비주얼노벨·캐릭터 타임라인 플러그인. GitHub API와 LICENSE는 MIT. 크레딧을 부탁하지만 MIT상 필수는 아님. |
 | [JannisX11/blockbench](https://github.com/JannisX11/blockbench)<br><img src="https://web.blockbench.net/content/front_page_app.png" alt="JannisX11/blockbench" width="160"><br><sub>이미지 출처: 프로젝트 [JannisX11/blockbench](https://github.com/JannisX11/blockbench)</sub><br><sub>GitHub ★ 6,192</sub> | 상업적 이용 가능; 배포하는 해당 코드는 조건에 따라 공개<br><sub>([GPL-3.0](https://github.com/JannisX11/blockbench))</sub> | 텍스처 작업과 애니메이션을 지원하는 로우 폴리·복셀 스타일 3D 모델 에디터입니다. |
 | [inkle/ink](https://github.com/inkle/ink)<br>[사용 가능한 원본 미리보기 없음 · 프로젝트 열기](https://github.com/inkle/ink)<br><sub>GitHub ★ 5,014</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/inkle/ink))</sub> | Unity 연동을 제공하는 분기형 인터랙티브 서사용 스크립트 언어와 엔진입니다. |
 | [deepnight/ldtk](https://github.com/deepnight/ldtk)<br><img src="https://ldtk.io/wp-content/uploads/2021/05/open-graph.png" alt="deepnight/ldtk" width="160"><br><sub>이미지 출처: 프로젝트 [deepnight/ldtk](https://ldtk.io/)</sub><br><sub>GitHub ★ 4,906</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/deepnight/ldtk))</sub> | 자동 레이어 타일링과 타입이 지정된 엔티티 필드를 지원하는 현대적 경량 2D 레벨 에디터입니다. |
-| [guillaumechereau/goxel](https://github.com/guillaumechereau/goxel)<br><img src="https://goxel.xyz/gallery/thibault-fisherman-house.jpg" alt="guillaumechereau/goxel" width="160"><br><sub>이미지 출처: 프로젝트 [guillaumechereau/goxel](https://github.com/guillaumechereau/goxel)</sub><br><sub>GitHub ★ 3,237</sub> | 상업적 이용 가능; 배포하는 해당 코드는 조건에 따라 공개<br><sub>([GPL-3.0](https://github.com/guillaumechereau/goxel))</sub> | 3D 모델과 장면을 위한 오픈 소스 복셀 에디터입니다. |
 
 <details>
-<summary>나머지 14개 펼치기</summary>
+<summary>나머지 15개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
+| [guillaumechereau/goxel](https://github.com/guillaumechereau/goxel)<br><img src="https://goxel.xyz/gallery/thibault-fisherman-house.jpg" alt="guillaumechereau/goxel" width="160"><br><sub>이미지 출처: 프로젝트 [guillaumechereau/goxel](https://github.com/guillaumechereau/goxel)</sub><br><sub>GitHub ★ 3,237</sub> | 상업적 이용 가능; 배포하는 해당 코드는 조건에 따라 공개<br><sub>([GPL-3.0](https://github.com/guillaumechereau/goxel))</sub> | 3D 모델과 장면을 위한 오픈 소스 복셀 에디터입니다. |
 | [BinomialLLC/basis_universal](https://github.com/BinomialLLC/basis_universal)<br><img src="https://raw.githubusercontent.com/BinomialLLC/basis_universal/master/webgl/texture_test/preview.png" alt="BinomialLLC/basis_universal" width="160"><br><sub>이미지 출처: 프로젝트 [BinomialLLC/basis_universal](https://github.com/BinomialLLC/basis_universal)</sub><br><sub>GitHub ★ 3,142</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([Apache-2.0](https://github.com/BinomialLLC/basis_universal))</sub> | 파일 하나를 BC, ASTC, ETC 등 여러 GPU 형식으로 트랜스코딩하는 GPU 텍스처 코덱입니다. |
 | [TrenchBroom/TrenchBroom](https://github.com/TrenchBroom/TrenchBroom)<br><img src="https://raw.githubusercontent.com/TrenchBroom/TrenchBroom/master/app/TrenchBroom/resources/graphics/images/AppIcon.png" alt="TrenchBroom/TrenchBroom" width="160"><br><sub>이미지 출처: 프로젝트 [TrenchBroom/TrenchBroom](https://github.com/TrenchBroom/TrenchBroom)</sub><br><sub>프로젝트 식별 이미지이며 에셋 결과 미리보기가 아닙니다</sub><br><sub>GitHub ★ 2,904</sub> | 상업적 이용 가능; 배포하는 해당 코드는 조건에 따라 공개<br><sub>([GPL-3.0](https://github.com/TrenchBroom/TrenchBroom))</sub> | Quake 스타일 맵용 브러시 기반 3D 레벨 에디터로 플러그인을 통해 Godot에서도 사용할 수 있습니다. |
 | [YarnSpinnerTool/YarnSpinner](https://github.com/YarnSpinnerTool/YarnSpinner)<br><img src="https://downloads.yarnspinner.dev/get/YarnSpinnerLogo.png" alt="YarnSpinnerTool/YarnSpinner" width="160"><br><sub>이미지 출처: 프로젝트 [YarnSpinnerTool/YarnSpinner](https://github.com/YarnSpinnerTool/YarnSpinner)</sub><br><sub>프로젝트 식별 이미지이며 에셋 결과 미리보기가 아닙니다</sub><br><sub>GitHub ★ 2,875</sub> | 상업적 이용·수정 가능; 필요한 저작권·라이선스 고지 유지<br><sub>([MIT](https://github.com/YarnSpinnerTool/YarnSpinner))</sub> | 분기형 게임 대사를 작성하는 대화 언어와 엔진 독립적 런타임입니다. |

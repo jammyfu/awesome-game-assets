@@ -6,11 +6,11 @@
 
 原创头图：开局一把木剑，素材全靠捡。
 
-**532 项资源 · 15 个分类 · 5 种语言。** 面向独立游戏开发，对比原项目预览、实际使用条件和来源。收录素材包、工具及代码示例，并非每项都可直接下载或免费商用。
+**552 项资源 · 15 个分类 · 5 种语言。** 面向独立游戏开发，对比原项目预览、实际使用条件和来源。收录素材包、工具及代码示例，并非每项都可直接下载或免费商用。
 
 ## 按开发需求找素材
 
-[2D 精灵、像素画与 3D 模型 (188)](#3d-模型与-2d-素材) · [游戏 UI、图标与 HUD (36)](#ui图标与-hud) · [PBR 纹理与材质 (19)](#贴图与材质) · [音效与游戏音频 (30)](#音效与音频) · [VFX、粒子与着色器 (30)](#特效粒子与着色器) · [绑定、动画与动作捕捉 (35)](#动画与动捕)
+[2D 精灵、像素画与 3D 模型 (203)](#3d-模型与-2d-素材) · [游戏 UI、图标与 HUD (39)](#ui图标与-hud) · [PBR 纹理与材质 (19)](#贴图与材质) · [音效与游戏音频 (30)](#音效与音频) · [VFX、粒子与着色器 (31)](#特效粒子与着色器) · [绑定、动画与动作捕捉 (35)](#动画与动捕)
 
 > ⚠️ 搜到的疑似盗版、破解、付费素材二次分发、刷星或恶意软件仓库单独列在 [WARNING.zh-CN.md](WARNING.zh-CN.md)，用于避坑，请勿使用。
 
@@ -18,23 +18,23 @@
 
 **[开始浏览素材](#3d-模型与-2d-素材)** · [参与贡献](CONTRIBUTING.md)
 
-每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-14 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](docs/discovery.md)。
+每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-15 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](docs/discovery.md)。
 
 手机浏览：表格可左右滑动，保留项目、许可与用途对照。
 
-- [3D 模型与 2D 素材](#3d-模型与-2d-素材) (188)
-- [UI、图标与 HUD](#ui图标与-hud) (36)
+- [3D 模型与 2D 素材](#3d-模型与-2d-素材) (203)
+- [UI、图标与 HUD](#ui图标与-hud) (39)
 - [贴图与材质](#贴图与材质) (19)
 - [音效与音频](#音效与音频) (30)
 - [字体](#字体) (17)
-- [特效、粒子与着色器](#特效粒子与着色器) (30)
+- [特效、粒子与着色器](#特效粒子与着色器) (31)
 - [技能 / 施法 / 战斗演示](#技能--施法--战斗演示) (23)
 - [动画与动捕](#动画与动捕) (35)
 - [物理](#物理) (22)
 - [游戏 AI 与寻路](#游戏-ai-与寻路) (13)
 - [程序化生成](#程序化生成) (21)
 - [引擎与框架](#引擎与框架) (29)
-- [工具与管线](#工具与管线) (29)
+- [工具与管线](#工具与管线) (30)
 - [AI 素材生成与 Agent Skill](#ai-素材生成与-agent-skill) (23)
 - [其他清单与设计参考](#其他清单与设计参考) (17)
 
@@ -43,7 +43,7 @@
 - 只收在项目或官网上写清许可证的来源。按素材单独授权的会标明，使用前请逐个确认。
 - 不收盗版、破解或刷星的仓库（看过 star、fork 和活跃度），不收已归档且不可用的仓库。
 - 自动检查报告失效、被拦截或超时的来源；警告不等于已验证可达。
-- 许可证按清单快照 2026-11-12 核实；后续新增至 2026-12-14。较旧条目未在该较晚日期重新核验。GitHub 仓库看 API 的 `license` 字段，网站看每行链接的官方许可页。
+- 许可证按清单快照 2026-11-12 核实；后续新增至 2026-12-15。较旧条目未在该较晚日期重新核验。GitHub 仓库看 API 的 `license` 字段，网站看每行链接的官方许可页。
 - 预览优先引用原项目图片并署名。这里展示不等于授予再使用权，请按原始素材条款使用。头图和分类插画为生成图；缺少真实预览会明确说明，不用虚构效果替代。
 
 ## 3D 模型与 2D 素材
@@ -68,7 +68,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>图片来源：项目 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16x16 像素 Roguelike 角色精灵，含装备和服饰。 |
 
 <details>
-<summary>展开其余 173 项</summary>
+<summary>展开其余 188 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -245,6 +245,21 @@
 | [RPG Nature Tileset](https://stealthix.itch.io/rpg-nature-tileset)<br><img src="https://img.itch.zone/aW1nLzExMDEzMzI2LnBuZw==/original/dcB56s.png" alt="RPG Nature Tileset" width="160"><br><sub>图片来源：项目 [RPG Nature Tileset](https://stealthix.itch.io/rpg-nature-tileset)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://stealthix.itch.io/rpg-nature-tileset))</sub> | Stealthix 的 32x32 RPG 自然图块，含季节户外地块（含雪景与秋季）。未使用生成式 AI。 |
 | [Generic RPG pack](https://bakudas.itch.io/generic-rpg-pack)<br><img src="https://img.itch.zone/aW1hZ2UvMjI3NTkzLzEzMDYyNzQucG5n/original/fSJBmu.png" alt="Generic RPG pack" width="160"><br><sub>图片来源：项目 [Generic RPG pack](https://bakudas.itch.io/generic-rpg-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://bakudas.itch.io/generic-rpg-pack))</sub> | Bakudas／Vaca Roxa 俯视 RPG 入门包：图块、两名动画角色、道具、背包 UI、头像、六只怪物与配乐。素材为 CC0，代码为 MIT。未使用生成式 AI。 |
 | [EverFace](https://efilheim.itch.io/everface)<br><img src="https://img.itch.zone/aW1nLzI0OTUzMTI0LnBuZw==/original/a3vv%2Bk.png" alt="EverFace" width="160"><br><sub>图片来源：项目 [EverFace](https://efilheim.itch.io/everface)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://efilheim.itch.io/everface))</sub> | Efilheim 的 18 张奇幻 24x24 像素头像，透明背景。未使用生成式 AI。 |
+| [Kenney Map Pack](https://kenney.nl/assets/map-pack)<br><img src="https://kenney.nl/media/pages/assets/map-pack/675a439a24-1677662159/sample.png" alt="Kenney Map Pack" width="160"><br><sub>图片来源：项目 [Kenney Map Pack](https://kenney.nl/assets/map-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/map-pack))</sub> | 180 张 2D 大地图图块（地形、道路、城镇），适合简易世界地图；素材页标明 CC0 License。 |
+| [Kenney Marble Kit](https://kenney.nl/assets/marble-kit)<br><img src="https://kenney.nl/media/pages/assets/marble-kit/625f0d5435-1716385096/sample.png" alt="Kenney Marble Kit" width="160"><br><sub>图片来源：项目 [Kenney Marble Kit](https://kenney.nl/assets/marble-kit)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/marble-kit))</sub> | 160 件模块化 3D 弹珠轨道、坡道与障碍；素材页标明 CC0 License。 |
+| [Kenney Minigolf Kit](https://kenney.nl/assets/minigolf-kit)<br><img src="https://kenney.nl/media/pages/assets/minigolf-kit/a3692bcf7b-1741163840/sample.png" alt="Kenney Minigolf Kit" width="160"><br><sub>图片来源：项目 [Kenney Minigolf Kit](https://kenney.nl/assets/minigolf-kit)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/minigolf-kit))</sub> | 125 件模块化 3D 迷你高尔夫组件（果岭、护栏、球洞、障碍）；素材页标明 CC0 License。 |
+| [Kenney Watercraft Kit](https://kenney.nl/assets/watercraft-kit)<br><img src="https://kenney.nl/media/pages/assets/watercraft-kit/0a7953e9b7-1713354133/preview.png" alt="Kenney Watercraft Kit" width="160"><br><sub>图片来源：项目 [Kenney Watercraft Kit](https://kenney.nl/assets/watercraft-kit)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/watercraft-kit))</sub> | 45 个低多边形 3D 船只，适合港口与水面关卡；素材页标明 CC0 License。 |
+| [Kenney 1-Bit Platformer Pack](https://kenney.nl/assets/1-bit-platformer-pack)<br><img src="https://kenney.nl/media/pages/assets/1-bit-platformer-pack/99c0d1a156-1677693069/sample.png" alt="Kenney 1-Bit Platformer Pack" width="160"><br><sub>图片来源：项目 [Kenney 1-Bit Platformer Pack](https://kenney.nl/assets/1-bit-platformer-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/1-bit-platformer-pack))</sub> | 400 件 1-bit 平台游戏图块、角色与地形，适合高对比 2D 关卡；素材页标明 CC0 License。 |
+| [GrafxKid Cave Tileset](https://grafxkid.itch.io/cave-tileset)<br><img src="https://img.itch.zone/aW1nLzQ1NTY1ODYucG5n/original/awL0NX.png" alt="GrafxKid Cave Tileset" width="160"><br><sub>图片来源：项目 [GrafxKid Cave Tileset](https://grafxkid.itch.io/cave-tileset)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://grafxkid.itch.io/cave-tileset))</sub> | 16x16 洞穴图块（棕/灰）及循环背景，适合平台游戏。itch 素材授权为 CC0 1.0，署名可选。 |
+| [GrafxKid Mini Pixel Pack 2](https://grafxkid.itch.io/mini-pixel-pack-2)<br><img src="https://img.itch.zone/aW1nLzc1ODk0MjYucG5n/original/hG5bxv.png" alt="GrafxKid Mini Pixel Pack 2" width="160"><br><sub>图片来源：项目 [GrafxKid Mini Pixel Pack 2](https://grafxkid.itch.io/mini-pixel-pack-2)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-pixel-pack-2))</sub> | 俯视街机竞速套件：车辆、路面标线、障碍、UI 与四套场景。itch 素材授权为 CC0 1.0。 |
+| [Foozle Void Environment Pack](https://foozlecc.itch.io/void-environment-pack)<br><img src="https://img.itch.zone/aW1nLzk4MjE5MDMucG5n/original/42IGLb.png" alt="Foozle Void Environment Pack" width="160"><br><sub>图片来源：项目 [Foozle Void Environment Pack](https://foozlecc.itch.io/void-environment-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://foozlecc.itch.io/void-environment-pack))</sub> | 分层太空视差背景，含动画行星与小行星，适合射击游戏。页面写明 License (Creative Commons Zero, CC0)，itch 素材授权 CC0 1.0。与 Void 主机包不同。 |
+| [Foozle Void Fleet Pack 1 (Kla'ed)](https://foozlecc.itch.io/void-fleet-pack-1)<br><img src="https://img.itch.zone/aW1nLzk4MjA5OTEucG5n/original/zceJJ%2F.png" alt="Foozle Void Fleet Pack 1 (Kla'ed)" width="160"><br><sub>图片来源：项目 [Foozle Void Fleet Pack 1 (Kla'ed)](https://foozlecc.itch.io/void-fleet-pack-1)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://foozlecc.itch.io/void-fleet-pack-1))</sub> | 8 艘带动画的 Kla'ed 飞船，含引擎、护盾、武器、摧毁及 5 种弹体。页面写明 License (Creative Commons Zero, CC0)，itch 素材授权 CC0 1.0。与 Void 主机包不同。 |
+| [Foozle Pixel Trap Pack](https://foozlecc.itch.io/trap-pack)<br><img src="https://img.itch.zone/aW1nLzk3NTcxNDUucG5n/original/MLOPa9.png" alt="Foozle Pixel Trap Pack" width="160"><br><sub>图片来源：项目 [Foozle Pixel Trap Pack](https://foozlecc.itch.io/trap-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://foozlecc.itch.io/trap-pack))</sub> | 30 个带动画的 32x32 陷阱（10 种样式、3 档），含出现/升级过渡及 Aseprite 源文件。页面写明 License (Creative Commons Zero, CC0)，itch 素材授权 CC0 1.0。 |
+| [Mini Meadow](https://myobln.itch.io/game-assets)<br><img src="https://img.itch.zone/aW1nLzI5OTUwODc4LnBuZw==/original/nFuBxS.png" alt="Mini Meadow" width="160"><br><sub>图片来源：项目 [Mini Meadow](https://myobln.itch.io/game-assets)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://myobln.itch.io/game-assets))</sub> | 75 张无缝 16x16 自然图块，适合俯视 RPG：草地、泥土、沙、石、动画水面、自动海岸与 10 个道具。页面写明 CC0-1.0 公有领域；未使用生成式 AI。 |
+| [Paper Pixels](https://v3x3d.itch.io/paper-pixels)<br><img src="https://img.itch.zone/aW1nLzIwMjUyNTQwLnBuZw==/original/2ep8bZ.png" alt="Paper Pixels" width="160"><br><sub>图片来源：项目 [Paper Pixels](https://v3x3d.itch.io/paper-pixels)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://v3x3d.itch.io/paper-pixels))</sub> | 风格化 8x8 平台游戏图块、动画玩家与敌人。本条仅收录免费 zip；Premium 为付费档。itch 素材授权 CC0 1.0；未使用生成式 AI。 |
+| [Versatile 255-Tile Pixel Art Pack](https://wareya.itch.io/versatile-255-tile-pixel-art-pack)<br><img src="https://img.itch.zone/aW1nLzEyNTUwODE1LnBuZw==/original/fVyIYQ.png" alt="Versatile 255-Tile Pixel Art Pack" width="160"><br><sub>图片来源：项目 [Versatile 255-Tile Pixel Art Pack](https://wareya.itch.io/versatile-255-tile-pixel-art-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://wareya.itch.io/versatile-255-tile-pixel-art-pack))</sub> | 255 张原创 16x16 图块，适合俯视或横版原型（地城、RPG、平台）。itch 素材授权 CC0 1.0；页面写明公有领域、无需署名。 |
+| [GothicVania Cemetery](https://ansimuz.itch.io/gothicvania-cemetery)<br><img src="https://img.itch.zone/aW1nLzI2MjE3NjMyLnBuZw==/original/t1C6Vg.png" alt="GothicVania Cemetery" width="160"><br><sub>图片来源：项目 [GothicVania Cemetery](https://ansimuz.itch.io/gothicvania-cemetery)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://ansimuz.itch.io/gothicvania-cemetery))</sub> | 16x16 墓地图块、视差背景、道具、动画英雄与敌人，适合哥特平台游戏。itch 素材授权 CC0 1.0；仅免费 zip，Addon 为付费档。与 GothicVania Town 不同。 |
+| [Four Seasons Platformer Tileset](https://kevins-moms-house.itch.io/four-seasons-platformer-tileset)<br><img src="https://img.itch.zone/aW1nLzExMTEzMTE2LmdpZg==/original/wzr0Kf.gif" alt="Four Seasons Platformer Tileset" width="160"><br><sub>图片来源：项目 [Four Seasons Platformer Tileset](https://kevins-moms-house.itch.io/four-seasons-platformer-tileset)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kevins-moms-house.itch.io/four-seasons-platformer-tileset))</sub> | 四季横版图块，另含地城、尖刺、锁链与岩浆。改编自 RottingPixels 套件并以 CC0 发布。itch 素材授权 CC0 1.0；未使用生成式 AI。 |
 
 </details>
 
@@ -271,7 +286,7 @@
 | [Those Awesome Guys: Controller & Keyboard Prompts](https://thoseawesomeguys.com/prompts/)<br>[未找到可用原图 · 查看项目](https://thoseawesomeguys.com/prompts/)<br><sub>参考清单 [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://thoseawesomeguys.com/prompts/))</sub> | 键盘、鼠标和常见手柄的按键提示图标，做新手引导和操作提示用。 |
 
 <details>
-<summary>展开其余 21 项</summary>
+<summary>展开其余 24 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -296,6 +311,9 @@
 | [Cole Foster Frostmark Pixel UI](https://colefoster.itch.io/frostmark-pixel-ui)<br><img src="https://img.itch.zone/aW1hZ2UvNTUzNDQ1NC8zMzQwMjY5OS5wbmc=/original/MWciu3.png" alt="Cole Foster Frostmark Pixel UI" width="160"><br><sub>图片来源：项目 [Cole Foster Frostmark Pixel UI](https://colefoster.itch.io/frostmark-pixel-ui)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://colefoster.itch.io/frostmark-pixel-ui))</sub> | 冬季像素 UI 套件：9 宫格钢铁／冰／符文石窗口、96 个两种描边的 16x16 图标，以及 Godot 4 主题。页面写明 CC0 1.0；未使用生成式 AI。有别于 Hearthmark。 |
 | [1-bit Pixel Icons](https://nikoichu.itch.io/pixel-icons)<br><img src="https://img.itch.zone/aW1nLzIyMTIyODU3LnBuZw==/original/oAfdv5.png" alt="1-bit Pixel Icons" width="160"><br><sub>图片来源：项目 [1-bit Pixel Icons](https://nikoichu.itch.io/pixel-icons)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://nikoichu.itch.io/pixel-icons))</sub> | Nikoichu 的 1400+ 手工 16x16 1-bit 像素图标，覆盖 RPG、UI、平台与表情。未使用生成式 AI。 |
 | [UI assets pack 2](https://dogobongocat.itch.io/ui-assets-pack-2)<br><img src="https://img.itch.zone/aW1nLzEwOTgyODMyLmdpZg==/original/mfGWI8.gif" alt="UI assets pack 2" width="160"><br><sub>图片来源：项目 [UI assets pack 2](https://dogobongocat.itch.io/ui-assets-pack-2)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://dogobongocat.itch.io/ui-assets-pack-2))</sub> | Dogobongocat 的 16x16 UI 边框、信纸、纸张、烹饪控件与天气图标。未使用生成式 AI。 |
+| [Kenney Medals](https://kenney.nl/assets/medals)<br><img src="https://kenney.nl/media/pages/assets/medals/547993004d-1677699967/preview.png" alt="Kenney Medals" width="160"><br><sub>图片来源：项目 [Kenney Medals](https://kenney.nl/assets/medals)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/medals))</sub> | 27 枚 2D 奖牌与绶带图标，适合奖项、段位和 HUD；素材页标明 CC0 License。 |
+| [Kenney Fantasy UI Borders](https://kenney.nl/assets/fantasy-ui-borders)<br><img src="https://kenney.nl/media/pages/assets/fantasy-ui-borders/ac36214d33-1701602364/sample.png" alt="Kenney Fantasy UI Borders" width="160"><br><sub>图片来源：项目 [Kenney Fantasy UI Borders](https://kenney.nl/assets/fantasy-ui-borders)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/fantasy-ui-borders))</sub> | 140 套奇幻风装饰 UI 面板、按钮与边框，适合 RPG 菜单；素材页标明 CC0 License。 |
+| [Foozle RPG UI Set 1](https://foozlecc.itch.io/rpg-ui-set-1)<br><img src="https://img.itch.zone/aW1nLzk3NTI4MDIucG5n/original/15wCIx.png" alt="Foozle RPG UI Set 1" width="160"><br><sub>图片来源：项目 [Foozle RPG UI Set 1](https://foozlecc.itch.io/rpg-ui-set-1)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://foozlecc.itch.io/rpg-ui-set-1))</sub> | 暗色奇幻 RPG UI（登录、按钮、宝箱、金币），由 OpenGameArt 的 CC0 素材扩展。页面写明 License (Creative Commons Zero, CC0)，itch 素材授权 CC0 1.0。 |
 
 </details>
 
@@ -433,7 +451,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>图片来源：项目 [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>项目标识，非素材效果</sub><br><sub>GitHub ★ 311</sub> | 所列内容/权重仅限非商用，须署名；改编沿用同许可<br><sub>([MIT（代码）/ CC-BY-NC-SA-4.0（美术）](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | Godot 4 开源风格化天空着色器，含太阳、月亮、云和星空。 |
 
 <details>
-<summary>展开其余 15 项</summary>
+<summary>展开其余 16 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -452,6 +470,7 @@
 | [Impact VFX](https://colefoster.itch.io/impact-vfx)<br><img src="https://img.itch.zone/aW1nLzMzNDA0NjU3LnBuZw==/original/3Hse9D.png" alt="Impact VFX" width="160"><br><sub>图片来源：项目 [Impact VFX](https://colefoster.itch.io/impact-vfx)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://colefoster.itch.io/impact-vfx))</sub> | 49 段像素特效动画（爆炸、闪电、火、冰、毒、护盾、斩击、投射物），48x48 PNG 图集，附 atlas JSON 与 Godot 4 示例。页面写明 CC0 1.0 Universal。由 Python 绘制，未使用图像生成模型。 |
 | [Ansimuz Explosion Animations Pack](https://ansimuz.itch.io/explosion-animations-pack)<br><img src="https://img.itch.zone/aW1nLzI1NTUwMDIxLnBuZw==/original/tO96En.png" alt="Ansimuz Explosion Animations Pack" width="160"><br><sub>图片来源：项目 [Ansimuz Explosion Animations Pack](https://ansimuz.itch.io/explosion-animations-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://ansimuz.itch.io/explosion-animations-pack))</sub> | 七套 Ansimuz 像素爆炸精灵图集。itch 素材授权为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。只收录免费包，付费附赠另计。 |
 | [Kenney Foliage Sprites](https://kenney.nl/assets/foliage-sprites)<br><img src="https://kenney.nl/media/pages/assets/foliage-sprites/634189118b-1677495976/sample.png" alt="Kenney Foliage Sprites" width="160"><br><sub>图片来源：项目 [Kenney Foliage Sprites](https://kenney.nl/assets/foliage-sprites)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/foliage-sprites))</sub> | 50 张 2D 植被与草地精灵图，适合场景与视觉特效，2020-02-08 发布。 |
+| [GrafxKid Mini FX, Items & UI](https://grafxkid.itch.io/mini-fx-items-ui)<br><img src="https://img.itch.zone/aW1nLzM4MTU5ODAucG5n/original/82AVfu.png" alt="GrafxKid Mini FX, Items & UI" width="160"><br><sub>图片来源：项目 [GrafxKid Mini FX, Items & UI](https://grafxkid.itch.io/mini-fx-items-ui)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-fx-items-ui))</sub> | 小型平台游戏包：闪光、烟尘、食物道具与基础 HUD（金币、血量）。itch 素材授权为 CC0 1.0。 |
 
 </details>
 
@@ -696,16 +715,17 @@
 | [LibreSprite/LibreSprite](https://github.com/LibreSprite/LibreSprite)<br>[查看原始来源](https://github.com/LibreSprite/LibreSprite)<br><sub>GitHub ★ 8,783</sub> | 可商用；分发受许可代码须按要求开源<br><sub>([GPL-2.0](https://github.com/LibreSprite/LibreSprite))</sub> | 免费像素画和精灵动画编辑器（从最后一个 GPL 版 Aseprite 分叉）。 |
 | [google/draco](https://github.com/google/draco)<br>[未找到可用原图 · 查看项目](https://github.com/google/draco)<br><sub>GitHub ★ 7,549</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([Apache-2.0](https://github.com/google/draco))</sub> | 压缩和解压 3D 网格与点云的库，减小下载体积。 |
 | [RodZill4/material-maker](https://github.com/RodZill4/material-maker)<br><img src="https://raw.githubusercontent.com/RodZill4/material-maker/master/material_maker/doc/images/screenshot.png" alt="RodZill4/material-maker" width="160"><br><sub>图片来源：项目 [RodZill4/material-maker](https://github.com/RodZill4/material-maker)</sub><br><sub>GitHub ★ 6,253</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/RodZill4/material-maker))</sub> | 基于 Godot 的节点式程序化贴图 / 材质制作工具。 |
+| [dialogic-godot/dialogic](https://github.com/dialogic-godot/dialogic)<br><img src="https://user-images.githubusercontent.com/2206700/189457799-6327bab0-b085-4421-8640-6a18e395d17d.png" alt="dialogic-godot/dialogic" width="160"><br><sub>图片来源：项目 [dialogic-godot/dialogic](https://github.com/dialogic-godot/dialogic)</sub><br><sub>项目标识，非素材效果</sub><br><sub>GitHub ★ 6,227</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/dialogic-godot/dialogic))</sub> | Godot 4.5+ 对话、视觉小说与角色时间线插件；GitHub API 与 LICENSE 均为 MIT。作者希望署名，但 MIT 并不强制。 |
 | [JannisX11/blockbench](https://github.com/JannisX11/blockbench)<br><img src="https://web.blockbench.net/content/front_page_app.png" alt="JannisX11/blockbench" width="160"><br><sub>图片来源：项目 [JannisX11/blockbench](https://github.com/JannisX11/blockbench)</sub><br><sub>GitHub ★ 6,192</sub> | 可商用；分发受许可代码须按要求开源<br><sub>([GPL-3.0](https://github.com/JannisX11/blockbench))</sub> | 低多边形 / 方块风 3D 模型编辑器，可画贴图、做动画。 |
 | [inkle/ink](https://github.com/inkle/ink)<br>[未找到可用原图 · 查看项目](https://github.com/inkle/ink)<br><sub>GitHub ★ 5,014</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/inkle/ink))</sub> | 写分支互动叙事的脚本语言和引擎，有 Unity 集成。 |
 | [deepnight/ldtk](https://github.com/deepnight/ldtk)<br><img src="https://ldtk.io/wp-content/uploads/2021/05/open-graph.png" alt="deepnight/ldtk" width="160"><br><sub>图片来源：项目 [deepnight/ldtk](https://ldtk.io/)</sub><br><sub>GitHub ★ 4,906</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/deepnight/ldtk))</sub> | 现代轻量 2D 关卡编辑器，支持自动图层铺块和带类型的实体字段。 |
-| [guillaumechereau/goxel](https://github.com/guillaumechereau/goxel)<br><img src="https://goxel.xyz/gallery/thibault-fisherman-house.jpg" alt="guillaumechereau/goxel" width="160"><br><sub>图片来源：项目 [guillaumechereau/goxel](https://github.com/guillaumechereau/goxel)</sub><br><sub>GitHub ★ 3,237</sub> | 可商用；分发受许可代码须按要求开源<br><sub>([GPL-3.0](https://github.com/guillaumechereau/goxel))</sub> | 开源体素编辑器，做 3D 模型和场景。 |
 
 <details>
-<summary>展开其余 14 项</summary>
+<summary>展开其余 15 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
+| [guillaumechereau/goxel](https://github.com/guillaumechereau/goxel)<br><img src="https://goxel.xyz/gallery/thibault-fisherman-house.jpg" alt="guillaumechereau/goxel" width="160"><br><sub>图片来源：项目 [guillaumechereau/goxel](https://github.com/guillaumechereau/goxel)</sub><br><sub>GitHub ★ 3,237</sub> | 可商用；分发受许可代码须按要求开源<br><sub>([GPL-3.0](https://github.com/guillaumechereau/goxel))</sub> | 开源体素编辑器，做 3D 模型和场景。 |
 | [BinomialLLC/basis_universal](https://github.com/BinomialLLC/basis_universal)<br><img src="https://raw.githubusercontent.com/BinomialLLC/basis_universal/master/webgl/texture_test/preview.png" alt="BinomialLLC/basis_universal" width="160"><br><sub>图片来源：项目 [BinomialLLC/basis_universal](https://github.com/BinomialLLC/basis_universal)</sub><br><sub>GitHub ★ 3,142</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([Apache-2.0](https://github.com/BinomialLLC/basis_universal))</sub> | GPU 纹理编解码器，一个文件可转成多种 GPU 格式（BC、ASTC、ETC）。 |
 | [TrenchBroom/TrenchBroom](https://github.com/TrenchBroom/TrenchBroom)<br><img src="https://raw.githubusercontent.com/TrenchBroom/TrenchBroom/master/app/TrenchBroom/resources/graphics/images/AppIcon.png" alt="TrenchBroom/TrenchBroom" width="160"><br><sub>图片来源：项目 [TrenchBroom/TrenchBroom](https://github.com/TrenchBroom/TrenchBroom)</sub><br><sub>项目标识，非素材效果</sub><br><sub>GitHub ★ 2,904</sub> | 可商用；分发受许可代码须按要求开源<br><sub>([GPL-3.0](https://github.com/TrenchBroom/TrenchBroom))</sub> | Quake 风格的笔刷式 3D 关卡编辑器，可借插件用于 Godot。 |
 | [YarnSpinnerTool/YarnSpinner](https://github.com/YarnSpinnerTool/YarnSpinner)<br><img src="https://downloads.yarnspinner.dev/get/YarnSpinnerLogo.png" alt="YarnSpinnerTool/YarnSpinner" width="160"><br><sub>图片来源：项目 [YarnSpinnerTool/YarnSpinner](https://github.com/YarnSpinnerTool/YarnSpinner)</sub><br><sub>项目标识，非素材效果</sub><br><sub>GitHub ★ 2,875</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/YarnSpinnerTool/YarnSpinner))</sub> | 写分支游戏对话的语言和与引擎无关的运行时。 |

@@ -12,23 +12,23 @@
 
 **[素材の表を見る](#3d-モデル2d-スプライト)** · [貢献する](../CONTRIBUTING.md)
 
-各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-14 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
+各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-15 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
 
 スマートフォンでは表を左右にスワイプして、プロジェクト・利用条件・用途を比較できます。
 
-- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (188)
-- [UI・アイコン・HUD](#uiアイコンhud) (36)
+- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (203)
+- [UI・アイコン・HUD](#uiアイコンhud) (39)
 - [テクスチャ・マテリアル](#テクスチャマテリアル) (19)
 - [効果音・オーディオ](#効果音オーディオ) (30)
 - [フォント](#フォント) (17)
-- [VFX・パーティクル・シェーダー](#vfxパーティクルシェーダー) (30)
+- [VFX・パーティクル・シェーダー](#vfxパーティクルシェーダー) (31)
 - [アビリティ・詠唱・戦闘デモ](#アビリティ詠唱戦闘デモ) (23)
 - [アニメーション・モーションキャプチャー](#アニメーションモーションキャプチャー) (35)
 - [物理](#物理) (22)
 - [ゲーム AI・経路探索](#ゲーム-ai経路探索) (13)
 - [プロシージャル生成](#プロシージャル生成) (21)
 - [エンジン・フレームワーク](#エンジンフレームワーク) (29)
-- [ツール・制作パイプライン](#ツール制作パイプライン) (29)
+- [ツール・制作パイプライン](#ツール制作パイプライン) (30)
 - [AI 素材生成・Agent Skill](#ai-素材生成agent-skill) (23)
 - [厳選リスト・設計資料](#厳選リスト設計資料) (17)
 
@@ -37,7 +37,7 @@
 - プロジェクトまたは公式サイトにライセンスが明記された公開元のみ掲載します。素材ごとのライセンスはその旨を表示しているため、使用前に個別に確認してください。
 - 海賊版、クラック、スターの不正獲得が見られるリポジトリは掲載しません。スター、フォーク、活動状況を確認し、アーカイブ済みまたは利用不能なものも除外します。
 - 自動チェックではリンク切れ、ボット対策による遮断、タイムアウトを報告します。警告があることは、アクセスできると確認済みであることを意味しません。
-- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-14 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
+- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-15 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
 - プレビューは元のプロジェクトの画像を出典付きで参照しています。ここでの表示は再利用の許諾ではありません。リンク先の素材利用条件を確認してください。ヘッダー・分類用イラストは生成画像です。原画像が見つからない場合は明記し、架空の成果画像で代用しません。
 
 ## 3D モデル・2D スプライト
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>画像の出典： [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 装備や衣装を含む、16x16 ピクセルのローグライク用キャラクタースプライト。 |
 
 <details>
-<summary>残り 173 件を表示</summary>
+<summary>残り 188 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -239,6 +239,21 @@
 | [RPG Nature Tileset](https://stealthix.itch.io/rpg-nature-tileset)<br><img src="https://img.itch.zone/aW1nLzExMDEzMzI2LnBuZw==/original/dcB56s.png" alt="RPG Nature Tileset" width="160"><br><sub>画像の出典： [RPG Nature Tileset](https://stealthix.itch.io/rpg-nature-tileset)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://stealthix.itch.io/rpg-nature-tileset))</sub> | Stealthix の 32x32 RPG 自然タイルセット。雪と秋を含む季節の屋外タイル。生成 AI は未使用。 |
 | [Generic RPG pack](https://bakudas.itch.io/generic-rpg-pack)<br><img src="https://img.itch.zone/aW1hZ2UvMjI3NTkzLzEzMDYyNzQucG5n/original/fSJBmu.png" alt="Generic RPG pack" width="160"><br><sub>画像の出典： [Generic RPG pack](https://bakudas.itch.io/generic-rpg-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://bakudas.itch.io/generic-rpg-pack))</sub> | Bakudas／Vaca Roxa のトップダウン RPG 入門パック。タイル、アニメキャラ 2 体、小物、インベントリ UI、アバター、敵 6 体、サウンドトラック。素材は CC0、コードは MIT。生成 AI は未使用。 |
 | [EverFace](https://efilheim.itch.io/everface)<br><img src="https://img.itch.zone/aW1nLzI0OTUzMTI0LnBuZw==/original/a3vv%2Bk.png" alt="EverFace" width="160"><br><sub>画像の出典： [EverFace](https://efilheim.itch.io/everface)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://efilheim.itch.io/everface))</sub> | Efilheim のファンタジー 24x24 ピクセル肖像 18 枚。透明背景。生成 AI は未使用。 |
+| [Kenney Map Pack](https://kenney.nl/assets/map-pack)<br><img src="https://kenney.nl/media/pages/assets/map-pack/675a439a24-1677662159/sample.png" alt="Kenney Map Pack" width="160"><br><sub>画像の出典： [Kenney Map Pack](https://kenney.nl/assets/map-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/map-pack))</sub> | 地形・道路・街を含む 2D オーバーワールドタイル 180 点。簡易ワールドマップ向け。パックページに CC0 License。 |
+| [Kenney Marble Kit](https://kenney.nl/assets/marble-kit)<br><img src="https://kenney.nl/media/pages/assets/marble-kit/625f0d5435-1716385096/sample.png" alt="Kenney Marble Kit" width="160"><br><sub>画像の出典： [Kenney Marble Kit](https://kenney.nl/assets/marble-kit)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/marble-kit))</sub> | モジュール式 3D マーブルラン用トラック、ランプ、障害物 160 点。パックページに CC0 License。 |
+| [Kenney Minigolf Kit](https://kenney.nl/assets/minigolf-kit)<br><img src="https://kenney.nl/media/pages/assets/minigolf-kit/a3692bcf7b-1741163840/sample.png" alt="Kenney Minigolf Kit" width="160"><br><sub>画像の出典： [Kenney Minigolf Kit](https://kenney.nl/assets/minigolf-kit)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/minigolf-kit))</sub> | グリーン、レール、ホール、障害物などモジュール式 3D ミニゴルフ部品 125 点。パックページに CC0 License。 |
+| [Kenney Watercraft Kit](https://kenney.nl/assets/watercraft-kit)<br><img src="https://kenney.nl/media/pages/assets/watercraft-kit/0a7953e9b7-1713354133/preview.png" alt="Kenney Watercraft Kit" width="160"><br><sub>画像の出典： [Kenney Watercraft Kit](https://kenney.nl/assets/watercraft-kit)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/watercraft-kit))</sub> | 港や水面ステージ向けのローポリ 3D 船 45 点。パックページに CC0 License。 |
+| [Kenney 1-Bit Platformer Pack](https://kenney.nl/assets/1-bit-platformer-pack)<br><img src="https://kenney.nl/media/pages/assets/1-bit-platformer-pack/99c0d1a156-1677693069/sample.png" alt="Kenney 1-Bit Platformer Pack" width="160"><br><sub>画像の出典： [Kenney 1-Bit Platformer Pack](https://kenney.nl/assets/1-bit-platformer-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/1-bit-platformer-pack))</sub> | コントラストの強い 2D 向け 1-bit プラットフォーマータイル、キャラ、地形 400 点。パックページに CC0 License。 |
+| [GrafxKid Cave Tileset](https://grafxkid.itch.io/cave-tileset)<br><img src="https://img.itch.zone/aW1nLzQ1NTY1ODYucG5n/original/awL0NX.png" alt="GrafxKid Cave Tileset" width="160"><br><sub>画像の出典： [GrafxKid Cave Tileset](https://grafxkid.itch.io/cave-tileset)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://grafxkid.itch.io/cave-tileset))</sub> | 茶／灰色の 16x16 洞窟タイルとループ背景。プラットフォーマー向け。itch の Asset license は CC0 1.0、クレジット任意。 |
+| [GrafxKid Mini Pixel Pack 2](https://grafxkid.itch.io/mini-pixel-pack-2)<br><img src="https://img.itch.zone/aW1nLzc1ODk0MjYucG5n/original/hG5bxv.png" alt="GrafxKid Mini Pixel Pack 2" width="160"><br><sub>画像の出典： [GrafxKid Mini Pixel Pack 2](https://grafxkid.itch.io/mini-pixel-pack-2)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-pixel-pack-2))</sub> | トップダウンのアーケードレーシング素材。車、路面標示、障害物、UI、4 種の風景。itch の Asset license は CC0 1.0。 |
+| [Foozle Void Environment Pack](https://foozlecc.itch.io/void-environment-pack)<br><img src="https://img.itch.zone/aW1nLzk4MjE5MDMucG5n/original/42IGLb.png" alt="Foozle Void Environment Pack" width="160"><br><sub>画像の出典： [Foozle Void Environment Pack](https://foozlecc.itch.io/void-environment-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://foozlecc.itch.io/void-environment-pack))</sub> | シューター向けの多層スペース視差背景、アニメ付き惑星と小惑星。ページ表記は License (Creative Commons Zero, CC0)。Void Main Ship とは別パック。 |
+| [Foozle Void Fleet Pack 1 (Kla'ed)](https://foozlecc.itch.io/void-fleet-pack-1)<br><img src="https://img.itch.zone/aW1nLzk4MjA5OTEucG5n/original/zceJJ%2F.png" alt="Foozle Void Fleet Pack 1 (Kla'ed)" width="160"><br><sub>画像の出典： [Foozle Void Fleet Pack 1 (Kla'ed)](https://foozlecc.itch.io/void-fleet-pack-1)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://foozlecc.itch.io/void-fleet-pack-1))</sub> | エンジン、シールド、武装、破壊、弾 5 種付きの Kla'ed 艦 8 隻。ページ表記は License (Creative Commons Zero, CC0)。Void Main Ship とは別パック。 |
+| [Foozle Pixel Trap Pack](https://foozlecc.itch.io/trap-pack)<br><img src="https://img.itch.zone/aW1nLzk3NTcxNDUucG5n/original/MLOPa9.png" alt="Foozle Pixel Trap Pack" width="160"><br><sub>画像の出典： [Foozle Pixel Trap Pack](https://foozlecc.itch.io/trap-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://foozlecc.itch.io/trap-pack))</sub> | 32x32 のアニメートされた罠 30 個（10 系統×3 段階）と出現／強化トランジション、Aseprite ソース。ページ表記は License (Creative Commons Zero, CC0)。 |
+| [Mini Meadow](https://myobln.itch.io/game-assets)<br><img src="https://img.itch.zone/aW1nLzI5OTUwODc4LnBuZw==/original/nFuBxS.png" alt="Mini Meadow" width="160"><br><sub>画像の出典： [Mini Meadow](https://myobln.itch.io/game-assets)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://myobln.itch.io/game-assets))</sub> | トップダウン RPG 向けの継ぎ目なし 16x16 自然タイル 75 枚（草、土、砂、石、水アニメ、岸オートタイル、小物 10）。ページは CC0-1.0 パブリックドメインと明記。生成 AI 不使用。 |
+| [Paper Pixels](https://v3x3d.itch.io/paper-pixels)<br><img src="https://img.itch.zone/aW1nLzIwMjUyNTQwLnBuZw==/original/2ep8bZ.png" alt="Paper Pixels" width="160"><br><sub>画像の出典： [Paper Pixels](https://v3x3d.itch.io/paper-pixels)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://v3x3d.itch.io/paper-pixels))</sub> | 8x8 の紙風プラットフォーマータイル、アニメ付きプレイヤーと敵。本行は無料 zip のみ。Premium は有料。itch の Asset license は CC0 1.0。 |
+| [Versatile 255-Tile Pixel Art Pack](https://wareya.itch.io/versatile-255-tile-pixel-art-pack)<br><img src="https://img.itch.zone/aW1nLzEyNTUwODE1LnBuZw==/original/fVyIYQ.png" alt="Versatile 255-Tile Pixel Art Pack" width="160"><br><sub>画像の出典： [Versatile 255-Tile Pixel Art Pack](https://wareya.itch.io/versatile-255-tile-pixel-art-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://wareya.itch.io/versatile-255-tile-pixel-art-pack))</sub> | トップダウン／サイドビュー試作向けのオリジナル 16x16 タイル 255 枚。itch の Asset license は CC0 1.0。クレジット不要のパブリックドメインと記載。 |
+| [GothicVania Cemetery](https://ansimuz.itch.io/gothicvania-cemetery)<br><img src="https://img.itch.zone/aW1nLzI2MjE3NjMyLnBuZw==/original/t1C6Vg.png" alt="GothicVania Cemetery" width="160"><br><sub>画像の出典： [GothicVania Cemetery](https://ansimuz.itch.io/gothicvania-cemetery)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://ansimuz.itch.io/gothicvania-cemetery))</sub> | 16x16 墓地タイル、視差背景、小物、アニメ付き主人公と敵。itch の Asset license は CC0 1.0。無料 zip のみ、Addon は有料。GothicVania Town とは別。 |
+| [Four Seasons Platformer Tileset](https://kevins-moms-house.itch.io/four-seasons-platformer-tileset)<br><img src="https://img.itch.zone/aW1nLzExMTEzMTE2LmdpZg==/original/wzr0Kf.gif" alt="Four Seasons Platformer Tileset" width="160"><br><sub>画像の出典： [Four Seasons Platformer Tileset](https://kevins-moms-house.itch.io/four-seasons-platformer-tileset)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kevins-moms-house.itch.io/four-seasons-platformer-tileset))</sub> | 四季のサイドスクロールタイルに加えてダンジョン、トゲ、鎖、溶岩。RottingPixels セットを改変し CC0 で公開。itch の Asset license は CC0 1.0。 |
 
 </details>
 
@@ -265,7 +280,7 @@
 | [Those Awesome Guys: Controller & Keyboard Prompts](https://thoseawesomeguys.com/prompts/)<br>[利用できる原プレビューなし · プロジェクトを開く](https://thoseawesomeguys.com/prompts/)<br><sub>参考一覧： [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://thoseawesomeguys.com/prompts/))</sub> | キーボード、マウス、一般的なコントローラーの操作ボタンアイコン。チュートリアルや操作ガイドに。 |
 
 <details>
-<summary>残り 21 件を表示</summary>
+<summary>残り 24 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -290,6 +305,9 @@
 | [Cole Foster Frostmark Pixel UI](https://colefoster.itch.io/frostmark-pixel-ui)<br><img src="https://img.itch.zone/aW1hZ2UvNTUzNDQ1NC8zMzQwMjY5OS5wbmc=/original/MWciu3.png" alt="Cole Foster Frostmark Pixel UI" width="160"><br><sub>画像の出典： [Cole Foster Frostmark Pixel UI](https://colefoster.itch.io/frostmark-pixel-ui)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://colefoster.itch.io/frostmark-pixel-ui))</sub> | 冬向けピクセル UI。9 スライスの鋼／氷／ルーン石ウィンドウ、2 種アウトラインの 16x16 アイコン 96 個、Godot 4 テーマ。ページに CC0 1.0 と明記。生成 AI は未使用。Hearthmark とは別。 |
 | [1-bit Pixel Icons](https://nikoichu.itch.io/pixel-icons)<br><img src="https://img.itch.zone/aW1nLzIyMTIyODU3LnBuZw==/original/oAfdv5.png" alt="1-bit Pixel Icons" width="160"><br><sub>画像の出典： [1-bit Pixel Icons](https://nikoichu.itch.io/pixel-icons)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://nikoichu.itch.io/pixel-icons))</sub> | Nikoichu の手作り 16x16 1-bit ピクセルアイコン 1400 点以上。RPG、UI、プラットフォーム、絵文字向け。生成 AI は未使用。 |
 | [UI assets pack 2](https://dogobongocat.itch.io/ui-assets-pack-2)<br><img src="https://img.itch.zone/aW1nLzEwOTgyODMyLmdpZg==/original/mfGWI8.gif" alt="UI assets pack 2" width="160"><br><sub>画像の出典： [UI assets pack 2](https://dogobongocat.itch.io/ui-assets-pack-2)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://dogobongocat.itch.io/ui-assets-pack-2))</sub> | Dogobongocat の 16x16 UI 枠、手紙、紙、料理ウィジェット、天気アイコン。生成 AI は未使用。 |
+| [Kenney Medals](https://kenney.nl/assets/medals)<br><img src="https://kenney.nl/media/pages/assets/medals/547993004d-1677699967/preview.png" alt="Kenney Medals" width="160"><br><sub>画像の出典： [Kenney Medals](https://kenney.nl/assets/medals)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/medals))</sub> | 賞、ランク、HUD 向けの 2D メダル／リボンアイコン 27 点。パックページに CC0 License と表示。 |
+| [Kenney Fantasy UI Borders](https://kenney.nl/assets/fantasy-ui-borders)<br><img src="https://kenney.nl/media/pages/assets/fantasy-ui-borders/ac36214d33-1701602364/sample.png" alt="Kenney Fantasy UI Borders" width="160"><br><sub>画像の出典： [Kenney Fantasy UI Borders](https://kenney.nl/assets/fantasy-ui-borders)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/fantasy-ui-borders))</sub> | RPG メニュー向けのファンタジー風パネル、ボタン、枠 140 点。パックページに CC0 License。 |
+| [Foozle RPG UI Set 1](https://foozlecc.itch.io/rpg-ui-set-1)<br><img src="https://img.itch.zone/aW1nLzk3NTI4MDIucG5n/original/15wCIx.png" alt="Foozle RPG UI Set 1" width="160"><br><sub>画像の出典： [Foozle RPG UI Set 1](https://foozlecc.itch.io/rpg-ui-set-1)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://foozlecc.itch.io/rpg-ui-set-1))</sub> | ログイン、ボタン、宝箱、コインなどのダークファンタジー RPG UI。OpenGameArt の CC0 素材を拡張。ページ表記は License (Creative Commons Zero, CC0)。 |
 
 </details>
 
@@ -427,7 +445,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>画像の出典： [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>プロジェクトのロゴ等であり、素材の完成例ではありません</sub><br><sub>GitHub ★ 311</sub> | 対象コンテンツ・重みは非商用限定。クレジット必須、改変物も同条件<br><sub>([MIT (code) / CC-BY-NC-SA-4.0 (art)](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | 太陽、月、雲、星を備えた Godot 4 用のオープンソースなスタイライズド空シェーダー。 |
 
 <details>
-<summary>残り 15 件を表示</summary>
+<summary>残り 16 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -446,6 +464,7 @@
 | [Impact VFX](https://colefoster.itch.io/impact-vfx)<br><img src="https://img.itch.zone/aW1nLzMzNDA0NjU3LnBuZw==/original/3Hse9D.png" alt="Impact VFX" width="160"><br><sub>画像の出典： [Impact VFX](https://colefoster.itch.io/impact-vfx)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://colefoster.itch.io/impact-vfx))</sub> | 爆発、雷、炎、氷、毒、シールド、斬撃、投射物などピクセル演出 49 本。48x48 PNG シート、atlas JSON、Godot 4 サンプル付き。ページは CC0 1.0 Universal。Python 描画で画像生成モデル未使用。 |
 | [Ansimuz Explosion Animations Pack](https://ansimuz.itch.io/explosion-animations-pack)<br><img src="https://img.itch.zone/aW1nLzI1NTUwMDIxLnBuZw==/original/tO96En.png" alt="Ansimuz Explosion Animations Pack" width="160"><br><sub>画像の出典： [Ansimuz Explosion Animations Pack](https://ansimuz.itch.io/explosion-animations-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://ansimuz.itch.io/explosion-animations-pack))</sub> | Ansimuz のピクセル爆発スプライトシート 7 種。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。無料パックのみ。有料ボーナスは対象外。 |
 | [Kenney Foliage Sprites](https://kenney.nl/assets/foliage-sprites)<br><img src="https://kenney.nl/media/pages/assets/foliage-sprites/634189118b-1677495976/sample.png" alt="Kenney Foliage Sprites" width="160"><br><sub>画像の出典： [Kenney Foliage Sprites](https://kenney.nl/assets/foliage-sprites)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/foliage-sprites))</sub> | 風景や VFX 向けの 2D 植生・草地スプライト 50 点。2020-02-08 公開。 |
+| [GrafxKid Mini FX, Items & UI](https://grafxkid.itch.io/mini-fx-items-ui)<br><img src="https://img.itch.zone/aW1nLzM4MTU5ODAucG5n/original/82AVfu.png" alt="GrafxKid Mini FX, Items & UI" width="160"><br><sub>画像の出典： [GrafxKid Mini FX, Items & UI](https://grafxkid.itch.io/mini-fx-items-ui)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-fx-items-ui))</sub> | キラキラや煙、食べ物アイテム、コイン／体力 HUD を含む小型プラットフォーマーパック。itch の Asset license は CC0 1.0。 |
 
 </details>
 
@@ -690,16 +709,17 @@
 | [LibreSprite/LibreSprite](https://github.com/LibreSprite/LibreSprite)<br>[公開元で見る](https://github.com/LibreSprite/LibreSprite)<br><sub>GitHub ★ 8,783</sub> | 商用利用可。対象コードの配布時は条件に従いソースを公開<br><sub>([GPL-2.0](https://github.com/LibreSprite/LibreSprite))</sub> | 無料のピクセルアート・スプライトアニメーションエディター。GPL で公開された最後の Aseprite から派生。 |
 | [google/draco](https://github.com/google/draco)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/google/draco)<br><sub>GitHub ★ 7,549</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([Apache-2.0](https://github.com/google/draco))</sub> | 3D メッシュと点群を圧縮・展開し、ダウンロード容量を減らすライブラリ。 |
 | [RodZill4/material-maker](https://github.com/RodZill4/material-maker)<br><img src="https://raw.githubusercontent.com/RodZill4/material-maker/master/material_maker/doc/images/screenshot.png" alt="RodZill4/material-maker" width="160"><br><sub>画像の出典： [RodZill4/material-maker](https://github.com/RodZill4/material-maker)</sub><br><sub>GitHub ★ 6,253</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/RodZill4/material-maker))</sub> | Godot 製のノードベースのテクスチャ・マテリアル自動生成ツール。 |
+| [dialogic-godot/dialogic](https://github.com/dialogic-godot/dialogic)<br><img src="https://user-images.githubusercontent.com/2206700/189457799-6327bab0-b085-4421-8640-6a18e395d17d.png" alt="dialogic-godot/dialogic" width="160"><br><sub>画像の出典： [dialogic-godot/dialogic](https://github.com/dialogic-godot/dialogic)</sub><br><sub>プロジェクトのロゴ等であり、素材の完成例ではありません</sub><br><sub>GitHub ★ 6,227</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/dialogic-godot/dialogic))</sub> | Godot 4.5+ 向けの会話、ビジュアルノベル、キャラクタータイムライン用プラグイン。GitHub API と LICENSE は MIT。クレジット希望だが MIT では必須ではない。 |
 | [JannisX11/blockbench](https://github.com/JannisX11/blockbench)<br><img src="https://web.blockbench.net/content/front_page_app.png" alt="JannisX11/blockbench" width="160"><br><sub>画像の出典： [JannisX11/blockbench](https://github.com/JannisX11/blockbench)</sub><br><sub>GitHub ★ 6,192</sub> | 商用利用可。対象コードの配布時は条件に従いソースを公開<br><sub>([GPL-3.0](https://github.com/JannisX11/blockbench))</sub> | テクスチャ編集とアニメーションに対応するローポリ・ボクセル風 3D モデルエディター。 |
 | [inkle/ink](https://github.com/inkle/ink)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/inkle/ink)<br><sub>GitHub ★ 5,014</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/inkle/ink))</sub> | 分岐するインタラクティブな物語を記述するスクリプト言語とエンジン。Unity 連携に対応。 |
 | [deepnight/ldtk](https://github.com/deepnight/ldtk)<br><img src="https://ldtk.io/wp-content/uploads/2021/05/open-graph.png" alt="deepnight/ldtk" width="160"><br><sub>画像の出典： [deepnight/ldtk](https://ldtk.io/)</sub><br><sub>GitHub ★ 4,906</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/deepnight/ldtk))</sub> | 自動タイルレイヤーと型付きエンティティフィールドを備えた、モダンで軽量な 2D レベルエディター。 |
-| [guillaumechereau/goxel](https://github.com/guillaumechereau/goxel)<br><img src="https://goxel.xyz/gallery/thibault-fisherman-house.jpg" alt="guillaumechereau/goxel" width="160"><br><sub>画像の出典： [guillaumechereau/goxel](https://github.com/guillaumechereau/goxel)</sub><br><sub>GitHub ★ 3,237</sub> | 商用利用可。対象コードの配布時は条件に従いソースを公開<br><sub>([GPL-3.0](https://github.com/guillaumechereau/goxel))</sub> | 3D モデルやシーンを作るオープンソースのボクセルエディター。 |
 
 <details>
-<summary>残り 14 件を表示</summary>
+<summary>残り 15 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
+| [guillaumechereau/goxel](https://github.com/guillaumechereau/goxel)<br><img src="https://goxel.xyz/gallery/thibault-fisherman-house.jpg" alt="guillaumechereau/goxel" width="160"><br><sub>画像の出典： [guillaumechereau/goxel](https://github.com/guillaumechereau/goxel)</sub><br><sub>GitHub ★ 3,237</sub> | 商用利用可。対象コードの配布時は条件に従いソースを公開<br><sub>([GPL-3.0](https://github.com/guillaumechereau/goxel))</sub> | 3D モデルやシーンを作るオープンソースのボクセルエディター。 |
 | [BinomialLLC/basis_universal](https://github.com/BinomialLLC/basis_universal)<br><img src="https://raw.githubusercontent.com/BinomialLLC/basis_universal/master/webgl/texture_test/preview.png" alt="BinomialLLC/basis_universal" width="160"><br><sub>画像の出典： [BinomialLLC/basis_universal](https://github.com/BinomialLLC/basis_universal)</sub><br><sub>GitHub ★ 3,142</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([Apache-2.0](https://github.com/BinomialLLC/basis_universal))</sub> | 1 つのファイルを BC、ASTC、ETC など多様な GPU 形式に変換できる GPU テクスチャコーデック。 |
 | [TrenchBroom/TrenchBroom](https://github.com/TrenchBroom/TrenchBroom)<br><img src="https://raw.githubusercontent.com/TrenchBroom/TrenchBroom/master/app/TrenchBroom/resources/graphics/images/AppIcon.png" alt="TrenchBroom/TrenchBroom" width="160"><br><sub>画像の出典： [TrenchBroom/TrenchBroom](https://github.com/TrenchBroom/TrenchBroom)</sub><br><sub>プロジェクトのロゴ等であり、素材の完成例ではありません</sub><br><sub>GitHub ★ 2,904</sub> | 商用利用可。対象コードの配布時は条件に従いソースを公開<br><sub>([GPL-3.0](https://github.com/TrenchBroom/TrenchBroom))</sub> | Quake 風マップ用のブラシベース 3D レベルエディター。プラグイン経由で Godot にも利用可能。 |
 | [YarnSpinnerTool/YarnSpinner](https://github.com/YarnSpinnerTool/YarnSpinner)<br><img src="https://downloads.yarnspinner.dev/get/YarnSpinnerLogo.png" alt="YarnSpinnerTool/YarnSpinner" width="160"><br><sub>画像の出典： [YarnSpinnerTool/YarnSpinner](https://github.com/YarnSpinnerTool/YarnSpinner)</sub><br><sub>プロジェクトのロゴ等であり、素材の完成例ではありません</sub><br><sub>GitHub ★ 2,875</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/YarnSpinnerTool/YarnSpinner))</sub> | ゲームの分岐会話を記述する言語と、エンジンに依存しないランタイム。 |
