@@ -1,5 +1,115 @@
 # WORKLOG.md
 
+## 2026-12-20（合入全部未合并 origin 分支）
+
+- 基线：main `d47cb91`（412 条，已合 PR #11）。新开 `cursor/merge-all-branches-to-main-9773`，单 PR 对 main。不改、不关、不合外部 fork PR #22（jackyroben）与 #24（rebill）。
+- 已在 main 的 squash 分支（`git log origin/main..branch` 仍有独立 SHA，条目已全部在 main）：`feat/initial-list`（PR #1）、`feat/round-2-expand`（PR #2）、`feat/discovery-metadata`（PR #7）、`cursor/expand-game-assets-3603`（PR #8）、`cursor/readme-sync-counts-3603`（PR #9）。用 `-s ours` 记入历史，不回退现行目录。
+- 已合入、相对 main 0 个未合并提交：`cursor/catalog-daily-2026-12-07-d3a7`、`cursor/catalog-daily-collection-9bd9`、`cursor/catalog-expansion-9e11`、`docs/game-assets-discovery`、`docs/restore-tables-hero`、`feat/five-language-catalog`、`feat/source-previews`。
+- 按时间顺序合入日更 PR #14–#21、#23：12-08 +6、12-09 +19、12-10 +19、12-11 +20、12-12 +20、12-13 +20、12-14 +16、12-15 +20、12-19 +18。按稳定 id、来源 URL 与同一资源包去重，**无 id/URL 重叠可删**。412 + 158 = **570**。分类：models 213、ui 39、textures 19、audio 30、fonts 18、vfx 32、abilities 24、animation 37、physics 22、ai 14、procgen 21、engines 31、tools 30、aigen 23、lists 17。
+- 既有行：`surge` 预览取 2026-12-19 核验的 `surge-synth-team.org` Surge XT 深色界面 WebP（替换 github.io `hero_dark.png` 404）。其余主清单条目保留较新已核验版本。
+- 五语：合并各日更分支译文后审阅并刷新 `source_sha256`。生成 README/catalog/`llms.txt`，不手改。
+- 配图：仍为官方站点热链，不把第三方素材文件复制进仓。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）1165 URLs、**0 errors**、48 warnings（既有 pixabay/blender 403、itch/itch.zone 403/429 机器人拦截、GitHub 未识别许可证条目）。Surge 404 已消。未推 main、未合并。外部 PR #22/#24 未触碰。
+
+## 2026-12-19（日更目录采集）
+
+- 基线：main `d47cb91`（412 条，已合 PR #11）。新开 `cursor/daily-catalog-2026-12-19-05f1`。不改、不关、不合已开 PR #14–#22（含外部 PR #22 法式扑克牌组）。对本轮 18 条与 main 412 条及 #14–#22 已提 id/URL 去重，无重叠。
+- 既有行：`surge` 官方预览 `surge-synthesizer.github.io/images/hero_dark.png` 返回 HTTP 404，改为热链 `surge-synth-team.org` 现行 Surge XT 深色界面图（`hero_dark.2Wkht2LJ_26qkeH.webp`），出处 `https://surge-synth-team.org/surge-xt/`。其余主清单 URL 本轮未改。
+- 新增 18 条（核验日 2026-12-19）：Kenney Jumper Pack / Shooting Gallery / Animated Characters Retro；Foozle Void Fleet Pack 2（Nairan）/ Pack 3（Nautolan）/ Cave and Desert / Green Valley / Pixel Magic Effects；GrafxKid Mini Pixel Pack 1 / Pack 3 / Sprite Pack 1 / at01 字体；VEXED Retro Lines（仅免费 zip）/ Deep Night；KenneyNL Starter-Kit-3D-Platformer / Starter-Kit-FPS；GDQuest godot-steering-ai-framework；DarkRewar SurvivorsStarterKit。清单 **430** 条、仍 15 类。分类：models 117、fonts 16、vfx 24、abilities 16、animation 32、ai 14、engines 31，其余未变。
+- 许可证：Kenney 各包页可见 CC0 License。itch 条目 Asset license 均为 Creative Commons Zero v1.0 Universal（页面另有 CC0 正文）；Retro Lines 只写免费 zip，Premium 付费档不在本条。GitHub：Steering AI 与 SurvivorsStarterKit 的 API `license` 为 MIT；两个 Kenney 起步模板 API 为 MIT，附带精灵／模型／音效为 CC0，记 `CC0-1.0 (assets) / MIT (code)`。未把限制性许可证写成 CC0。文案避开 `pirat*` 与 Vampire Survivors 商标。
+- 配图：全部热链官方预览（kenney.nl/media、itch.zone、GitHub raw 截图／banner）。HTTP 200 且已看过像素内容；不复制进仓。展示不等于再分发授权。
+- 未收：Kenney Input Prompts / Flag Pack / Tiny Swords；Ansimuz church/swamp（itch 无 Asset license 字段）；m3x6（仅要求署名、无标准许可证）；chiptune-title-card（封面仅为喇叭图标）；TMHS og-card（封面含第三方枪模缩略图）；生成式 AI 包；PR #14–#22 已列 Kenney/LuizMelo/KayKit/Cole Foster/Ansimuz/Foozle Void 1/GrafxKid seasonal-cave-mini2-fx/v3x3d paper-pixels+bountiful-bits/Dialogic/godot-jolt/Réussite 扑克等。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 审阅并刷新 `source_sha256`。生成 README/catalog/`llms.txt`，不手改。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）883 URLs、**0 errors**、18 warnings（既有 pixabay/blender 403、若干 itch.zone/itch 页 403/429、GitHub 未识别许可证条目）。Surge 404 已消。未推 main、未合并。
+
+## 2026-12-15（日更目录采集）
+
+- 基线：main `d47cb91`（412 条）。不改、不评论、不关、不合 PR #14–#20；按其 entries.json 对 id / URL / 同一资源包去重（合集 120 条新 id，彼此无重叠）。
+- 新增 20 条（核验日 2026-12-15）：Kenney Medals / Map Pack / Marble Kit / Minigolf Kit / Watercraft Kit / Fantasy UI Borders / 1-Bit Platformer Pack；GrafxKid Cave Tileset / Mini Pixel Pack 2 / Mini FX, Items & UI；Foozle Void Environment / Void Fleet Pack 1 / Pixel Trap Pack / RPG UI Set 1；Mini Meadow；Paper Pixels（仅免费 zip）；Versatile 255-Tile；GothicVania Cemetery（仅免费 zip）；Four Seasons Platformer Tileset；dialogic-godot。清单 **432** 条、仍 15 类。
+- 既有修正：`surge` 预览 `surge-synthesizer.github.io/images/hero_dark.png` 为 HTTP 404，改为官方 `surge-synth-team.org` Surge XT 界面截图（WebP，HTTP 200）。许可证仍为 GPL-3.0。
+- 许可证：Kenney 各包页可见 “CC0 License”；itch 以当时可见的 Asset license「Creative Commons Zero v1.0 Universal」或页面正文 CC0 引句为准（Mini Meadow 页写 CC0-1.0 public domain）；dialogic GitHub API SPDX MIT，LICENSE 为 MIT。付费档（Paper Pixels Premium、GothicVania Cemetery Addon）写明不在本条范围。
+- 配图：Kenney 热链 kenney.nl/media；itch 热链 img.itch.zone；dialogic 用 README 官方图并标 `identity`。不复制进仓。展示不等于再分发授权。
+- 未收：PR #14–#20 已列 120 条；Kenney Input Prompts / Flag Pack（主机商标）；Pirate Kit / Pirate Pack / Monochrome Pirates（`pirat` 禁用词）；Tiny Swords；生成式 AI 图形包（如 ArslanEren-Dev nature tileset）；Foozle Scallywag（海盗主题）；HydroGene 8-bit（无 Asset license）；其余 80+ 个尚未收录的 Kenney 包本轮未整批堆叠。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog/`llms.txt`，不手改。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）887 URLs、**0 errors**、34 warnings（既有 pixabay/blender 403、旧 KayKit itch.zone 403、GitHub 未识别许可证，以及 itch.io 对机器人 429；本轮新条目先前已用浏览器抓取核到 200 与 CC0/MIT 原文）。未推 main、未合并。
+
+## 2026-12-14（日更目录采集）
+
+- 基线：main `d47cb91`（412 条）。不改、不评论、不关、不合 PR #14–#19；以其 `data/entries.json` 新增视为已收集，按 id／URL／资源包去重。
+- 新增 16 条（核验日 2026-12-14）：Kytric Voxel Vehicles；VEXED Bountiful Bits（仅免费档）；Foozle Void Main Ship；Ansimuz Gothicvania Town／Warped City（仅免费档）；GrafxKid Seasonal Tilesets；Stealthix RPG Nature Tileset；Bakudas Generic RPG pack；Efilheim EverFace；Nieobie/game-icon-pack；Nikoichu 1-bit Pixel Icons；Dogobongocat UI assets pack 2；GGBotNet Public Pixel／Pixelzone；ace-dent/8x8.me；godot-jolt/godot-jolt。清单 **428** 条、仍 15 类。
+- 既有行修正：`surge` 预览 `surge-synthesizer.github.io/images/hero_dark.png` HTTP 404，改为官方站 `surge-synth-team.org` 的 `hero_dark` WebP（HTTP 200，合成器界面实拍）。
+- 许可证：itch 各页可见 Asset license「Creative Commons Zero v1.0 Universal」，Bakudas 另标 Code license MIT；GitHub 条目核 API `license`（Nieobie／8x8.me = CC0-1.0，godot-jolt = MIT）。付费档（Bountiful Premium、Gothicvania Plus、Warped City addon）写明不在本条范围。
+- 配图：热链 itch.zone 官方图、GitHub raw PNG／SVG。不复制进仓。展示不等于再分发授权。
+- 未收：Kenney／LuizMelo 继续堆叠；Input Prompts／Flag Pack／Pirate Kit；Tiny Swords；生成式 AI 图包；HydroGene 8-bit（页上无 Asset license 字段）；OpenToonz（API NOASSERTION 且第三方许可证混杂）；Aseprite 专有；控制台商标按键图；#14–#19 已列条目。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。
+- 验证：见本轮 PR。未推 main、未合并。
+
+## 2026-12-13（日更目录采集）
+
+- 基线：main `d47cb91`（412 条）。不改、不关、不评论、不合 PR **#14–#18** 及任何外部贡献者 PR；其新增条目视为已收录，本轮未再添加。
+- 新增 20 条（核验日 2026-12-13）：Kenney Brick Kit / Foliage Pack / Foliage Sprites / Playing Cards Pack / Isometric Blocks / Puzzle Pack 2 / Pixel Platformer Food Expansion / Pixel Platformer Industrial Expansion / Retro Urban Kit / Alien UFO Pack / Minimap Pack / Monochrome RPG / Planets；LuizMelo 16x16 Dungeon / Medieval Warrior Pack 2 / Fantasy Creatures 2 / Ghost Warrior 2 / Ghost Warrior 3 / Fantasy Zombie；Cole Foster Frostmark Pixel UI。清单 **432** 条、仍 15 类。分类：models 124、ui 27、vfx 24，其余未变。
+- 既有行修正：`surge` 预览 `surge-synthesizer.github.io/images/hero_dark.png` 为 **404**。改为官方暗色界面截图 `https://surge-synth-team.org/_astro/hero_dark.2Wkht2LJ_26qkeH.webp`（来源 `https://surge-synth-team.org/surge-xt/`）。同一合成器界面，含奖章叠层。核验于 2026-12-13。
+- 许可证：Kenney 各包页可见 CC0 License。LuizMelo 各页 itch Asset license 为 Creative Commons Zero v1.0 Universal，且写明未使用生成式 AI。Frostmark 页面正文写明 CC0 1.0，未使用生成式 AI（封面为标题卡，改热链官方库存界面截图）。
+- 配图：Kenney 热链 kenney.nl/media sample/preview（HTTP 206、PNG 魔数）；itch 热链 itch.zone 官方 GIF/PNG。不复制进仓。展示不等于再分发授权。
+- 未收：PR #14–#18 已列条目；Kenney Input Prompts（主机商标图形）；Kenney Flag Pack（国旗）；Tiny Swords（禁止再打包／转售）；Pirate Bomb / Kenney Pirate Kit（`pirat` 禁用词）；Abstract Platformer / Tappy Plane（与已有平台／飞机行重叠）；ShareTextures、CraftPix、Poly Pizza、Texture Ninja；SpriteCanvas Free CC0 Fantasy（生成式 AI）；Pixel Maynia 2026（第三方 IP）；TheDinoSet / Spellspark Free（AI Assisted, Graphics）；LuizMelo Knight Pack（页上另写不可作为素材再分发／转售）；LuizMelo Pet Dogs Pack（无 Asset license 字段）；Ansimuz Tiny Overworld（无 Asset license 字段）；KayKit Mystery Monthly / Bits Bundle 2；Quaternius 仅 QAL、无明确 CC0 徽章的套件；kenney.nl/assets/watercraft-pack, weapon-pack, puzzle-pack, ui-pack-round（404）；prototype-kit / medals / pixel-vehicle-pack / watercraft-kit / game-icons-expansion（包页无可用 sample 图）。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）887 URLs、**0 errors**、19 warnings（既有 pixabay/blender 403、旧 KayKit itch.zone 403、若干 itch 429 机器人拦截、GitHub 未识别许可证条目）。本轮新增链接无 404。未推 main、未合并。
+
+## 2026-12-12（日更目录采集）
+
+- 基线：main `d47cb91`（412 条）。不改、不关、不合、不评论 PR #14（12-08）、#15（12-09）、#16（12-10）、#17（12-11）；其新增条目按已收集处理，本轮未再加。
+- 新增 20 条（核验日 2026-12-12）：Kenney Pixel UI / Rune / Roguelike Modern City / Roguelike RPG / Roguelike Caves & Dungeons / City Kit Commercial / Tiny Battle / Space Shooter Remastered / Animal Pack Remastered / Sci-fi Sounds / UI Audio / Letter Tiles / Medieval RTS / Mobile Controls；LuizMelo Monsters Creatures Fantasy 1–2；Ansimuz Spaceship Shooter / Explosion Animations；Cole Foster Hearthmark RPG UI；paddy-exe/GodotVisualShader-Extras。清单 **432** 条、仍 15 类。
+- 许可证：Kenney 各包页可见 “CC0 License” 与 “Download this package … for free, CC0 licensed!”；itch 用 Asset license 或页面正文 CC0；GitHub API SPDX MIT 与 LICENSE.md “MIT License” 一致，**207** 星（2026-12-12）。
+- 配图：Kenney 热链该 slug 下 sample/preview PNG；itch 热链 itch.zone 官方 GIF/PNG；Godot 热链 README blend-modes 展示图。不复制进仓。展示不等于再分发授权。
+- 未收：#14–#17 已列条目；Kenney Input Prompts（主机商标）、Flag Pack、Pirate Kit（`pirat` 禁用词）；Abstract Platformer / Tappy Plane（与既有行重叠）；LuizMelo Knight Pack（禁止作为素材再分发）；生成式 AI 包（agentonair TRELLIS、Fantasy Forge 等）；Acidlemon 五件促销采样；hearthmark 旧址 404（改收 hearthmark-rpg-ui）。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。
+- 既有行修正：`surge` 预览 `surge-synthesizer.github.io/images/hero_dark.png` 已 404；改为官网 `surge-synth-team.org` 当前暗色合成器界面图。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）887 URLs、**0 errors**、13 warnings（既有 pixabay/blender/itch.zone 403、GitHub 未识别许可证条目）。未推 main、未合并。
+
+## 2026-12-11（日更目录采集）
+
+- 基线：main `d47cb91`（412 条）。不改、不关、不合 PR #14 / #15 / #16 与其他已开 PR。对本轮 20 条与这三条 PR 的新增条目去重，无 id/URL 重叠。
+- 新增 20 条（核验日 2026-12-11）：Kenney Space Station Kit / Train Kit / Toy Car Kit / Hexagon Pack / Sokoban / Shape Characters / Micro Roguelike / Monster Builder Pack / Emotes Pack / Voiceover Pack；LuizMelo Martial Hero 2 / Evil Wizard 2 / Hero Knight 2 / Huntress 2 / Fire Worm；Cole Foster Monster Anim Pack；Ansimuz Legend of Faune；Stealthix Horror Fantasy Assets；RGS_Dev Square Characters；ClarkWain/godot-arpg-kit。清单 **432** 条、仍 15 类。分类：models 122、ui 26、textures 17、audio 28、fonts 15、vfx 23、abilities 16、animation 32、physics 21、ai 13、procgen 21、engines 29、tools 29、aigen 23、lists 17。
+- 许可证：Kenney 各包页可见 CC0 License，记 `CC0-1.0`，`license_source` 为各包页。itch 各页 Asset license 或正文为 Creative Commons Zero v1.0 Universal / CC0 1.0 Universal。godot-arpg-kit GitHub API SPDX MIT，LICENSE 文件 MIT，**23** 星（2026-12-11）。
+- 配图：Kenney 热链 kenney.nl/media 的 sample/preview PNG（HTTP 206、PNG 魔数）；itch 热链 itch.zone 官方 GIF/PNG；godot-arpg-kit README 仅有架构图与徽章，目录展示官方 `icon.svg`（`kind: identity`）。不复制进仓。展示不等于再分发授权。
+- 未收：PR #14/#15/#16 已列条目；Kenney Input Prompts、Flag Pack；Tiny Swords；Pirate Bomb / Kenney Pirate Kit（`pirat`）；ShareTextures / CraftPix / Poly Pizza / Texture Ninja；生成式 AI 包；第三方 IP；QAL-only Quaternius；KayKit Mystery Monthly 6 / Bits Bundle 2；Kenney ui-pack-round / watercraft-pack / weapon-pack / puzzle-pack 404；Ansimuz Tiny RPG / Overworld / Fantasy 404；Cole Foster Hearthmark 404；GAS_Combo（Epic 商标/同人声明）；delta-battle（Deltarune 再创作）；Godot Logo 商标素材。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。
+- 既有行：全量 `check_links.py` **0 errors**。无 404 可修；未改仍有效的主清单 URL。新增警告为既有 `ansimuz.itch.io/sunnyland-forest` 429（机器人拦截），官方 URL 未改。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）887 URLs、**0 errors**、14 warnings（既有 pixabay/blender 403、三条旧 KayKit itch.zone 403、既有 itch 429、GitHub 未识别许可证条目）。本轮新增链接无错误。未推 main、未合并。
+
+## 2026-12-10（日更目录采集）
+
+- 基线：main `d47cb91`（412 条，15 类）。不改、不关、不合、不转向 PR #10（carrabre / Mint）、PR #14（2026-12-08）与 PR #15（2026-12-09）。对本轮 19 条与上述 PR 已列 id 去重，无重叠。
+- 新增 19 条（核验日 2026-12-10）：Kenney Desert Shooter / Modular Dungeon Kit / Modular Space Kit / Fantasy Town Kit / Splat Pack / City Kit (Suburban) / UI Pack Sci-Fi / Tiny Ski；LuizMelo Wizard Pack / Knights Pack / Warrior Character / Ghost Warrior 4；Cole Foster Voxel Winter Ruins / Quiet Crypt Furnishings / Impact VFX；Ansimuz Tiny RPG Adventure（仅免费森林／山地档）；OctoD/godot-gameplay-systems、m969/EGamePlay、yulrun/godot-gas。清单 **431** 条、仍 15 类。分类：models 120、ui 26、vfx 25、abilities 18，其余未变。
+- 许可证：Kenney 各包页可见 “CC0 License”。LuizMelo Wizard／Knights 的 itch Asset license 为 Creative Commons Zero v1.0 Universal；Warrior／Ghost 页正文写明 CC0。Cole Foster 三页写明 CC0 1.0。Ansimuz itch Asset license 为 CC0；付费地城 zip 不在本条范围。GitHub：godot-gameplay-systems 与 EGamePlay 的 API SPDX 为 MIT；yulrun/godot-gas 的 API license 为空，README 刊出 MIT License 全文（Copyright 2026 YulRun），`license_source` 指向该 README。
+- 配图：Kenney 热链 kenney.nl/media 的 sample/preview PNG（HTTP 200）；itch 热链官方 GIF/PNG。EGamePlay 热链仓库 README 演示 GIF。godot-gameplay-systems 与 yulrun-godot-gas 官方页无玩法截图（仅节点图标／项目标识），标 `source_only`，不生成占位图。不复制进仓。展示不等于再分发授权。
+- 未收：PR #14／#15 已列 25 条与 PR #10 Mint；Kenney Input Prompts、Flag Pack、Pirate Pack／Kit、Abstract Platformer／Tappy Plane、404 的 watercraft-pack／weapon-pack／puzzle-pack；LuizMelo Knight Pack（正文另有 “Cannot be shared or resold as an asset”）；KayKit Mystery Monthly Series 6／Bits Bundle 2；Tiny Swords、生成式 AI 图形包、第三方 IP、Gumroad $0+ 捆绑；yulrun 以外已知跳过的 Unity GAS 样例。
+- 既有行：本轮未改仍有效的主清单 URL。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。
+
+## 2026-12-09（日更目录采集）
+
+- 基线：main `d47cb91`（412 条、15 类）。新开分支 `cursor/daily-catalog-2026-12-09-9eaa`，一对一 PR 对 main。不改、不关、不合、不转向 PR #14 与 PR #10。PR #14 的 6 条（kenney-road-block-kit、benchmoth-free-pixel-characters、cs5475-free-pixel-effects、cs5475-free-pixel-gun-effects、forge-godot、sajad-unity-gas）视为已采集，未再添加。`mint-free-3d` 已在 main。
+- 新增 19 条（核验日 2026-12-09）：Kenney Holiday Kit / Fish Pack / Pattern Pack / Sci-Fi RTS / Blocky Characters / Pixel Platformer Farm Expansion；KayKit Mixed Bag 1（仅免费档）/ Board Game Bits / RPG Tools Bits / Holiday Bits / Block Bits / Halloween Bits；LuizMelo Tiny Platformer Forest / Hills / Huntress / Evil Wizard；Pulse Pixel Platformer Pack；LiGameAcademy/godot_ability_system；strayTrain/SimpleGameplayAbilitySystem。清单 **431** 条、仍 15 类。分类：models 123、textures 18、abilities 17，其余未变。
+- Mixed Bag 1 封面为标题卡，改热链官方 FREE vs EXTRA 截图。godot_ability_system 官方文档仅有架构图、无玩法截图，标 `source_only`，不生成占位图。SimpleGAS 热链官方文档蓝图激活截图。
+- 许可证：Kenney 各包页可见 CC0 License，记 `CC0-1.0`，`license_source` 为各包页。KayKit / LuizMelo 各 itch 页写明 Creative Commons Zero v1.0 Universal，且 “No generative AI”。Pulse 页正文写明 CC0 license、标签含 CC0，未使用生成式 AI（itch 无单独 Asset license 字段，以页面可见正文为准）。GitHub 两条 API SPDX MIT，LICENSE 文件 MIT。
+- 配图：Kenney 热链 kenney.nl/media 的 sample/preview PNG（HTTP 200、918x515）；itch 热链 itch.zone 官方图；SimpleGAS 热链 docs 站 PNG。不复制进仓。展示不等于再分发授权。
+- 未收：PR #14 已列 6 条及其跳过项（Kenney Input Prompts / Flag Pack、Tiny Swords、Pirate Bomb / Kenney Pirate Kit、ShareTextures / CraftPix / Poly Pizza / Texture Ninja、SpriteCanvas 生成式 AI、Pixel Maynia 第三方 IP、freezepops AI 图形、Afterlife Station、Gumroad $0+ 捆绑、Quaternius 仅 QAL 无 CC0 徽章）；KayKit Mystery Monthly Series 6 / Bits Bundle 2（与 12-07 相同跳过）；UnityStarter（完整工程框架，非技能演示、README 无玩法预览）；UnityGameplayAbilitySystemSample（体积大，未核验捆绑第三方美术）；h2v9696/UnityGAS（README 仅 UML、尚无 Samples）；TheDinoSet / freegamesprites Dungeon Pack（AI Assisted, Graphics）；Kyle Fuji Frogger 包（第三方 IP）；Kenney Abstract Platformer / Tappy Plane（与已收录平台/飞机包重叠且更旧）；watercraft-pack / weapon-pack / puzzle-pack（官方页 404）。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。
+- 既有行：本轮未改仍有效的主清单 URL。全量 `check_links.py`：**0 errors**。14 条警告为既有机器人拦截（403/429）与 GitHub 未识别许可证文件，不是死链。新增的 Cole Foster Voxel Crypt 页面对检查器返回 429，记警告，不改仍可用的官方 URL。无 404 可替换。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）886 URLs、**0 errors**、14 warnings。本轮新增链接无错误。未推 main、未合并。
+
+## 2026-12-08（日更目录采集）
+
+- 基线：main `d47cb91`（412 条、15 类）。不改、不关、不合 PR #10（外部 carrabre / Mint Free 3D Models）。按稳定 id、来源 URL 与同一资源包去重，与 current main 无重叠。
+- 新增 6 条（核验日 2026-12-08）：Kenney Road Block Kit（旧称 3D Road Tiles，`kenney.nl/assets/3d-road-tiles` 会跳转到本页，与已收 City Kit Roads 不是同一包）；Benchmoth Free Pixel Art Characters（animation：待机/行走图集）；cs5475 Free Pixel Effects 与 Free Pixel Gun Effects（vfx，各条只收免费包）；gamesmiths-guild/forge-godot（abilities，GitHub API SPDX MIT，98★ 于 2026-12-08）；sajad0131/Unity-Gameplay-Ability-System（abilities，SPDX MIT，39★ 于 2026-12-08，README 仅许可证徽章，标 source_only）。清单 **418** 条、仍 15 类。分类变化：models 108、animation 31、vfx 25、abilities 17，其余未变。
+- 许可证：Kenney 包页可见 CC0 License；itch 三页原文 CC0 1.0 / CC0（可商用，署名非必须）；两个 GitHub 仓 LICENSE 文件与 API `license` 均为 MIT。不把 QAL 写成 CC0。Benchmoth 写明精灵图为 CC0 3D 模型渲染、未使用图像生成 AI（AI 披露为文本）。cs5475 两页 AI 披露为 Code/Text，非 Graphics。
+- 配图：Kenney sample.png、itch.zone 官方图、Forge README `docs/images/quick-start/editor-overview.png` 均为 HTTP 200 且 PNG/GIF 魔数已核；不复制进仓。展示不等于再分发授权。Forge `statescript-demo.gif` 约 3.2MB，改用体积更小的官方编辑器预览。
+- 未收：Kenney Input Prompts、Flag Pack；Tiny Swords；名称含 pirate 的条目；ShareTextures / CraftPix / Poly Pizza / Texture Ninja；SpriteCanvas 生成式 AI；Pixel Maynia 2026；freezepops（AI Assisted, Graphics）；Afterlife Station；Gumroad Free 2D Boss FX；仅 QAL 的 Quaternius 回目录；main 已有 mint-free-3d。
+- 既有行：全量链接检查 **0 errors**；13 条警告均为既有 pixabay/blender 403、三条旧 KayKit itch.zone 预览 403、GitHub 未识别许可证条目。无确认死亡且有官方替换的链接，故未改既有 URL。403/429/454 为机器人拦截警告，不改仍可用的官方 URL。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 审阅并刷新 `source_sha256`。生成 README/catalog/`llms.txt`，不手改。
+- 验证：`python3 tools/render_readme.py` 已写五语 README/catalog；`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）858 URLs、**0 errors**、13 warnings。本轮新增链接无错误。未推 main、未合并。PR #10 未触碰。
+
 ## 2026-12-07（合入 current main，使 PR #11 可合并）
 
 - 基线：PR #11 头 `4841494`（相对旧 main `a103063` 的 320→379）与 current main `ff0e918`（353 条，已合 PR #12/#13）。按 maintainer 要求合并进既有分支 `cursor/catalog-expansion-9e11`，不新开 PR。不改、不关、不转向 PR #10。
@@ -95,7 +205,6 @@
 Baseline: main `5de6564`, clean isolated checkout, no open PRs observed. Reused the current CoderSkills Git Project Harness contract. Generated compact English/Chinese homepages and complete catalogs, preserved all 297 entry records, retained existing category order with explicit unknown recent-heat evidence, and gated third-party media on reuse-license records. Added GEO proposal (not applied) and llms.txt. Offline verification: 23 tests pass. Harness static checks cover both homepages and both catalogs. CLI exposure audit blocked by absent gh authentication; connector remains available. Network and actual GitHub render checks are tracked separately and must not be inferred from the static pass.
 
 GitHub review of commit 083d810: English and Chinese README renders inspected at the available desktop viewport; all three featured images loaded. Both catalog links, 15 category headings per catalog, 297 entry rows plus 5 credit rows, and the contribution path were checked in actual GitHub DOM. Narrow 390px and dark-mode checks remain not checked; no supported viewport control was exposed. Remote offline CI passed; full network/license CI remains pending and is not represented as green. These checks do not establish recent popularity or blanket license clearance.
-
 
 ## Restore the requested table format
 

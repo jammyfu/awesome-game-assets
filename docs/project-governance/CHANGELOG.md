@@ -1,5 +1,67 @@
 # CHANGELOG.md
 
+## 2026-12-20（合入全部未合并 origin 分支）
+
+- 将 jammyfu/awesome-game-assets 上全部未合并日更目录（PR #14–#21、#23）合入单一 PR；不改外部 fork PR #22、#24。
+- 按稳定 id 与来源 URL 去重，**无重叠可删**。清单 **412 → 570** 条、仍为 15 类五语表格。
+- 保留 2026-12-19 核验的 Surge XT 官方预览（github.io `hero_dark.png` 404 → surge-synth-team.org 现行 WebP）。
+- 已 squash 进 main 的旧分支（PR #1、#2、#7、#8、#9）只记合并历史，不回退现行目录。
+
+## 2026-12-19（日更目录采集）
+
+- 新增 18 条已核验素材，清单共 430 条、仍为 15 类五语表格。
+- 修正 Surge XT 官方预览死链（github.io `hero_dark.png` 404 → surge-synth-team.org 现行 WebP）。
+- Kenney 跳跃／射击／复古动画角色、Foozle 舰队与图块／法术、GrafxKid 迷你像素与 at01 字体、VEXED 线稿／暗夜、Kenney Godot 起步模板、GDQuest 转向 AI、DarkRewar 幸存者-like 套件均热链官方预览。
+- 不改、不关、不合已开 PR #14–#22。
+
+## 2026-12-15（日更目录采集）
+
+- 新增 20 条已核验素材与工具，清单共 432 条、仍为 15 类五语表格。
+- 修正 Surge XT 官方预览死链（旧 github.io `hero_dark.png` 404 → surge-synth-team.org 截图）。
+- 不改、不评论、不关、不合 PR #14–#20。
+
+## 2026-12-14（日更目录采集）
+
+- 新增 16 条已核验素材，清单共 428 条、仍为 15 类五语表格。
+- 修正 Surge XT 官方预览死链（github.io `hero_dark.png` 404 → surge-synth-team.org WebP）。
+- Kytric 体素载具、VEXED / Foozle / Ansimuz / GrafxKid / Stealthix 等 itch CC0 包，以及 GitHub 图标字体与 Godot Jolt 均热链官方预览。
+
+## 2026-12-13（日更目录采集）
+
+- 新增 20 条已核验素材，清单共 432 条、仍为 15 类五语表格。
+- 修正 Surge XT 官方预览死链（github.io `hero_dark.png` 404 → surge-synth-team.org WebP）。
+- Kenney 砖块／植被／扑克／等距方块等包、LuizMelo 地牢与角色图集、Cole Foster Frostmark UI 均热链官方预览。
+
+## 2026-12-12（日更目录采集）
+
+- 新增 20 条已核验素材，清单共 432 条、仍为 15 类五语表格。
+- 首次将 Surge XT 官方预览从 404 的 github.io PNG 改为 surge-synth-team.org 现行截图。
+- Kenney UI／Roguelike／音效包、LuizMelo 怪物图集、Ansimuz 飞船与爆炸、Hearthmark UI、Godot Visual Shader Extras 均热链官方预览。
+
+## 2026-12-11（日更目录采集）
+
+- 新增 20 条已核验素材，清单共 432 条、仍为 15 类五语表格。
+- Kenney 十个新包、LuizMelo 五套角色图集、Cole Foster 怪物动画、Ansimuz / Stealthix / RGS_Dev 的 CC0 素材，以及 MIT 的 Godot ARPG 组件库；均热链官方预览或项目图标。
+- 不改、不关、不合 PR #14、#15、#16 与其他已开 PR。
+
+## 2026-12-10（日更目录采集）
+
+- 新增 19 条已核验素材，清单共 431 条、仍为 15 类五语表格。
+- 技能分类补 Godot Gameplay Systems、EGamePlay、GodotGAS；Kenney／LuizMelo／Cole Foster／Ansimuz 新包热链官方预览。
+- 不改、不关、不合 PR #10、#14、#15。
+
+## 2026-12-09（日更目录采集）
+
+- 新增 19 条已核验素材，清单共 431 条、仍为 15 类五语表格。
+- Kenney 节日/鱼类/图案/科幻 RTS/方块角色/农场平台扩展，KayKit 其余 Bits 免费档，LuizMelo 平台与角色包，Pulse 手绘平台包，以及两条 MIT 技能系统。
+- 不改、不关、不合 PR #14 与 PR #10。
+
+## 2026-12-08（日更目录采集）
+
+- 新增 6 条已核验来源，清单共 418 条、仍为 15 类五语表格。
+- Kenney Road Block Kit、Benchmoth 免费像素角色、cs5475 爆炸/受击/魔法特效与枪械特效热链官方预览；Forge for Godot 热链官方编辑器截图；sajad Unity GAS 无内容预览，标为缺预览。
+- 不改、不关、不合 PR #10。
+
 ## 2026-12-07（合入 current main，使 PR #11 可合并）
 
 - 将 main `ff0e918`（353 条，已合 PR #12 / #13）合并进 `cursor/catalog-expansion-9e11`，解决冲突后保持单一既有 PR。
