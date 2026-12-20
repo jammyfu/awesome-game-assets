@@ -571,7 +571,23 @@
     "luizmelo-ghost-warrior-2": "幽霊ファンタジーキャラ。待機、歩き、走り、攻撃、被弾、死亡の 6 シート。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI は未使用。",
     "luizmelo-ghost-warrior-3": "33x59 のゴースト戦士。待機、移動、攻撃 3 種、被弾、死亡。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI は未使用。",
     "luizmelo-fantasy-zombie": "50x42 のファンタジーゾンビ。待機、歩き、攻撃、斧拾い、盾ガード、死亡。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI は未使用。",
-    "colefoster-frostmark-ui": "冬向けピクセル UI。9 スライスの鋼／氷／ルーン石ウィンドウ、2 種アウトラインの 16x16 アイコン 96 個、Godot 4 テーマ。ページに CC0 1.0 と明記。生成 AI は未使用。Hearthmark とは別。"
+    "colefoster-frostmark-ui": "冬向けピクセル UI。9 スライスの鋼／氷／ルーン石ウィンドウ、2 種アウトラインの 16x16 アイコン 96 個、Godot 4 テーマ。ページに CC0 1.0 と明記。生成 AI は未使用。Hearthmark とは別。",
+    "kytric-voxel-vehicles": "Kytric のボクセル車両 277 台（乗用車、トラック、列車、バス、トレーラー）。VOX／OBJ／glTF と Godot デモシーン付き。生成 AI は未使用。",
+    "v3x3d-bountiful-bits": "VEXED の 1-bit 10x10 トップダウン RPG タイル（キャラ、敵、アイテム、地形、UI）。無料パックのみ。Premium は有料。生成 AI は未使用。",
+    "foozle-void-main-ship": "Foozle Void のモジュール式アニメ宇宙船（エンジン、シールド、武器）。スプライトシートと Aseprite ソースファイル付き。依頼制作、CC0。生成 AI は未使用。",
+    "ansimuz-gothicvania-town": "Ansimuz のゴシック風ピクセルタウン。2 層パララックス、タイル、小物、NPC 4 体、Phaser デモ。無料 zip のみ。Plus は有料。生成 AI は未使用。",
+    "ansimuz-warped-city": "Ansimuz のサイバーパンク都市パック。3 層パララックス、16x16 タイル、主人公アニメ、敵、車両、Phaser と Godot 4 デモ。無料ファイルのみ。アドオンは有料。生成 AI は未使用。",
+    "grafxkid-seasonal-tilesets": "GrafxKid の四季 16x16 プラットフォーマータイル（草原、秋、熱帯、冬）。パララックスとアニメーション可能な水面付き。生成 AI は未使用。",
+    "stealthix-rpg-nature": "Stealthix の 32x32 RPG 自然タイルセット。雪と秋を含む季節の屋外タイル。生成 AI は未使用。",
+    "bakudas-generic-rpg-pack": "Bakudas／Vaca Roxa のトップダウン RPG 入門パック。タイル、アニメキャラ 2 体、小物、インベントリ UI、アバター、敵 6 体、サウンドトラック。素材は CC0、コードは MIT。生成 AI は未使用。",
+    "efilheim-everface": "Efilheim のファンタジー 24x24 ピクセル肖像 18 枚。透明背景。生成 AI は未使用。",
+    "nieobie-game-icon-pack": "Nieobie の丸みのある SVG／PNG ゲームアイコン 800 点以上。12 カテゴリ、余白あり／なし書き出し。",
+    "nikoichu-pixel-icons": "Nikoichu の手作り 16x16 1-bit ピクセルアイコン 1400 点以上。RPG、UI、プラットフォーム、絵文字向け。生成 AI は未使用。",
+    "dogobongocat-ui-pack-2": "Dogobongocat の 16x16 UI 枠、手紙、紙、料理ウィジェット、天気アイコン。生成 AI は未使用。",
+    "ggbot-public-pixel-font": "GGBotNet Public Pixel：等幅 8x8 ピクセルフォント。1324 グリフ、98 言語。生成 AI は未使用。",
+    "ggbot-pixelzone-font": "GGBotNet Pixelzone：1403 グリフのピクセル書体。ラテン、キリル、ギリシャ、ヘブライなど 10 の文字体系。生成 AI は未使用。",
+    "ace-dent-8x8-me": "単色 8x8 塗りつぶしパターン（ディザ、点、格子、織り）。PNG タイルとコード断片。レトロゲームや UI 向け。",
+    "godot-jolt": "Godot 4 向け Jolt Physics 統合。掲載済みの JoltPhysics エンジン項目と併用。"
   },
   "license_summaries": {
     "CC0-1.0": "商用利用・改変可。クレジット不要",
@@ -640,5 +656,5 @@
     "pixabay-sfx": "自動チェックではサイトが 403 を返します。ライセンスは手動で確認済み",
     "blender": "自動チェックでは公式サイトが 403 を返します。ライセンスは手動で確認済み"
   },
-  "source_sha256": "877f0789880ec12badf032e0df72204faf7b924bff88147b24b02068a753d01c"
+  "source_sha256": "d7042acf4eaa1e19faf968dc76e43e6745c328a73d79f5ca3421be0cbb17b3ab"
 }

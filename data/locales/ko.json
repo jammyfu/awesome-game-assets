@@ -571,7 +571,23 @@
     "luizmelo-ghost-warrior-2": "유령 판타지 캐릭터. 대기, 걷기, 달리기, 공격, 피격, 사망 시트 6장. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
     "luizmelo-ghost-warrior-3": "33x59 유령 전사. 대기, 이동, 공격 3종, 피격, 사망. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
     "luizmelo-fantasy-zombie": "50x42 판타지 좀비. 대기, 걷기, 공격, 도끼 줍기, 방패 막기, 사망. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
-    "colefoster-frostmark-ui": "겨울 픽셀 UI 키트. 9-슬라이스 강철/얼음/룬스톤 창, 두 가지 외곽선의 16x16 아이콘 96개, Godot 4 테마. 페이지에 CC0 1.0 명시. 생성형 AI 미사용. Hearthmark와 다릅니다."
+    "colefoster-frostmark-ui": "겨울 픽셀 UI 키트. 9-슬라이스 강철/얼음/룬스톤 창, 두 가지 외곽선의 16x16 아이콘 96개, Godot 4 테마. 페이지에 CC0 1.0 명시. 생성형 AI 미사용. Hearthmark와 다릅니다.",
+    "kytric-voxel-vehicles": "Kytric 복셀 차량 277대(승용차, 트럭, 열차, 버스, 트레일러). VOX/OBJ/glTF와 Godot 데모 장면 포함. 생성형 AI 미사용.",
+    "v3x3d-bountiful-bits": "VEXED 1비트 10x10 탑다운 RPG 타일(캐릭터, 몬스터, 아이템, 지형, UI). 무료 팩만 수록하며 Premium은 유료입니다. 생성형 AI 미사용.",
+    "foozle-void-main-ship": "Foozle Void 주력함: 모듈형 애니메이션 우주선(엔진, 실드, 무기). 스프라이트 시트와 Aseprite 원본. 의뢰 제작, CC0. 생성형 AI 미사용.",
+    "ansimuz-gothicvania-town": "Ansimuz 고딕 픽셀 마을 팩: 2층 패럴랙스, 타일, 소품, 애니메이션 NPC 4종, Phaser 데모. 무료 zip만 수록하며 Plus는 유료입니다. 생성형 AI 미사용.",
+    "ansimuz-warped-city": "Ansimuz 사이버펑크 픽셀 도시 팩: 3층 패럴랙스, 16x16 타일, 주인공 애니메이션, 적, 차량, Phaser와 Godot 4 데모. 무료 파일만 수록하며 애드온 zip은 유료입니다. 생성형 AI 미사용.",
+    "grafxkid-seasonal-tilesets": "GrafxKid 사계절 16x16 플랫폼 타일(초원, 가을, 열대, 겨울). 패럴랙스 레이어와 애니메이션 가능한 물 타일. 생성형 AI 미사용.",
+    "stealthix-rpg-nature": "Stealthix 32x32 RPG 자연 타일셋. 눈과 가을을 포함한 계절 야외 타일. 생성형 AI 미사용.",
+    "bakudas-generic-rpg-pack": "Bakudas/Vaca Roxa 탑다운 RPG 입문 팩: 타일, 애니메이션 캐릭터 2명, 소품, 인벤토리 UI, 초상, 몬스터 6종, 사운드트랙. 에셋은 CC0, 코드는 MIT. 생성형 AI 미사용.",
+    "efilheim-everface": "Efilheim 환상 24x24 픽셀 초상 18장. 투명 배경. 생성형 AI 미사용.",
+    "nieobie-game-icon-pack": "Nieobie 둥근 SVG/PNG 게임 아이콘 800개 이상. 12개 분류, 여백 있는 버전과 없는 버전 내보내기.",
+    "nikoichu-pixel-icons": "Nikoichu 수작업 16x16 1비트 픽셀 아이콘 1400개 이상. RPG, UI, 플랫폼, 이모지용. 생성형 AI 미사용.",
+    "dogobongocat-ui-pack-2": "Dogobongocat 16x16 UI 테두리, 편지, 종이, 요리 위젯, 날씨 아이콘. 생성형 AI 미사용.",
+    "ggbot-public-pixel-font": "GGBotNet Public Pixel: 고정폭 8x8 픽셀 글꼴. 1324 글리프, 98개 언어. 생성형 AI 미사용.",
+    "ggbot-pixelzone-font": "GGBotNet Pixelzone: 1403 글리프 픽셀 서체. 라틴, 키릴, 그리스, 히브리 등 10개 문자 체계. 생성형 AI 미사용.",
+    "ace-dent-8x8-me": "단색 8x8 채우기 패턴(디더, 점, 격자, 직조). PNG 타일과 코드 조각. 레트로 게임과 UI용.",
+    "godot-jolt": "Godot 4용 Jolt Physics 통합. 목록의 JoltPhysics 엔진 항목과 함께 쓰세요."
   },
   "license_summaries": {
     "CC0-1.0": "상업적 이용·수정 가능, 출처 표기 불필요",
@@ -640,5 +656,5 @@
     "pixabay-sfx": "자동 검사에 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다.",
     "blender": "자동 검사에 공식 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다."
   },
-  "source_sha256": "877f0789880ec12badf032e0df72204faf7b924bff88147b24b02068a753d01c"
+  "source_sha256": "d7042acf4eaa1e19faf968dc76e43e6745c328a73d79f5ca3421be0cbb17b3ab"
 }

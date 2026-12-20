@@ -1,6 +1,6 @@
 # Awesome Game Assets
 
-> A curated directory of 516 game-development resources in 15 categories, with complete English, Simplified Chinese, Traditional Chinese (Taiwan), Japanese and Korean catalogs. Includes asset packs, tools and code examples, not 516 interchangeable downloads.
+> A curated directory of 532 game-development resources in 15 categories, with complete English, Simplified Chinese, Traditional Chinese (Taiwan), Japanese and Korean catalogs. Includes asset packs, tools and code examples, not 532 interchangeable downloads.
 
 ## Scope and use rights
 
@@ -21,15 +21,15 @@ Resources include 2D sprites, pixel art, 3D models, PBR textures, UI, audio, VFX
 
 ## Categories
 
-- 3D Models & 2D Sprites: 179
-- UI, Icons & HUD: 33
-- Textures & Materials: 18
+- 3D Models & 2D Sprites: 188
+- UI, Icons & HUD: 36
+- Textures & Materials: 19
 - Sound Effects & Audio: 30
-- Fonts: 15
+- Fonts: 17
 - VFX, Particles & Shaders: 30
 - Ability, Casting & Combat Demos: 23
 - Animation & Motion Capture: 35
-- Physics: 21
+- Physics: 22
 - Game AI & Pathfinding: 13
 - Procedural Generation: 21
 - Engines & Frameworks: 29
@@ -39,7 +39,7 @@ Resources include 2D sprites, pixel art, 3D models, PBR textures, UI, audio, VFX
 
 ## Data and provenance
 
-- [Source dataset](https://github.com/jammyfu/awesome-game-assets/blob/main/data/entries.json): stable IDs, categories, source URLs, license labels and evidence URLs, previews and dated popularity snapshots. `verified_on` is the catalog license-check snapshot; `additions_verified_on` is the later-addition license-check date. These are not a guarantee that today's terms are unchanged. Current license-check window: 2026-11-12 through 2026-12-13. Star snapshots are dated separately and are not a license recrawl.
+- [Source dataset](https://github.com/jammyfu/awesome-game-assets/blob/main/data/entries.json): stable IDs, categories, source URLs, license labels and evidence URLs, previews and dated popularity snapshots. `verified_on` is the catalog license-check snapshot; `additions_verified_on` is the later-addition license-check date. These are not a guarantee that today's terms are unchanged. Current license-check window: 2026-11-12 through 2026-12-14. Star snapshots are dated separately and are not a license recrawl.
 - [Localization files](https://github.com/jammyfu/awesome-game-assets/tree/main/data/locales): translated descriptions and use notes keyed by the same entry IDs. Do not count translations as additional assets.
 - [Discovery and use-rights methodology](https://github.com/jammyfu/awesome-game-assets/blob/main/docs/discovery.md): ordering, image provenance and permission boundaries.
 - [Contributing](https://github.com/jammyfu/awesome-game-assets/blob/main/CONTRIBUTING.md): source and review workflow (English/Chinese).

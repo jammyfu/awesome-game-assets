@@ -1,6 +1,6 @@
 {
   "verified_on": "2026-11-12",
-  "additions_verified_on": "2026-12-13",
+  "additions_verified_on": "2026-12-14",
   "categories": [
     {
       "id": "models",
@@ -863,8 +863,8 @@
         "source": "https://surge-synth-team.org/surge-xt/",
         "kind": "official-screenshot",
         "display_status": "verified",
-        "checked_on": "2026-12-13",
-        "provenance": "Official Surge XT dark-UI screenshot from surge-synth-team.org; replaces 404 hero_dark.png on surge-synthesizer.github.io. URL and image bytes reviewed 2026-12-13. Display is a hotlinked reference, not a license grant."
+        "checked_on": "2026-12-14",
+        "provenance": "Official Surge XT site screenshot (hero_dark webp); URL and image bytes reviewed 2026-12-14 after the old github.io PNG 404. Display is a hotlinked reference, not a license grant."
       },
       "popularity": {
         "metric": "github_stars",
@@ -13650,6 +13650,435 @@
         "observed_at": "2026-12-13",
         "status": "no_comparable_metric",
         "source": "https://colefoster.itch.io/frostmark-pixel-ui"
+      }
+    },
+    {
+      "id": "kytric-voxel-vehicles",
+      "category": "models",
+      "name": "Voxel Vehicles",
+      "url": "https://kytric.itch.io/voxel-vehicles",
+      "license": "CC0-1.0",
+      "license_source": "https://kytric.itch.io/voxel-vehicles",
+      "en": "Kytric 277 voxel vehicles (cars, trucks, trains, buses, trailers) in VOX/OBJ/glTF plus Godot demo scenes. No generative AI.",
+      "zh": "Kytric 的 277 个体素载具（轿车、卡车、火车、巴士、拖车），VOX/OBJ/glTF，附 Godot 演示场景。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzIwNzcxNTgzLmpwZw==/original/%2BbSdfy.jpg",
+        "source": "https://kytric.itch.io/voxel-vehicles",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-14",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-14. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-14",
+        "status": "no_comparable_metric",
+        "source": "https://kytric.itch.io/voxel-vehicles"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "v3x3d-bountiful-bits",
+      "category": "models",
+      "name": "Bountiful Bits",
+      "url": "https://v3x3d.itch.io/bountiful-bits",
+      "license": "CC0-1.0",
+      "license_source": "https://v3x3d.itch.io/bountiful-bits",
+      "en": "VEXED 1-bit 10x10 top-down RPG tiles (characters, monsters, items, environments, UI). Free pack only; Premium is paid. No generative AI.",
+      "zh": "VEXED 的 1-bit 10x10 俯视 RPG 图块（角色、怪物、道具、场景、UI）。本条只收免费包，Premium 为付费档。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzMzNjgzNzk4LnBuZw==/original/Jp9hV7.png",
+        "source": "https://v3x3d.itch.io/bountiful-bits",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-14",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-14. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-14",
+        "status": "no_comparable_metric",
+        "source": "https://v3x3d.itch.io/bountiful-bits"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "foozle-void-main-ship",
+      "category": "models",
+      "name": "Void Main Ship",
+      "url": "https://foozlecc.itch.io/void-main-ship",
+      "license": "CC0-1.0",
+      "license_source": "https://foozlecc.itch.io/void-main-ship",
+      "en": "Foozle Void Main Ship: modular animated spaceship (engines, shields, weapons) with sprite sheets and Aseprite files. Commissioned art, CC0. No generative AI.",
+      "zh": "Foozle Void 主舰：模块化动画飞船（引擎、护盾、武器），含精灵图集与 Aseprite 源文件。委托绘制，CC0。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzk4MjA2MDIucG5n/original/rUks2x.png",
+        "source": "https://foozlecc.itch.io/void-main-ship",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-14",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-14. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-14",
+        "status": "no_comparable_metric",
+        "source": "https://foozlecc.itch.io/void-main-ship"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "ansimuz-gothicvania-town",
+      "category": "models",
+      "name": "Gothicvania Town",
+      "url": "https://ansimuz.itch.io/gothicvania-town",
+      "license": "CC0-1.0",
+      "license_source": "https://ansimuz.itch.io/gothicvania-town",
+      "en": "Ansimuz gothic pixel town pack: 2-layer parallax, tileset, props, 4 animated NPCs, Phaser demo. Free zip only; Plus is paid. No generative AI.",
+      "zh": "Ansimuz 哥特像素城镇包：双层视差、图块、道具、4 个动画 NPC、Phaser 演示。只收免费 zip，Plus 为付费档。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1hZ2UvMTc2NzYzLzgyNTI3My5wbmc=/original/DffIPv.png",
+        "source": "https://ansimuz.itch.io/gothicvania-town",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-14",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-14. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-14",
+        "status": "no_comparable_metric",
+        "source": "https://ansimuz.itch.io/gothicvania-town"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "ansimuz-warped-city",
+      "category": "models",
+      "name": "Warped City",
+      "url": "https://ansimuz.itch.io/warped-city",
+      "license": "CC0-1.0",
+      "license_source": "https://ansimuz.itch.io/warped-city",
+      "en": "Ansimuz cyberpunk pixel city pack: 3-layer parallax, 16x16 tiles, animated hero, enemies, vehicles, Phaser and Godot 4 demos. Free files only; addon zip is paid. No generative AI.",
+      "zh": "Ansimuz 赛博朋克像素城市包：三层视差、16x16 图块、带动画主角、敌人、载具，含 Phaser 与 Godot 4 演示。只收免费档，附加 zip 需付费。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzE4MDU5NDgucG5n/original/1bZeNw.png",
+        "source": "https://ansimuz.itch.io/warped-city",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-14",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-14. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-14",
+        "status": "no_comparable_metric",
+        "source": "https://ansimuz.itch.io/warped-city"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "grafxkid-seasonal-tilesets",
+      "category": "models",
+      "name": "Seasonal Tilesets",
+      "url": "https://grafxkid.itch.io/seasonal-tilesets",
+      "license": "CC0-1.0",
+      "license_source": "https://grafxkid.itch.io/seasonal-tilesets",
+      "en": "GrafxKid seasonal 16x16 platformer tilesets (grassland, autumn, tropics, winter) with parallax layers and animated water. No generative AI.",
+      "zh": "GrafxKid 四季 16x16 平台图块（草原、秋林、热带、冬景），含视差层与可动画水面。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1hZ2UvNzA0MzYwLzM4OTIwMTIucG5n/original/zoiJHs.png",
+        "source": "https://grafxkid.itch.io/seasonal-tilesets",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-14",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-14. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-14",
+        "status": "no_comparable_metric",
+        "source": "https://grafxkid.itch.io/seasonal-tilesets"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "stealthix-rpg-nature",
+      "category": "models",
+      "name": "RPG Nature Tileset",
+      "url": "https://stealthix.itch.io/rpg-nature-tileset",
+      "license": "CC0-1.0",
+      "license_source": "https://stealthix.itch.io/rpg-nature-tileset",
+      "en": "Stealthix 32x32 RPG nature tileset with seasonal outdoor tiles, including snow and autumn. No generative AI.",
+      "zh": "Stealthix 的 32x32 RPG 自然图块，含季节户外地块（含雪景与秋季）。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzExMDEzMzI2LnBuZw==/original/dcB56s.png",
+        "source": "https://stealthix.itch.io/rpg-nature-tileset",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-14",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-14. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-14",
+        "status": "no_comparable_metric",
+        "source": "https://stealthix.itch.io/rpg-nature-tileset"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "bakudas-generic-rpg-pack",
+      "category": "models",
+      "name": "Generic RPG pack",
+      "url": "https://bakudas.itch.io/generic-rpg-pack",
+      "license": "CC0-1.0",
+      "license_source": "https://bakudas.itch.io/generic-rpg-pack",
+      "en": "Bakudas/Vaca Roxa top-down RPG starter: tiles, two animated characters, props, inventory UI, portraits, six mobs, soundtrack. Asset license CC0; bundled code MIT. No generative AI.",
+      "zh": "Bakudas／Vaca Roxa 俯视 RPG 入门包：图块、两名动画角色、道具、背包 UI、头像、六只怪物与配乐。素材为 CC0，代码为 MIT。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1hZ2UvMjI3NTkzLzEzMDYyNzQucG5n/original/fSJBmu.png",
+        "source": "https://bakudas.itch.io/generic-rpg-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-14",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-14. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-14",
+        "status": "no_comparable_metric",
+        "source": "https://bakudas.itch.io/generic-rpg-pack"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "efilheim-everface",
+      "category": "models",
+      "name": "EverFace",
+      "url": "https://efilheim.itch.io/everface",
+      "license": "CC0-1.0",
+      "license_source": "https://efilheim.itch.io/everface",
+      "en": "Efilheim 18 fantasy 24x24 pixel portraits with transparent backgrounds. No generative AI.",
+      "zh": "Efilheim 的 18 张奇幻 24x24 像素头像，透明背景。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI0OTUzMTI0LnBuZw==/original/a3vv%2Bk.png",
+        "source": "https://efilheim.itch.io/everface",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-14",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-14. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-14",
+        "status": "no_comparable_metric",
+        "source": "https://efilheim.itch.io/everface"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "nieobie-game-icon-pack",
+      "category": "ui",
+      "name": "Nieobie/game-icon-pack",
+      "url": "https://github.com/Nieobie/game-icon-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://github.com/Nieobie/game-icon-pack",
+      "en": "Nieobie 800+ rounded SVG/PNG game icons in 12 categories, with padded and no-padding exports.",
+      "zh": "Nieobie 的 800+ 圆角 SVG/PNG 游戏图标，12 个分类，含留白与无留白导出。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI3OTY4MTE3LnBuZw==/original/QhgiSi.png",
+        "source": "https://nieobie.itch.io/free-icons",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-14",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-14. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 746,
+        "source": "https://github.com/Nieobie/game-icon-pack",
+        "observed_at": "2026-12-14T03:30:00+00:00"
+      }
+    },
+    {
+      "id": "nikoichu-pixel-icons",
+      "category": "ui",
+      "name": "1-bit Pixel Icons",
+      "url": "https://nikoichu.itch.io/pixel-icons",
+      "license": "CC0-1.0",
+      "license_source": "https://nikoichu.itch.io/pixel-icons",
+      "en": "Nikoichu 1400+ handmade 16x16 1-bit pixel icons for RPG, UI, platforms and emoji. No generative AI.",
+      "zh": "Nikoichu 的 1400+ 手工 16x16 1-bit 像素图标，覆盖 RPG、UI、平台与表情。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzIyMTIyODU3LnBuZw==/original/oAfdv5.png",
+        "source": "https://nikoichu.itch.io/pixel-icons",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-14",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-14. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-14",
+        "status": "no_comparable_metric",
+        "source": "https://nikoichu.itch.io/pixel-icons"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "dogobongocat-ui-pack-2",
+      "category": "ui",
+      "name": "UI assets pack 2",
+      "url": "https://dogobongocat.itch.io/ui-assets-pack-2",
+      "license": "CC0-1.0",
+      "license_source": "https://dogobongocat.itch.io/ui-assets-pack-2",
+      "en": "Dogobongocat 16x16 UI frames, letters, papers, cooking widgets and weather icons. No generative AI.",
+      "zh": "Dogobongocat 的 16x16 UI 边框、信纸、纸张、烹饪控件与天气图标。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzEwOTgyODMyLmdpZg==/original/mfGWI8.gif",
+        "source": "https://dogobongocat.itch.io/ui-assets-pack-2",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-14",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-14. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-14",
+        "status": "no_comparable_metric",
+        "source": "https://dogobongocat.itch.io/ui-assets-pack-2"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "ggbot-public-pixel-font",
+      "category": "fonts",
+      "name": "Public Pixel Font",
+      "url": "https://ggbot.itch.io/public-pixel-font",
+      "license": "CC0-1.0",
+      "license_source": "https://ggbot.itch.io/public-pixel-font",
+      "en": "GGBotNet Public Pixel: monospaced 8x8 pixel font, 1324 glyphs, 98 languages. No generative AI.",
+      "zh": "GGBotNet Public Pixel：等宽 8x8 像素字体，1324 个字形，覆盖 98 种语言。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzc3OTI3MzQucG5n/original/daDjRs.png",
+        "source": "https://ggbot.itch.io/public-pixel-font",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-14",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-14. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-14",
+        "status": "no_comparable_metric",
+        "source": "https://ggbot.itch.io/public-pixel-font"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "ggbot-pixelzone-font",
+      "category": "fonts",
+      "name": "Pixelzone Font",
+      "url": "https://ggbot.itch.io/pixelzone-font",
+      "license": "CC0-1.0",
+      "license_source": "https://ggbot.itch.io/pixelzone-font",
+      "en": "GGBotNet Pixelzone: pixel typeface with 1403 glyphs and 10 writing systems (Latin, Cyrillic, Greek, Hebrew and more). No generative AI.",
+      "zh": "GGBotNet Pixelzone：像素字体，1403 个字形，覆盖 10 套书写系统（拉丁、西里尔、希腊、希伯来等）。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzIxNDgzMzM2LnBuZw==/original/6Wliqk.png",
+        "source": "https://ggbot.itch.io/pixelzone-font",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-14",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-14. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-14",
+        "status": "no_comparable_metric",
+        "source": "https://ggbot.itch.io/pixelzone-font"
+      },
+      "license_zh": "CC0-1.0"
+    },
+    {
+      "id": "ace-dent-8x8-me",
+      "category": "textures",
+      "name": "ace-dent/8x8.me",
+      "url": "https://github.com/ace-dent/8x8.me",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://github.com/ace-dent/8x8.me",
+      "en": "Monotone 8x8 fill patterns (dither, dots, grids, weaves) as PNG tiles and code snippets for retro games and UI.",
+      "zh": "单色 8x8 填充图案（抖动、点、网格、编织），提供 PNG 图块与代码片段，适合复古游戏与 UI。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/ace-dent/8x8.me/main/01-Dither/dither.png",
+        "source": "https://github.com/ace-dent/8x8.me",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-14",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-14. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 127,
+        "source": "https://github.com/ace-dent/8x8.me",
+        "observed_at": "2026-12-14T03:30:00+00:00"
+      }
+    },
+    {
+      "id": "godot-jolt",
+      "category": "physics",
+      "name": "godot-jolt/godot-jolt",
+      "url": "https://github.com/godot-jolt/godot-jolt",
+      "license": "MIT",
+      "license_zh": "MIT",
+      "license_source": "https://github.com/godot-jolt/godot-jolt",
+      "en": "Godot 4 integration of Jolt Physics. Use with the listed JoltPhysics engine row.",
+      "zh": "Godot 4 的 Jolt Physics 集成。可与清单中的 JoltPhysics 引擎条目搭配使用。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/godot-jolt/godot-jolt/master/docs/logo.svg",
+        "source": "https://github.com/godot-jolt/godot-jolt",
+        "kind": "identity",
+        "display_status": "verified",
+        "checked_on": "2026-12-14",
+        "provenance": "Official project preview or documentation image; URL and image bytes reviewed 2026-12-14. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 2614,
+        "source": "https://github.com/godot-jolt/godot-jolt",
+        "observed_at": "2026-12-14T03:30:00+00:00"
       }
     }
   ],
