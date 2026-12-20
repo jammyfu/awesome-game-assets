@@ -12,16 +12,16 @@
 
 **[素材の表を見る](#3d-モデル2d-スプライト)** · [貢献する](../CONTRIBUTING.md)
 
-各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-12 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
+各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-13 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
 
 スマートフォンでは表を左右にスワイプして、プロジェクト・利用条件・用途を比較できます。
 
-- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (162)
-- [UI・アイコン・HUD](#uiアイコンhud) (31)
+- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (179)
+- [UI・アイコン・HUD](#uiアイコンhud) (33)
 - [テクスチャ・マテリアル](#テクスチャマテリアル) (18)
 - [効果音・オーディオ](#効果音オーディオ) (30)
 - [フォント](#フォント) (15)
-- [VFX・パーティクル・シェーダー](#vfxパーティクルシェーダー) (29)
+- [VFX・パーティクル・シェーダー](#vfxパーティクルシェーダー) (30)
 - [アビリティ・詠唱・戦闘デモ](#アビリティ詠唱戦闘デモ) (23)
 - [アニメーション・モーションキャプチャー](#アニメーションモーションキャプチャー) (35)
 - [物理](#物理) (21)
@@ -37,7 +37,7 @@
 - プロジェクトまたは公式サイトにライセンスが明記された公開元のみ掲載します。素材ごとのライセンスはその旨を表示しているため、使用前に個別に確認してください。
 - 海賊版、クラック、スターの不正獲得が見られるリポジトリは掲載しません。スター、フォーク、活動状況を確認し、アーカイブ済みまたは利用不能なものも除外します。
 - 自動チェックではリンク切れ、ボット対策による遮断、タイムアウトを報告します。警告があることは、アクセスできると確認済みであることを意味しません。
-- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-12 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
+- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-13 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
 - プレビューは元のプロジェクトの画像を出典付きで参照しています。ここでの表示は再利用の許諾ではありません。リンク先の素材利用条件を確認してください。ヘッダー・分類用イラストは生成画像です。原画像が見つからない場合は明記し、架空の成果画像で代用しません。
 
 ## 3D モデル・2D スプライト
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>画像の出典： [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 装備や衣装を含む、16x16 ピクセルのローグライク用キャラクタースプライト。 |
 
 <details>
-<summary>残り 147 件を表示</summary>
+<summary>残り 164 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -213,6 +213,23 @@
 | [Kenney Animal Pack Remastered](https://kenney.nl/assets/animal-pack-remastered)<br><img src="https://kenney.nl/media/pages/assets/animal-pack-remastered/e08024dab7-1677666930/preview.png" alt="Kenney Animal Pack Remastered" width="160"><br><sub>画像の出典： [Kenney Animal Pack Remastered](https://kenney.nl/assets/animal-pack-remastered)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/animal-pack-remastered))</sub> | リマスターの 2D 動物フェイス／トークン 240。8 スタイル。ペット、アバター、ボードゲーム向け。パックページに CC0 License と表示。 |
 | [Kenney Medieval RTS](https://kenney.nl/assets/medieval-rts)<br><img src="https://kenney.nl/media/pages/assets/medieval-rts/fdf8b5d6e5-1677693585/sample.png" alt="Kenney Medieval RTS" width="160"><br><sub>画像の出典： [Kenney Medieval RTS](https://kenney.nl/assets/medieval-rts)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/medieval-rts))</sub> | 俯瞰の中世 RTS タイルとユニット 120。Sci-Fi RTS や Tower Defense Kit とは別。パックページに CC0 License と表示。 |
 | [Ansimuz Spaceship Shooter Environment](https://ansimuz.itch.io/spaceship-shooter-environment)<br><img src="https://img.itch.zone/aW1nLzI1NTAwMTgwLnBuZw==/original/BvIo2o.png" alt="Ansimuz Spaceship Shooter Environment" width="160"><br><sub>画像の出典： [Ansimuz Spaceship Shooter Environment](https://ansimuz.itch.io/spaceship-shooter-environment)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://ansimuz.itch.io/spaceship-shooter-environment))</sub> | Ansimuz のシューティングキット：ループする宇宙背景、自機／敵機、レーザー、爆発、パワーアップ。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。 |
+| [Kenney Brick Kit](https://kenney.nl/assets/brick-kit)<br><img src="https://kenney.nl/media/pages/assets/brick-kit/9127eb4267-1716980998/sample.png" alt="Kenney Brick Kit" width="160"><br><sub>画像の出典： [Kenney Brick Kit](https://kenney.nl/assets/brick-kit)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/brick-kit))</sub> | プラスチック積木風の 3D 建築パーツ 290 点。2024-05-29 公開。 |
+| [Kenney Foliage Pack](https://kenney.nl/assets/foliage-pack)<br><img src="https://kenney.nl/media/pages/assets/foliage-pack/2041042bf7-1677693469/sample.png" alt="Kenney Foliage Pack" width="160"><br><sub>画像の出典： [Kenney Foliage Pack](https://kenney.nl/assets/foliage-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/foliage-pack))</sub> | 3D の樹木・植生メッシュ 100 点。2016-11-04 公開。2D の Foliage Sprites や Nature Kit とは別パック。 |
+| [Kenney Playing Cards Pack](https://kenney.nl/assets/playing-cards-pack)<br><img src="https://kenney.nl/media/pages/assets/playing-cards-pack/449d7612dc-1677495902/preview-a.png" alt="Kenney Playing Cards Pack" width="160"><br><sub>画像の出典： [Kenney Playing Cards Pack](https://kenney.nl/assets/playing-cards-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/playing-cards-pack))</sub> | ピクセルのトランプと関連ボードゲーム素材 270 点。2020-12-01 公開。 |
+| [Kenney Isometric Blocks](https://kenney.nl/assets/isometric-blocks)<br><img src="https://kenney.nl/media/pages/assets/isometric-blocks/80ab4e78eb-1677662255/sample.png" alt="Kenney Isometric Blocks" width="160"><br><sub>画像の出典： [Kenney Isometric Blocks](https://kenney.nl/assets/isometric-blocks)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/isometric-blocks))</sub> | 2.5D 向けアイソメトリックブロックタイル 130 点。2016-02-17 公開。 |
+| [Kenney Puzzle Pack 2](https://kenney.nl/assets/puzzle-pack-2)<br><img src="https://kenney.nl/media/pages/assets/puzzle-pack-2/8b9c51463a-1677667469/sample1.png" alt="Kenney Puzzle Pack 2" width="160"><br><sub>画像の出典： [Kenney Puzzle Pack 2](https://kenney.nl/assets/puzzle-pack-2)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/puzzle-pack-2))</sub> | ブロック、パイプ、コイン、パーティクルを含むパズル／パドル用スプライト 795 点。2015-04-14 公開。Puzzle Pack 1 とは別。 |
+| [Kenney Pixel Platformer Food Expansion](https://kenney.nl/assets/pixel-platformer-food-expansion)<br><img src="https://kenney.nl/media/pages/assets/pixel-platformer-food-expansion/5180b9af94-1696596505/sample.png" alt="Kenney Pixel Platformer Food Expansion" width="160"><br><sub>画像の出典： [Kenney Pixel Platformer Food Expansion](https://kenney.nl/assets/pixel-platformer-food-expansion)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/pixel-platformer-food-expansion))</sub> | 既存の Kenney Pixel Platformer を拡張する食べ物タイル 110 点。2023-10-06 公開。Food Kit とは別。 |
+| [Kenney Pixel Platformer Industrial Expansion](https://kenney.nl/assets/pixel-platformer-industrial-expansion)<br><img src="https://kenney.nl/media/pages/assets/pixel-platformer-industrial-expansion/f2ac43e198-1668793437/sample.png" alt="Kenney Pixel Platformer Industrial Expansion" width="160"><br><sub>画像の出典： [Kenney Pixel Platformer Industrial Expansion](https://kenney.nl/assets/pixel-platformer-industrial-expansion)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/pixel-platformer-industrial-expansion))</sub> | 既存の Kenney Pixel Platformer を拡張する 18x18 の工業・金属・工場タイル 110 点。2022-11-05 公開。 |
+| [Kenney Retro Urban Kit](https://kenney.nl/assets/retro-urban-kit)<br><img src="https://kenney.nl/media/pages/assets/retro-urban-kit/b9c649752d-1738147501/sample.png" alt="Kenney Retro Urban Kit" width="160"><br><sub>画像の出典： [Kenney Retro Urban Kit](https://kenney.nl/assets/retro-urban-kit)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/retro-urban-kit))</sub> | レトロな都市向け 3D 建物 120 点。2021-03-20 公開。City Kit シリーズとは別。 |
+| [Kenney Alien UFO Pack](https://kenney.nl/assets/alien-ufo-pack)<br><img src="https://kenney.nl/media/pages/assets/alien-ufo-pack/ead33b4106-1677667394/sample.png" alt="Kenney Alien UFO Pack" width="160"><br><sub>画像の出典： [Kenney Alien UFO Pack](https://kenney.nl/assets/alien-ufo-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/alien-ufo-pack))</sub> | アニメーション付きのエイリアン／UFO キャラクターと乗り物 50 点。2015-05-03 公開。 |
+| [Kenney Monochrome RPG](https://kenney.nl/assets/monochrome-rpg)<br><img src="https://kenney.nl/media/pages/assets/monochrome-rpg/eec112fdaa-1674742616/sample.png" alt="Kenney Monochrome RPG" width="160"><br><sub>画像の出典： [Kenney Monochrome RPG](https://kenney.nl/assets/monochrome-rpg)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/monochrome-rpg))</sub> | モノクロの 16x16 RPG／ローグライクタイル 130 点。2021-11-01 公開。 |
+| [Kenney Planets](https://kenney.nl/assets/planets)<br><img src="https://kenney.nl/media/pages/assets/planets/97e63fa6c0-1677495384/sample.png" alt="Kenney Planets" width="160"><br><sub>画像の出典： [Kenney Planets](https://kenney.nl/assets/planets)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/planets))</sub> | 宇宙シーン向けの惑星・銀河スプライト 50 点。2022-07-28 公開。 |
+| [LuizMelo 16x16 Dungeon Pixel Art Platformer](https://luizmelo.itch.io/16x16-dungeon-pixel-art-platformer)<br><img src="https://img.itch.zone/aW1nLzU2NTg4NDYuZ2lm/original/lZCLL%2F.gif" alt="LuizMelo 16x16 Dungeon Pixel Art Platformer" width="160"><br><sub>画像の出典： [LuizMelo 16x16 Dungeon Pixel Art Platformer](https://luizmelo.itch.io/16x16-dungeon-pixel-art-platformer)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/16x16-dungeon-pixel-art-platformer))</sub> | 16x16 のダンジョン用プラットフォーマー。背景小物、宝箱／松明／スパイクのアニメ、キャラクター 4 体。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI は未使用。 |
+| [LuizMelo Medieval Warrior Pack 2](https://luizmelo.itch.io/medieval-warrior-pack-2)<br><img src="https://img.itch.zone/aW1nLzM3Mjk2NzAuZ2lm/original/AeqNuz.gif" alt="LuizMelo Medieval Warrior Pack 2" width="160"><br><sub>画像の出典： [LuizMelo Medieval Warrior Pack 2](https://luizmelo.itch.io/medieval-warrior-pack-2)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/medieval-warrior-pack-2))</sub> | 中世戦士のアニメ素材。待機、走り、ジャンプ、被弾、死亡、武器攻撃 4 種。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI は未使用。 |
+| [LuizMelo Fantasy Creatures 2](https://luizmelo.itch.io/fantasy-creatures-2)<br><img src="https://img.itch.zone/aW1nLzY1NTgyODMuZ2lm/original/EiKHxl.gif" alt="LuizMelo Fantasy Creatures 2" width="160"><br><sub>画像の出典： [LuizMelo Fantasy Creatures 2](https://luizmelo.itch.io/fantasy-creatures-2)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/fantasy-creatures-2))</sub> | 冒険プラットフォーマー向けクリーチャー 4 体。歩行、連続攻撃、被弾、死亡シート。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI は未使用。 |
+| [LuizMelo Ghost Warrior 2](https://luizmelo.itch.io/ghost-warrior-2)<br><img src="https://img.itch.zone/aW1nLzM5MzUxNDkuZ2lm/original/8prLeP.gif" alt="LuizMelo Ghost Warrior 2" width="160"><br><sub>画像の出典： [LuizMelo Ghost Warrior 2](https://luizmelo.itch.io/ghost-warrior-2)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/ghost-warrior-2))</sub> | 幽霊ファンタジーキャラ。待機、歩き、走り、攻撃、被弾、死亡の 6 シート。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI は未使用。 |
+| [LuizMelo Ghost Warrior 3](https://luizmelo.itch.io/ghost-warrior-3)<br><img src="https://img.itch.zone/aW1nLzQ5NjM4NjMuZ2lm/original/uv4nn%2B.gif" alt="LuizMelo Ghost Warrior 3" width="160"><br><sub>画像の出典： [LuizMelo Ghost Warrior 3](https://luizmelo.itch.io/ghost-warrior-3)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/ghost-warrior-3))</sub> | 33x59 のゴースト戦士。待機、移動、攻撃 3 種、被弾、死亡。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI は未使用。 |
+| [LuizMelo Fantasy Zombie](https://luizmelo.itch.io/fantasy-zombie)<br><img src="https://img.itch.zone/aW1nLzUzNzk2MzYuZ2lm/original/FhM8dm.gif" alt="LuizMelo Fantasy Zombie" width="160"><br><sub>画像の出典： [LuizMelo Fantasy Zombie](https://luizmelo.itch.io/fantasy-zombie)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/fantasy-zombie))</sub> | 50x42 のファンタジーゾンビ。待機、歩き、攻撃、斧拾い、盾ガード、死亡。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI は未使用。 |
 
 </details>
 
@@ -239,7 +256,7 @@
 | [Kenney UI Pack](https://kenney.nl/assets/ui-pack)<br><img src="https://kenney.nl/media/pages/assets/ui-pack/ab9e396e4d-1718203978/preview.png" alt="Kenney UI Pack" width="160"><br><sub>画像の出典： [Kenney UI Pack](https://kenney.nl/assets/ui-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack))</sub> | ボタン、スライダー、パネルなど 430 点の UI 素材を複数色で収録。メニューや HUD に。 |
 
 <details>
-<summary>残り 16 件を表示</summary>
+<summary>残り 18 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -259,6 +276,8 @@
 | [Kenney Letter Tiles](https://kenney.nl/assets/letter-tiles)<br><img src="https://kenney.nl/media/pages/assets/letter-tiles/6f5e0d27e7-1677670600/sample.png" alt="Kenney Letter Tiles" width="160"><br><sub>画像の出典： [Kenney Letter Tiles](https://kenney.nl/assets/letter-tiles)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/letter-tiles))</sub> | 文字ゲーム、スコア、HUD ラベル向けの文字・数字タイル 215。パックページに CC0 License と表示。 |
 | [Kenney Mobile Controls](https://kenney.nl/assets/mobile-controls)<br><img src="https://kenney.nl/media/pages/assets/mobile-controls/616d64eeba-1754738447/sample.png" alt="Kenney Mobile Controls" width="160"><br><sub>画像の出典： [Kenney Mobile Controls](https://kenney.nl/assets/mobile-controls)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/mobile-controls))</sub> | 汎用の画面上モバイル HUD 操作（仮想スティック、パッド、ボタン、8 スタイル）900。コンソール商標のプロンプト絵ではない。パックページに CC0 License と表示。 |
 | [Cole Foster Hearthmark RPG UI](https://colefoster.itch.io/hearthmark-rpg-ui)<br><img src="https://img.itch.zone/aW1nLzMzMzk4NzA5LnBuZw==/original/ck8roa.png" alt="Cole Foster Hearthmark RPG UI" width="160"><br><sub>画像の出典： [Cole Foster Hearthmark RPG UI](https://colefoster.itch.io/hearthmark-rpg-ui)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://colefoster.itch.io/hearthmark-rpg-ui))</sub> | Cole Foster のピクセル RPG UI。木／石／羊皮紙の 9-slice ウィンドウ、アイテムアイコン 96、5x7 ビットマップフォント、インベントリ／会話／ミニマップキット。ページに CC0 1.0 Universal と記載。生成 AI 不使用。 |
+| [Kenney Minimap Pack](https://kenney.nl/assets/minimap-pack)<br><img src="https://kenney.nl/media/pages/assets/minimap-pack/a9ddfeb545-1730884731/sample.png" alt="Kenney Minimap Pack" width="160"><br><sub>画像の出典： [Kenney Minimap Pack](https://kenney.nl/assets/minimap-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/minimap-pack))</sub> | メトロイドヴァニアやマップ HUD 向け 8x8 ピクセルのミニマップタイル 150 点。2024-11-06 公開。 |
+| [Cole Foster Frostmark Pixel UI](https://colefoster.itch.io/frostmark-pixel-ui)<br><img src="https://img.itch.zone/aW1hZ2UvNTUzNDQ1NC8zMzQwMjY5OS5wbmc=/original/MWciu3.png" alt="Cole Foster Frostmark Pixel UI" width="160"><br><sub>画像の出典： [Cole Foster Frostmark Pixel UI](https://colefoster.itch.io/frostmark-pixel-ui)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://colefoster.itch.io/frostmark-pixel-ui))</sub> | 冬向けピクセル UI。9 スライスの鋼／氷／ルーン石ウィンドウ、2 種アウトラインの 16x16 アイコン 96 個、Godot 4 テーマ。ページに CC0 1.0 と明記。生成 AI は未使用。Hearthmark とは別。 |
 
 </details>
 
@@ -384,7 +403,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>画像の出典： [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>プロジェクトのロゴ等であり、素材の完成例ではありません</sub><br><sub>GitHub ★ 311</sub> | 対象コンテンツ・重みは非商用限定。クレジット必須、改変物も同条件<br><sub>([MIT (code) / CC-BY-NC-SA-4.0 (art)](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | 太陽、月、雲、星を備えた Godot 4 用のオープンソースなスタイライズド空シェーダー。 |
 
 <details>
-<summary>残り 14 件を表示</summary>
+<summary>残り 15 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -402,6 +421,7 @@
 | [Kenney Splat Pack](https://kenney.nl/assets/splat-pack)<br><img src="https://kenney.nl/media/pages/assets/splat-pack/91cb9b703e-1677495346/preview.png" alt="Kenney Splat Pack" width="160"><br><sub>画像の出典： [Kenney Splat Pack](https://kenney.nl/assets/splat-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/splat-pack))</sub> | VFX やデカール向けの飛沫／汚れテクスチャ 30 点。パックページに CC0 License。2022-03-16 公開。 |
 | [Impact VFX](https://colefoster.itch.io/impact-vfx)<br><img src="https://img.itch.zone/aW1nLzMzNDA0NjU3LnBuZw==/original/3Hse9D.png" alt="Impact VFX" width="160"><br><sub>画像の出典： [Impact VFX](https://colefoster.itch.io/impact-vfx)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://colefoster.itch.io/impact-vfx))</sub> | 爆発、雷、炎、氷、毒、シールド、斬撃、投射物などピクセル演出 49 本。48x48 PNG シート、atlas JSON、Godot 4 サンプル付き。ページは CC0 1.0 Universal。Python 描画で画像生成モデル未使用。 |
 | [Ansimuz Explosion Animations Pack](https://ansimuz.itch.io/explosion-animations-pack)<br><img src="https://img.itch.zone/aW1nLzI1NTUwMDIxLnBuZw==/original/tO96En.png" alt="Ansimuz Explosion Animations Pack" width="160"><br><sub>画像の出典： [Ansimuz Explosion Animations Pack](https://ansimuz.itch.io/explosion-animations-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://ansimuz.itch.io/explosion-animations-pack))</sub> | Ansimuz のピクセル爆発スプライトシート 7 種。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。無料パックのみ。有料ボーナスは対象外。 |
+| [Kenney Foliage Sprites](https://kenney.nl/assets/foliage-sprites)<br><img src="https://kenney.nl/media/pages/assets/foliage-sprites/634189118b-1677495976/sample.png" alt="Kenney Foliage Sprites" width="160"><br><sub>画像の出典： [Kenney Foliage Sprites](https://kenney.nl/assets/foliage-sprites)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/foliage-sprites))</sub> | 風景や VFX 向けの 2D 植生・草地スプライト 50 点。2020-02-08 公開。 |
 
 </details>
 

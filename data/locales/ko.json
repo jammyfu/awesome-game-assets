@@ -551,7 +551,27 @@
     "ansimuz-spaceship-shooter": "Ansimuz 슈팅 키트: 루프 우주 배경, 플레이어/적 함선, 레이저, 폭발, 파워업. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
     "ansimuz-explosion-animations": "Ansimuz 픽셀 폭발 스프라이트시트 7종. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. 무료 팩만 수록, 유료 보너스는 제외.",
     "colefoster-hearthmark-rpg-ui": "Cole Foster 픽셀 RPG UI. 나무/돌/양피지 나인슬라이스 창, 아이템 아이콘 96, 5x7 비트맵 글꼴, 인벤토리/대화/미니맵 키트. 페이지에 CC0 1.0 Universal 명시. 생성형 AI 미사용.",
-    "godot-visual-shader-extras": "Godot 4 비주얼 셰이더 노드 라이브러리(블렌드 모드, 절차적, UV). GitHub API SPDX는 MIT, LICENSE.md는 MIT License."
+    "godot-visual-shader-extras": "Godot 4 비주얼 셰이더 노드 라이브러리(블렌드 모드, 절차적, UV). GitHub API SPDX는 MIT, LICENSE.md는 MIT License.",
+    "kenney-brick-kit": "장난감 브릭 스타일 3D 건축 부품 290개입니다. 2024-05-29 공개.",
+    "kenney-foliage-pack": "3D 나무·식생 메시 100개입니다. 2016-11-04 공개. 2D Foliage Sprites 및 Nature Kit과 다른 팩입니다.",
+    "kenney-foliage-sprites": "장면과 VFX용 2D 식생·잔디 스프라이트 50장입니다. 2020-02-08 공개.",
+    "kenney-playing-cards-pack": "픽셀 플레잉 카드와 관련 보드게임 스프라이트 270장입니다. 2020-12-01 공개.",
+    "kenney-isometric-blocks": "2.5D 장면용 등각 블록 타일 130장입니다. 2016-02-17 공개.",
+    "kenney-puzzle-pack-2": "벽돌·파이프·동전·파티클을 포함한 퍼즐/패들 스프라이트 795장입니다. 2015-04-14 공개. Puzzle Pack 1과 다릅니다.",
+    "kenney-pixel-platformer-food": "기존 Kenney Pixel Platformer를 확장하는 음식 타일 110장입니다. 2023-10-06 공개. Food Kit과 다릅니다.",
+    "kenney-pixel-platformer-industrial": "기존 Kenney Pixel Platformer를 확장하는 18x18 산업·금속·공장 타일 110장입니다. 2022-11-05 공개.",
+    "kenney-retro-urban-kit": "복고 도시 장면용 3D 건물 120개입니다. 2021-03-20 공개. City Kit 시리즈와 다릅니다.",
+    "kenney-alien-ufo-pack": "애니메이션이 있는 외계인·UFO 캐릭터와 탈것 50개입니다. 2015-05-03 공개.",
+    "kenney-minimap-pack": "메트로바니아·맵 HUD용 8x8 픽셀 미니맵 타일 150장입니다. 2024-11-06 공개.",
+    "kenney-monochrome-rpg": "16x16 단색 RPG·로그라이크 타일 130장입니다. 2021-11-01 공개.",
+    "kenney-planets": "우주 장면용 행성·은하 스프라이트 50장입니다. 2022-07-28 공개.",
+    "luizmelo-16x16-dungeon": "16x16 던전 플랫포머 타일셋. 배경 소품, 상자/횃불/가시 애니메이션과 캐릭터 4명. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "luizmelo-medieval-warrior-2": "중세 전사 애니메이션. 대기, 달리기, 점프, 피격, 사망, 무기 공격 4종. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "luizmelo-fantasy-creatures-2": "모험 플랫포머용 생물 4종. 걷기, 연속 공격, 피격, 사망 시트. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "luizmelo-ghost-warrior-2": "유령 판타지 캐릭터. 대기, 걷기, 달리기, 공격, 피격, 사망 시트 6장. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "luizmelo-ghost-warrior-3": "33x59 유령 전사. 대기, 이동, 공격 3종, 피격, 사망. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "luizmelo-fantasy-zombie": "50x42 판타지 좀비. 대기, 걷기, 공격, 도끼 줍기, 방패 막기, 사망. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "colefoster-frostmark-ui": "겨울 픽셀 UI 키트. 9-슬라이스 강철/얼음/룬스톤 창, 두 가지 외곽선의 16x16 아이콘 96개, Godot 4 테마. 페이지에 CC0 1.0 명시. 생성형 AI 미사용. Hearthmark와 다릅니다."
   },
   "license_summaries": {
     "CC0-1.0": "상업적 이용·수정 가능, 출처 표기 불필요",
@@ -620,5 +640,5 @@
     "pixabay-sfx": "자동 검사에 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다.",
     "blender": "자동 검사에 공식 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다."
   },
-  "source_sha256": "e2f43be90a9e0f3f5a2e160393585edf91d00f6058339f6ab0937940ba480fc1"
+  "source_sha256": "877f0789880ec12badf032e0df72204faf7b924bff88147b24b02068a753d01c"
 }

@@ -551,7 +551,27 @@
     "ansimuz-spaceship-shooter": "Ansimuz のシューティングキット：ループする宇宙背景、自機／敵機、レーザー、爆発、パワーアップ。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。",
     "ansimuz-explosion-animations": "Ansimuz のピクセル爆発スプライトシート 7 種。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。無料パックのみ。有料ボーナスは対象外。",
     "colefoster-hearthmark-rpg-ui": "Cole Foster のピクセル RPG UI。木／石／羊皮紙の 9-slice ウィンドウ、アイテムアイコン 96、5x7 ビットマップフォント、インベントリ／会話／ミニマップキット。ページに CC0 1.0 Universal と記載。生成 AI 不使用。",
-    "godot-visual-shader-extras": "Godot 4 のビジュアルシェーダーノードライブラリ（ブレンドモード、プロシージャル、UV）。GitHub API の SPDX は MIT、LICENSE.md は MIT License。"
+    "godot-visual-shader-extras": "Godot 4 のビジュアルシェーダーノードライブラリ（ブレンドモード、プロシージャル、UV）。GitHub API の SPDX は MIT、LICENSE.md は MIT License。",
+    "kenney-brick-kit": "プラスチック積木風の 3D 建築パーツ 290 点。2024-05-29 公開。",
+    "kenney-foliage-pack": "3D の樹木・植生メッシュ 100 点。2016-11-04 公開。2D の Foliage Sprites や Nature Kit とは別パック。",
+    "kenney-foliage-sprites": "風景や VFX 向けの 2D 植生・草地スプライト 50 点。2020-02-08 公開。",
+    "kenney-playing-cards-pack": "ピクセルのトランプと関連ボードゲーム素材 270 点。2020-12-01 公開。",
+    "kenney-isometric-blocks": "2.5D 向けアイソメトリックブロックタイル 130 点。2016-02-17 公開。",
+    "kenney-puzzle-pack-2": "ブロック、パイプ、コイン、パーティクルを含むパズル／パドル用スプライト 795 点。2015-04-14 公開。Puzzle Pack 1 とは別。",
+    "kenney-pixel-platformer-food": "既存の Kenney Pixel Platformer を拡張する食べ物タイル 110 点。2023-10-06 公開。Food Kit とは別。",
+    "kenney-pixel-platformer-industrial": "既存の Kenney Pixel Platformer を拡張する 18x18 の工業・金属・工場タイル 110 点。2022-11-05 公開。",
+    "kenney-retro-urban-kit": "レトロな都市向け 3D 建物 120 点。2021-03-20 公開。City Kit シリーズとは別。",
+    "kenney-alien-ufo-pack": "アニメーション付きのエイリアン／UFO キャラクターと乗り物 50 点。2015-05-03 公開。",
+    "kenney-minimap-pack": "メトロイドヴァニアやマップ HUD 向け 8x8 ピクセルのミニマップタイル 150 点。2024-11-06 公開。",
+    "kenney-monochrome-rpg": "モノクロの 16x16 RPG／ローグライクタイル 130 点。2021-11-01 公開。",
+    "kenney-planets": "宇宙シーン向けの惑星・銀河スプライト 50 点。2022-07-28 公開。",
+    "luizmelo-16x16-dungeon": "16x16 のダンジョン用プラットフォーマー。背景小物、宝箱／松明／スパイクのアニメ、キャラクター 4 体。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI は未使用。",
+    "luizmelo-medieval-warrior-2": "中世戦士のアニメ素材。待機、走り、ジャンプ、被弾、死亡、武器攻撃 4 種。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI は未使用。",
+    "luizmelo-fantasy-creatures-2": "冒険プラットフォーマー向けクリーチャー 4 体。歩行、連続攻撃、被弾、死亡シート。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI は未使用。",
+    "luizmelo-ghost-warrior-2": "幽霊ファンタジーキャラ。待機、歩き、走り、攻撃、被弾、死亡の 6 シート。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI は未使用。",
+    "luizmelo-ghost-warrior-3": "33x59 のゴースト戦士。待機、移動、攻撃 3 種、被弾、死亡。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI は未使用。",
+    "luizmelo-fantasy-zombie": "50x42 のファンタジーゾンビ。待機、歩き、攻撃、斧拾い、盾ガード、死亡。itch の Asset license は Creative Commons Zero v1.0 Universal。生成 AI は未使用。",
+    "colefoster-frostmark-ui": "冬向けピクセル UI。9 スライスの鋼／氷／ルーン石ウィンドウ、2 種アウトラインの 16x16 アイコン 96 個、Godot 4 テーマ。ページに CC0 1.0 と明記。生成 AI は未使用。Hearthmark とは別。"
   },
   "license_summaries": {
     "CC0-1.0": "商用利用・改変可。クレジット不要",
@@ -620,5 +640,5 @@
     "pixabay-sfx": "自動チェックではサイトが 403 を返します。ライセンスは手動で確認済み",
     "blender": "自動チェックでは公式サイトが 403 を返します。ライセンスは手動で確認済み"
   },
-  "source_sha256": "e2f43be90a9e0f3f5a2e160393585edf91d00f6058339f6ab0937940ba480fc1"
+  "source_sha256": "877f0789880ec12badf032e0df72204faf7b924bff88147b24b02068a753d01c"
 }

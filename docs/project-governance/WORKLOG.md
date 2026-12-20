@@ -1,5 +1,16 @@
 # WORKLOG.md
 
+## 2026-12-13（日更目录采集）
+
+- 基线：main `d47cb91`（412 条）。不改、不关、不评论、不合 PR **#14–#18** 及任何外部贡献者 PR；其新增条目视为已收录，本轮未再添加。
+- 新增 20 条（核验日 2026-12-13）：Kenney Brick Kit / Foliage Pack / Foliage Sprites / Playing Cards Pack / Isometric Blocks / Puzzle Pack 2 / Pixel Platformer Food Expansion / Pixel Platformer Industrial Expansion / Retro Urban Kit / Alien UFO Pack / Minimap Pack / Monochrome RPG / Planets；LuizMelo 16x16 Dungeon / Medieval Warrior Pack 2 / Fantasy Creatures 2 / Ghost Warrior 2 / Ghost Warrior 3 / Fantasy Zombie；Cole Foster Frostmark Pixel UI。清单 **432** 条、仍 15 类。分类：models 124、ui 27、vfx 24，其余未变。
+- 既有行修正：`surge` 预览 `surge-synthesizer.github.io/images/hero_dark.png` 为 **404**。改为官方暗色界面截图 `https://surge-synth-team.org/_astro/hero_dark.2Wkht2LJ_26qkeH.webp`（来源 `https://surge-synth-team.org/surge-xt/`）。同一合成器界面，含奖章叠层。核验于 2026-12-13。
+- 许可证：Kenney 各包页可见 CC0 License。LuizMelo 各页 itch Asset license 为 Creative Commons Zero v1.0 Universal，且写明未使用生成式 AI。Frostmark 页面正文写明 CC0 1.0，未使用生成式 AI（封面为标题卡，改热链官方库存界面截图）。
+- 配图：Kenney 热链 kenney.nl/media sample/preview（HTTP 206、PNG 魔数）；itch 热链 itch.zone 官方 GIF/PNG。不复制进仓。展示不等于再分发授权。
+- 未收：PR #14–#18 已列条目；Kenney Input Prompts（主机商标图形）；Kenney Flag Pack（国旗）；Tiny Swords（禁止再打包／转售）；Pirate Bomb / Kenney Pirate Kit（`pirat` 禁用词）；Abstract Platformer / Tappy Plane（与已有平台／飞机行重叠）；ShareTextures、CraftPix、Poly Pizza、Texture Ninja；SpriteCanvas Free CC0 Fantasy（生成式 AI）；Pixel Maynia 2026（第三方 IP）；TheDinoSet / Spellspark Free（AI Assisted, Graphics）；LuizMelo Knight Pack（页上另写不可作为素材再分发／转售）；LuizMelo Pet Dogs Pack（无 Asset license 字段）；Ansimuz Tiny Overworld（无 Asset license 字段）；KayKit Mystery Monthly / Bits Bundle 2；Quaternius 仅 QAL、无明确 CC0 徽章的套件；kenney.nl/assets/watercraft-pack, weapon-pack, puzzle-pack, ui-pack-round（404）；prototype-kit / medals / pixel-vehicle-pack / watercraft-kit / game-icons-expansion（包页无可用 sample 图）。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 刷新 `source_sha256`。生成 README/catalog，不手改。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）887 URLs、**0 errors**、19 warnings（既有 pixabay/blender 403、旧 KayKit itch.zone 403、若干 itch 429 机器人拦截、GitHub 未识别许可证条目）。本轮新增链接无 404。未推 main、未合并。
+
 ## 2026-12-12（日更目录采集）
 
 - 基线：main `d47cb91`（412 条）。不改、不关、不合、不评论 PR #14（12-08）、#15（12-09）、#16（12-10）、#17（12-11）；其新增条目按已收集处理，本轮未再加。
