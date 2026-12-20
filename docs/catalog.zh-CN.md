@@ -12,22 +12,22 @@
 
 **[开始浏览素材](#3d-模型与-2d-素材)** · [参与贡献](../CONTRIBUTING.md)
 
-每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-15 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](discovery.md)。
+每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-19 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](discovery.md)。
 
 手机浏览：表格可左右滑动，保留项目、许可与用途对照。
 
-- [3D 模型与 2D 素材](#3d-模型与-2d-素材) (203)
+- [3D 模型与 2D 素材](#3d-模型与-2d-素材) (213)
 - [UI、图标与 HUD](#ui图标与-hud) (39)
 - [贴图与材质](#贴图与材质) (19)
 - [音效与音频](#音效与音频) (30)
-- [字体](#字体) (17)
-- [特效、粒子与着色器](#特效粒子与着色器) (31)
-- [技能 / 施法 / 战斗演示](#技能--施法--战斗演示) (23)
-- [动画与动捕](#动画与动捕) (35)
+- [字体](#字体) (18)
+- [特效、粒子与着色器](#特效粒子与着色器) (32)
+- [技能 / 施法 / 战斗演示](#技能--施法--战斗演示) (24)
+- [动画与动捕](#动画与动捕) (37)
 - [物理](#物理) (22)
-- [游戏 AI 与寻路](#游戏-ai-与寻路) (13)
+- [游戏 AI 与寻路](#游戏-ai-与寻路) (14)
 - [程序化生成](#程序化生成) (21)
-- [引擎与框架](#引擎与框架) (29)
+- [引擎与框架](#引擎与框架) (31)
 - [工具与管线](#工具与管线) (30)
 - [AI 素材生成与 Agent Skill](#ai-素材生成与-agent-skill) (23)
 - [其他清单与设计参考](#其他清单与设计参考) (17)
@@ -37,7 +37,7 @@
 - 只收在项目或官网上写清许可证的来源。按素材单独授权的会标明，使用前请逐个确认。
 - 不收盗版、破解或刷星的仓库（看过 star、fork 和活跃度），不收已归档且不可用的仓库。
 - 自动检查报告失效、被拦截或超时的来源；警告不等于已验证可达。
-- 许可证按清单快照 2026-11-12 核实；后续新增至 2026-12-15。较旧条目未在该较晚日期重新核验。GitHub 仓库看 API 的 `license` 字段，网站看每行链接的官方许可页。
+- 许可证按清单快照 2026-11-12 核实；后续新增至 2026-12-19。较旧条目未在该较晚日期重新核验。GitHub 仓库看 API 的 `license` 字段，网站看每行链接的官方许可页。
 - 预览优先引用原项目图片并署名。这里展示不等于授予再使用权，请按原始素材条款使用。头图和分类插画为生成图；缺少真实预览会明确说明，不用虚构效果替代。
 
 ## 3D 模型与 2D 素材
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>图片来源：项目 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16x16 像素 Roguelike 角色精灵，含装备和服饰。 |
 
 <details>
-<summary>展开其余 188 项</summary>
+<summary>展开其余 198 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -254,6 +254,16 @@
 | [Versatile 255-Tile Pixel Art Pack](https://wareya.itch.io/versatile-255-tile-pixel-art-pack)<br><img src="https://img.itch.zone/aW1nLzEyNTUwODE1LnBuZw==/original/fVyIYQ.png" alt="Versatile 255-Tile Pixel Art Pack" width="160"><br><sub>图片来源：项目 [Versatile 255-Tile Pixel Art Pack](https://wareya.itch.io/versatile-255-tile-pixel-art-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://wareya.itch.io/versatile-255-tile-pixel-art-pack))</sub> | 255 张原创 16x16 图块，适合俯视或横版原型（地城、RPG、平台）。itch 素材授权 CC0 1.0；页面写明公有领域、无需署名。 |
 | [GothicVania Cemetery](https://ansimuz.itch.io/gothicvania-cemetery)<br><img src="https://img.itch.zone/aW1nLzI2MjE3NjMyLnBuZw==/original/t1C6Vg.png" alt="GothicVania Cemetery" width="160"><br><sub>图片来源：项目 [GothicVania Cemetery](https://ansimuz.itch.io/gothicvania-cemetery)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://ansimuz.itch.io/gothicvania-cemetery))</sub> | 16x16 墓地图块、视差背景、道具、动画英雄与敌人，适合哥特平台游戏。itch 素材授权 CC0 1.0；仅免费 zip，Addon 为付费档。与 GothicVania Town 不同。 |
 | [Four Seasons Platformer Tileset](https://kevins-moms-house.itch.io/four-seasons-platformer-tileset)<br><img src="https://img.itch.zone/aW1nLzExMTEzMTE2LmdpZg==/original/wzr0Kf.gif" alt="Four Seasons Platformer Tileset" width="160"><br><sub>图片来源：项目 [Four Seasons Platformer Tileset](https://kevins-moms-house.itch.io/four-seasons-platformer-tileset)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kevins-moms-house.itch.io/four-seasons-platformer-tileset))</sub> | 四季横版图块，另含地城、尖刺、锁链与岩浆。改编自 RottingPixels 套件并以 CC0 发布。itch 素材授权 CC0 1.0；未使用生成式 AI。 |
+| [Kenney Jumper Pack](https://kenney.nl/assets/jumper-pack)<br><img src="https://kenney.nl/media/pages/assets/jumper-pack/fafcb50fc8-1677666692/sample.png" alt="Kenney Jumper Pack" width="160"><br><sub>图片来源：项目 [Kenney Jumper Pack](https://kenney.nl/assets/jumper-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/jumper-pack))</sub> | 110 张 2D 跳跃/平台精灵：兔子、弹簧、云、金币和障碍。包页标明 CC0 License；有别于 Kenney Pixel Platformer 与 New Platformer Pack。 |
+| [Kenney Shooting Gallery](https://kenney.nl/assets/shooting-gallery)<br><img src="https://kenney.nl/media/pages/assets/shooting-gallery/dcd0ff0bca-1677662383/sample.png" alt="Kenney Shooting Gallery" width="160"><br><sub>图片来源：项目 [Kenney Shooting Gallery](https://kenney.nl/assets/shooting-gallery)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/shooting-gallery))</sub> | 110 张 2D 嘉年华射击场精灵：鸭子靶、帷幕、水面、HUD 和玩具枪。包页标明 CC0 License。 |
+| [Foozle Void Fleet Pack 2 (Nairan)](https://foozlecc.itch.io/void-fleet-pack-2)<br><img src="https://img.itch.zone/aW1nLzk4MjE0ODAucG5n/original/KXS%2BDW.png" alt="Foozle Void Fleet Pack 2 (Nairan)" width="160"><br><sub>图片来源：项目 [Foozle Void Fleet Pack 2 (Nairan)](https://foozlecc.itch.io/void-fleet-pack-2)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://foozlecc.itch.io/void-fleet-pack-2))</sub> | 8 艘 Nairan 像素飞船，含引擎、护盾、武器与摧毁动画，另有 4 种弹体；附 Aseprite 源文件。页面写明 Creative Commons Zero, CC0；itch Asset license 为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有别于 Void Fleet Pack 1。 |
+| [Foozle Void Fleet Pack 3 (Nautolan)](https://foozlecc.itch.io/void-fleet-pack-3)<br><img src="https://img.itch.zone/aW1nLzk4MjE2MTEucG5n/original/GVyLzJ.png" alt="Foozle Void Fleet Pack 3 (Nautolan)" width="160"><br><sub>图片来源：项目 [Foozle Void Fleet Pack 3 (Nautolan)](https://foozlecc.itch.io/void-fleet-pack-3)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://foozlecc.itch.io/void-fleet-pack-3))</sub> | 8 艘 Nautolan 像素飞船，含引擎、护盾、武器与摧毁动画，另有 5 种弹体；附 Aseprite 源文件。页面写明 Creative Commons Zero, CC0；itch Asset license 为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有别于 Void Fleet Pack 1 与 2。 |
+| [Foozle Cave and Desert Tileset](https://foozlecc.itch.io/cave-and-desert-tileset)<br><img src="https://img.itch.zone/aW1nLzk3NTEyMDkucG5n/original/ANMm6I.png" alt="Foozle Cave and Desert Tileset" width="160"><br><sub>图片来源：项目 [Foozle Cave and Desert Tileset](https://foozlecc.itch.io/cave-and-desert-tileset)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://foozlecc.itch.io/cave-and-desert-tileset))</sub> | 32x32 洞穴与沙漠平台图块，含装饰、动画陷阱和背景；附 Aseprite 源文件。页面写明 Creative Commons Zero, CC0；itch Asset license 为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
+| [Foozle Green Valley Tileset](https://foozlecc.itch.io/green-valley-tileset)<br><img src="https://img.itch.zone/aW1nLzk3NTEwOTkucG5n/original/pCiqmj.png" alt="Foozle Green Valley Tileset" width="160"><br><sub>图片来源：项目 [Foozle Green Valley Tileset](https://foozlecc.itch.io/green-valley-tileset)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://foozlecc.itch.io/green-valley-tileset))</sub> | 简洁的 16x16 草地平台图块，含平台与装饰，适合原型和 Game Jam。页面写明 Creative Commons Zero, CC0；itch Asset license 为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
+| [GrafxKid Mini Pixel Pack 1](https://grafxkid.itch.io/mini-pixel-pack-1)<br><img src="https://img.itch.zone/aW1nLzc1Mjc0NjkucG5n/original/BA7o5T.png" alt="GrafxKid Mini Pixel Pack 1" width="160"><br><sub>图片来源：项目 [GrafxKid Mini Pixel Pack 1](https://grafxkid.itch.io/mini-pixel-pack-1)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-pixel-pack-1))</sub> | 迷你机器人精灵（Capp、Tanker、Binny、Ant），适合街机/平台游戏。itch Asset license 为 Creative Commons Zero v1.0 Universal；署名可选。未使用生成式 AI。有别于 Mini Pixel Pack 2。 |
+| [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)<br><img src="https://img.itch.zone/aW1nLzc4NTgwNTMucG5n/original/JX0UcB.png" alt="GrafxKid Mini Pixel Pack 3" width="160"><br><sub>图片来源：项目 [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-pixel-pack-3))</sub> | 迷你射击套件：玩家飞船、三种敌人、弹体、拾取物、HUD 元件和循环太空背景。itch Asset license 为 Creative Commons Zero v1.0 Universal；署名可选。未使用生成式 AI。有别于 Mini Pixel Pack 1 与 2。 |
+| [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)<br><img src="https://img.itch.zone/aW1nLzE5ODAxMDQ0LnBuZw==/original/ONTanw.png" alt="VEXED Retro Lines (free)" width="160"><br><sub>图片来源：项目 [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://v3x3d.itch.io/retro-lines))</sub> | 免费 16x16 霓虹线稿平台图块，含带动画的玩家和敌人。itch Asset license 为 Creative Commons Zero v1.0 Universal。本条只收录免费 zip；Premium 为付费档。未使用生成式 AI。 |
+| [VEXED Deep Night](https://v3x3d.itch.io/deep-night)<br><img src="https://img.itch.zone/aW1nLzI5NjUwMzgucG5n/original/v61XRf.png" alt="VEXED Deep Night" width="160"><br><sub>图片来源：项目 [VEXED Deep Night](https://v3x3d.itch.io/deep-night)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://v3x3d.itch.io/deep-night))</sub> | 8x8 暗黑奇幻平台包，400+ 图块，含带动画的玩家和敌人。itch Asset license 为 Creative Commons Zero v1.0 Universal；可商用。未使用生成式 AI。 |
 
 </details>
 
@@ -413,12 +423,13 @@
 | [The League of Moveable Type](https://www.theleagueofmoveabletype.com/)<br><img src="https://www.theleagueofmoveabletype.com/opengraph-image?352406f8afac03ca" alt="The League of Moveable Type" width="160"><br><sub>图片来源：项目 [The League of Moveable Type](https://www.theleagueofmoveabletype.com/)</sub><br><sub>热度暂无可比数据</sub> | 可商用嵌入；保留字体许可，不单卖字体<br><sub>([OFL-1.1](https://www.theleagueofmoveabletype.com/))</sub> | 开源展示字体铸字坊，字体都用 SIL OFL 许可。 |
 
 <details>
-<summary>展开其余 2 项</summary>
+<summary>展开其余 3 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
 | [Public Pixel Font](https://ggbot.itch.io/public-pixel-font)<br><img src="https://img.itch.zone/aW1nLzc3OTI3MzQucG5n/original/daDjRs.png" alt="Public Pixel Font" width="160"><br><sub>图片来源：项目 [Public Pixel Font](https://ggbot.itch.io/public-pixel-font)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://ggbot.itch.io/public-pixel-font))</sub> | GGBotNet Public Pixel：等宽 8x8 像素字体，1324 个字形，覆盖 98 种语言。未使用生成式 AI。 |
 | [Pixelzone Font](https://ggbot.itch.io/pixelzone-font)<br><img src="https://img.itch.zone/aW1nLzIxNDgzMzM2LnBuZw==/original/6Wliqk.png" alt="Pixelzone Font" width="160"><br><sub>图片来源：项目 [Pixelzone Font](https://ggbot.itch.io/pixelzone-font)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://ggbot.itch.io/pixelzone-font))</sub> | GGBotNet Pixelzone：像素字体，1403 个字形，覆盖 10 套书写系统（拉丁、西里尔、希腊、希伯来等）。未使用生成式 AI。 |
+| [GrafxKid at01 Pixel Font](https://grafxkid.itch.io/at01)<br><img src="https://img.itch.zone/aW1nLzM5MTIyOTEucG5n/original/Jo6%2BYC.png" alt="GrafxKid at01 Pixel Font" width="160"><br><sub>图片来源：项目 [GrafxKid at01 Pixel Font](https://grafxkid.itch.io/at01)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://grafxkid.itch.io/at01))</sub> | 公有领域像素 TTF（at01），含完整拉丁字符；粗体/描边取决于宿主程序。页面写明 CC0 1.0；itch Asset license 为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
 
 </details>
 
@@ -445,7 +456,7 @@
 | [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)<br><img src="https://raw.githubusercontent.com/gdquest-demos/godot-4-stylized-sky/main/icon.png" alt="gdquest-demos/godot-4-stylized-sky" width="160"><br><sub>图片来源：项目 [gdquest-demos/godot-4-stylized-sky](https://github.com/gdquest-demos/godot-4-stylized-sky)</sub><br><sub>项目标识，非素材效果</sub><br><sub>GitHub ★ 311</sub> | 所列内容/权重仅限非商用，须署名；改编沿用同许可<br><sub>([MIT（代码）/ CC-BY-NC-SA-4.0（美术）](https://github.com/gdquest-demos/godot-4-stylized-sky))</sub> | Godot 4 开源风格化天空着色器，含太阳、月亮、云和星空。 |
 
 <details>
-<summary>展开其余 16 项</summary>
+<summary>展开其余 17 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -465,6 +476,7 @@
 | [Ansimuz Explosion Animations Pack](https://ansimuz.itch.io/explosion-animations-pack)<br><img src="https://img.itch.zone/aW1nLzI1NTUwMDIxLnBuZw==/original/tO96En.png" alt="Ansimuz Explosion Animations Pack" width="160"><br><sub>图片来源：项目 [Ansimuz Explosion Animations Pack](https://ansimuz.itch.io/explosion-animations-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://ansimuz.itch.io/explosion-animations-pack))</sub> | 七套 Ansimuz 像素爆炸精灵图集。itch 素材授权为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。只收录免费包，付费附赠另计。 |
 | [Kenney Foliage Sprites](https://kenney.nl/assets/foliage-sprites)<br><img src="https://kenney.nl/media/pages/assets/foliage-sprites/634189118b-1677495976/sample.png" alt="Kenney Foliage Sprites" width="160"><br><sub>图片来源：项目 [Kenney Foliage Sprites](https://kenney.nl/assets/foliage-sprites)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/foliage-sprites))</sub> | 50 张 2D 植被与草地精灵图，适合场景与视觉特效，2020-02-08 发布。 |
 | [GrafxKid Mini FX, Items & UI](https://grafxkid.itch.io/mini-fx-items-ui)<br><img src="https://img.itch.zone/aW1nLzM4MTU5ODAucG5n/original/82AVfu.png" alt="GrafxKid Mini FX, Items & UI" width="160"><br><sub>图片来源：项目 [GrafxKid Mini FX, Items & UI](https://grafxkid.itch.io/mini-fx-items-ui)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-fx-items-ui))</sub> | 小型平台游戏包：闪光、烟尘、食物道具与基础 HUD（金币、血量）。itch 素材授权为 CC0 1.0。 |
+| [Foozle Pixel Magic Effects](https://foozlecc.itch.io/pixel-magic-effects)<br><img src="https://img.itch.zone/aW1nLzk3NTcyNDcucG5n/original/hFFbSn.png" alt="Foozle Pixel Magic Effects" width="160"><br><sub>图片来源：项目 [Foozle Pixel Magic Effects](https://foozlecc.itch.io/pixel-magic-effects)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://foozlecc.itch.io/pixel-magic-effects))</sub> | 10 组 32x32 像素法术动画及图标：火、水、土、风，外加传送门和爆炸。页面写明 Creative Commons Zero, CC0；itch Asset license 为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
 
 </details>
 
@@ -488,13 +500,14 @@
 | [Relintai/entity_spell_system](https://github.com/Relintai/entity_spell_system)<br>[未找到可用原图 · 查看项目](https://github.com/Relintai/entity_spell_system)<br><sub>参考清单 [Calinou/awesome-godot](https://github.com/Calinou/awesome-godot)</sub><br><sub>GitHub ★ 202</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/Relintai/entity_spell_system))</sub> | Godot 的 C++ 模块，为复杂 RPG（可联机）提供实体、法术、光环和属性。 |
 | [panthavma/castagne](https://github.com/panthavma/castagne)<br><img src="https://castagneengine.com/games/kronian-titans/clip.gif" alt="panthavma/castagne" width="160"><br><sub>图片来源：项目 [panthavma/castagne](https://castagneengine.com/)</sub><br><sub>GitHub ★ 156</sub> | 可商用；分发时公开受许可文件的修改<br><sub>([MPL-2.0](https://github.com/panthavma/castagne))</sub> | 基于 Godot 的格斗游戏引擎和工具包，带角色脚本和帧数据工具。 |
 | [yulrun/godot-gas](https://github.com/yulrun/godot-gas)<br>[查看原始来源](https://github.com/yulrun/godot-gas)<br><sub>GitHub ★ 122</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/yulrun/godot-gas/blob/main/README.md))</sub> | 面向 Godot 4.6+ 的 GDScript Gameplay Ability System：标签、属性、效果、表现提示与编辑器面板。GitHub API 许可证为空；README 刊出 MIT License 全文（Copyright 2026 YulRun）。2026-12-10 记录 122 星。 |
-| [strayTrain/SimpleGameplayAbilitySystem](https://github.com/strayTrain/SimpleGameplayAbilitySystem)<br><img src="https://straytrain.github.io/SimpleGameplayAbilitySystem/images/index_1.png" alt="strayTrain/SimpleGameplayAbilitySystem" width="160"><br><sub>图片来源：项目 [strayTrain/SimpleGameplayAbilitySystem](https://straytrain.github.io/SimpleGameplayAbilitySystem/)</sub><br><sub>GitHub ★ 101</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/strayTrain/SimpleGameplayAbilitySystem))</sub> | Unreal Engine 5 插件：以蓝图为主的 Epic GAS 替代方案，含预测技能、复制属性、修正器与事件。GitHub API SPDX 为 MIT，LICENSE 文件为 MIT。2026-12-09 观察 101 星。 |
+| [DarkRewar/SurvivorsStarterKit](https://github.com/DarkRewar/SurvivorsStarterKit)<br><img src="https://raw.githubusercontent.com/DarkRewar/SurvivorsStarterKit/main/.img/enemies.png" alt="DarkRewar/SurvivorsStarterKit" width="160"><br><sub>图片来源：项目 [DarkRewar/SurvivorsStarterKit](https://github.com/DarkRewar/SurvivorsStarterKit)</sub><br><sub>GitHub ★ 114</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/DarkRewar/SurvivorsStarterKit))</sub> | Godot 4 C# 幸存者-like 套件：玩家属性、四种示例法术、敌人/Boss 生成、升级和精简 HUD。附带的 KayKit 模型仍按其自身 CC0 条款使用。GitHub API 许可证为 MIT。 |
 
 <details>
-<summary>展开其余 8 项</summary>
+<summary>展开其余 9 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
+| [strayTrain/SimpleGameplayAbilitySystem](https://github.com/strayTrain/SimpleGameplayAbilitySystem)<br><img src="https://straytrain.github.io/SimpleGameplayAbilitySystem/images/index_1.png" alt="strayTrain/SimpleGameplayAbilitySystem" width="160"><br><sub>图片来源：项目 [strayTrain/SimpleGameplayAbilitySystem](https://straytrain.github.io/SimpleGameplayAbilitySystem/)</sub><br><sub>GitHub ★ 101</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/strayTrain/SimpleGameplayAbilitySystem))</sub> | Unreal Engine 5 插件：以蓝图为主的 Epic GAS 替代方案，含预测技能、复制属性、修正器与事件。GitHub API SPDX 为 MIT，LICENSE 文件为 MIT。2026-12-09 观察 101 星。 |
 | [gamesmiths-guild/forge-godot](https://github.com/gamesmiths-guild/forge-godot)<br><img src="https://raw.githubusercontent.com/gamesmiths-guild/forge-godot/main/docs/images/quick-start/editor-overview.png" alt="gamesmiths-guild/forge-godot" width="160"><br><sub>图片来源：项目 [gamesmiths-guild/forge-godot](https://github.com/gamesmiths-guild/forge-godot)</sub><br><sub>GitHub ★ 98</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/gamesmiths-guild/forge-godot))</sub> | 面向 Godot 4.7+ .NET（C#）的类 Unreal GAS 玩法框架插件：属性、效果、技能、Gameplay Tag、提示以及可视化 Statescript 图。MIT。仍在开发，API 可能变化。 |
 | [Leafwing-Studios/leafwing_abilities](https://github.com/Leafwing-Studios/leafwing_abilities)<br>[未找到可用原图 · 查看项目](https://github.com/Leafwing-Studios/leafwing_abilities)<br><sub>GitHub ★ 86</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT OR Apache-2.0](https://github.com/Leafwing-Studios/leafwing_abilities))</sub> | Bevy 的技能管理：冷却、充能和资源池，并与输入动作绑定。 |
 | [OctoD/godot-gameplay-abilities](https://github.com/OctoD/godot-gameplay-abilities)<br>[未找到可用原图 · 查看项目](https://github.com/OctoD/godot-gameplay-abilities)<br><sub>GitHub ★ 79</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/OctoD/godot-gameplay-abilities))</sub> | Godot 的技能系统：技能、属性、效果和冷却。 |
@@ -529,7 +542,7 @@
 | [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)<br><img src="https://dragonbones.github.io/demo/demos.jpg" alt="DragonBones/DragonBonesJS" width="160"><br><sub>图片来源：项目 [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)</sub><br><sub>GitHub ★ 862</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/DragonBones/DragonBonesJS))</sub> | DragonBones 2D 骨骼动画的 JavaScript 运行时（支持 Pixi、Phaser、Egret 等）。 |
 
 <details>
-<summary>展开其余 20 项</summary>
+<summary>展开其余 22 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -553,6 +566,8 @@
 | [RGS_Dev Square Characters (8 directions)](https://rgsdev.itch.io/hand-drawn-square-characters-animated-8-directions-top-down-free-cc0)<br><img src="https://img.itch.zone/aW1nLzEzNTQyNzUxLnBuZw==/original/axxGR6.png" alt="RGS_Dev Square Characters (8 directions)" width="160"><br><sub>图片来源：项目 [RGS_Dev Square Characters (8 directions)](https://rgsdev.itch.io/hand-drawn-square-characters-animated-8-directions-top-down-free-cc0)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://rgsdev.itch.io/hand-drawn-square-characters-animated-8-directions-top-down-free-cc0))</sub> | 4 个 128×128 方形小角色（基础、英雄、骷髅、怪物），八向待机/走、跳跃与死亡特效，含图集与单帧 PNG。itch 写明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
 | [LuizMelo Monsters Creatures Fantasy](https://luizmelo.itch.io/monsters-creatures-fantasy)<br><img src="https://img.itch.zone/aW1nLzI5Njc3MzAuZ2lm/original/aYv6md.gif" alt="LuizMelo Monsters Creatures Fantasy" width="160"><br><sub>图片来源：项目 [LuizMelo Monsters Creatures Fantasy](https://luizmelo.itch.io/monsters-creatures-fantasy)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://luizmelo.itch.io/monsters-creatures-fantasy))</sub> | LuizMelo 四套横版怪物动画（骷髅、蘑菇、哥布林、飞眼），含待机、走／跑、攻击、受击与死亡图集。itch 素材授权为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
 | [LuizMelo Monsters Creatures Fantasy 2](https://luizmelo.itch.io/monsters-creatures-fantasy-2)<br><img src="https://img.itch.zone/aW1nLzI2OTc1NDc1LmdpZg==/original/Wlggsb.gif" alt="LuizMelo Monsters Creatures Fantasy 2" width="160"><br><sub>图片来源：项目 [LuizMelo Monsters Creatures Fantasy 2](https://luizmelo.itch.io/monsters-creatures-fantasy-2)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://luizmelo.itch.io/monsters-creatures-fantasy-2))</sub> | LuizMelo 续包：宝箱怪、老鼠、史莱姆与蝙蝠，含变形、撕咬、舌头与飞行图集。页面写明 CC0（Creative Commons Zero）。未使用生成式 AI。 |
+| [Kenney Animated Characters Retro](https://kenney.nl/assets/animated-characters-retro)<br><img src="https://kenney.nl/media/pages/assets/animated-characters-retro/496fa923c2-1797425574/sample.png" alt="Kenney Animated Characters Retro" width="160"><br><sub>图片来源：项目 [Kenney Animated Characters Retro](https://kenney.nl/assets/animated-characters-retro)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/animated-characters-retro))</sub> | 10 个复古 3D 人形基底，含 Small/Medium/Large/Feminine 体型以及行走和待机动画。包页标明 CC0 License；1.2 版更新于 2026-12-16。有别于 Animated Characters Protagonists 与 Survivors。 |
+| [GrafxKid Sprite Pack 1](https://grafxkid.itch.io/sprite-pack-1)<br><img src="https://img.itch.zone/aW1nLzM3OTA1NTAucG5n/original/PvOd9k.png" alt="GrafxKid Sprite Pack 1" width="160"><br><sub>图片来源：项目 [GrafxKid Sprite Pack 1](https://grafxkid.itch.io/sprite-pack-1)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://grafxkid.itch.io/sprite-pack-1))</sub> | 13 个带动画的横版角色（英雄、公主、机器人、敌人和史莱姆一家）。itch Asset license 为 Creative Commons Zero v1.0 Universal；署名可选。未使用生成式 AI。 |
 
 </details>
 
@@ -606,6 +621,7 @@
 | [BehaviorTree/BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP)<br><img src="https://raw.githubusercontent.com/BehaviorTree/BehaviorTree.CPP/master/docs/groot-screenshot.png" alt="BehaviorTree/BehaviorTree.CPP" width="160"><br><sub>图片来源：项目 [BehaviorTree/BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP)</sub><br><sub>GitHub ★ 4,294</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/BehaviorTree/BehaviorTree.CPP))</sub> | C++ 行为树库，XML 定义行为树，配 Groot 可视化编辑器。 |
 | [bitbrain/beehave](https://github.com/bitbrain/beehave)<br><img src="https://raw.githubusercontent.com/bitbrain/beehave/godot-4.x/docs/assets/example.png" alt="bitbrain/beehave" width="160"><br><sub>图片来源：项目 [bitbrain/beehave](https://github.com/bitbrain/beehave)</sub><br><sub>GitHub ★ 3,326</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/bitbrain/beehave))</sub> | Godot 行为树插件，带 NPC 逻辑调试视图。 |
 | [limbonaut/limboai](https://github.com/limbonaut/limboai)<br><img src="https://raw.githubusercontent.com/limbonaut/limboai/master/doc/images/behavior-tree-editor-debugger.png" alt="limbonaut/limboai" width="160"><br><sub>图片来源：项目 [limbonaut/limboai](https://github.com/limbonaut/limboai)</sub><br><sub>GitHub ★ 3,119</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/limbonaut/limboai))</sub> | Godot 4 的行为树和状态机，带可视化编辑器和调试器。 |
+| [GDQuest/godot-steering-ai-framework](https://github.com/GDQuest/godot-steering-ai-framework)<br><img src="https://raw.githubusercontent.com/GDQuest/godot-steering-ai-framework/master/assets/banner.svg" alt="GDQuest/godot-steering-ai-framework" width="160"><br><sub>图片来源：项目 [GDQuest/godot-steering-ai-framework](https://github.com/GDQuest/godot-steering-ai-framework)</sub><br><sub>项目标识，非素材效果</sub><br><sub>GitHub ★ 1,603</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/GDQuest/godot-steering-ai-framework))</sub> | Godot 2D/3D 转向行为库：靠近、逃离、追击、沿路径、群体分离与混合智能体。GitHub API 许可证为 MIT。 |
 | [Mugen87/yuka](https://github.com/Mugen87/yuka)<br>[未找到可用原图 · 查看项目](https://github.com/Mugen87/yuka)<br><sub>GitHub ★ 1,466</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/Mugen87/yuka))</sub> | JavaScript 游戏 AI 库：转向行为、状态机、目标驱动、导航网格和感知。 |
 | [donmccurdy/three-pathfinding](https://github.com/donmccurdy/three-pathfinding)<br><img src="https://user-images.githubusercontent.com/1848368/34424850-d79e5a24-ebf4-11e7-87c4-afc75cdc41bd.png" alt="donmccurdy/three-pathfinding" width="160"><br><sub>图片来源：项目 [donmccurdy/three-pathfinding](https://github.com/donmccurdy/three-pathfinding)</sub><br><sub>GitHub ★ 1,378</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/donmccurdy/three-pathfinding))</sub> | three.js 场景的导航网格寻路。 |
 | [libgdx/gdx-ai](https://github.com/libgdx/gdx-ai)<br><img src="https://cloud.githubusercontent.com/assets/2366334/4677025/64ae592a-55e2-11e4-8a31-31c2941ff995.png" alt="libgdx/gdx-ai" width="160"><br><sub>图片来源：项目 [libgdx/gdx-ai](https://github.com/libgdx/gdx-ai)</sub><br><sub>项目标识，非素材效果</sub><br><sub>GitHub ★ 1,305</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([Apache-2.0](https://github.com/libgdx/gdx-ai))</sub> | libGDX 的游戏 AI 框架：转向行为、状态机、行为树、寻路和消息系统。 |
@@ -671,7 +687,7 @@
 | [FyroxEngine/Fyrox](https://github.com/FyroxEngine/Fyrox)<br><img src="https://raw.githubusercontent.com/FyroxEngine/Fyrox/master/pics/logo.png" alt="FyroxEngine/Fyrox" width="160"><br><sub>图片来源：项目 [FyroxEngine/Fyrox](https://github.com/FyroxEngine/Fyrox)</sub><br><sub>项目标识，非素材效果</sub><br><sub>GitHub ★ 9,671</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/FyroxEngine/Fyrox))</sub> | Rust 写的 3D/2D 游戏引擎，带场景编辑器。 |
 
 <details>
-<summary>展开其余 14 项</summary>
+<summary>展开其余 16 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -689,6 +705,8 @@
 | [liballeg/allegro5](https://github.com/liballeg/allegro5)<br>[未找到可用原图 · 查看项目](https://github.com/liballeg/allegro5)<br><sub>GitHub ★ 2,133</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([Zlib](https://github.com/liballeg/allegro5))</sub> | 老牌跨平台 C 语言库，做 2D 游戏和多媒体。 |
 | [kaplayjs/kaplay](https://github.com/kaplayjs/kaplay)<br><img src="https://raw.githubusercontent.com/kaplayjs/kaplay/master/kaplay.webp" alt="kaplayjs/kaplay" width="160"><br><sub>图片来源：项目 [kaplayjs/kaplay](https://github.com/kaplayjs/kaplay)</sub><br><sub>项目标识，非素材效果</sub><br><sub>GitHub ★ 1,827</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/kaplayjs/kaplay))</sub> | 新手友好的 JavaScript 游戏库（Kaboom.js 的继任者）。 |
 | [pygame-community/pygame-ce](https://github.com/pygame-community/pygame-ce)<br>[未找到可用原图 · 查看项目](https://github.com/pygame-community/pygame-ce)<br><sub>GitHub ★ 1,720</sub> | 可商用；分发时履行库源码及替换义务<br><sub>([LGPL-2.1-or-later](https://github.com/pygame-community/pygame-ce#license))</sub> | pygame 社区版，基于 SDL 的 Python 2D 游戏和多媒体库。 |
+| [KenneyNL/Starter-Kit-3D-Platformer](https://github.com/KenneyNL/Starter-Kit-3D-Platformer)<br><img src="https://raw.githubusercontent.com/KenneyNL/Starter-Kit-3D-Platformer/main/screenshots/screenshot.png" alt="KenneyNL/Starter-Kit-3D-Platformer" width="160"><br><sub>图片来源：项目 [KenneyNL/Starter-Kit-3D-Platformer](https://github.com/KenneyNL/Starter-Kit-3D-Platformer)</sub><br><sub>GitHub ★ 1,295</sub> | 素材可商用免署名；代码保留 MIT 声明<br><sub>([CC0-1.0（素材）/ MIT（代码）](https://github.com/KenneyNL/Starter-Kit-3D-Platformer))</sub> | Godot 4.6 三维平台模板：二段跳、金币、下落平台、相机环绕和手柄。GitHub API 许可证为 MIT；附带精灵、模型和音效为 CC0。 |
+| [KenneyNL/Starter-Kit-FPS](https://github.com/KenneyNL/Starter-Kit-FPS)<br><img src="https://raw.githubusercontent.com/KenneyNL/Starter-Kit-FPS/main/screenshots/screenshot.png" alt="KenneyNL/Starter-Kit-FPS" width="160"><br><sub>图片来源：项目 [KenneyNL/Starter-Kit-FPS](https://github.com/KenneyNL/Starter-Kit-FPS)</sub><br><sub>GitHub ★ 1,034</sub> | 素材可商用免署名；代码保留 MIT 声明<br><sub>([CC0-1.0（素材）/ MIT（代码）](https://github.com/KenneyNL/Starter-Kit-FPS))</sub> | Godot 4.6 第一人称射击模板：移动、切枪、敌人，以及 CC0 精灵和模型。GitHub API 许可证为 MIT。 |
 
 </details>
 

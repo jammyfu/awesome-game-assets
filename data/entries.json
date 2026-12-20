@@ -1,6 +1,6 @@
 {
   "verified_on": "2026-11-12",
-  "additions_verified_on": "2026-12-15",
+  "additions_verified_on": "2026-12-19",
   "categories": [
     {
       "id": "models",
@@ -863,8 +863,8 @@
         "source": "https://surge-synth-team.org/surge-xt/",
         "kind": "official-screenshot",
         "display_status": "verified",
-        "checked_on": "2026-12-15",
-        "provenance": "Official Surge XT site screenshot; replaces 404 https://surge-synthesizer.github.io/images/hero_dark.png. URL and image bytes reviewed 2026-12-15. Display is a hotlinked reference, not a license grant."
+        "checked_on": "2026-12-19",
+        "provenance": "Official Surge XT dark UI screenshot from surge-synth-team.org/surge-xt/; previous github.io hero_dark.png returned HTTP 404. URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
       },
       "popularity": {
         "metric": "github_stars",
@@ -14618,6 +14618,488 @@
         "value": 6227,
         "source": "https://github.com/dialogic-godot/dialogic",
         "observed_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "kenney-jumper-pack",
+      "category": "models",
+      "name": "Kenney Jumper Pack",
+      "url": "https://kenney.nl/assets/jumper-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/jumper-pack",
+      "en": "110 2D jumper/platform sprites: bunnies, springs, clouds, coins and hazards. Pack page shows CC0 License; distinct from Kenney Pixel Platformer and New Platformer Pack.",
+      "zh": "110 张 2D 跳跃/平台精灵：兔子、弹簧、云、金币和障碍。包页标明 CC0 License；有别于 Kenney Pixel Platformer 与 New Platformer Pack。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/jumper-pack/fafcb50fc8-1677666692/sample.png",
+        "source": "https://kenney.nl/assets/jumper-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/jumper-pack",
+        "observed_at": "2026-12-19",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-shooting-gallery",
+      "category": "models",
+      "name": "Kenney Shooting Gallery",
+      "url": "https://kenney.nl/assets/shooting-gallery",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/shooting-gallery",
+      "en": "110 2D carnival shooting-gallery sprites: duck targets, curtains, water, HUD and a toy gun. Pack page shows CC0 License.",
+      "zh": "110 张 2D 嘉年华射击场精灵：鸭子靶、帷幕、水面、HUD 和玩具枪。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/shooting-gallery/dcd0ff0bca-1677662383/sample.png",
+        "source": "https://kenney.nl/assets/shooting-gallery",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/shooting-gallery",
+        "observed_at": "2026-12-19",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "foozle-void-fleet-pack-2",
+      "category": "models",
+      "name": "Foozle Void Fleet Pack 2 (Nairan)",
+      "url": "https://foozlecc.itch.io/void-fleet-pack-2",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://foozlecc.itch.io/void-fleet-pack-2",
+      "en": "Eight Nairan pixel ships with engine, shield, weapon and destruction animations, plus four projectiles; Aseprite sources included. Page states Creative Commons Zero, CC0; itch Asset license Creative Commons Zero v1.0 Universal. No generative AI. Distinct from Void Fleet Pack 1.",
+      "zh": "8 艘 Nairan 像素飞船，含引擎、护盾、武器与摧毁动画，另有 4 种弹体；附 Aseprite 源文件。页面写明 Creative Commons Zero, CC0；itch Asset license 为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有别于 Void Fleet Pack 1。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzk4MjE0ODAucG5n/original/KXS%2BDW.png",
+        "source": "https://foozlecc.itch.io/void-fleet-pack-2",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://foozlecc.itch.io/void-fleet-pack-2",
+        "observed_at": "2026-12-19",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "foozle-void-fleet-pack-3",
+      "category": "models",
+      "name": "Foozle Void Fleet Pack 3 (Nautolan)",
+      "url": "https://foozlecc.itch.io/void-fleet-pack-3",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://foozlecc.itch.io/void-fleet-pack-3",
+      "en": "Eight Nautolan pixel ships with engine, shield, weapon and destruction animations, plus five projectiles; Aseprite sources included. Page states Creative Commons Zero, CC0; itch Asset license Creative Commons Zero v1.0 Universal. No generative AI. Distinct from Void Fleet Packs 1 and 2.",
+      "zh": "8 艘 Nautolan 像素飞船，含引擎、护盾、武器与摧毁动画，另有 5 种弹体；附 Aseprite 源文件。页面写明 Creative Commons Zero, CC0；itch Asset license 为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有别于 Void Fleet Pack 1 与 2。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzk4MjE2MTEucG5n/original/GVyLzJ.png",
+        "source": "https://foozlecc.itch.io/void-fleet-pack-3",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://foozlecc.itch.io/void-fleet-pack-3",
+        "observed_at": "2026-12-19",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "foozle-cave-and-desert-tileset",
+      "category": "models",
+      "name": "Foozle Cave and Desert Tileset",
+      "url": "https://foozlecc.itch.io/cave-and-desert-tileset",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://foozlecc.itch.io/cave-and-desert-tileset",
+      "en": "32x32 cave and desert platformer tiles with decorations, animated traps and backgrounds; Aseprite sources included. Page states Creative Commons Zero, CC0; itch Asset license Creative Commons Zero v1.0 Universal. No generative AI.",
+      "zh": "32x32 洞穴与沙漠平台图块，含装饰、动画陷阱和背景；附 Aseprite 源文件。页面写明 Creative Commons Zero, CC0；itch Asset license 为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzk3NTEyMDkucG5n/original/ANMm6I.png",
+        "source": "https://foozlecc.itch.io/cave-and-desert-tileset",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://foozlecc.itch.io/cave-and-desert-tileset",
+        "observed_at": "2026-12-19",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "foozle-green-valley-tileset",
+      "category": "models",
+      "name": "Foozle Green Valley Tileset",
+      "url": "https://foozlecc.itch.io/green-valley-tileset",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://foozlecc.itch.io/green-valley-tileset",
+      "en": "Clean 16x16 grassy platformer tileset with platforms and decorations for prototypes and jams. Page states Creative Commons Zero, CC0; itch Asset license Creative Commons Zero v1.0 Universal. No generative AI.",
+      "zh": "简洁的 16x16 草地平台图块，含平台与装饰，适合原型和 Game Jam。页面写明 Creative Commons Zero, CC0；itch Asset license 为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzk3NTEwOTkucG5n/original/pCiqmj.png",
+        "source": "https://foozlecc.itch.io/green-valley-tileset",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://foozlecc.itch.io/green-valley-tileset",
+        "observed_at": "2026-12-19",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "grafxkid-mini-pixel-pack-1",
+      "category": "models",
+      "name": "GrafxKid Mini Pixel Pack 1",
+      "url": "https://grafxkid.itch.io/mini-pixel-pack-1",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://grafxkid.itch.io/mini-pixel-pack-1",
+      "en": "Tiny robot sprites (Capp, Tanker, Binny, Ant) for arcade/platformers. itch Asset license Creative Commons Zero v1.0 Universal; crediting optional. No generative AI. Distinct from Mini Pixel Pack 2.",
+      "zh": "迷你机器人精灵（Capp、Tanker、Binny、Ant），适合街机/平台游戏。itch Asset license 为 Creative Commons Zero v1.0 Universal；署名可选。未使用生成式 AI。有别于 Mini Pixel Pack 2。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzc1Mjc0NjkucG5n/original/BA7o5T.png",
+        "source": "https://grafxkid.itch.io/mini-pixel-pack-1",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://grafxkid.itch.io/mini-pixel-pack-1",
+        "observed_at": "2026-12-19",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "grafxkid-mini-pixel-pack-3",
+      "category": "models",
+      "name": "GrafxKid Mini Pixel Pack 3",
+      "url": "https://grafxkid.itch.io/mini-pixel-pack-3",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://grafxkid.itch.io/mini-pixel-pack-3",
+      "en": "Tiny shmup kit: player ship, three enemies, projectiles, pickups, HUD bits and a looping space background. itch Asset license Creative Commons Zero v1.0 Universal; crediting optional. No generative AI. Distinct from Mini Pixel Packs 1 and 2.",
+      "zh": "迷你射击套件：玩家飞船、三种敌人、弹体、拾取物、HUD 元件和循环太空背景。itch Asset license 为 Creative Commons Zero v1.0 Universal；署名可选。未使用生成式 AI。有别于 Mini Pixel Pack 1 与 2。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzc4NTgwNTMucG5n/original/JX0UcB.png",
+        "source": "https://grafxkid.itch.io/mini-pixel-pack-3",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://grafxkid.itch.io/mini-pixel-pack-3",
+        "observed_at": "2026-12-19",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "v3x3d-retro-lines",
+      "category": "models",
+      "name": "VEXED Retro Lines (free)",
+      "url": "https://v3x3d.itch.io/retro-lines",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://v3x3d.itch.io/retro-lines",
+      "en": "Free 16x16 neon line-art platformer tiles with an animated player and enemies. itch Asset license Creative Commons Zero v1.0 Universal. This row is the free zip only; Premium is paid. No generative AI.",
+      "zh": "免费 16x16 霓虹线稿平台图块，含带动画的玩家和敌人。itch Asset license 为 Creative Commons Zero v1.0 Universal。本条只收录免费 zip；Premium 为付费档。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzE5ODAxMDQ0LnBuZw==/original/ONTanw.png",
+        "source": "https://v3x3d.itch.io/retro-lines",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://v3x3d.itch.io/retro-lines",
+        "observed_at": "2026-12-19",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "v3x3d-deep-night",
+      "category": "models",
+      "name": "VEXED Deep Night",
+      "url": "https://v3x3d.itch.io/deep-night",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://v3x3d.itch.io/deep-night",
+      "en": "8x8 dark-fantasy platformer pack with 400+ tiles, an animated player and enemies. itch Asset license Creative Commons Zero v1.0 Universal; commercial use allowed. No generative AI.",
+      "zh": "8x8 暗黑奇幻平台包，400+ 图块，含带动画的玩家和敌人。itch Asset license 为 Creative Commons Zero v1.0 Universal；可商用。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI5NjUwMzgucG5n/original/v61XRf.png",
+        "source": "https://v3x3d.itch.io/deep-night",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://v3x3d.itch.io/deep-night",
+        "observed_at": "2026-12-19",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "grafxkid-at01-font",
+      "category": "fonts",
+      "name": "GrafxKid at01 Pixel Font",
+      "url": "https://grafxkid.itch.io/at01",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://grafxkid.itch.io/at01",
+      "en": "Public-domain pixel TTF (at01) with a full Latin set; bold/outline depends on the host app. Page states CC0 1.0; itch Asset license Creative Commons Zero v1.0 Universal. No generative AI.",
+      "zh": "公有领域像素 TTF（at01），含完整拉丁字符；粗体/描边取决于宿主程序。页面写明 CC0 1.0；itch Asset license 为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzM5MTIyOTEucG5n/original/Jo6%2BYC.png",
+        "source": "https://grafxkid.itch.io/at01",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://grafxkid.itch.io/at01",
+        "observed_at": "2026-12-19",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "foozle-pixel-magic-effects",
+      "category": "vfx",
+      "name": "Foozle Pixel Magic Effects",
+      "url": "https://foozlecc.itch.io/pixel-magic-effects",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://foozlecc.itch.io/pixel-magic-effects",
+      "en": "Ten 32x32 pixel spell animations with icons: fire, water, earth, wind, plus a portal and explosion. Page states Creative Commons Zero, CC0; itch Asset license Creative Commons Zero v1.0 Universal. No generative AI.",
+      "zh": "10 组 32x32 像素法术动画及图标：火、水、土、风，外加传送门和爆炸。页面写明 Creative Commons Zero, CC0；itch Asset license 为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzk3NTcyNDcucG5n/original/hFFbSn.png",
+        "source": "https://foozlecc.itch.io/pixel-magic-effects",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://foozlecc.itch.io/pixel-magic-effects",
+        "observed_at": "2026-12-19",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "darkrewar-survivors-kit",
+      "category": "abilities",
+      "name": "DarkRewar/SurvivorsStarterKit",
+      "url": "https://github.com/DarkRewar/SurvivorsStarterKit",
+      "license": "MIT",
+      "license_zh": "MIT",
+      "license_source": "https://github.com/DarkRewar/SurvivorsStarterKit",
+      "en": "Godot 4 C# survivors-like kit: player stats, four sample spells, enemy/boss spawns, upgrades and a thin HUD. Bundled KayKit models stay under their own CC0 terms. GitHub API license MIT.",
+      "zh": "Godot 4 C# 幸存者-like 套件：玩家属性、四种示例法术、敌人/Boss 生成、升级和精简 HUD。附带的 KayKit 模型仍按其自身 CC0 条款使用。GitHub API 许可证为 MIT。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/DarkRewar/SurvivorsStarterKit/main/.img/enemies.png",
+        "source": "https://github.com/DarkRewar/SurvivorsStarterKit",
+        "kind": "demo-screenshot",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 114,
+        "source": "https://github.com/DarkRewar/SurvivorsStarterKit",
+        "observed_at": "2026-12-19T12:00:00+00:00"
+      }
+    },
+    {
+      "id": "kenney-animated-characters-retro",
+      "category": "animation",
+      "name": "Kenney Animated Characters Retro",
+      "url": "https://kenney.nl/assets/animated-characters-retro",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/animated-characters-retro",
+      "en": "10 retro 3D humanoid bases in Small/Medium/Large/Feminine sizes with walk and idle clips. Pack page shows CC0 License; last update 1.2 on 2026-12-16. Distinct from Animated Characters Protagonists and Survivors.",
+      "zh": "10 个复古 3D 人形基底，含 Small/Medium/Large/Feminine 体型以及行走和待机动画。包页标明 CC0 License；1.2 版更新于 2026-12-16。有别于 Animated Characters Protagonists 与 Survivors。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/animated-characters-retro/496fa923c2-1797425574/sample.png",
+        "source": "https://kenney.nl/assets/animated-characters-retro",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/animated-characters-retro",
+        "observed_at": "2026-12-19",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "grafxkid-sprite-pack-1",
+      "category": "animation",
+      "name": "GrafxKid Sprite Pack 1",
+      "url": "https://grafxkid.itch.io/sprite-pack-1",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://grafxkid.itch.io/sprite-pack-1",
+      "en": "13 animated side-scrolling characters (hero, princess, robot, enemies and a slime family). itch Asset license Creative Commons Zero v1.0 Universal; crediting optional. No generative AI.",
+      "zh": "13 个带动画的横版角色（英雄、公主、机器人、敌人和史莱姆一家）。itch Asset license 为 Creative Commons Zero v1.0 Universal；署名可选。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzM3OTA1NTAucG5n/original/PvOd9k.png",
+        "source": "https://grafxkid.itch.io/sprite-pack-1",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://grafxkid.itch.io/sprite-pack-1",
+        "observed_at": "2026-12-19",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "gdquest-steering-ai",
+      "category": "ai",
+      "name": "GDQuest/godot-steering-ai-framework",
+      "url": "https://github.com/GDQuest/godot-steering-ai-framework",
+      "license": "MIT",
+      "license_zh": "MIT",
+      "license_source": "https://github.com/GDQuest/godot-steering-ai-framework",
+      "en": "Godot 2D/3D steering-behavior library: seek, flee, pursue, path follow, group separation and blended agents. GitHub API license MIT.",
+      "zh": "Godot 2D/3D 转向行为库：靠近、逃离、追击、沿路径、群体分离与混合智能体。GitHub API 许可证为 MIT。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/GDQuest/godot-steering-ai-framework/master/assets/banner.svg",
+        "source": "https://github.com/GDQuest/godot-steering-ai-framework",
+        "kind": "identity",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 1603,
+        "source": "https://github.com/GDQuest/godot-steering-ai-framework",
+        "observed_at": "2026-12-19T12:00:00+00:00"
+      }
+    },
+    {
+      "id": "kenney-starter-3d-platformer",
+      "category": "engines",
+      "name": "KenneyNL/Starter-Kit-3D-Platformer",
+      "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer",
+      "license": "CC0-1.0 (assets) / MIT (code)",
+      "license_zh": "CC0-1.0（素材）/ MIT（代码）",
+      "license_source": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer",
+      "en": "Godot 4.6 3D platformer template: double jump, coins, falling platforms, camera orbit and gamepad. GitHub API license MIT; bundled sprites, models and SFX are CC0.",
+      "zh": "Godot 4.6 三维平台模板：二段跳、金币、下落平台、相机环绕和手柄。GitHub API 许可证为 MIT；附带精灵、模型和音效为 CC0。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/KenneyNL/Starter-Kit-3D-Platformer/main/screenshots/screenshot.png",
+        "source": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer",
+        "kind": "demo-screenshot",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 1295,
+        "source": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer",
+        "observed_at": "2026-12-19T12:00:00+00:00"
+      }
+    },
+    {
+      "id": "kenney-starter-fps",
+      "category": "engines",
+      "name": "KenneyNL/Starter-Kit-FPS",
+      "url": "https://github.com/KenneyNL/Starter-Kit-FPS",
+      "license": "CC0-1.0 (assets) / MIT (code)",
+      "license_zh": "CC0-1.0（素材）/ MIT（代码）",
+      "license_source": "https://github.com/KenneyNL/Starter-Kit-FPS",
+      "en": "Godot 4.6 first-person shooter template: movement, weapon switching, enemies, plus CC0 sprites and models. GitHub API license MIT.",
+      "zh": "Godot 4.6 第一人称射击模板：移动、切枪、敌人，以及 CC0 精灵和模型。GitHub API 许可证为 MIT。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/KenneyNL/Starter-Kit-FPS/main/screenshots/screenshot.png",
+        "source": "https://github.com/KenneyNL/Starter-Kit-FPS",
+        "kind": "demo-screenshot",
+        "display_status": "verified",
+        "checked_on": "2026-12-19",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-19. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 1034,
+        "source": "https://github.com/KenneyNL/Starter-Kit-FPS",
+        "observed_at": "2026-12-19T12:00:00+00:00"
       }
     }
   ],

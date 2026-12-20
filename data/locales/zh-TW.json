@@ -607,7 +607,25 @@
     "wareya-versatile-255": "255 張原創 16x16 圖塊，適合俯視或橫版原型（地城、RPG、平台）。itch 素材授權 CC0 1.0；頁面寫明公有領域、無需署名。",
     "ansimuz-gothicvania-cemetery": "16x16 墓地圖塊、視差背景、道具、動畫英雄與敵人，適合哥特平台遊戲。itch 素材授權 CC0 1.0；僅免費 zip，Addon 為付費檔。與 GothicVania Town 不同。",
     "kevins-moms-four-seasons": "四季橫版圖塊，另含地城、尖刺、鎖鏈與岩漿。改編自 RottingPixels 套件並以 CC0 釋出。itch 素材授權 CC0 1.0；未使用生成式 AI。",
-    "dialogic-godot": "Godot 4.5+ 對話、視覺小說與角色時間軸外掛；GitHub API 與 LICENSE 皆為 MIT。作者希望署名，但 MIT 並不強制。"
+    "dialogic-godot": "Godot 4.5+ 對話、視覺小說與角色時間軸外掛；GitHub API 與 LICENSE 皆為 MIT。作者希望署名，但 MIT 並不強制。",
+    "kenney-jumper-pack": "110 張 2D 跳躍／平台精靈：兔子、彈簧、雲、金幣與障礙。包頁標明 CC0 License；有別於 Kenney Pixel Platformer 與 New Platformer Pack。",
+    "kenney-shooting-gallery": "110 張 2D 嘉年華射擊場精靈：鴨子靶、帷幕、水面、HUD 與玩具槍。包頁標明 CC0 License。",
+    "foozle-void-fleet-pack-2": "8 艘 Nairan 像素飛船，含引擎、護盾、武器與摧毀動畫，另有 4 種彈體；附 Aseprite 原始檔。頁面寫明 Creative Commons Zero, CC0；itch Asset license 為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有別於 Void Fleet Pack 1。",
+    "foozle-void-fleet-pack-3": "8 艘 Nautolan 像素飛船，含引擎、護盾、武器與摧毀動畫，另有 5 種彈體；附 Aseprite 原始檔。頁面寫明 Creative Commons Zero, CC0；itch Asset license 為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有別於 Void Fleet Pack 1 與 2。",
+    "foozle-cave-and-desert-tileset": "32×32 洞穴與沙漠平台圖塊，含裝飾、動畫陷阱與背景；附 Aseprite 原始檔。頁面寫明 Creative Commons Zero, CC0；itch Asset license 為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "foozle-green-valley-tileset": "簡潔的 16×16 草地平台圖塊，含平台與裝飾，適合原型與 Game Jam。頁面寫明 Creative Commons Zero, CC0；itch Asset license 為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "grafxkid-mini-pixel-pack-1": "迷你機器人精靈（Capp、Tanker、Binny、Ant），適合街機／平台遊戲。itch Asset license 為 Creative Commons Zero v1.0 Universal；署名可選。未使用生成式 AI。有別於 Mini Pixel Pack 2。",
+    "grafxkid-mini-pixel-pack-3": "迷你射擊套件：玩家飛船、三種敵人、彈體、拾取物、HUD 元件與循環太空背景。itch Asset license 為 Creative Commons Zero v1.0 Universal；署名可選。未使用生成式 AI。有別於 Mini Pixel Pack 1 與 2。",
+    "v3x3d-retro-lines": "免費 16×16 霓虹線稿平台圖塊，含帶動畫的玩家與敵人。itch Asset license 為 Creative Commons Zero v1.0 Universal。本條只收錄免費 zip；Premium 為付費檔。未使用生成式 AI。",
+    "v3x3d-deep-night": "8×8 暗黑奇幻平台包，400+ 圖塊，含帶動畫的玩家與敵人。itch Asset license 為 Creative Commons Zero v1.0 Universal；可商用。未使用生成式 AI。",
+    "grafxkid-at01-font": "公有領域像素 TTF（at01），含完整拉丁字元；粗體／描邊取決於宿主程式。頁面寫明 CC0 1.0；itch Asset license 為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "foozle-pixel-magic-effects": "10 組 32×32 像素法術動畫及圖示：火、水、土、風，外加傳送門與爆炸。頁面寫明 Creative Commons Zero, CC0；itch Asset license 為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "darkrewar-survivors-kit": "Godot 4 C# 倖存者-like 套件：玩家屬性、四種示例法術、敵人／Boss 生成、升級與精簡 HUD。附帶的 KayKit 模型仍按其自身 CC0 條款使用。GitHub API 授權為 MIT。",
+    "kenney-animated-characters-retro": "10 個復古 3D 人形基底，含 Small／Medium／Large／Feminine 體型以及行走與待機動畫。包頁標明 CC0 License；1.2 版更新於 2026-12-16。有別於 Animated Characters Protagonists 與 Survivors。",
+    "grafxkid-sprite-pack-1": "13 個帶動畫的橫版角色（英雄、公主、機器人、敵人與史萊姆一家）。itch Asset license 為 Creative Commons Zero v1.0 Universal；署名可選。未使用生成式 AI。",
+    "gdquest-steering-ai": "Godot 2D／3D 轉向行為函式庫：靠近、逃離、追擊、沿路徑、群體分離與混合智能體。GitHub API 授權為 MIT。",
+    "kenney-starter-3d-platformer": "Godot 4.6 三維平台範本：二段跳、金幣、下落平台、相機環繞與手把。GitHub API 授權為 MIT；附帶精靈、模型與音效為 CC0。",
+    "kenney-starter-fps": "Godot 4.6 第一人稱射擊範本：移動、切槍、敵人，以及 CC0 精靈與模型。GitHub API 授權為 MIT。"
   },
   "license_summaries": {
     "CC0-1.0": "可商用、可修改，免署名",
@@ -676,5 +694,5 @@
     "pixabay-sfx": "網站對自動檢查回傳 403；授權已人工核對",
     "blender": "官方網站對自動檢查回傳 403；授權已人工核對"
   },
-  "source_sha256": "d71461fa52e3aefb0a0258d29bcb906afd2d0d84fa3022e0609460b3796d37cb"
+  "source_sha256": "01cb2de53e027903e3fe99c2571986ece58745b4f3c56ab05b95e16a7d3219a2"
 }
