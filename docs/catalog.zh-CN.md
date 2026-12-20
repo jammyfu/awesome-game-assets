@@ -12,18 +12,18 @@
 
 **[开始浏览素材](#3d-模型与-2d-素材)** · [参与贡献](../CONTRIBUTING.md)
 
-每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-10 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](discovery.md)。
+每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-11 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](discovery.md)。
 
 手机浏览：表格可左右滑动，保留项目、许可与用途对照。
 
-- [3D 模型与 2D 素材](#3d-模型与-2d-素材) (137)
-- [UI、图标与 HUD](#ui图标与-hud) (26)
+- [3D 模型与 2D 素材](#3d-模型与-2d-素材) (152)
+- [UI、图标与 HUD](#ui图标与-hud) (27)
 - [贴图与材质](#贴图与材质) (18)
-- [音效与音频](#音效与音频) (27)
+- [音效与音频](#音效与音频) (28)
 - [字体](#字体) (15)
 - [特效、粒子与着色器](#特效粒子与着色器) (27)
-- [技能 / 施法 / 战斗演示](#技能--施法--战斗演示) (22)
-- [动画与动捕](#动画与动捕) (31)
+- [技能 / 施法 / 战斗演示](#技能--施法--战斗演示) (23)
+- [动画与动捕](#动画与动捕) (33)
 - [物理](#物理) (21)
 - [游戏 AI 与寻路](#游戏-ai-与寻路) (13)
 - [程序化生成](#程序化生成) (21)
@@ -37,7 +37,7 @@
 - 只收在项目或官网上写清许可证的来源。按素材单独授权的会标明，使用前请逐个确认。
 - 不收盗版、破解或刷星的仓库（看过 star、fork 和活跃度），不收已归档且不可用的仓库。
 - 自动检查报告失效、被拦截或超时的来源；警告不等于已验证可达。
-- 许可证按清单快照 2026-11-12 核实；后续新增至 2026-12-10。较旧条目未在该较晚日期重新核验。GitHub 仓库看 API 的 `license` 字段，网站看每行链接的官方许可页。
+- 许可证按清单快照 2026-11-12 核实；后续新增至 2026-12-11。较旧条目未在该较晚日期重新核验。GitHub 仓库看 API 的 `license` 字段，网站看每行链接的官方许可页。
 - 预览优先引用原项目图片并署名。这里展示不等于授予再使用权，请按原始素材条款使用。头图和分类插画为生成图；缺少真实预览会明确说明，不用虚构效果替代。
 
 ## 3D 模型与 2D 素材
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>图片来源：项目 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16x16 像素 Roguelike 角色精灵，含装备和服饰。 |
 
 <details>
-<summary>展开其余 122 项</summary>
+<summary>展开其余 137 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -188,6 +188,21 @@
 | [Voxel Winter Ruins Sprites & Tiles](https://colefoster.itch.io/voxel-winter-ruins-pack)<br><img src="https://img.itch.zone/aW1nLzMzMDgyMjk0LnBuZw==/original/GsmD9%2B.png" alt="Voxel Winter Ruins Sprites & Tiles" width="160"><br><sub>图片来源：项目 [Voxel Winter Ruins Sprites & Tiles](https://colefoster.itch.io/voxel-winter-ruins-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://colefoster.itch.io/voxel-winter-ruins-pack))</sub> | 24 个带动画的冬季生物、283 张 32x32 图块、10 个道具与落雪叠加层；附 Tiled 与 Godot 4 文件。与其他 Cole Foster 体素包同一网格。页面写明 CC0 1.0。由代码绘制，未使用图像生成模型。 |
 | [The Quiet Crypt Furnishings](https://colefoster.itch.io/quiet-crypt-furnishings)<br><img src="https://img.itch.zone/aW1nLzMyMTExNjYwLnBuZw==/original/DpxAd5.png" alt="The Quiet Crypt Furnishings" width="160"><br><sub>图片来源：项目 [The Quiet Crypt Furnishings](https://colefoster.itch.io/quiet-crypt-furnishings)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://colefoster.itch.io/quiet-crypt-furnishings))</sub> | 八件 96x96 墓葬道具（石棺、瓮、纪念碑、蜡烛、圣骨盒、旗帜、石凳），与 Voxel Crypt 配套。页面写明 CC0。由代码绘制，未使用生成式 AI。 |
 | [Tiny RPG Adventure](https://ansimuz.itch.io/tiny-rpg-forest)<br><img src="https://img.itch.zone/aW1nLzI2MjE3ODgxLnBuZw==/original/Je2qzH.png" alt="Tiny RPG Adventure" width="160"><br><sub>图片来源：项目 [Tiny RPG Adventure](https://ansimuz.itch.io/tiny-rpg-forest)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://ansimuz.itch.io/tiny-rpg-forest))</sub> | Ansimuz 的 16x16 俯视 RPG 套件：图块、道具、四向主角、树人与鼹鼠敌人、物品与特效，附 Phaser 演示。itch 素材授权为 Creative Commons Zero v1.0 Universal。本条只收录免费森林／山地文件，地城压缩包需付费。未使用生成式 AI。 |
+| [Kenney Space Station Kit](https://kenney.nl/assets/space-station-kit)<br><img src="https://kenney.nl/media/pages/assets/space-station-kit/a795b59757-1712749915/sample.png" alt="Kenney Space Station Kit" width="160"><br><sub>图片来源：项目 [Kenney Space Station Kit](https://kenney.nl/assets/space-station-kit)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/space-station-kit))</sub> | 90 个低多边形科幻空间站室内件（2024-04-10 发布）。有别于本清单已收录的 Space Kit 载具。 |
+| [Kenney Train Kit](https://kenney.nl/assets/train-kit)<br><img src="https://kenney.nl/media/pages/assets/train-kit/625675b011-1722429699/preview.png" alt="Kenney Train Kit" width="160"><br><sub>图片来源：项目 [Kenney Train Kit](https://kenney.nl/assets/train-kit)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/train-kit))</sub> | 100 个低多边形火车、电车、轨道与车厢（2024-07-31 发布，1.1 更新于 2024-09-22）。 |
+| [Kenney Toy Car Kit](https://kenney.nl/assets/toy-car-kit)<br><img src="https://kenney.nl/media/pages/assets/toy-car-kit/17be15ec2b-1736346119/preview.png" alt="Kenney Toy Car Kit" width="160"><br><sub>图片来源：项目 [Kenney Toy Car Kit](https://kenney.nl/assets/toy-car-kit)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/toy-car-kit))</sub> | 100 个玩具比例小车与赛道件，含配色变体（2024-09-24 发布，1.2 更新于 2025-01-08）。有别于已收录的 Car Kit 与 Racing Kit。 |
+| [Kenney Hexagon Pack](https://kenney.nl/assets/hexagon-pack)<br><img src="https://kenney.nl/media/pages/assets/hexagon-pack/ba67de4094-1677662327/sample.png" alt="Kenney Hexagon Pack" width="160"><br><sub>图片来源：项目 [Kenney Hexagon Pack](https://kenney.nl/assets/hexagon-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/hexagon-pack))</sub> | 310 张 2D 六边形自然、建筑与地图图块（2015-10-28 发布）。有别于已收录的 KayKit 中世纪六边形 3D 地块。 |
+| [Kenney Sokoban](https://kenney.nl/assets/sokoban)<br><img src="https://kenney.nl/media/pages/assets/sokoban/8ed55d0eea-1677579116/sample.png" alt="Kenney Sokoban" width="160"><br><sub>图片来源：项目 [Kenney Sokoban](https://kenney.nl/assets/sokoban)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/sokoban))</sub> | 100 张俯视推箱子图块与角色，适合 Sokoban 式箱子谜题（2017-02-24 发布）。 |
+| [Kenney Shape Characters](https://kenney.nl/assets/shape-characters)<br><img src="https://kenney.nl/media/pages/assets/shape-characters/f7aa93d6d0-1698339460/sample.png" alt="Kenney Shape Characters" width="160"><br><sub>图片来源：项目 [Kenney Shape Characters](https://kenney.nl/assets/shape-characters)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/shape-characters))</sub> | 100 个几何形状的 2D 角色（2023-10-26 发布）。有别于本清单已收录的 Toon Characters。 |
+| [Kenney Micro Roguelike](https://kenney.nl/assets/micro-roguelike)<br><img src="https://kenney.nl/media/pages/assets/micro-roguelike/f2c3725ce4-1677578235/sample.png" alt="Kenney Micro Roguelike" width="160"><br><sub>图片来源：项目 [Kenney Micro Roguelike](https://kenney.nl/assets/micro-roguelike)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/micro-roguelike))</sub> | 320 张 8×8 的 1-bit 类 Roguelike 图块，适合 RPG 地图（2021-11-01 发布）。有别于已收录的 1-Bit Pack 与 Roguelike Characters。 |
+| [Kenney Monster Builder Pack](https://kenney.nl/assets/monster-builder-pack)<br><img src="https://kenney.nl/media/pages/assets/monster-builder-pack/82ac296d53-1677495442/sample.png" alt="Kenney Monster Builder Pack" width="160"><br><sub>图片来源：项目 [Kenney Monster Builder Pack](https://kenney.nl/assets/monster-builder-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/monster-builder-pack))</sub> | 170 个可拼接的 2D 怪物部件，用来组合生物（2022-01-19 发布）。 |
+| [LuizMelo Martial Hero 2](https://luizmelo.itch.io/martial-hero-2)<br><img src="https://img.itch.zone/aW1nLzQwMzc0MTguZ2lm/original/55ZZwX.gif" alt="LuizMelo Martial Hero 2" width="160"><br><sub>图片来源：项目 [LuizMelo Martial Hero 2](https://luizmelo.itch.io/martial-hero-2)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://luizmelo.itch.io/martial-hero-2))</sub> | 武侠英雄动画图集：待机 4、跑 8、跳/落 2、两套 4 帧攻击、受击 3、死亡 7。itch 写明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
+| [LuizMelo Evil Wizard 2](https://luizmelo.itch.io/evil-wizard-2)<br><img src="https://img.itch.zone/aW1nLzQxMzUxMjMuZ2lm/original/%2FnE0t4.gif" alt="LuizMelo Evil Wizard 2" width="160"><br><sub>图片来源：项目 [LuizMelo Evil Wizard 2](https://luizmelo.itch.io/evil-wizard-2)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://luizmelo.itch.io/evil-wizard-2))</sub> | 巫师动画图集：待机/跑/攻击各 8 帧，跳/落 2、受击 3、死亡 7。itch 写明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
+| [LuizMelo Hero Knight 2](https://luizmelo.itch.io/hero-knight-2)<br><img src="https://img.itch.zone/aW1nLzMzMjQ0OTAuZ2lm/original/fStTqk.gif" alt="LuizMelo Hero Knight 2" width="160"><br><sub>图片来源：项目 [LuizMelo Hero Knight 2](https://luizmelo.itch.io/hero-knight-2)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://luizmelo.itch.io/hero-knight-2))</sub> | 骑士动画图集：待机 11、跑 8、跳/落/冲刺 4、攻击 6、受击 4、死亡 9。itch 写明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有别于已收录的 Hero Knight。 |
+| [LuizMelo Huntress 2](https://luizmelo.itch.io/huntress-2)<br><img src="https://img.itch.zone/aW1nLzUxNDA3NjQuZ2lm/original/N08e8Y.gif" alt="LuizMelo Huntress 2" width="160"><br><sub>图片来源：项目 [LuizMelo Huntress 2](https://luizmelo.itch.io/huntress-2)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://luizmelo.itch.io/huntress-2))</sub> | 30×30 女猎手图集：待机 10、跑 8、跳/落 2、攻击 6、受击 3、死亡 10。itch 写明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
+| [LuizMelo Fire Worm](https://luizmelo.itch.io/fire-worm)<br><img src="https://img.itch.zone/aW1nLzUwNjIxNjQuZ2lm/original/UouD8Y.gif" alt="LuizMelo Fire Worm" width="160"><br><sub>图片来源：项目 [LuizMelo Fire Worm](https://luizmelo.itch.io/fire-worm)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://luizmelo.itch.io/fire-worm))</sub> | 51×41 火焰蠕虫图集（待机/走 9、攻击 16、受击 3、死亡 8），另含 19×11 火球飞行与爆炸。itch 写明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
+| [Ansimuz Legend of Faune](https://ansimuz.itch.io/legend-of-faune)<br><img src="https://img.itch.zone/aW1nLzI2MjE3NjAyLnBuZw==/original/qke3KK.png" alt="Ansimuz Legend of Faune" width="160"><br><sub>图片来源：项目 [Ansimuz Legend of Faune](https://ansimuz.itch.io/legend-of-faune)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://ansimuz.itch.io/legend-of-faune))</sub> | 俯视冒险套件：16×16 海滩图块（含水动画）、约 32×32 女主角 11 套走/跑/举起/推/晕倒动画，以及肖像。itch 写明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。为原创画风，不含第三方 IP。 |
+| [Stealthix Horror Fantasy Assets](https://stealthix.itch.io/horror-interior-assets)<br><img src="https://img.itch.zone/aW1nLzE4NTIwNjkucG5n/original/aU4ZLf.png" alt="Stealthix Horror Fantasy Assets" width="160"><br><sub>图片来源：项目 [Stealthix Horror Fantasy Assets](https://stealthix.itch.io/horror-interior-assets)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://stealthix.itch.io/horror-interior-assets))</sub> | 18 个手绘恐怖精灵，单张透明图集（Endesga 32 调色板）。itch 写明 Creative Commons Zero v1.0 Universal；页面写可随意使用（CC0）。未使用生成式 AI。 |
 
 </details>
 
@@ -214,7 +229,7 @@
 | [Kenney UI Pack](https://kenney.nl/assets/ui-pack)<br><img src="https://kenney.nl/media/pages/assets/ui-pack/ab9e396e4d-1718203978/preview.png" alt="Kenney UI Pack" width="160"><br><sub>图片来源：项目 [Kenney UI Pack](https://kenney.nl/assets/ui-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack))</sub> | 430 个 UI 元素（按钮、滑条、面板），多种配色，做菜单和 HUD。 |
 
 <details>
-<summary>展开其余 11 项</summary>
+<summary>展开其余 12 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -229,6 +244,7 @@
 | [Kenney Game Icons](https://kenney.nl/assets/game-icons)<br><img src="https://kenney.nl/media/pages/assets/game-icons/349f36a54d-1677661575/preview.png" alt="Kenney Game Icons" width="160"><br><sub>图片来源：项目 [Kenney Game Icons](https://kenney.nl/assets/game-icons)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/game-icons))</sub> | Kenney 的游戏风格图标，用于道具、行动与 HUD 标记，有别于已收录的 Game-icons.net。 |
 | [Kenney UI Pack Adventure](https://kenney.nl/assets/ui-pack-adventure)<br><img src="https://kenney.nl/media/pages/assets/ui-pack-adventure/6ee19514ca-1723597272/sample.png" alt="Kenney UI Pack Adventure" width="160"><br><sub>图片来源：项目 [Kenney UI Pack Adventure](https://kenney.nl/assets/ui-pack-adventure)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack-adventure))</sub> | 冒险风格面板、条与按钮，有别于已收录的 Kenney UI Pack 及 RPG 扩展。 |
 | [Kenney UI Pack - Sci-Fi](https://kenney.nl/assets/ui-pack-sci-fi)<br><img src="https://kenney.nl/media/pages/assets/ui-pack-sci-fi/00227142e5-1724181103/sample.png" alt="Kenney UI Pack - Sci-Fi" width="160"><br><sub>图片来源：项目 [Kenney UI Pack - Sci-Fi](https://kenney.nl/assets/ui-pack-sci-fi)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack-sci-fi))</sub> | 130 个科幻风面板、进度条与按钮；包页显示 CC0 License。不同于 UI Pack、UI Pack Adventure 与 UI Pack RPG Expansion。 |
+| [Kenney Emotes Pack](https://kenney.nl/assets/emotes-pack)<br><img src="https://kenney.nl/media/pages/assets/emotes-pack/0cae06c6af-1677578794/preview.png" alt="Kenney Emotes Pack" width="160"><br><sub>图片来源：项目 [Kenney Emotes Pack](https://kenney.nl/assets/emotes-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/emotes-pack))</sub> | 480 个聊天气泡表情图标，适合多人 HUD 与对话（2018-07-09 发布）。 |
 
 </details>
 
@@ -288,7 +304,7 @@
 | [chr15m/jsfxr](https://github.com/chr15m/jsfxr)<br><img src="https://raw.githubusercontent.com/chr15m/jsfxr/master/screenshot.png" alt="chr15m/jsfxr" width="160"><br><sub>图片来源：项目 [chr15m/jsfxr](https://github.com/chr15m/jsfxr)</sub><br><sub>GitHub ★ 464</sub> | 可商用、可修改，免署名<br><sub>([Unlicense](https://github.com/chr15m/jsfxr))</sub> | 浏览器里的复古音效生成器（sfxr 移植），一键出跳跃、金币、受击、激光音。 |
 
 <details>
-<summary>展开其余 12 项</summary>
+<summary>展开其余 13 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -304,6 +320,7 @@
 | [Kenney Music Jingles](https://kenney.nl/assets/music-jingles)<br><img src="https://kenney.nl/media/pages/assets/music-jingles/ef8668e122-1677590390/preview-5.png" alt="Kenney Music Jingles" width="160"><br><sub>图片来源：项目 [Kenney Music Jingles](https://kenney.nl/assets/music-jingles)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/music-jingles))</sub> | Kenney 的短过场音乐，适合过关、失败、胜利与标题提示。 |
 | [Kenney Voiceover Pack (Fighter)](https://kenney.nl/assets/voiceover-pack-fighter)<br><img src="https://kenney.nl/media/pages/assets/voiceover-pack-fighter/3ba8f3be6e-1677589824/preview.png" alt="Kenney Voiceover Pack (Fighter)" width="160"><br><sub>图片来源：项目 [Kenney Voiceover Pack (Fighter)](https://kenney.nl/assets/voiceover-pack-fighter)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/voiceover-pack-fighter))</sub> | Kenney 的格斗解说语音，适合回合开始、KO 与连招提示。 |
 | [ChipTone](https://sfbgames.itch.io/chiptone)<br><img src="https://img.itch.zone/aW1nLzM3NzY1NDIucG5n/original/yFTn8t.png" alt="ChipTone" width="160"><br><sub>图片来源：项目 [ChipTone](https://sfbgames.itch.io/chiptone)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://sfbgames.itch.io/chiptone))</sub> | SFBGames 的 HTML5／桌面 8-bit 音效生成器；用它做出的声音按 CC0，可用于包括商业游戏在内的任意用途。 |
+| [Kenney Voiceover Pack](https://kenney.nl/assets/voiceover-pack)<br><img src="https://kenney.nl/media/pages/assets/voiceover-pack/c0acda5198-1677589880/preview-1.png" alt="Kenney Voiceover Pack" width="160"><br><sub>图片来源：项目 [Kenney Voiceover Pack](https://kenney.nl/assets/voiceover-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/voiceover-pack))</sub> | 90 条男女语音，适合菜单与教程（2015-08-07 发布）。有别于已收录的格斗解说 Voiceover Pack (Fighter)。 |
 
 </details>
 
@@ -393,7 +410,7 @@
 | [strayTrain/SimpleGameplayAbilitySystem](https://github.com/strayTrain/SimpleGameplayAbilitySystem)<br><img src="https://straytrain.github.io/SimpleGameplayAbilitySystem/images/index_1.png" alt="strayTrain/SimpleGameplayAbilitySystem" width="160"><br><sub>图片来源：项目 [strayTrain/SimpleGameplayAbilitySystem](https://straytrain.github.io/SimpleGameplayAbilitySystem/)</sub><br><sub>GitHub ★ 101</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/strayTrain/SimpleGameplayAbilitySystem))</sub> | Unreal Engine 5 插件：以蓝图为主的 Epic GAS 替代方案，含预测技能、复制属性、修正器与事件。GitHub API SPDX 为 MIT，LICENSE 文件为 MIT。2026-12-09 观察 101 星。 |
 
 <details>
-<summary>展开其余 7 项</summary>
+<summary>展开其余 8 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -403,6 +420,7 @@
 | [homemech/unity-pattern-combo](https://github.com/homemech/unity-pattern-combo)<br>[未找到可用原图 · 查看项目](https://github.com/homemech/unity-pattern-combo)<br><sub>GitHub ★ 68</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/homemech/unity-pattern-combo))</sub> | 用命令模式实现的动作 / 格斗游戏连招系统 Unity 示例。 |
 | [sajad0131/Unity-Gameplay-Ability-System](https://github.com/sajad0131/Unity-Gameplay-Ability-System)<br>[查看原始来源](https://github.com/sajad0131/Unity-Gameplay-Ability-System)<br><sub>GitHub ★ 39</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/sajad0131/Unity-Gameplay-Ability-System))</sub> | 受 Unreal GAS 启发的 Unity 技能系统：属性、带消耗、冷却与目标选择的技能、持续效果、叠加与 Gameplay Tag，并含自定义检视器。MIT。 |
 | [LiGameAcademy/godot_ability_system](https://github.com/LiGameAcademy/godot_ability_system)<br>[查看原始来源](https://github.com/LiGameAcademy/godot_ability_system)<br><sub>GitHub ★ 28</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/LiGameAcademy/godot_ability_system))</sub> | Godot 4.5+ 技能插件：数据驱动的技能、属性、状态、效果、标签与表现提示，行为树逻辑，附示例场景。GitHub API SPDX 为 MIT，LICENSE 文件为 MIT。2026-12-09 观察 28 星。 |
+| [ClarkWain/godot-arpg-kit](https://github.com/ClarkWain/godot-arpg-kit)<br><img src="https://raw.githubusercontent.com/ClarkWain/godot-arpg-kit/master/icon.svg" alt="ClarkWain/godot-arpg-kit" width="160"><br><sub>图片来源：项目 [ClarkWain/godot-arpg-kit](https://github.com/ClarkWain/godot-arpg-kit)</sub><br><sub>项目标识，非素材效果</sub><br><sub>GitHub ★ 23</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/ClarkWain/godot-arpg-kit))</sub> | 可复用的 Godot 4.5+ GDScript ARPG 组件：战斗、属性、状态、技能、背包、装备、掉落与任务，含 228 项测试。README 仅有架构图，目录展示官方项目图标。 |
 | [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)<br><img src="https://raw.githubusercontent.com/jammyfu/open-game-skills/main/docs/showcase/punchbox-fighter-finisher-flame.gif" alt="jammyfu/open-game-skills" width="160"><br><sub>图片来源：项目 [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)</sub><br><sub>GitHub ★ 13</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/jammyfu/open-game-skills))</sub> | 给编程 Agent 用的游戏开发 skill：手感、战斗、镜头、引擎适配，附可运行示例。 |
 
 </details>
@@ -430,7 +448,7 @@
 | [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)<br><img src="https://dragonbones.github.io/demo/demos.jpg" alt="DragonBones/DragonBonesJS" width="160"><br><sub>图片来源：项目 [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)</sub><br><sub>GitHub ★ 862</sub> | 可商用、可修改；保留必要版权与许可声明<br><sub>([MIT](https://github.com/DragonBones/DragonBonesJS))</sub> | DragonBones 2D 骨骼动画的 JavaScript 运行时（支持 Pixi、Phaser、Egret 等）。 |
 
 <details>
-<summary>展开其余 16 项</summary>
+<summary>展开其余 18 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -450,6 +468,8 @@
 | [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)<br><img src="https://kenney.nl/media/pages/assets/cube-pets/c97e02d815-1774520248/preview.png" alt="Kenney Cube Pets" width="160"><br><sub>图片来源：项目 [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/cube-pets))</sub> | 24 个带动画的方块风宠物（狗、猫等）；2026-03-13 发布，2.0 更新于 2026-03-26。 |
 | [Quaternius Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html)<br><img src="https://quaternius.com/assets/images/fullres/universalanimationlibrary2.jpg" alt="Quaternius Universal Animation Library 2" width="160"><br><sub>图片来源：项目 [Quaternius Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://quaternius.com/packs/universalanimationlibrary2.html))</sub> | 130+ 段额外人形动画（近战连击、跑酷、农作、钓鱼、僵尸步态），可用于 Unity、Unreal 与 Godot；免费子集为 CC0，完整集需付费。 |
 | [Free Pixel Art Characters (CC0)](https://benchmoth.itch.io/free-pixel-art-characters-cc0)<br><img src="https://img.itch.zone/aW1nLzMzMjUxNTY1LnBuZw==/original/kPg6yj.png" alt="Free Pixel Art Characters (CC0)" width="160"><br><sub>图片来源：项目 [Free Pixel Art Characters (CC0)](https://benchmoth.itch.io/free-pixel-art-characters-cc0)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://benchmoth.itch.io/free-pixel-art-characters-cc0))</sub> | 16 个免费像素角色，含 8 方向待机与行走（32 与 64 像素），附 JSON 与 Godot 4 场景。精灵图为 Quaternius、KayKit 与 Kenney 的 CC0 3D 模型渲染；页面写明 CC0 1.0，未使用图像生成 AI。本条只收录该免费包；Sprite Maker 为付费工具。 |
+| [Cole Foster Monster Anim Pack](https://colefoster.itch.io/monster-anim-pack)<br><img src="https://img.itch.zone/aW1nLzMzMDc2NjQ0LmdpZg==/original/v2IWek.gif" alt="Cole Foster Monster Anim Pack" width="160"><br><sub>图片来源：项目 [Cole Foster Monster Anim Pack](https://colefoster.itch.io/monster-anim-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://colefoster.itch.io/monster-anim-pack))</sub> | 8 个俯视怪物（史莱姆、蝙蝠、蘑菇、哥布林弓手、幽灵、3 种甲虫），四向待机/走/攻/受伤/死亡，25 套配色共 2600 帧，PNG 并附 Godot 4 示例。页面写明 CC0 1.0 Universal；图由原创 Python 绘制，未用图像生成模型。 |
+| [RGS_Dev Square Characters (8 directions)](https://rgsdev.itch.io/hand-drawn-square-characters-animated-8-directions-top-down-free-cc0)<br><img src="https://img.itch.zone/aW1nLzEzNTQyNzUxLnBuZw==/original/axxGR6.png" alt="RGS_Dev Square Characters (8 directions)" width="160"><br><sub>图片来源：项目 [RGS_Dev Square Characters (8 directions)](https://rgsdev.itch.io/hand-drawn-square-characters-animated-8-directions-top-down-free-cc0)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://rgsdev.itch.io/hand-drawn-square-characters-animated-8-directions-top-down-free-cc0))</sub> | 4 个 128×128 方形小角色（基础、英雄、骷髅、怪物），八向待机/走、跳跃与死亡特效，含图集与单帧 PNG。itch 写明 Creative Commons Zero v1.0 Universal。未使用生成式 AI。 |
 
 </details>
 

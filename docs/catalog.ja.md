@@ -12,18 +12,18 @@
 
 **[素材の表を見る](#3d-モデル2d-スプライト)** · [貢献する](../CONTRIBUTING.md)
 
-各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-10 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
+各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-11 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
 
 スマートフォンでは表を左右にスワイプして、プロジェクト・利用条件・用途を比較できます。
 
-- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (137)
-- [UI・アイコン・HUD](#uiアイコンhud) (26)
+- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (152)
+- [UI・アイコン・HUD](#uiアイコンhud) (27)
 - [テクスチャ・マテリアル](#テクスチャマテリアル) (18)
-- [効果音・オーディオ](#効果音オーディオ) (27)
+- [効果音・オーディオ](#効果音オーディオ) (28)
 - [フォント](#フォント) (15)
 - [VFX・パーティクル・シェーダー](#vfxパーティクルシェーダー) (27)
-- [アビリティ・詠唱・戦闘デモ](#アビリティ詠唱戦闘デモ) (22)
-- [アニメーション・モーションキャプチャー](#アニメーションモーションキャプチャー) (31)
+- [アビリティ・詠唱・戦闘デモ](#アビリティ詠唱戦闘デモ) (23)
+- [アニメーション・モーションキャプチャー](#アニメーションモーションキャプチャー) (33)
 - [物理](#物理) (21)
 - [ゲーム AI・経路探索](#ゲーム-ai経路探索) (13)
 - [プロシージャル生成](#プロシージャル生成) (21)
@@ -37,7 +37,7 @@
 - プロジェクトまたは公式サイトにライセンスが明記された公開元のみ掲載します。素材ごとのライセンスはその旨を表示しているため、使用前に個別に確認してください。
 - 海賊版、クラック、スターの不正獲得が見られるリポジトリは掲載しません。スター、フォーク、活動状況を確認し、アーカイブ済みまたは利用不能なものも除外します。
 - 自動チェックではリンク切れ、ボット対策による遮断、タイムアウトを報告します。警告があることは、アクセスできると確認済みであることを意味しません。
-- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-10 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
+- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-11 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
 - プレビューは元のプロジェクトの画像を出典付きで参照しています。ここでの表示は再利用の許諾ではありません。リンク先の素材利用条件を確認してください。ヘッダー・分類用イラストは生成画像です。原画像が見つからない場合は明記し、架空の成果画像で代用しません。
 
 ## 3D モデル・2D スプライト
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>画像の出典： [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 装備や衣装を含む、16x16 ピクセルのローグライク用キャラクタースプライト。 |
 
 <details>
-<summary>残り 122 件を表示</summary>
+<summary>残り 137 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -188,6 +188,21 @@
 | [Voxel Winter Ruins Sprites & Tiles](https://colefoster.itch.io/voxel-winter-ruins-pack)<br><img src="https://img.itch.zone/aW1nLzMzMDgyMjk0LnBuZw==/original/GsmD9%2B.png" alt="Voxel Winter Ruins Sprites & Tiles" width="160"><br><sub>画像の出典： [Voxel Winter Ruins Sprites & Tiles](https://colefoster.itch.io/voxel-winter-ruins-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://colefoster.itch.io/voxel-winter-ruins-pack))</sub> | アニメ付き冬季クリーチャー 24 体、32x32 タイル 283 点、小物 10、降雪オーバーレイ。Tiled と Godot 4 ファイル付き。他の Cole Foster ボクセルパックと同じグリッド。ページは CC0 1.0。コード描画で画像生成モデル未使用。 |
 | [The Quiet Crypt Furnishings](https://colefoster.itch.io/quiet-crypt-furnishings)<br><img src="https://img.itch.zone/aW1nLzMyMTExNjYwLnBuZw==/original/DpxAd5.png" alt="The Quiet Crypt Furnishings" width="160"><br><sub>画像の出典： [The Quiet Crypt Furnishings](https://colefoster.itch.io/quiet-crypt-furnishings)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://colefoster.itch.io/quiet-crypt-furnishings))</sub> | Voxel Crypt に合わせた 96x96 の葬送小物 8 点（石棺、壺、記念碑、燭台、聖遺物箱、旗、石ベンチ）。ページは CC0。コード描画で生成 AI 未使用。 |
 | [Tiny RPG Adventure](https://ansimuz.itch.io/tiny-rpg-forest)<br><img src="https://img.itch.zone/aW1nLzI2MjE3ODgxLnBuZw==/original/Je2qzH.png" alt="Tiny RPG Adventure" width="160"><br><sub>画像の出典： [Tiny RPG Adventure](https://ansimuz.itch.io/tiny-rpg-forest)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://ansimuz.itch.io/tiny-rpg-forest))</sub> | Ansimuz の 16x16 トップダウン RPG キット。タイル、小物、4 方向ヒーロー、トレントとモグラ、アイテムと VFX、Phaser デモ。itch の Asset license は Creative Commons Zero v1.0 Universal。無料の森／山地ファイルのみ。ダンジョン zip は有料。生成 AI 未使用。 |
+| [Kenney Space Station Kit](https://kenney.nl/assets/space-station-kit)<br><img src="https://kenney.nl/media/pages/assets/space-station-kit/a795b59757-1712749915/sample.png" alt="Kenney Space Station Kit" width="160"><br><sub>画像の出典： [Kenney Space Station Kit](https://kenney.nl/assets/space-station-kit)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/space-station-kit))</sub> | ローポリの SF ステーション内装 90 点（2024-04-10 公開）。本リスト収録の Space Kit 機体とは別パックです。 |
+| [Kenney Train Kit](https://kenney.nl/assets/train-kit)<br><img src="https://kenney.nl/media/pages/assets/train-kit/625675b011-1722429699/preview.png" alt="Kenney Train Kit" width="160"><br><sub>画像の出典： [Kenney Train Kit](https://kenney.nl/assets/train-kit)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/train-kit))</sub> | ローポリの列車、路面電車、トロリー、線路 100 点（2024-07-31 公開、1.1 は 2024-09-22）。 |
+| [Kenney Toy Car Kit](https://kenney.nl/assets/toy-car-kit)<br><img src="https://kenney.nl/media/pages/assets/toy-car-kit/17be15ec2b-1736346119/preview.png" alt="Kenney Toy Car Kit" width="160"><br><sub>画像の出典： [Kenney Toy Car Kit](https://kenney.nl/assets/toy-car-kit)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/toy-car-kit))</sub> | トイサイズの車とコース部品 100 点、配色違い付き（2024-09-24 公開、1.2 は 2025-01-08）。収録済みの Car Kit / Racing Kit とは別です。 |
+| [Kenney Hexagon Pack](https://kenney.nl/assets/hexagon-pack)<br><img src="https://kenney.nl/media/pages/assets/hexagon-pack/ba67de4094-1677662327/sample.png" alt="Kenney Hexagon Pack" width="160"><br><sub>画像の出典： [Kenney Hexagon Pack](https://kenney.nl/assets/hexagon-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/hexagon-pack))</sub> | 自然・建物・地図向けの 2D ヘクスタイル 310 枚（2015-10-28 公開）。KayKit の中世ヘクス 3D タイルとは別です。 |
+| [Kenney Sokoban](https://kenney.nl/assets/sokoban)<br><img src="https://kenney.nl/media/pages/assets/sokoban/8ed55d0eea-1677579116/sample.png" alt="Kenney Sokoban" width="160"><br><sub>画像の出典： [Kenney Sokoban](https://kenney.nl/assets/sokoban)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/sokoban))</sub> | 倉庫番風の箱パズル向け、トップダウンタイルとキャラ 100 点（2017-02-24 公開）。 |
+| [Kenney Shape Characters](https://kenney.nl/assets/shape-characters)<br><img src="https://kenney.nl/media/pages/assets/shape-characters/f7aa93d6d0-1698339460/sample.png" alt="Kenney Shape Characters" width="160"><br><sub>画像の出典： [Kenney Shape Characters](https://kenney.nl/assets/shape-characters)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/shape-characters))</sub> | 単純な図形の 2D キャラクター 100 体（2023-10-26 公開）。本リスト収録の Toon Characters とは別パックです。 |
+| [Kenney Micro Roguelike](https://kenney.nl/assets/micro-roguelike)<br><img src="https://kenney.nl/media/pages/assets/micro-roguelike/f2c3725ce4-1677578235/sample.png" alt="Kenney Micro Roguelike" width="160"><br><sub>画像の出典： [Kenney Micro Roguelike](https://kenney.nl/assets/micro-roguelike)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/micro-roguelike))</sub> | RPG マップ向け 8×8 の 1-bit ローグライクタイル 320 枚（2021-11-01 公開）。1-Bit Pack や Roguelike Characters とは別です。 |
+| [Kenney Monster Builder Pack](https://kenney.nl/assets/monster-builder-pack)<br><img src="https://kenney.nl/media/pages/assets/monster-builder-pack/82ac296d53-1677495442/sample.png" alt="Kenney Monster Builder Pack" width="160"><br><sub>画像の出典： [Kenney Monster Builder Pack](https://kenney.nl/assets/monster-builder-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/monster-builder-pack))</sub> | 組み合わせて生物を作る 2D モンスターパーツ 170 点（2022-01-19 公開）。 |
+| [LuizMelo Martial Hero 2](https://luizmelo.itch.io/martial-hero-2)<br><img src="https://img.itch.zone/aW1nLzQwMzc0MTguZ2lm/original/55ZZwX.gif" alt="LuizMelo Martial Hero 2" width="160"><br><sub>画像の出典： [LuizMelo Martial Hero 2](https://luizmelo.itch.io/martial-hero-2)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/martial-hero-2))</sub> | 武侠ヒーローのアニメシート。待機 4、走り 8、ジャンプ／落下 2、4 フレーム攻撃 2 種、被弾 3、死亡 7。itch に Creative Commons Zero v1.0 Universal。生成 AI 不使用。 |
+| [LuizMelo Evil Wizard 2](https://luizmelo.itch.io/evil-wizard-2)<br><img src="https://img.itch.zone/aW1nLzQxMzUxMjMuZ2lm/original/%2FnE0t4.gif" alt="LuizMelo Evil Wizard 2" width="160"><br><sub>画像の出典： [LuizMelo Evil Wizard 2](https://luizmelo.itch.io/evil-wizard-2)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/evil-wizard-2))</sub> | ウィザードのアニメシート。待機／走り／攻撃が各 8 フレーム、ジャンプ／落下 2、被弾 3、死亡 7。itch に Creative Commons Zero v1.0 Universal。生成 AI 不使用。 |
+| [LuizMelo Hero Knight 2](https://luizmelo.itch.io/hero-knight-2)<br><img src="https://img.itch.zone/aW1nLzMzMjQ0OTAuZ2lm/original/fStTqk.gif" alt="LuizMelo Hero Knight 2" width="160"><br><sub>画像の出典： [LuizMelo Hero Knight 2](https://luizmelo.itch.io/hero-knight-2)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/hero-knight-2))</sub> | 騎士のアニメシート。待機 11、走り 8、ジャンプ／落下／ダッシュ 4、攻撃 6、被弾 4、死亡 9。itch に Creative Commons Zero v1.0 Universal。生成 AI 不使用。Hero Knight とは別です。 |
+| [LuizMelo Huntress 2](https://luizmelo.itch.io/huntress-2)<br><img src="https://img.itch.zone/aW1nLzUxNDA3NjQuZ2lm/original/N08e8Y.gif" alt="LuizMelo Huntress 2" width="160"><br><sub>画像の出典： [LuizMelo Huntress 2](https://luizmelo.itch.io/huntress-2)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/huntress-2))</sub> | 30×30 の女狩人シート。待機 10、走り 8、ジャンプ／落下 2、攻撃 6、被弾 3、死亡 10。itch に Creative Commons Zero v1.0 Universal。生成 AI 不使用。 |
+| [LuizMelo Fire Worm](https://luizmelo.itch.io/fire-worm)<br><img src="https://img.itch.zone/aW1nLzUwNjIxNjQuZ2lm/original/UouD8Y.gif" alt="LuizMelo Fire Worm" width="160"><br><sub>画像の出典： [LuizMelo Fire Worm](https://luizmelo.itch.io/fire-worm)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luizmelo.itch.io/fire-worm))</sub> | 51×41 のファイアワーム（待機／歩き 9、攻撃 16、被弾 3、死亡 8）と 19×11 の火球の飛行／爆発。itch に Creative Commons Zero v1.0 Universal。生成 AI 不使用。 |
+| [Ansimuz Legend of Faune](https://ansimuz.itch.io/legend-of-faune)<br><img src="https://img.itch.zone/aW1nLzI2MjE3NjAyLnBuZw==/original/qke3KK.png" alt="Ansimuz Legend of Faune" width="160"><br><sub>画像の出典： [Ansimuz Legend of Faune](https://ansimuz.itch.io/legend-of-faune)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://ansimuz.itch.io/legend-of-faune))</sub> | トップダウン冒険キット。16×16 のビーチタイル（水アニメ付き）、約 32×32 のヒロイン 11 種（歩き／走り／持ち上げ／押し／気絶）と肖像。itch に Creative Commons Zero v1.0 Universal。生成 AI 不使用。第三者 IP ではなくオリジナル絵です。 |
+| [Stealthix Horror Fantasy Assets](https://stealthix.itch.io/horror-interior-assets)<br><img src="https://img.itch.zone/aW1nLzE4NTIwNjkucG5n/original/aU4ZLf.png" alt="Stealthix Horror Fantasy Assets" width="160"><br><sub>画像の出典： [Stealthix Horror Fantasy Assets](https://stealthix.itch.io/horror-interior-assets)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://stealthix.itch.io/horror-interior-assets))</sub> | 手描きホラー用スプライト 18 点を 1 枚の透明シートに（Endesga 32 パレット）。itch に Creative Commons Zero v1.0 Universal。ページは CC0 で自由に使ってよいと記載。生成 AI 不使用。 |
 
 </details>
 
@@ -214,7 +229,7 @@
 | [Kenney UI Pack](https://kenney.nl/assets/ui-pack)<br><img src="https://kenney.nl/media/pages/assets/ui-pack/ab9e396e4d-1718203978/preview.png" alt="Kenney UI Pack" width="160"><br><sub>画像の出典： [Kenney UI Pack](https://kenney.nl/assets/ui-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack))</sub> | ボタン、スライダー、パネルなど 430 点の UI 素材を複数色で収録。メニューや HUD に。 |
 
 <details>
-<summary>残り 11 件を表示</summary>
+<summary>残り 12 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -229,6 +244,7 @@
 | [Kenney Game Icons](https://kenney.nl/assets/game-icons)<br><img src="https://kenney.nl/media/pages/assets/game-icons/349f36a54d-1677661575/preview.png" alt="Kenney Game Icons" width="160"><br><sub>画像の出典： [Kenney Game Icons](https://kenney.nl/assets/game-icons)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/game-icons))</sub> | アイテム、アクション、HUD 用の Kenney ゲームアイコン。既存の Game-icons.net とは別。 |
 | [Kenney UI Pack Adventure](https://kenney.nl/assets/ui-pack-adventure)<br><img src="https://kenney.nl/media/pages/assets/ui-pack-adventure/6ee19514ca-1723597272/sample.png" alt="Kenney UI Pack Adventure" width="160"><br><sub>画像の出典： [Kenney UI Pack Adventure](https://kenney.nl/assets/ui-pack-adventure)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack-adventure))</sub> | 冒険風のパネル、バー、ボタン。既存の Kenney UI Pack および RPG 拡張とは別。 |
 | [Kenney UI Pack - Sci-Fi](https://kenney.nl/assets/ui-pack-sci-fi)<br><img src="https://kenney.nl/media/pages/assets/ui-pack-sci-fi/00227142e5-1724181103/sample.png" alt="Kenney UI Pack - Sci-Fi" width="160"><br><sub>画像の出典： [Kenney UI Pack - Sci-Fi](https://kenney.nl/assets/ui-pack-sci-fi)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/ui-pack-sci-fi))</sub> | SF 風パネル、バー、ボタン 130 点。パックページに CC0 License。既存の UI Pack、Adventure、RPG Expansion とは別。 |
+| [Kenney Emotes Pack](https://kenney.nl/assets/emotes-pack)<br><img src="https://kenney.nl/media/pages/assets/emotes-pack/0cae06c6af-1677578794/preview.png" alt="Kenney Emotes Pack" width="160"><br><sub>画像の出典： [Kenney Emotes Pack](https://kenney.nl/assets/emotes-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/emotes-pack))</sub> | マルチプレイの HUD や会話向け、吹き出し絵文字アイコン 480 点（2018-07-09 公開）。 |
 
 </details>
 
@@ -288,7 +304,7 @@
 | [chr15m/jsfxr](https://github.com/chr15m/jsfxr)<br><img src="https://raw.githubusercontent.com/chr15m/jsfxr/master/screenshot.png" alt="chr15m/jsfxr" width="160"><br><sub>画像の出典： [chr15m/jsfxr](https://github.com/chr15m/jsfxr)</sub><br><sub>GitHub ★ 464</sub> | 商用利用・改変可。クレジット不要<br><sub>([Unlicense](https://github.com/chr15m/jsfxr))</sub> | ジャンプ、コイン、ヒット、レーザーなどのレトロな効果音をブラウザーで生成。sfxr の移植版。 |
 
 <details>
-<summary>残り 12 件を表示</summary>
+<summary>残り 13 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -304,6 +320,7 @@
 | [Kenney Music Jingles](https://kenney.nl/assets/music-jingles)<br><img src="https://kenney.nl/media/pages/assets/music-jingles/ef8668e122-1677590390/preview-5.png" alt="Kenney Music Jingles" width="160"><br><sub>画像の出典： [Kenney Music Jingles](https://kenney.nl/assets/music-jingles)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/music-jingles))</sub> | クリア、ゲームオーバー、勝利、タイトル用の短い Kenney ジングル。 |
 | [Kenney Voiceover Pack (Fighter)](https://kenney.nl/assets/voiceover-pack-fighter)<br><img src="https://kenney.nl/media/pages/assets/voiceover-pack-fighter/3ba8f3be6e-1677589824/preview.png" alt="Kenney Voiceover Pack (Fighter)" width="160"><br><sub>画像の出典： [Kenney Voiceover Pack (Fighter)](https://kenney.nl/assets/voiceover-pack-fighter)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/voiceover-pack-fighter))</sub> | ラウンド開始、KO、コンボコール向けの Kenney 格闘アナウンス音声。 |
 | [ChipTone](https://sfbgames.itch.io/chiptone)<br><img src="https://img.itch.zone/aW1nLzM3NzY1NDIucG5n/original/yFTn8t.png" alt="ChipTone" width="160"><br><sub>画像の出典： [ChipTone](https://sfbgames.itch.io/chiptone)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://sfbgames.itch.io/chiptone))</sub> | SFBGames の HTML5／デスクトップ 8-bit 効果音ジェネレーター。作成した音は CC0 で、商用ゲームを含む任意用途に利用可。 |
+| [Kenney Voiceover Pack](https://kenney.nl/assets/voiceover-pack)<br><img src="https://kenney.nl/media/pages/assets/voiceover-pack/c0acda5198-1677589880/preview-1.png" alt="Kenney Voiceover Pack" width="160"><br><sub>画像の出典： [Kenney Voiceover Pack](https://kenney.nl/assets/voiceover-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/voiceover-pack))</sub> | メニューやチュートリアル向けの男女ボイス 90 本（2015-08-07 公開）。格闘実況の Voiceover Pack (Fighter) とは別です。 |
 
 </details>
 
@@ -393,7 +410,7 @@
 | [strayTrain/SimpleGameplayAbilitySystem](https://github.com/strayTrain/SimpleGameplayAbilitySystem)<br><img src="https://straytrain.github.io/SimpleGameplayAbilitySystem/images/index_1.png" alt="strayTrain/SimpleGameplayAbilitySystem" width="160"><br><sub>画像の出典： [strayTrain/SimpleGameplayAbilitySystem](https://straytrain.github.io/SimpleGameplayAbilitySystem/)</sub><br><sub>GitHub ★ 101</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/strayTrain/SimpleGameplayAbilitySystem))</sub> | Unreal Engine 5 プラグイン。Epic GAS の Blueprint 優先の代替。予測アビリティ、複製属性、モディファイア、イベント。GitHub API の SPDX は MIT、LICENSE も MIT。2026-12-09 時点で 101 スター。 |
 
 <details>
-<summary>残り 7 件を表示</summary>
+<summary>残り 8 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -403,6 +420,7 @@
 | [homemech/unity-pattern-combo](https://github.com/homemech/unity-pattern-combo)<br>[利用できる原プレビューなし · プロジェクトを開く](https://github.com/homemech/unity-pattern-combo)<br><sub>GitHub ★ 68</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/homemech/unity-pattern-combo))</sub> | コマンドパターンで構築した、Unity のアクション・格闘ゲーム向けコンボシステム例。 |
 | [sajad0131/Unity-Gameplay-Ability-System](https://github.com/sajad0131/Unity-Gameplay-Ability-System)<br>[公開元で見る](https://github.com/sajad0131/Unity-Gameplay-Ability-System)<br><sub>GitHub ★ 39</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/sajad0131/Unity-Gameplay-Ability-System))</sub> | Unreal GAS に着想した Unity のゲームプレイアビリティシステム。属性、コスト／クールダウン／ターゲット付きアビリティ、持続効果、スタック、Gameplay Tag、カスタムインスペクタを備える。MIT。 |
 | [LiGameAcademy/godot_ability_system](https://github.com/LiGameAcademy/godot_ability_system)<br>[公開元で見る](https://github.com/LiGameAcademy/godot_ability_system)<br><sub>GitHub ★ 28</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/LiGameAcademy/godot_ability_system))</sub> | Godot 4.5+ のゲームプレイアビリティプラグイン。データ駆動のアビリティ、属性、状態、効果、タグ、キュー。ビヘイビアツリーとサンプルシーン付き。GitHub API の SPDX は MIT、LICENSE も MIT。2026-12-09 時点で 28 スター。 |
+| [ClarkWain/godot-arpg-kit](https://github.com/ClarkWain/godot-arpg-kit)<br><img src="https://raw.githubusercontent.com/ClarkWain/godot-arpg-kit/master/icon.svg" alt="ClarkWain/godot-arpg-kit" width="160"><br><sub>画像の出典： [ClarkWain/godot-arpg-kit](https://github.com/ClarkWain/godot-arpg-kit)</sub><br><sub>プロジェクトのロゴ等であり、素材の完成例ではありません</sub><br><sub>GitHub ★ 23</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/ClarkWain/godot-arpg-kit))</sub> | 再利用できる Godot 4.5+ の GDScript ARPG コンポーネント。戦闘、ステータス、状態異常、スキル、インベントリ、装備、ドロップ、クエスト。テスト 228。README は構成図のみのため、カタログは公式アイコンを表示します。 |
 | [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)<br><img src="https://raw.githubusercontent.com/jammyfu/open-game-skills/main/docs/showcase/punchbox-fighter-finisher-flame.gif" alt="jammyfu/open-game-skills" width="160"><br><sub>画像の出典： [jammyfu/open-game-skills](https://github.com/jammyfu/open-game-skills)</sub><br><sub>GitHub ★ 13</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/jammyfu/open-game-skills))</sub> | コーディングエージェントでゲームを作るための Agent Skill。操作感、戦闘、カメラ、エンジンアダプターを実行可能な例とともに提供。 |
 
 </details>
@@ -430,7 +448,7 @@
 | [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)<br><img src="https://dragonbones.github.io/demo/demos.jpg" alt="DragonBones/DragonBonesJS" width="160"><br><sub>画像の出典： [DragonBones/DragonBonesJS](https://github.com/DragonBones/DragonBonesJS)</sub><br><sub>GitHub ★ 862</sub> | 商用利用・改変可。必要な著作権・ライセンス表示を残す<br><sub>([MIT](https://github.com/DragonBones/DragonBonesJS))</sub> | DragonBones の 2D スケルタルアニメーション向け JavaScript ランタイム。Pixi、Phaser、Egret などに対応。 |
 
 <details>
-<summary>残り 16 件を表示</summary>
+<summary>残り 18 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -450,6 +468,8 @@
 | [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)<br><img src="https://kenney.nl/media/pages/assets/cube-pets/c97e02d815-1774520248/preview.png" alt="Kenney Cube Pets" width="160"><br><sub>画像の出典： [Kenney Cube Pets](https://kenney.nl/assets/cube-pets)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/cube-pets))</sub> | アニメ付きのキューブ風ペット 24 体（犬、猫など）。2026-03-13 公開、2.0 更新は 2026-03-26。 |
 | [Quaternius Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html)<br><img src="https://quaternius.com/assets/images/fullres/universalanimationlibrary2.jpg" alt="Quaternius Universal Animation Library 2" width="160"><br><sub>画像の出典： [Quaternius Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://quaternius.com/packs/universalanimationlibrary2.html))</sub> | 近接コンボ、パルクール、農作業、釣り、ゾンビ歩行など追加ヒューマノイドクリップ 130 以上。Unity／Unreal／Godot 向け。無料分は CC0、全セットは有料。 |
 | [Free Pixel Art Characters (CC0)](https://benchmoth.itch.io/free-pixel-art-characters-cc0)<br><img src="https://img.itch.zone/aW1nLzMzMjUxNTY1LnBuZw==/original/kPg6yj.png" alt="Free Pixel Art Characters (CC0)" width="160"><br><sub>画像の出典： [Free Pixel Art Characters (CC0)](https://benchmoth.itch.io/free-pixel-art-characters-cc0)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://benchmoth.itch.io/free-pixel-art-characters-cc0))</sub> | 無料のピクセルアートキャラクター 16 体。8 方向の Idle／Walk、32 と 64 ピクセル、JSON と Godot 4 シーン付き。スプライトは Quaternius、KayKit、Kenney の CC0 3D モデルをレンダリングしたもの。ページは CC0 1.0、画像生成 AI 未使用と明記。本項目は無料パックのみ。Sprite Maker は有料。 |
+| [Cole Foster Monster Anim Pack](https://colefoster.itch.io/monster-anim-pack)<br><img src="https://img.itch.zone/aW1nLzMzMDc2NjQ0LmdpZg==/original/v2IWek.gif" alt="Cole Foster Monster Anim Pack" width="160"><br><sub>画像の出典： [Cole Foster Monster Anim Pack](https://colefoster.itch.io/monster-anim-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://colefoster.itch.io/monster-anim-pack))</sub> | トップダウンのモンスター 8 体（スライム、コウモリ、キノコ、ゴブリン弓兵、ゴースト、甲虫 3 種）。4 方向の待機／歩き／攻撃／被弾／死亡、25 パレットで 2600 フレーム。PNG と Godot 4 サンプル付き。ページに CC0 1.0 Universal。オリジナルの Python 描画で、画像生成モデルは未使用。 |
+| [RGS_Dev Square Characters (8 directions)](https://rgsdev.itch.io/hand-drawn-square-characters-animated-8-directions-top-down-free-cc0)<br><img src="https://img.itch.zone/aW1nLzEzNTQyNzUxLnBuZw==/original/axxGR6.png" alt="RGS_Dev Square Characters (8 directions)" width="160"><br><sub>画像の出典： [RGS_Dev Square Characters (8 directions)](https://rgsdev.itch.io/hand-drawn-square-characters-animated-8-directions-top-down-free-cc0)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://rgsdev.itch.io/hand-drawn-square-characters-animated-8-directions-top-down-free-cc0))</sub> | 128×128 の小さな四角キャラ 4 体（ベース、ヒーロー、スケルトン、モンスター）。8 方向の待機／歩き、ジャンプと死亡演出。シートと単体 PNG 付き。itch に Creative Commons Zero v1.0 Universal。生成 AI 不使用。 |
 
 </details>
 
