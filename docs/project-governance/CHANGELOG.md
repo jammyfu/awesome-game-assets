@@ -1,5 +1,12 @@
 # CHANGELOG.md
 
+## 2026-12-20（合入全部未合并 origin 分支）
+
+- 将 jammyfu/awesome-game-assets 上全部未合并日更目录（PR #14–#21、#23）合入单一 PR；不改外部 fork PR #22、#24。
+- 按稳定 id 与来源 URL 去重，**无重叠可删**。清单 **412 → 570** 条、仍为 15 类五语表格。
+- 保留 2026-12-19 核验的 Surge XT 官方预览（github.io `hero_dark.png` 404 → surge-synth-team.org 现行 WebP）。
+- 已 squash 进 main 的旧分支（PR #1、#2、#7、#8、#9）只记合并历史，不回退现行目录。
+
 ## 2026-12-19（日更目录采集）
 
 - 新增 18 条已核验素材，清单共 430 条、仍为 15 类五语表格。
@@ -12,6 +19,24 @@
 - 新增 20 条已核验素材与工具，清单共 432 条、仍为 15 类五语表格。
 - 修正 Surge XT 官方预览死链（旧 github.io `hero_dark.png` 404 → surge-synth-team.org 截图）。
 - 不改、不评论、不关、不合 PR #14–#20。
+
+## 2026-12-14（日更目录采集）
+
+- 新增 16 条已核验素材，清单共 428 条、仍为 15 类五语表格。
+- 修正 Surge XT 官方预览死链（github.io `hero_dark.png` 404 → surge-synth-team.org WebP）。
+- Kytric 体素载具、VEXED / Foozle / Ansimuz / GrafxKid / Stealthix 等 itch CC0 包，以及 GitHub 图标字体与 Godot Jolt 均热链官方预览。
+
+## 2026-12-13（日更目录采集）
+
+- 新增 20 条已核验素材，清单共 432 条、仍为 15 类五语表格。
+- 修正 Surge XT 官方预览死链（github.io `hero_dark.png` 404 → surge-synth-team.org WebP）。
+- Kenney 砖块／植被／扑克／等距方块等包、LuizMelo 地牢与角色图集、Cole Foster Frostmark UI 均热链官方预览。
+
+## 2026-12-12（日更目录采集）
+
+- 新增 20 条已核验素材，清单共 432 条、仍为 15 类五语表格。
+- 首次将 Surge XT 官方预览从 404 的 github.io PNG 改为 surge-synth-team.org 现行截图。
+- Kenney UI／Roguelike／音效包、LuizMelo 怪物图集、Ansimuz 飞船与爆炸、Hearthmark UI、Godot Visual Shader Extras 均热链官方预览。
 
 ## 2026-12-11（日更目录采集）
 

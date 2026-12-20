@@ -1,5 +1,16 @@
 # WORKLOG.md
 
+## 2026-12-20（合入全部未合并 origin 分支）
+
+- 基线：main `d47cb91`（412 条，已合 PR #11）。新开 `cursor/merge-all-branches-to-main-9773`，单 PR 对 main。不改、不关、不合外部 fork PR #22（jackyroben）与 #24（rebill）。
+- 已在 main 的 squash 分支（`git log origin/main..branch` 仍有独立 SHA，条目已全部在 main）：`feat/initial-list`（PR #1）、`feat/round-2-expand`（PR #2）、`feat/discovery-metadata`（PR #7）、`cursor/expand-game-assets-3603`（PR #8）、`cursor/readme-sync-counts-3603`（PR #9）。用 `-s ours` 记入历史，不回退现行目录。
+- 已合入、相对 main 0 个未合并提交：`cursor/catalog-daily-2026-12-07-d3a7`、`cursor/catalog-daily-collection-9bd9`、`cursor/catalog-expansion-9e11`、`docs/game-assets-discovery`、`docs/restore-tables-hero`、`feat/five-language-catalog`、`feat/source-previews`。
+- 按时间顺序合入日更 PR #14–#21、#23：12-08 +6、12-09 +19、12-10 +19、12-11 +20、12-12 +20、12-13 +20、12-14 +16、12-15 +20、12-19 +18。按稳定 id、来源 URL 与同一资源包去重，**无 id/URL 重叠可删**。412 + 158 = **570**。分类：models 213、ui 39、textures 19、audio 30、fonts 18、vfx 32、abilities 24、animation 37、physics 22、ai 14、procgen 21、engines 31、tools 30、aigen 23、lists 17。
+- 既有行：`surge` 预览取 2026-12-19 核验的 `surge-synth-team.org` Surge XT 深色界面 WebP（替换 github.io `hero_dark.png` 404）。其余主清单条目保留较新已核验版本。
+- 五语：合并各日更分支译文后审阅并刷新 `source_sha256`。生成 README/catalog/`llms.txt`，不手改。
+- 配图：仍为官方站点热链，不把第三方素材文件复制进仓。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）1165 URLs、**0 errors**、48 warnings（既有 pixabay/blender 403、itch/itch.zone 403/429 机器人拦截、GitHub 未识别许可证条目）。Surge 404 已消。未推 main、未合并。外部 PR #22/#24 未触碰。
+
 ## 2026-12-19（日更目录采集）
 
 - 基线：main `d47cb91`（412 条，已合 PR #11）。新开 `cursor/daily-catalog-2026-12-19-05f1`。不改、不关、不合已开 PR #14–#22（含外部 PR #22 法式扑克牌组）。对本轮 18 条与 main 412 条及 #14–#22 已提 id/URL 去重，无重叠。
