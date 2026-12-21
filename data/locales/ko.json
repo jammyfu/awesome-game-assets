@@ -625,7 +625,8 @@
     "grafxkid-sprite-pack-1": "히어로·공주·로봇·적·슬라임 가족 등 사이드스크롤 애니메이션 캐릭터 13개. itch Asset license는 Creative Commons Zero v1.0 Universal. 크레딧은 선택. 생성형 AI 미사용.",
     "gdquest-steering-ai": "Godot 2D/3D 스티어링 행동 라이브러리. 추적·도주·추격·경로 따라가기·군집 분리·혼합 에이전트. GitHub API 라이선스는 MIT.",
     "kenney-starter-3d-platformer": "Godot 4.6 3D 플랫폼 템플릿. 더블 점프·코인·낙하 발판·카메라 궤도·게임패드. GitHub API 라이선스는 MIT. 동봉 스프라이트·모델·효과음은 CC0.",
-    "kenney-starter-fps": "Godot 4.6 1인칭 슈터 템플릿. 이동·무기 전환·적, CC0 스프라이트와 모델 포함. GitHub API 라이선스는 MIT."
+    "kenney-starter-fps": "Godot 4.6 1인칭 슈터 템플릿. 이동·무기 전환·적, CC0 스프라이트와 모델 포함. GitHub API 라이선스는 MIT.",
+    "jaderealms-3dmodelhub": "252개의 무료 정적 장면 에셋 모음으로 GLB 소품·건물·식물을 제공하며 항목에 따라 브라우저 미리보기와 FBX/BLEND 파일이 있습니다. AI 보조 제작 과정이며 자체 조건은 상업 게임·애니메이션 사용을 허용하지만 단독 재판매와 재패키징을 금지하므로 제3자 출처 조건을 항목별로 확인해야 합니다."
   },
   "license_summaries": {
     "CC0-1.0": "상업적 이용·수정 가능, 출처 표기 불필요",
@@ -688,11 +689,12 @@
     "CC0-1.0 (assets) / MIT (code)": "에셋은 상용 가능·표기 불필요; 코드는 MIT 고지 유지",
     "CC-BY-SA-3.0": "상업적 이용 가능; 출처 표기, 변경물은 동일 조건 적용",
     "Per kit (CC0-1.0 or QAL v1.0; QAL forbids standalone asset resale)": "사용할 에셋·구성 요소의 조건을 개별 확인",
-    "QAL v1.0 (commercial use in products; no standalone asset resale)": "게임·완성 제품 상업 이용 가능. 에셋 단독 재판매 금지"
+    "QAL v1.0 (commercial use in products; no standalone asset resale)": "게임·완성 제품 상업 이용 가능. 에셋 단독 재판매 금지",
+    "Custom terms (commercial games/animations; no standalone resale/repackaging; third-party components retain their own terms)": "상업 게임·애니메이션 사용 가능; 단독 재판매·재패키징 금지; 제3자 구성 요소는 각 출처 조건을 따름"
   },
   "link_notes": {
     "pixabay-sfx": "자동 검사에 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다.",
     "blender": "자동 검사에 공식 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다."
   },
-  "source_sha256": "01cb2de53e027903e3fe99c2571986ece58745b4f3c56ab05b95e16a7d3219a2"
+  "source_sha256": "b02d7c7b06089697f9d34dfbb3f8c48d5a06dd2863788fb45d5d13ccd9133888"
 }

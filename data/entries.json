@@ -1,6 +1,6 @@
 {
   "verified_on": "2026-11-12",
-  "additions_verified_on": "2026-12-19",
+  "additions_verified_on": "2026-12-21",
   "categories": [
     {
       "id": "models",
@@ -15100,6 +15100,33 @@
         "value": 1034,
         "source": "https://github.com/KenneyNL/Starter-Kit-FPS",
         "observed_at": "2026-12-19T12:00:00+00:00"
+      }
+    },
+    {
+      "id": "jaderealms-3dmodelhub",
+      "category": "models",
+      "name": "JadeRealms",
+      "url": "https://3dmodelhub.io/models/?source=jaderealms",
+      "license": "Custom terms (commercial games/animations; no standalone resale/repackaging; third-party components retain their own terms)",
+      "license_source": "https://3dmodelhub.io/license/",
+      "en": "Free 252-entry collection of static GLB props, buildings, vegetation and other scene assets; browser previews plus FBX/BLEND where listed. AI-assisted process; custom terms allow use in commercial games/animations but prohibit standalone resale/repackaging, and third-party provenance must be checked.",
+      "zh": "252 条免费静态场景素材集合，含 GLB 道具、建筑、植被等；按条目提供浏览器预览及 FBX/BLEND。AI 辅助创作；自定义条款允许用于商业游戏/动画，但禁止单独转售或重新打包，第三方来源需逐项核对。",
+      "image": {
+        "type": "original",
+        "src": "https://3dmodelhub.io/media/meadow_hearth_b03_starwatch_observatory-1280.jpg",
+        "source": "https://3dmodelhub.io/models/meadow_hearth_b03_starwatch_observatory/",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-21",
+        "provenance": "JadeRealms official model preview; URL and image bytes reviewed 2026-12-21. Display is a hotlinked reference, not a redistribution license."
+      },
+      "license_zh": "自定义条款（可用于商业游戏／动画；禁止单独转售或重新打包；第三方组件遵循各自来源条款）",
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://3dmodelhub.io/models/?source=jaderealms",
+        "observed_at": "2026-12-21",
+        "status": "no_comparable_metric"
       }
     }
   ],

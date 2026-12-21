@@ -625,7 +625,8 @@
     "grafxkid-sprite-pack-1": "ヒーロー、姫、ロボット、敵、スライム一家など横スクロール用アニメキャラ 13 体。itch Asset license は Creative Commons Zero v1.0 Universal。クレジット任意。生成 AI 不使用。",
     "gdquest-steering-ai": "Godot 向け 2D／3D ステアリング行動ライブラリ。接近、逃走、追跡、経路追従、群れの分離、合成エージェント。GitHub API のライセンスは MIT。",
     "kenney-starter-3d-platformer": "Godot 4.6 の 3D プラットフォーマー雛形。二段ジャンプ、コイン、落下足場、カメラ周回、ゲームパッド。GitHub API のライセンスは MIT。同梱スプライト、モデル、効果音は CC0。",
-    "kenney-starter-fps": "Godot 4.6 の一人称シューター雛形。移動、武器切替、敵、CC0 スプライトとモデル。GitHub API のライセンスは MIT。"
+    "kenney-starter-fps": "Godot 4.6 の一人称シューター雛形。移動、武器切替、敵、CC0 スプライトとモデル。GitHub API のライセンスは MIT。",
+    "jaderealms-3dmodelhub": "252 点の無料の静的シーン素材。GLB の小道具・建物・植生などを収録し、項目によってブラウザプレビューと FBX/BLEND を提供。AI 支援の制作工程で、独自条項は商用ゲーム・アニメーションでの利用を認める一方、単体再販売と再パッケージ化を禁じ、第三者由来の条件は個別に確認する。"
   },
   "license_summaries": {
     "CC0-1.0": "商用利用・改変可。クレジット不要",
@@ -688,11 +689,12 @@
     "CC0-1.0 (assets) / MIT (code)": "素材は商用可・クレジット不要。コードは MIT の表示を保持",
     "CC-BY-SA-3.0": "商用利用可。クレジット必須、改変物も同じ条件で公開",
     "Per kit (CC0-1.0 or QAL v1.0; QAL forbids standalone asset resale)": "素材・部品ごとに利用条件を確認",
-    "QAL v1.0 (commercial use in products; no standalone asset resale)": "ゲームや製品への商用利用可。素材単体の再販は不可"
+    "QAL v1.0 (commercial use in products; no standalone asset resale)": "ゲームや製品への商用利用可。素材単体の再販は不可",
+    "Custom terms (commercial games/animations; no standalone resale/repackaging; third-party components retain their own terms)": "商用ゲーム／アニメーションへの利用可。単体再販売・再パッケージ化は禁止。第三者コンポーネントは各出典の条件に従う"
   },
   "link_notes": {
     "pixabay-sfx": "自動チェックではサイトが 403 を返します。ライセンスは手動で確認済み",
     "blender": "自動チェックでは公式サイトが 403 を返します。ライセンスは手動で確認済み"
   },
-  "source_sha256": "01cb2de53e027903e3fe99c2571986ece58745b4f3c56ab05b95e16a7d3219a2"
+  "source_sha256": "b02d7c7b06089697f9d34dfbb3f8c48d5a06dd2863788fb45d5d13ccd9133888"
 }

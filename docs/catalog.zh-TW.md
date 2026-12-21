@@ -12,11 +12,11 @@
 
 **[瀏覽素材表格](#3d-模型與-2d-精靈圖)** · [參與貢獻](../CONTRIBUTING.md)
 
-每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-12-19 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](discovery.md)。
+每類預設顯示前 15 項，其餘可展開。GitHub 專案依累計星標排序（標示日期的快照；多數為 2026-11-12，後續新增保留至 2026-12-21 的各自日期）；沒有可比較數據的網站列於其後，並非近期成長排行。[排序說明](discovery.md)。
 
 使用手機時可左右滑動表格，比較專案、授權與用途。
 
-- [3D 模型與 2D 精靈圖](#3d-模型與-2d-精靈圖) (213)
+- [3D 模型與 2D 精靈圖](#3d-模型與-2d-精靈圖) (214)
 - [UI、圖示與 HUD](#ui圖示與-hud) (39)
 - [貼圖與材質](#貼圖與材質) (19)
 - [音效與音訊](#音效與音訊) (30)
@@ -37,7 +37,7 @@
 - 只收錄在專案或官方網站明確標示授權的來源。逐項授權的素材會特別註明，使用前請逐一確認。
 - 不收錄盜版、破解或灌星儲存庫；已檢查星標、Fork 與活動情形，也排除已封存或無法使用的來源。
 - 自動檢查會回報失效連結、阻擋機器人或逾時的來源；警告不代表來源已確認可正常存取。
-- 授權依清單快照 2026-11-12 核對；後續新增至 2026-12-19。較舊項目未在該較晚日期重新核驗。GitHub 專案看 API 的 `license` 欄位，網站看各列連結的官方授權頁。
+- 授權依清單快照 2026-11-12 核對；後續新增至 2026-12-21。較舊項目未在該較晚日期重新核驗。GitHub 專案看 API 的 `license` 欄位，網站看各列連結的官方授權頁。
 - 預覽圖連結至原專案並標示出處。此處展示不代表授予再利用權，請確認連結中的素材條款。頭圖與分類插畫為生成圖；缺少原始預覽時會明確標示，不以虛構效果替代。
 
 ## 3D 模型與 2D 精靈圖
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>圖片出處：專案 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16×16 像素 Roguelike 角色精靈圖，附裝備與服裝。 |
 
 <details>
-<summary>展開其餘 198 項</summary>
+<summary>展開其餘 199 項</summary>
 
 | 專案／預覽 | 授權與使用方式 | 適合用途 |
 | --- | --- | --- |
@@ -264,6 +264,7 @@
 | [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)<br><img src="https://img.itch.zone/aW1nLzc4NTgwNTMucG5n/original/JX0UcB.png" alt="GrafxKid Mini Pixel Pack 3" width="160"><br><sub>圖片出處：專案 [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-pixel-pack-3))</sub> | 迷你射擊套件：玩家飛船、三種敵人、彈體、拾取物、HUD 元件與循環太空背景。itch Asset license 為 Creative Commons Zero v1.0 Universal；署名可選。未使用生成式 AI。有別於 Mini Pixel Pack 1 與 2。 |
 | [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)<br><img src="https://img.itch.zone/aW1nLzE5ODAxMDQ0LnBuZw==/original/ONTanw.png" alt="VEXED Retro Lines (free)" width="160"><br><sub>圖片出處：專案 [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://v3x3d.itch.io/retro-lines))</sub> | 免費 16×16 霓虹線稿平台圖塊，含帶動畫的玩家與敵人。itch Asset license 為 Creative Commons Zero v1.0 Universal。本條只收錄免費 zip；Premium 為付費檔。未使用生成式 AI。 |
 | [VEXED Deep Night](https://v3x3d.itch.io/deep-night)<br><img src="https://img.itch.zone/aW1nLzI5NjUwMzgucG5n/original/v61XRf.png" alt="VEXED Deep Night" width="160"><br><sub>圖片出處：專案 [VEXED Deep Night](https://v3x3d.itch.io/deep-night)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://v3x3d.itch.io/deep-night))</sub> | 8×8 暗黑奇幻平台包，400+ 圖塊，含帶動畫的玩家與敵人。itch Asset license 為 Creative Commons Zero v1.0 Universal；可商用。未使用生成式 AI。 |
+| [JadeRealms](https://3dmodelhub.io/models/?source=jaderealms)<br><img src="https://3dmodelhub.io/media/meadow_hearth_b03_starwatch_observatory-1280.jpg" alt="JadeRealms" width="160"><br><sub>圖片出處：專案 [JadeRealms](https://3dmodelhub.io/models/meadow_hearth_b03_starwatch_observatory/)</sub><br><sub>尚無可比較的熱門程度數據</sub> | 可用於商業遊戲／動畫；不可單獨轉售或重新打包；第三方元件依其來源條款<br><sub>([Custom terms (commercial games/animations; no standalone resale/repackaging; third-party components retain their own terms)](https://3dmodelhub.io/license/))</sub> | 252 筆免費靜態場景素材，包含 GLB 道具、建築、植被等；依項目提供瀏覽器預覽與 FBX/BLEND 檔案。採 AI 輔助製作；自訂條款允許用於商業遊戲與動畫，但禁止單獨轉售或重新打包，第三方來源須逐項核對。 |
 
 </details>
 
