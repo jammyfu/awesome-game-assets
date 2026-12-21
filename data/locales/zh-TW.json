@@ -625,7 +625,8 @@
     "grafxkid-sprite-pack-1": "13 個帶動畫的橫版角色（英雄、公主、機器人、敵人與史萊姆一家）。itch Asset license 為 Creative Commons Zero v1.0 Universal；署名可選。未使用生成式 AI。",
     "gdquest-steering-ai": "Godot 2D／3D 轉向行為函式庫：靠近、逃離、追擊、沿路徑、群體分離與混合智能體。GitHub API 授權為 MIT。",
     "kenney-starter-3d-platformer": "Godot 4.6 三維平台範本：二段跳、金幣、下落平台、相機環繞與手把。GitHub API 授權為 MIT；附帶精靈、模型與音效為 CC0。",
-    "kenney-starter-fps": "Godot 4.6 第一人稱射擊範本：移動、切槍、敵人，以及 CC0 精靈與模型。GitHub API 授權為 MIT。"
+    "kenney-starter-fps": "Godot 4.6 第一人稱射擊範本：移動、切槍、敵人，以及 CC0 精靈與模型。GitHub API 授權為 MIT。",
+    "jaderealms-3dmodelhub": "252 筆免費靜態場景素材，包含 GLB 道具、建築、植被等；依項目提供瀏覽器預覽與 FBX/BLEND 檔案。採 AI 輔助製作；自訂條款允許用於商業遊戲與動畫，但禁止單獨轉售或重新打包，第三方來源須逐項核對。"
   },
   "license_summaries": {
     "CC0-1.0": "可商用、可修改，免署名",
@@ -688,11 +689,12 @@
     "CC0-1.0 (assets) / MIT (code)": "素材可商用、免署名；程式碼須保留 MIT 聲明",
     "CC-BY-SA-3.0": "可商用，須署名；改作須以相同條款分享",
     "Per kit (CC0-1.0 or QAL v1.0; QAL forbids standalone asset resale)": "使用前逐項確認素材或元件的授權條件",
-    "QAL v1.0 (commercial use in products; no standalone asset resale)": "可商用進遊戲或成品；不可作為素材單獨轉售"
+    "QAL v1.0 (commercial use in products; no standalone asset resale)": "可商用進遊戲或成品；不可作為素材單獨轉售",
+    "Custom terms (commercial games/animations; no standalone resale/repackaging; third-party components retain their own terms)": "可用於商業遊戲／動畫；不可單獨轉售或重新打包；第三方元件依其來源條款"
   },
   "link_notes": {
     "pixabay-sfx": "網站對自動檢查回傳 403；授權已人工核對",
     "blender": "官方網站對自動檢查回傳 403；授權已人工核對"
   },
-  "source_sha256": "01cb2de53e027903e3fe99c2571986ece58745b4f3c56ab05b95e16a7d3219a2"
+  "source_sha256": "b02d7c7b06089697f9d34dfbb3f8c48d5a06dd2863788fb45d5d13ccd9133888"
 }

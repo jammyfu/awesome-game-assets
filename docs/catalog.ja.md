@@ -12,11 +12,11 @@
 
 **[素材の表を見る](#3d-モデル2d-スプライト)** · [貢献する](../CONTRIBUTING.md)
 
-各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-19 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
+各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-21 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
 
 スマートフォンでは表を左右にスワイプして、プロジェクト・利用条件・用途を比較できます。
 
-- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (213)
+- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (214)
 - [UI・アイコン・HUD](#uiアイコンhud) (39)
 - [テクスチャ・マテリアル](#テクスチャマテリアル) (19)
 - [効果音・オーディオ](#効果音オーディオ) (30)
@@ -37,7 +37,7 @@
 - プロジェクトまたは公式サイトにライセンスが明記された公開元のみ掲載します。素材ごとのライセンスはその旨を表示しているため、使用前に個別に確認してください。
 - 海賊版、クラック、スターの不正獲得が見られるリポジトリは掲載しません。スター、フォーク、活動状況を確認し、アーカイブ済みまたは利用不能なものも除外します。
 - 自動チェックではリンク切れ、ボット対策による遮断、タイムアウトを報告します。警告があることは、アクセスできると確認済みであることを意味しません。
-- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-19 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
+- ライセンスはカタログの基準日 2026-11-12 に確認し、以降の追加は 2026-12-21 までです。既存項目をその後の日付で再確認したものではありません。GitHub API の `license` フィールド、または各行からリンクした公式ライセンスページを確認しました。
 - プレビューは元のプロジェクトの画像を出典付きで参照しています。ここでの表示は再利用の許諾ではありません。リンク先の素材利用条件を確認してください。ヘッダー・分類用イラストは生成画像です。原画像が見つからない場合は明記し、架空の成果画像で代用しません。
 
 ## 3D モデル・2D スプライト
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>画像の出典： [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 装備や衣装を含む、16x16 ピクセルのローグライク用キャラクタースプライト。 |
 
 <details>
-<summary>残り 198 件を表示</summary>
+<summary>残り 199 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -264,6 +264,7 @@
 | [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)<br><img src="https://img.itch.zone/aW1nLzc4NTgwNTMucG5n/original/JX0UcB.png" alt="GrafxKid Mini Pixel Pack 3" width="160"><br><sub>画像の出典： [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-pixel-pack-3))</sub> | 自機、敵 3 種、弾、アイテム、HUD、ループする宇宙背景の小さなシューティングキット。itch Asset license は Creative Commons Zero v1.0 Universal。クレジット任意。生成 AI 不使用。Mini Pixel Pack 1・2 とは別。 |
 | [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)<br><img src="https://img.itch.zone/aW1nLzE5ODAxMDQ0LnBuZw==/original/ONTanw.png" alt="VEXED Retro Lines (free)" width="160"><br><sub>画像の出典： [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://v3x3d.itch.io/retro-lines))</sub> | 無料の 16×16 ネオン線画プラットフォーマー用タイル。アニメ付きプレイヤーと敵あり。itch Asset license は Creative Commons Zero v1.0 Universal。この行は無料 zip のみ。Premium は有料。生成 AI 不使用。 |
 | [VEXED Deep Night](https://v3x3d.itch.io/deep-night)<br><img src="https://img.itch.zone/aW1nLzI5NjUwMzgucG5n/original/v61XRf.png" alt="VEXED Deep Night" width="160"><br><sub>画像の出典： [VEXED Deep Night](https://v3x3d.itch.io/deep-night)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://v3x3d.itch.io/deep-night))</sub> | 8×8 ダークファンタジー向けプラットフォーマーパック。タイル 400 点以上、アニメ付きプレイヤーと敵あり。itch Asset license は Creative Commons Zero v1.0 Universal。商用利用可。生成 AI 不使用。 |
+| [JadeRealms](https://3dmodelhub.io/models/?source=jaderealms)<br><img src="https://3dmodelhub.io/media/meadow_hearth_b03_starwatch_observatory-1280.jpg" alt="JadeRealms" width="160"><br><sub>画像の出典： [JadeRealms](https://3dmodelhub.io/models/meadow_hearth_b03_starwatch_observatory/)</sub><br><sub>比較可能な人気指標なし</sub> | 商用ゲーム／アニメーションへの利用可。単体再販売・再パッケージ化は禁止。第三者コンポーネントは各出典の条件に従う<br><sub>([Custom terms (commercial games/animations; no standalone resale/repackaging; third-party components retain their own terms)](https://3dmodelhub.io/license/))</sub> | 252 点の無料の静的シーン素材。GLB の小道具・建物・植生などを収録し、項目によってブラウザプレビューと FBX/BLEND を提供。AI 支援の制作工程で、独自条項は商用ゲーム・アニメーションでの利用を認める一方、単体再販売と再パッケージ化を禁じ、第三者由来の条件は個別に確認する。 |
 
 </details>
 

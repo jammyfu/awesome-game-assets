@@ -12,11 +12,11 @@
 
 **[에셋 표 둘러보기](#3d-모델과-2d-스프라이트)** · [기여하기](../CONTRIBUTING.md)
 
-분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-19까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](discovery.md).
+분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-21까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](discovery.md).
 
 휴대폰에서는 표를 좌우로 밀어 프로젝트, 사용 조건, 용도를 비교하세요.
 
-- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (213)
+- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (214)
 - [UI·아이콘·HUD](#ui아이콘hud) (39)
 - [텍스처와 머티리얼](#텍스처와-머티리얼) (19)
 - [효과음과 오디오](#효과음과-오디오) (30)
@@ -37,7 +37,7 @@
 - 프로젝트나 공식 사이트에 라이선스가 명확히 기재된 자료만 수록합니다. 에셋별 라이선스는 따로 표시하므로 사용 전에 개별 조건을 확인하세요.
 - 불법 복제, 크랙, 스타 조작 저장소는 제외합니다. 스타, 포크, 활동 내역을 확인하며 보관 처리되었거나 사용할 수 없는 저장소도 제외합니다.
 - 자동 검사는 끊어진 링크, 봇 차단, 시간 초과를 보고합니다. 경고가 있다고 해서 해당 자료에 정상적으로 접속할 수 있음이 확인된 것은 아닙니다.
-- 라이선스는 목록 스냅샷 2026-11-12에 확인했으며, 이후 추가는 2026-12-19까지입니다. 기존 항목을 그 이후 날짜에 다시 확인한 것은 아닙니다. GitHub API의 `license` 필드 또는 각 행에 연결된 공식 라이선스 페이지에서 확인했습니다.
+- 라이선스는 목록 스냅샷 2026-11-12에 확인했으며, 이후 추가는 2026-12-21까지입니다. 기존 항목을 그 이후 날짜에 다시 확인한 것은 아닙니다. GitHub API의 `license` 필드 또는 각 행에 연결된 공식 라이선스 페이지에서 확인했습니다.
 - 미리보기는 원본 프로젝트의 이미지를 링크하고 출처를 표기합니다. 여기서의 전시는 재사용 권한을 부여하지 않으므로 원본 에셋의 조건을 확인하세요. 대표·분류 이미지는 생성 이미지이며, 원본 미리보기가 없는 경우 이를 명시하고 가상의 결과물로 대체하지 않습니다.
 
 ## 3D 모델과 2D 스프라이트
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 장비와 의상을 갖춘 16x16 픽셀 로그라이크 캐릭터 스프라이트입니다. |
 
 <details>
-<summary>나머지 198개 펼치기</summary>
+<summary>나머지 199개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -264,6 +264,7 @@
 | [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)<br><img src="https://img.itch.zone/aW1nLzc4NTgwNTMucG5n/original/JX0UcB.png" alt="GrafxKid Mini Pixel Pack 3" width="160"><br><sub>이미지 출처: 프로젝트 [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-pixel-pack-3))</sub> | 플레이어 함선·적 3종·탄체·픽업·HUD·루프 우주 배경이 든 미니 슈팅 키트. itch Asset license는 Creative Commons Zero v1.0 Universal. 크레딧은 선택. 생성형 AI 미사용. Mini Pixel Pack 1·2와는 별개입니다. |
 | [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)<br><img src="https://img.itch.zone/aW1nLzE5ODAxMDQ0LnBuZw==/original/ONTanw.png" alt="VEXED Retro Lines (free)" width="160"><br><sub>이미지 출처: 프로젝트 [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://v3x3d.itch.io/retro-lines))</sub> | 무료 16×16 네온 선화 플랫폼 타일. 애니메이션 플레이어와 적 포함. itch Asset license는 Creative Commons Zero v1.0 Universal. 이 항목은 무료 zip만 수록하며 Premium은 유료입니다. 생성형 AI 미사용. |
 | [VEXED Deep Night](https://v3x3d.itch.io/deep-night)<br><img src="https://img.itch.zone/aW1nLzI5NjUwMzgucG5n/original/v61XRf.png" alt="VEXED Deep Night" width="160"><br><sub>이미지 출처: 프로젝트 [VEXED Deep Night](https://v3x3d.itch.io/deep-night)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://v3x3d.itch.io/deep-night))</sub> | 8×8 다크 판타지 플랫폼 팩. 타일 400개 이상, 애니메이션 플레이어와 적 포함. itch Asset license는 Creative Commons Zero v1.0 Universal. 상업 이용 가능. 생성형 AI 미사용. |
+| [JadeRealms](https://3dmodelhub.io/models/?source=jaderealms)<br><img src="https://3dmodelhub.io/media/meadow_hearth_b03_starwatch_observatory-1280.jpg" alt="JadeRealms" width="160"><br><sub>이미지 출처: 프로젝트 [JadeRealms](https://3dmodelhub.io/models/meadow_hearth_b03_starwatch_observatory/)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업 게임·애니메이션 사용 가능; 단독 재판매·재패키징 금지; 제3자 구성 요소는 각 출처 조건을 따름<br><sub>([Custom terms (commercial games/animations; no standalone resale/repackaging; third-party components retain their own terms)](https://3dmodelhub.io/license/))</sub> | 252개의 무료 정적 장면 에셋 모음으로 GLB 소품·건물·식물을 제공하며 항목에 따라 브라우저 미리보기와 FBX/BLEND 파일이 있습니다. AI 보조 제작 과정이며 자체 조건은 상업 게임·애니메이션 사용을 허용하지만 단독 재판매와 재패키징을 금지하므로 제3자 출처 조건을 항목별로 확인해야 합니다. |
 
 </details>
 
