@@ -1,6 +1,6 @@
 {
   "verified_on": "2026-11-12",
-  "additions_verified_on": "2026-12-19",
+  "additions_verified_on": "2026-12-25",
   "categories": [
     {
       "id": "models",
@@ -105,12 +105,12 @@
       "zh": "上千套风格统一的 2D 精灵、UI、3D 模型和音效包，适合做原型和 Game Jam。",
       "image": {
         "type": "original",
-        "src": "https://kenney.nl/media/pages/assets/mini-characters/357d1a9452-1794046878/preview-400x.png",
+        "src": "https://kenney.nl/media/pages/assets/mini-characters/357d1a9452-1797791697/preview-400x.png",
         "source": "https://kenney.nl/assets",
         "kind": "asset-preview",
         "display_status": "verified",
-        "checked_on": "2026-11-12",
-        "provenance": "official-site-or-readme"
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
       },
       "license_zh": "CC0-1.0",
       "popularity": {
@@ -8834,12 +8834,12 @@
       "zh": "40 件带动画的 3D Mini 系列角色（人物，含残障形象）。2024-07-17 发布，2.0 更新于 2026-11-07。",
       "image": {
         "type": "original",
-        "src": "https://kenney.nl/media/pages/assets/mini-characters/357d1a9452-1794046878/preview.png",
+        "src": "https://kenney.nl/media/pages/assets/mini-characters/357d1a9452-1797791697/preview.png",
         "source": "https://kenney.nl/assets/mini-characters",
         "kind": "preview",
         "display_status": "verified",
-        "checked_on": "2026-12-07",
-        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
       },
       "popularity": {
         "metric": null,
@@ -15100,6 +15100,541 @@
         "value": 1034,
         "source": "https://github.com/KenneyNL/Starter-Kit-FPS",
         "observed_at": "2026-12-19T12:00:00+00:00"
+      }
+    },
+    {
+      "id": "gdquest-4-3d-tps",
+      "category": "abilities",
+      "name": "gdquest-demos/godot-4-3d-third-person-controller",
+      "url": "https://github.com/gdquest-demos/godot-4-3d-third-person-controller",
+      "license": "MIT (code) / CC-BY-NC-SA-4.0 (art)",
+      "license_zh": "MIT（代码）/ CC-BY-NC-SA-4.0（美术）",
+      "license_source": "https://github.com/gdquest-demos/godot-4-3d-third-person-controller/blob/main/LICENSE",
+      "en": "Godot 4 third-person shooter demo: run, jump, melee, aim, shoot and grenades, plus flying and ground enemies. GitHub API license NOASSERTION; LICENSE file is MIT for scripts/scenes and CC-BY-NC-SA-4.0 for textures and models (non-commercial art).",
+      "zh": "Godot 4 第三人称射击示例：跑、跳、近战、瞄准、射击和手雷，以及飞行与地面敌人。GitHub API 许可证为 NOASSERTION；LICENSE 写明脚本/场景为 MIT，贴图与模型为 CC-BY-NC-SA-4.0（美术仅限非商用）。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/gdquest-demos/godot-4-3d-third-person-controller/main/static/third-person-shooter-demo.webp",
+        "source": "https://github.com/gdquest-demos/godot-4-3d-third-person-controller",
+        "kind": "demo-screenshot",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 1062,
+        "source": "https://github.com/gdquest-demos/godot-4-3d-third-person-controller",
+        "observed_at": "2026-12-25T03:00:00+00:00"
+      }
+    },
+    {
+      "id": "gdquest-2d-tactical-space-combat",
+      "category": "abilities",
+      "name": "gdquest-demos/godot-2d-tactical-space-combat",
+      "url": "https://github.com/gdquest-demos/godot-2d-tactical-space-combat",
+      "license": "MIT",
+      "license_zh": "MIT",
+      "license_source": "https://github.com/gdquest-demos/godot-2d-tactical-space-combat",
+      "en": "Godot 3.2.4+ real-time ship-interior combat demo: room layout, hull HP, projectile and laser systems. GitHub API license MIT. Original GDQuest art; needs Godot 3, not Godot 4.",
+      "zh": "Godot 3.2.4+ 实时舰内战斗示例：舱室布局、船体生命、弹体与激光系统。GitHub API 许可证为 MIT。原作为 GDQuest 绘制；需要 Godot 3，不能直接在 Godot 4 运行。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/gdquest-demos/godot-2d-tactical-space-combat/master/images/godot-tactical-space-combat.png",
+        "source": "https://github.com/gdquest-demos/godot-2d-tactical-space-combat",
+        "kind": "demo-screenshot",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 114,
+        "source": "https://github.com/gdquest-demos/godot-2d-tactical-space-combat",
+        "observed_at": "2026-12-25T03:00:00+00:00"
+      }
+    },
+    {
+      "id": "kenney-starter-city-builder",
+      "category": "engines",
+      "name": "KenneyNL/Starter-Kit-City-Builder",
+      "url": "https://github.com/KenneyNL/Starter-Kit-City-Builder",
+      "license": "CC0-1.0 (assets) / MIT (code)",
+      "license_zh": "CC0-1.0（素材）/ MIT（代码）",
+      "license_source": "https://github.com/KenneyNL/Starter-Kit-City-Builder",
+      "en": "Godot 4.6 3D city-builder template: place/remove buildings, orbit camera, MeshLibrary generation and save/load. GitHub API license MIT; bundled sprites and models are CC0.",
+      "zh": "Godot 4.6 三维城市建设模板：放置/拆除建筑、环绕相机、MeshLibrary 生成和存档。GitHub API 许可证为 MIT；附带精灵和模型为 CC0。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/KenneyNL/Starter-Kit-City-Builder/main/screenshots/screenshot.png",
+        "source": "https://github.com/KenneyNL/Starter-Kit-City-Builder",
+        "kind": "demo-screenshot",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 1544,
+        "source": "https://github.com/KenneyNL/Starter-Kit-City-Builder",
+        "observed_at": "2026-12-25T03:00:00+00:00"
+      }
+    },
+    {
+      "id": "kenney-starter-racing",
+      "category": "engines",
+      "name": "KenneyNL/Starter-Kit-Racing",
+      "url": "https://github.com/KenneyNL/Starter-Kit-Racing",
+      "license": "CC0-1.0 (assets) / MIT (code)",
+      "license_zh": "CC0-1.0（素材）/ MIT（代码）",
+      "license_source": "https://github.com/KenneyNL/Starter-Kit-Racing",
+      "en": "Godot 4.6 arcade racing template: vehicle controls, smoke, GridMap tracks. GitHub API license MIT; bundled 3D models and sounds are CC0.",
+      "zh": "Godot 4.6 街机竞速模板：载具操控、烟雾、GridMap 赛道。GitHub API 许可证为 MIT；附带 3D 模型和音效为 CC0。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/KenneyNL/Starter-Kit-Racing/main/screenshots/screenshot.png",
+        "source": "https://github.com/KenneyNL/Starter-Kit-Racing",
+        "kind": "demo-screenshot",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 493,
+        "source": "https://github.com/KenneyNL/Starter-Kit-Racing",
+        "observed_at": "2026-12-25T03:00:00+00:00"
+      }
+    },
+    {
+      "id": "kenney-starter-match-3",
+      "category": "engines",
+      "name": "KenneyNL/Starter-Kit-Match-3",
+      "url": "https://github.com/KenneyNL/Starter-Kit-Match-3",
+      "license": "CC0-1.0 (assets) / MIT (code)",
+      "license_zh": "CC0-1.0（素材）/ MIT（代码）",
+      "license_source": "https://github.com/KenneyNL/Starter-Kit-Match-3",
+      "en": "Godot 4.6 match-3 template: click-drag swaps, particles, sounds and custom cursors. GitHub API license MIT; bundled 2D sprites are CC0.",
+      "zh": "Godot 4.6 三消模板：拖拽交换、粒子、音效和自定义光标。GitHub API 许可证为 MIT；附带 2D 精灵为 CC0。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/KenneyNL/Starter-Kit-Match-3/main/screenshots/screenshot.png",
+        "source": "https://github.com/KenneyNL/Starter-Kit-Match-3",
+        "kind": "demo-screenshot",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 223,
+        "source": "https://github.com/KenneyNL/Starter-Kit-Match-3",
+        "observed_at": "2026-12-25T03:00:00+00:00"
+      }
+    },
+    {
+      "id": "kenney-coaster-kit",
+      "category": "models",
+      "name": "Kenney Coaster Kit",
+      "url": "https://kenney.nl/assets/coaster-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/coaster-kit",
+      "en": "180 low-poly roller-coaster track pieces in GLB/FBX. Pack page states CC0 License.",
+      "zh": "180 个低多边形过山车轨道部件，GLB/FBX。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/coaster-kit/9b3b95c4c9-1797791738/preview-coaster-monorail.png",
+        "source": "https://kenney.nl/assets/coaster-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/coaster-kit",
+        "observed_at": "2026-12-25",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-prototype-kit",
+      "category": "models",
+      "name": "Kenney Prototype Kit",
+      "url": "https://kenney.nl/assets/prototype-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/prototype-kit",
+      "en": "145 prototype 3D pieces (characters, vehicles, walls, buildings) with animated variants. Pack page states CC0 License.",
+      "zh": "145 个原型 3D 部件（角色、载具、墙体、建筑），含动画变体。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/prototype-kit/6ed928c9d0-1797791715/preview.png",
+        "source": "https://kenney.nl/assets/prototype-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/prototype-kit",
+        "observed_at": "2026-12-25",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-pico-8-platformer",
+      "category": "models",
+      "name": "Kenney Pico-8 Platformer",
+      "url": "https://kenney.nl/assets/pico-8-platformer",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/pico-8-platformer",
+      "en": "150 eight-by-eight platformer tiles, characters and enemies. Pack page states CC0 License.",
+      "zh": "150 个 8x8 平台图块、角色和敌人。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/pico-8-platformer/2abfa71aef-1797791707/sample.png",
+        "source": "https://kenney.nl/assets/pico-8-platformer",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/pico-8-platformer",
+        "observed_at": "2026-12-25",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-mini-arcade",
+      "category": "models",
+      "name": "Kenney Mini Arcade",
+      "url": "https://kenney.nl/assets/mini-arcade",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/mini-arcade",
+      "en": "20 mini arcade cabinets with animated variants. Pack page states CC0 License.",
+      "zh": "20 台迷你街机柜，含动画变体。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/mini-arcade/a766ceba5b-1797791692/sample.png",
+        "source": "https://kenney.nl/assets/mini-arcade",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/mini-arcade",
+        "observed_at": "2026-12-25",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-building-kit",
+      "category": "models",
+      "name": "Kenney Building Kit",
+      "url": "https://kenney.nl/assets/building-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/building-kit",
+      "en": "80 modular 3D building pieces with animated variants. Pack page states CC0 License.",
+      "zh": "80 个模块化 3D 建筑部件，含动画变体。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/building-kit/617be3e07b-1797791687/sample.png",
+        "source": "https://kenney.nl/assets/building-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/building-kit",
+        "observed_at": "2026-12-25",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-pico-8-city",
+      "category": "models",
+      "name": "Kenney Pico-8 City",
+      "url": "https://kenney.nl/assets/pico-8-city",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/pico-8-city",
+      "en": "360 eight-by-eight city tiles, vehicles and town pieces. Pack page states CC0 License.",
+      "zh": "360 个 8x8 城市图块、载具和城镇部件。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/pico-8-city/5b5e43e086-1797792034/sample.png",
+        "source": "https://kenney.nl/assets/pico-8-city",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/pico-8-city",
+        "observed_at": "2026-12-25",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-sketch-desert",
+      "category": "models",
+      "name": "Kenney Sketch Desert",
+      "url": "https://kenney.nl/assets/sketch-desert",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/sketch-desert",
+      "en": "240 isometric sketch-style desert RPG tiles. Pack page states CC0 License. Distinct from Sketch Town.",
+      "zh": "240 个等距速写风沙漠 RPG 图块。包页标明 CC0 License。有别于 Sketch Town。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/sketch-desert/8688946b28-1797791878/sample.png",
+        "source": "https://kenney.nl/assets/sketch-desert",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/sketch-desert",
+        "observed_at": "2026-12-25",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-mini-arena",
+      "category": "models",
+      "name": "Kenney Mini Arena",
+      "url": "https://kenney.nl/assets/mini-arena",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/mini-arena",
+      "en": "20 animated mini arena props for battle arenas. Pack page states CC0 License.",
+      "zh": "20 个迷你竞技场动画道具。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/mini-arena/acc1e8d98e-1797791649/sample.png",
+        "source": "https://kenney.nl/assets/mini-arena",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/mini-arena",
+        "observed_at": "2026-12-25",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-cursor-pixel-pack",
+      "category": "ui",
+      "name": "Kenney Cursor Pixel Pack",
+      "url": "https://kenney.nl/assets/cursor-pixel-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/cursor-pixel-pack",
+      "en": "180 sixteen-by-sixteen pixel cursor and pointer icons. Pack page states CC0 License. Distinct from Cursor Pack.",
+      "zh": "180 个 16x16 像素光标与指针图标。包页标明 CC0 License。有别于 Cursor Pack。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/cursor-pixel-pack/c79ea7ecd0-1797791694/preview.png",
+        "source": "https://kenney.nl/assets/cursor-pixel-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/cursor-pixel-pack",
+        "observed_at": "2026-12-25",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-pattern-pack-pixel",
+      "category": "textures",
+      "name": "Kenney Pattern Pack Pixel",
+      "url": "https://kenney.nl/assets/pattern-pack-pixel",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/pattern-pack-pixel",
+      "en": "60 seamless 16x16 pixel patterns for tiles and VFX. Pack page states CC0 License. Distinct from Pattern Pack Extra and Pattern Pack Lines.",
+      "zh": "60 张无缝 16x16 像素图案，用于图块和特效。包页标明 CC0 License。有别于 Pattern Pack Extra 与 Pattern Pack Lines。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/pattern-pack-pixel/481a61c702-1797791887/preview.png",
+        "source": "https://kenney.nl/assets/pattern-pack-pixel",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/pattern-pack-pixel",
+        "observed_at": "2026-12-25",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "foozle-void-pickups",
+      "category": "models",
+      "name": "Foozle Void Pickups Pack",
+      "url": "https://foozlecc.itch.io/void-pickups-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://foozlecc.itch.io/void-pickups-pack",
+      "en": "Twelve animated space pickups that pair with Void Main Ship. Page states Creative Commons Zero, CC0; itch Asset license Creative Commons Zero v1.0 Universal. Commissioned art. No generative AI.",
+      "zh": "12 个太空拾取物动画，可与 Void 主舰搭配。页面写明 Creative Commons Zero, CC0；itch Asset license 为 Creative Commons Zero v1.0 Universal。委托绘制。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzk4MjIxNzEucG5n/original/ig8R2p.png",
+        "source": "https://foozlecc.itch.io/void-pickups-pack",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://foozlecc.itch.io/void-pickups-pack",
+        "observed_at": "2026-12-25",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "foozle-spire-tower-pack-1",
+      "category": "models",
+      "name": "Foozle Spire Tower Pack 1",
+      "url": "https://foozlecc.itch.io/spire-tower-pack-1",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://foozlecc.itch.io/spire-tower-pack-1",
+      "en": "Two animated tower-defense towers with three levels each, rotating weapons, projectiles and impacts. Page states Creative Commons Zero, CC0; itch Asset license Creative Commons Zero v1.0 Universal. No generative AI.",
+      "zh": "两座塔防动画塔，各三档等级，含可旋转武器、弹体和命中效果。页面写明 Creative Commons Zero, CC0；itch Asset license 为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzEwMDkwNjU2LnBuZw==/original/xJkC9G.png",
+        "source": "https://foozlecc.itch.io/spire-tower-pack-1",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://foozlecc.itch.io/spire-tower-pack-1",
+        "observed_at": "2026-12-25",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "foozle-lucifer-effects",
+      "category": "vfx",
+      "name": "Foozle Lucifer Effects",
+      "url": "https://foozlecc.itch.io/lucifer-effects",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://foozlecc.itch.io/lucifer-effects",
+      "en": "Pixel RPG attack, pickup and equipment VFX with Aseprite sources. Page states Creative Commons Zero, CC0; itch Asset license Creative Commons Zero v1.0 Universal. No generative AI.",
+      "zh": "像素 RPG 攻击、拾取和装备特效，含 Aseprite 源文件。页面写明 Creative Commons Zero, CC0；itch Asset license 为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzk3NjQ3NjkucG5n/original/Nc1l2S.png",
+        "source": "https://foozlecc.itch.io/lucifer-effects",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://foozlecc.itch.io/lucifer-effects",
+        "observed_at": "2026-12-25",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "luizmelo-martial-hero-3",
+      "category": "models",
+      "name": "LuizMelo Martial Hero 3",
+      "url": "https://luizmelo.itch.io/martial-hero-3",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/martial-hero-3",
+      "en": "Animated martial-hero sheets: idle 10, run 8, three attacks, jump/fall, hit 3, death 11. itch Asset license Creative Commons Zero v1.0 Universal. No generative AI. Distinct from Martial Hero and Martial Hero 2.",
+      "zh": "武侠英雄动画图集：待机 10、跑 8、三套攻击、跳/落、受击 3、死亡 11。itch Asset license 为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有别于 Martial Hero 与 Martial Hero 2。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzYzMzc1NTkuZ2lm/original/LbFkX3.gif",
+        "source": "https://luizmelo.itch.io/martial-hero-3",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://luizmelo.itch.io/martial-hero-3",
+        "observed_at": "2026-12-25",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "luizmelo-medieval-warrior-3",
+      "category": "models",
+      "name": "LuizMelo Medieval Warrior Pack 3",
+      "url": "https://luizmelo.itch.io/medieval-warrior-pack-3",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/medieval-warrior-pack-3",
+      "en": "26x38 medieval warrior sheets: idle 10, run 6, jump/fall, three attacks, hit 3, death 9. itch Asset license Creative Commons Zero v1.0 Universal. No generative AI. Distinct from Medieval Warrior Pack 2.",
+      "zh": "26x38 中世纪战士图集：待机 10、跑 6、跳/落、三套攻击、受击 3、死亡 9。itch Asset license 为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有别于 Medieval Warrior Pack 2。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzUxODA0OTMuZ2lm/original/ooWD58.gif",
+        "source": "https://luizmelo.itch.io/medieval-warrior-pack-3",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-25",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-25. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://luizmelo.itch.io/medieval-warrior-pack-3",
+        "observed_at": "2026-12-25",
+        "status": "no_comparable_metric"
       }
     }
   ],

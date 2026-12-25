@@ -1,5 +1,11 @@
 # CHANGELOG.md
 
+## 2026-12-25（日更目录采集）
+
+- 新增 20 条已核验素材与 Godot 起步模板／战斗示例，清单 **570 → 590** 条、仍为 15 类五语表格。
+- 修正 Kenney Mini Characters 官方预览死链（旧 media 哈希 404 → 包页现行 `preview.png` / `preview-400x.png`）。
+- 不改、不关、不合外部 PR #22、#24、#26。
+
 ## 2026-12-20（合入全部未合并 origin 分支）
 
 - 将 jammyfu/awesome-game-assets 上全部未合并日更目录（PR #14–#21、#23）合入单一 PR；不改外部 fork PR #22、#24。
