@@ -625,7 +625,27 @@
     "grafxkid-sprite-pack-1": "히어로·공주·로봇·적·슬라임 가족 등 사이드스크롤 애니메이션 캐릭터 13개. itch Asset license는 Creative Commons Zero v1.0 Universal. 크레딧은 선택. 생성형 AI 미사용.",
     "gdquest-steering-ai": "Godot 2D/3D 스티어링 행동 라이브러리. 추적·도주·추격·경로 따라가기·군집 분리·혼합 에이전트. GitHub API 라이선스는 MIT.",
     "kenney-starter-3d-platformer": "Godot 4.6 3D 플랫폼 템플릿. 더블 점프·코인·낙하 발판·카메라 궤도·게임패드. GitHub API 라이선스는 MIT. 동봉 스프라이트·모델·효과음은 CC0.",
-    "kenney-starter-fps": "Godot 4.6 1인칭 슈터 템플릿. 이동·무기 전환·적, CC0 스프라이트와 모델 포함. GitHub API 라이선스는 MIT."
+    "kenney-starter-fps": "Godot 4.6 1인칭 슈터 템플릿. 이동·무기 전환·적, CC0 스프라이트와 모델 포함. GitHub API 라이선스는 MIT.",
+    "gdquest-4-3d-tps": "Godot 4 3인칭 슈터 데모. 달리기·점프·근접·조준·사격·수류탄, 비행 적과 지상 적. GitHub API 라이선스는 NOASSERTION. LICENSE는 스크립트/씬 MIT, 텍스처와 모델은 CC-BY-NC-SA-4.0(아트는 비상업).",
+    "gdquest-2d-tactical-space-combat": "Godot 3.2.4 이상 실시간 함내 전투 데모. 방 배치, 선체 HP, 탄체와 레이저. GitHub API 라이선스는 MIT. 원화는 GDQuest. Godot 3용이며 Godot 4에서는 그대로 실행되지 않습니다.",
+    "kenney-starter-city-builder": "Godot 4.6 3D 도시 건설 템플릿. 건물 배치/철거, 궤도 카메라, MeshLibrary 생성, 저장/불러오기. GitHub API 라이선스는 MIT. 동봉 스프라이트와 모델은 CC0.",
+    "kenney-starter-racing": "Godot 4.6 아케이드 레이싱 템플릿. 차량 조작, 연기, GridMap 트랙. GitHub API 라이선스는 MIT. 동봉 3D 모델과 효과음은 CC0.",
+    "kenney-starter-match-3": "Godot 4.6 매치 3 템플릿. 드래그 교환, 파티클, 효과음, 커스텀 커서. GitHub API 라이선스는 MIT. 동봉 2D 스프라이트는 CC0.",
+    "kenney-coaster-kit": "저폴리 롤러코스터 궤도 부품 180개. GLB/FBX. 팩 페이지에 CC0 License 명시.",
+    "kenney-prototype-kit": "프로토타입용 3D 부품 145개(캐릭터, 탈것, 벽, 건물). 애니메이션 변형 포함. 팩 페이지에 CC0 License 명시.",
+    "kenney-pico-8-platformer": "8×8 플랫포머 타일·캐릭터·적 150개. 팩 페이지에 CC0 License 명시.",
+    "kenney-mini-arcade": "미니 아케이드 캐비닛 20대. 애니메이션 변형 포함. 팩 페이지에 CC0 License 명시.",
+    "kenney-building-kit": "모듈형 3D 건물 부품 80개. 애니메이션 변형 포함. 팩 페이지에 CC0 License 명시.",
+    "kenney-pico-8-city": "8×8 도시 타일·탈것·마을 부품 360개. 팩 페이지에 CC0 License 명시.",
+    "kenney-sketch-desert": "아이소메트릭 스케치풍 사막 RPG 타일 240개. 팩 페이지에 CC0 License 명시. Sketch Town과는 별개입니다.",
+    "kenney-mini-arena": "배틀 아레나용 미니 소품 20개. 애니메이션 포함. 팩 페이지에 CC0 License 명시.",
+    "kenney-cursor-pixel-pack": "16×16 픽셀 커서·포인터 아이콘 180개. 팩 페이지에 CC0 License 명시. Cursor Pack과는 별개입니다.",
+    "kenney-pattern-pack-pixel": "타일과 VFX용 심리스 16×16 픽셀 패턴 60종. 팩 페이지에 CC0 License 명시. Pattern Pack Extra 및 Pattern Pack Lines와는 별개입니다.",
+    "foozle-void-pickups": "Void 주력함과 짝을 이루는 우주 픽업 애니메이션 12종. 페이지에 Creative Commons Zero, CC0. itch Asset license는 Creative Commons Zero v1.0 Universal. 의뢰 제작. 생성형 AI 미사용.",
+    "foozle-spire-tower-pack-1": "타워 디펜스용 애니메이션 타워 2기. 각 3단계, 회전 무기·탄체·명중 효과. 페이지에 Creative Commons Zero, CC0. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "foozle-lucifer-effects": "픽셀 RPG 공격·픽업·장비 VFX. Aseprite 소스 동봉. 페이지에 Creative Commons Zero, CC0. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용.",
+    "luizmelo-martial-hero-3": "무협 히어로 애니메이션 시트. 대기 10, 달리기 8, 공격 3종, 점프/낙하, 피격 3, 사망 11. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. Martial Hero 및 Martial Hero 2와는 별개입니다.",
+    "luizmelo-medieval-warrior-3": "26×38 중세 전사 시트. 대기 10, 달리기 6, 점프/낙하, 공격 3종, 피격 3, 사망 9. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. Medieval Warrior Pack 2와는 별개입니다."
   },
   "license_summaries": {
     "CC0-1.0": "상업적 이용·수정 가능, 출처 표기 불필요",
@@ -694,5 +714,5 @@
     "pixabay-sfx": "자동 검사에 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다.",
     "blender": "자동 검사에 공식 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다."
   },
-  "source_sha256": "01cb2de53e027903e3fe99c2571986ece58745b4f3c56ab05b95e16a7d3219a2"
+  "source_sha256": "d35a77d16cb984fa45246c2888420ba1b63b1e2d1a8d25a8dc6d35c730921424"
 }

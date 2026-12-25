@@ -625,7 +625,27 @@
     "grafxkid-sprite-pack-1": "13 個帶動畫的橫版角色（英雄、公主、機器人、敵人與史萊姆一家）。itch Asset license 為 Creative Commons Zero v1.0 Universal；署名可選。未使用生成式 AI。",
     "gdquest-steering-ai": "Godot 2D／3D 轉向行為函式庫：靠近、逃離、追擊、沿路徑、群體分離與混合智能體。GitHub API 授權為 MIT。",
     "kenney-starter-3d-platformer": "Godot 4.6 三維平台範本：二段跳、金幣、下落平台、相機環繞與手把。GitHub API 授權為 MIT；附帶精靈、模型與音效為 CC0。",
-    "kenney-starter-fps": "Godot 4.6 第一人稱射擊範本：移動、切槍、敵人，以及 CC0 精靈與模型。GitHub API 授權為 MIT。"
+    "kenney-starter-fps": "Godot 4.6 第一人稱射擊範本：移動、切槍、敵人，以及 CC0 精靈與模型。GitHub API 授權為 MIT。",
+    "gdquest-4-3d-tps": "Godot 4 第三人稱射擊範例：跑、跳、近戰、瞄準、射擊與手榴彈，以及飛行與地面敵人。GitHub API 授權為 NOASSERTION；LICENSE 寫明腳本／場景為 MIT，貼圖與模型為 CC-BY-NC-SA-4.0（美術僅限非商用）。",
+    "gdquest-2d-tactical-space-combat": "Godot 3.2.4+ 即時艦內戰鬥範例：艙室配置、船體生命、彈體與雷射系統。GitHub API 授權為 MIT。原作為 GDQuest 繪製；需 Godot 3，無法直接在 Godot 4 執行。",
+    "kenney-starter-city-builder": "Godot 4.6 三維城市建設範本：放置／拆除建築、環繞相機、MeshLibrary 產生與存檔。GitHub API 授權為 MIT；附帶精靈與模型為 CC0。",
+    "kenney-starter-racing": "Godot 4.6 街機競速範本：載具操控、煙霧、GridMap 賽道。GitHub API 授權為 MIT；附帶 3D 模型與音效為 CC0。",
+    "kenney-starter-match-3": "Godot 4.6 三消範本：拖曳交換、粒子、音效與自訂游標。GitHub API 授權為 MIT；附帶 2D 精靈為 CC0。",
+    "kenney-coaster-kit": "180 個低多邊形雲霄飛車軌道組件，GLB／FBX。包頁標明 CC0 License。",
+    "kenney-prototype-kit": "145 個原型 3D 組件（角色、載具、牆面、建築），含動畫變體。包頁標明 CC0 License。",
+    "kenney-pico-8-platformer": "150 個 8×8 平台圖塊、角色與敵人。包頁標明 CC0 License。",
+    "kenney-mini-arcade": "20 台迷你街機櫃，含動畫變體。包頁標明 CC0 License。",
+    "kenney-building-kit": "80 個模組化 3D 建築組件，含動畫變體。包頁標明 CC0 License。",
+    "kenney-pico-8-city": "360 個 8×8 城市圖塊、載具與城鎮組件。包頁標明 CC0 License。",
+    "kenney-sketch-desert": "240 個等距速寫風沙漠 RPG 圖塊。包頁標明 CC0 License。有別於 Sketch Town。",
+    "kenney-mini-arena": "20 個迷你競技場動畫道具。包頁標明 CC0 License。",
+    "kenney-cursor-pixel-pack": "180 個 16×16 像素游標與指標圖示。包頁標明 CC0 License。有別於 Cursor Pack。",
+    "kenney-pattern-pack-pixel": "60 張無縫 16×16 像素圖案，用於圖塊與特效。包頁標明 CC0 License。有別於 Pattern Pack Extra 與 Pattern Pack Lines。",
+    "foozle-void-pickups": "12 個太空拾取物動畫，可與 Void 主艦搭配。頁面寫明 Creative Commons Zero, CC0；itch Asset license 為 Creative Commons Zero v1.0 Universal。委託繪製。未使用生成式 AI。",
+    "foozle-spire-tower-pack-1": "兩座塔防動畫塔，各三檔等級，含可旋轉武器、彈體與命中效果。頁面寫明 Creative Commons Zero, CC0；itch Asset license 為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "foozle-lucifer-effects": "像素 RPG 攻擊、拾取與裝備特效，含 Aseprite 原始檔。頁面寫明 Creative Commons Zero, CC0；itch Asset license 為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。",
+    "luizmelo-martial-hero-3": "武俠英雄動畫圖集：待機 10、跑 8、三套攻擊、跳／落、受擊 3、死亡 11。itch Asset license 為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有別於 Martial Hero 與 Martial Hero 2。",
+    "luizmelo-medieval-warrior-3": "26×38 中世紀戰士圖集：待機 10、跑 6、跳／落、三套攻擊、受擊 3、死亡 9。itch Asset license 為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有別於 Medieval Warrior Pack 2。"
   },
   "license_summaries": {
     "CC0-1.0": "可商用、可修改，免署名",
@@ -694,5 +714,5 @@
     "pixabay-sfx": "網站對自動檢查回傳 403；授權已人工核對",
     "blender": "官方網站對自動檢查回傳 403；授權已人工核對"
   },
-  "source_sha256": "01cb2de53e027903e3fe99c2571986ece58745b4f3c56ab05b95e16a7d3219a2"
+  "source_sha256": "d35a77d16cb984fa45246c2888420ba1b63b1e2d1a8d25a8dc6d35c730921424"
 }

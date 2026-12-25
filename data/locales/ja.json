@@ -625,7 +625,27 @@
     "grafxkid-sprite-pack-1": "ヒーロー、姫、ロボット、敵、スライム一家など横スクロール用アニメキャラ 13 体。itch Asset license は Creative Commons Zero v1.0 Universal。クレジット任意。生成 AI 不使用。",
     "gdquest-steering-ai": "Godot 向け 2D／3D ステアリング行動ライブラリ。接近、逃走、追跡、経路追従、群れの分離、合成エージェント。GitHub API のライセンスは MIT。",
     "kenney-starter-3d-platformer": "Godot 4.6 の 3D プラットフォーマー雛形。二段ジャンプ、コイン、落下足場、カメラ周回、ゲームパッド。GitHub API のライセンスは MIT。同梱スプライト、モデル、効果音は CC0。",
-    "kenney-starter-fps": "Godot 4.6 の一人称シューター雛形。移動、武器切替、敵、CC0 スプライトとモデル。GitHub API のライセンスは MIT。"
+    "kenney-starter-fps": "Godot 4.6 の一人称シューター雛形。移動、武器切替、敵、CC0 スプライトとモデル。GitHub API のライセンスは MIT。",
+    "gdquest-4-3d-tps": "Godot 4 の三人称シューターデモ。走行、ジャンプ、近接、照準、射撃、手榴弾、飛行敵と地上敵。GitHub API のライセンスは NOASSERTION。LICENSE はスクリプト／シーンが MIT、テクスチャとモデルが CC-BY-NC-SA-4.0（美術は非商用）。",
+    "gdquest-2d-tactical-space-combat": "Godot 3.2.4 以降のリアルタイム艦内部戦闘デモ。部屋配置、船体 HP、弾とレーザー。GitHub API のライセンスは MIT。原画は GDQuest。Godot 3 向けで Godot 4 ではそのまま動かない。",
+    "kenney-starter-city-builder": "Godot 4.6 の 3D 都市建設雛形。建物の設置／撤去、周回カメラ、MeshLibrary 生成、セーブ／ロード。GitHub API のライセンスは MIT。同梱スプライトとモデルは CC0。",
+    "kenney-starter-racing": "Godot 4.6 のアーケードレース雛形。車両操作、煙、GridMap コース。GitHub API のライセンスは MIT。同梱 3D モデルと効果音は CC0。",
+    "kenney-starter-match-3": "Godot 4.6 のマッチ 3 雛形。ドラッグで入れ替え、パーティクル、効果音、カスタムカーソル。GitHub API のライセンスは MIT。同梱 2D スプライトは CC0。",
+    "kenney-coaster-kit": "低ポリのジェットコースター軌道パーツ 180 点。GLB／FBX。パックページに CC0 License と明記。",
+    "kenney-prototype-kit": "試作向け 3D パーツ 145 点（キャラ、乗り物、壁、建物）。アニメ付きバリエーションあり。パックページに CC0 License と明記。",
+    "kenney-pico-8-platformer": "8×8 のプラットフォーマー用タイル、キャラ、敵 150 点。パックページに CC0 License と明記。",
+    "kenney-mini-arcade": "ミニアーケード筐体 20 台。アニメ付きバリエーションあり。パックページに CC0 License と明記。",
+    "kenney-building-kit": "モジュール式 3D 建物パーツ 80 点。アニメ付きバリエーションあり。パックページに CC0 License と明記。",
+    "kenney-pico-8-city": "8×8 の都市タイル、乗り物、街パーツ 360 点。パックページに CC0 License と明記。",
+    "kenney-sketch-desert": "アイソメスケッチ風の砂漠 RPG タイル 240 点。パックページに CC0 License と明記。Sketch Town とは別。",
+    "kenney-mini-arena": "バトルアリーナ向けのミニ小道具 20 点。アニメ付き。パックページに CC0 License と明記。",
+    "kenney-cursor-pixel-pack": "16×16 ピクセルのカーソル／ポインターアイコン 180 点。パックページに CC0 License と明記。Cursor Pack とは別。",
+    "kenney-pattern-pack-pixel": "タイルと VFX 向けのシームレス 16×16 ピクセルパターン 60 種。パックページに CC0 License と明記。Pattern Pack Extra および Pattern Pack Lines とは別。",
+    "foozle-void-pickups": "Void 主力艦と組み合わせられる宇宙アイテムのアニメ 12 種。ページは Creative Commons Zero, CC0。itch Asset license は Creative Commons Zero v1.0 Universal。依頼制作。生成 AI 不使用。",
+    "foozle-spire-tower-pack-1": "タワーディフェンス用アニメ塔 2 基。各 3 段階、回転武器、弾、着弾エフェクト付き。ページは Creative Commons Zero, CC0。itch Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。",
+    "foozle-lucifer-effects": "ピクセル RPG の攻撃、アイテム、装備向け VFX。Aseprite ソース同梱。ページは Creative Commons Zero, CC0。itch Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。",
+    "luizmelo-martial-hero-3": "武侠ヒーローのアニメシート。待機 10、走り 8、攻撃 3 種、ジャンプ／落下、被弾 3、死亡 11。itch Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。Martial Hero および Martial Hero 2 とは別。",
+    "luizmelo-medieval-warrior-3": "26×38 の中世戦士シート。待機 10、走り 6、ジャンプ／落下、攻撃 3 種、被弾 3、死亡 9。itch Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。Medieval Warrior Pack 2 とは別。"
   },
   "license_summaries": {
     "CC0-1.0": "商用利用・改変可。クレジット不要",
@@ -694,5 +714,5 @@
     "pixabay-sfx": "自動チェックではサイトが 403 を返します。ライセンスは手動で確認済み",
     "blender": "自動チェックでは公式サイトが 403 を返します。ライセンスは手動で確認済み"
   },
-  "source_sha256": "01cb2de53e027903e3fe99c2571986ece58745b4f3c56ab05b95e16a7d3219a2"
+  "source_sha256": "d35a77d16cb984fa45246c2888420ba1b63b1e2d1a8d25a8dc6d35c730921424"
 }

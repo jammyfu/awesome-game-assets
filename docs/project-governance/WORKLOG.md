@@ -1,5 +1,16 @@
 # WORKLOG.md
 
+## 2026-12-25（日更目录采集）
+
+- 基线：main `af62979`（570 条）。新开 `cursor/daily-catalog-2026-12-25-5027`，单 PR 对 main。不改、不关、不合外部 fork PR #22（Réussite / 法式扑克）、#24（Seamless Texture CC0 Pack）、#26（JadeRealms / 3dmodelhub.io）。
+- 既有行：`check_links.py` 基线 **1 error** — Kenney Mini Characters 官方预览哈希过期（`…1794046878/preview.png` 与总览行 `preview-400x.png` 均 404）。改为包页现行 `…1797791697/preview.png` 与 `preview-400x.png`（HTTP 200、PNG 魔数、3D Mini 角色实图）。其余主清单 URL 本轮未改。403/429 为既有机器人拦截警告。
+- 新增 20 条（核验日 2026-12-25）：GDQuest Godot 4 第三人称射击示例（LICENSE：脚本/场景 MIT、贴图/模型 CC-BY-NC-SA-4.0；API NOASSERTION）与 2D 舰内战斗示例（MIT，Godot 3.2.4+）；KenneyNL Starter-Kit-City-Builder / Racing / Match-3（API MIT，附带素材 CC0）；Kenney Coaster / Prototype / Pico-8 Platformer / Mini Arcade / Building / Pico-8 City / Sketch Desert / Mini Arena / Cursor Pixel / Pattern Pack Pixel（包页 CC0 License）；Foozle Void Pickups / Spire Tower Pack 1 / Lucifer Effects；LuizMelo Martial Hero 3 / Medieval Warrior Pack 3（itch Asset license Creative Commons Zero v1.0 Universal）。清单 **590** 条、仍 15 类。
+- 许可证：GitHub 以 API SPDX 或 LICENSE 原文为准，未把限制性美术写成 CC0。Kenney 包页可见 CC0 License。itch 以当时可见 Asset license「Creative Commons Zero v1.0 Universal」为准。文案避开 `pirat*`、主机商标与 FTL/Xbox 等第三方商标名。
+- 配图：全部热链官方预览（kenney.nl/media、itch.zone、GitHub raw WebP/PNG）。HTTP 200/206 且已看过像素内容；不复制进仓。展示不等于再分发授权。
+- 未收：外部 PR #22/#24/#26 已列资源；Kenney Input Prompts / Flag Pack / Tiny Swords；Mixamo 捆绑第三人称战斗仓；Cute-Fame 3D 回合战斗（重定向骨骼）；控制台商标；生成式 AI 图包；许可证不清条目。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 审阅并刷新 `source_sha256`。生成 README/catalog/`llms.txt`，不手改。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）1206 URLs、**0 errors**、32 warnings（既有 pixabay/blender 403、旧 KayKit itch.zone 403、GitHub 未识别许可证条目）。Mini Characters 404 已消。未推 main、未合并。外部 PR #22/#24/#26 未触碰。
+
 ## 2026-12-20（合入全部未合并 origin 分支）
 
 - 基线：main `d47cb91`（412 条，已合 PR #11）。新开 `cursor/merge-all-branches-to-main-9773`，单 PR 对 main。不改、不关、不合外部 fork PR #22（jackyroben）与 #24（rebill）。
