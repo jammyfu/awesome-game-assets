@@ -6,11 +6,11 @@
 
 原创头图：开局一把木剑，素材全靠捡。
 
-**570 项资源 · 15 个分类 · 5 种语言。** 面向独立游戏开发，对比原项目预览、实际使用条件和来源。收录素材包、工具及代码示例，并非每项都可直接下载或免费商用。
+**571 项资源 · 15 个分类 · 5 种语言。** 面向独立游戏开发，对比原项目预览、实际使用条件和来源。收录素材包、工具及代码示例，并非每项都可直接下载或免费商用。
 
 ## 按开发需求找素材
 
-[2D 精灵、像素画与 3D 模型 (213)](#3d-模型与-2d-素材) · [游戏 UI、图标与 HUD (39)](#ui图标与-hud) · [PBR 纹理与材质 (19)](#贴图与材质) · [音效与游戏音频 (30)](#音效与音频) · [VFX、粒子与着色器 (32)](#特效粒子与着色器) · [绑定、动画与动作捕捉 (37)](#动画与动捕)
+[2D 精灵、像素画与 3D 模型 (214)](#3d-模型与-2d-素材) · [游戏 UI、图标与 HUD (39)](#ui图标与-hud) · [PBR 纹理与材质 (19)](#贴图与材质) · [音效与游戏音频 (30)](#音效与音频) · [VFX、粒子与着色器 (32)](#特效粒子与着色器) · [绑定、动画与动作捕捉 (37)](#动画与动捕)
 
 > ⚠️ 搜到的疑似盗版、破解、付费素材二次分发、刷星或恶意软件仓库单独列在 [WARNING.zh-CN.md](WARNING.zh-CN.md)，用于避坑，请勿使用。
 
@@ -18,11 +18,11 @@
 
 **[开始浏览素材](#3d-模型与-2d-素材)** · [参与贡献](CONTRIBUTING.md)
 
-每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-19 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](docs/discovery.md)。
+每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-27 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](docs/discovery.md)。
 
 手机浏览：表格可左右滑动，保留项目、许可与用途对照。
 
-- [3D 模型与 2D 素材](#3d-模型与-2d-素材) (213)
+- [3D 模型与 2D 素材](#3d-模型与-2d-素材) (214)
 - [UI、图标与 HUD](#ui图标与-hud) (39)
 - [贴图与材质](#贴图与材质) (19)
 - [音效与音频](#音效与音频) (30)
@@ -68,7 +68,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>图片来源：项目 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16x16 像素 Roguelike 角色精灵，含装备和服饰。 |
 
 <details>
-<summary>展开其余 198 项</summary>
+<summary>展开其余 199 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -270,6 +270,7 @@
 | [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)<br><img src="https://img.itch.zone/aW1nLzc4NTgwNTMucG5n/original/JX0UcB.png" alt="GrafxKid Mini Pixel Pack 3" width="160"><br><sub>图片来源：项目 [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-pixel-pack-3))</sub> | 迷你射击套件：玩家飞船、三种敌人、弹体、拾取物、HUD 元件和循环太空背景。itch Asset license 为 Creative Commons Zero v1.0 Universal；署名可选。未使用生成式 AI。有别于 Mini Pixel Pack 1 与 2。 |
 | [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)<br><img src="https://img.itch.zone/aW1nLzE5ODAxMDQ0LnBuZw==/original/ONTanw.png" alt="VEXED Retro Lines (free)" width="160"><br><sub>图片来源：项目 [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://v3x3d.itch.io/retro-lines))</sub> | 免费 16x16 霓虹线稿平台图块，含带动画的玩家和敌人。itch Asset license 为 Creative Commons Zero v1.0 Universal。本条只收录免费 zip；Premium 为付费档。未使用生成式 AI。 |
 | [VEXED Deep Night](https://v3x3d.itch.io/deep-night)<br><img src="https://img.itch.zone/aW1nLzI5NjUwMzgucG5n/original/v61XRf.png" alt="VEXED Deep Night" width="160"><br><sub>图片来源：项目 [VEXED Deep Night](https://v3x3d.itch.io/deep-night)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://v3x3d.itch.io/deep-night))</sub> | 8x8 暗黑奇幻平台包，400+ 图块，含带动画的玩家和敌人。itch Asset license 为 Creative Commons Zero v1.0 Universal；可商用。未使用生成式 AI。 |
+| [Horrd Chairs](https://horrd.com/packs/cc0-chairs/)<br><img src="https://horrd.com/packs/cc0-chairs/chairs.jpg" alt="Horrd Chairs" width="160"><br><sub>图片来源：项目 [Horrd Chairs](https://horrd.com/packs/cc0-chairs/)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://horrd.com/packs/cc0-chairs/))</sub> | 为室内场景挑选椅子时，可按宽度和三角面数对比 20 款模型。可打包下载 GLB，也可在各模型页面获取可编辑的 Blender 文件。 |
 
 </details>
 
