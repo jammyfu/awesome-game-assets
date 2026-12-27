@@ -12,11 +12,11 @@
 
 **[素材の表を見る](#3d-モデル2d-スプライト)** · [貢献する](../CONTRIBUTING.md)
 
-各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-19 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
+各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-27 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](discovery.md)。
 
 スマートフォンでは表を左右にスワイプして、プロジェクト・利用条件・用途を比較できます。
 
-- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (213)
+- [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (214)
 - [UI・アイコン・HUD](#uiアイコンhud) (39)
 - [テクスチャ・マテリアル](#テクスチャマテリアル) (19)
 - [効果音・オーディオ](#効果音オーディオ) (30)
@@ -62,7 +62,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>画像の出典： [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 装備や衣装を含む、16x16 ピクセルのローグライク用キャラクタースプライト。 |
 
 <details>
-<summary>残り 198 件を表示</summary>
+<summary>残り 199 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -264,6 +264,7 @@
 | [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)<br><img src="https://img.itch.zone/aW1nLzc4NTgwNTMucG5n/original/JX0UcB.png" alt="GrafxKid Mini Pixel Pack 3" width="160"><br><sub>画像の出典： [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-pixel-pack-3))</sub> | 自機、敵 3 種、弾、アイテム、HUD、ループする宇宙背景の小さなシューティングキット。itch Asset license は Creative Commons Zero v1.0 Universal。クレジット任意。生成 AI 不使用。Mini Pixel Pack 1・2 とは別。 |
 | [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)<br><img src="https://img.itch.zone/aW1nLzE5ODAxMDQ0LnBuZw==/original/ONTanw.png" alt="VEXED Retro Lines (free)" width="160"><br><sub>画像の出典： [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://v3x3d.itch.io/retro-lines))</sub> | 無料の 16×16 ネオン線画プラットフォーマー用タイル。アニメ付きプレイヤーと敵あり。itch Asset license は Creative Commons Zero v1.0 Universal。この行は無料 zip のみ。Premium は有料。生成 AI 不使用。 |
 | [VEXED Deep Night](https://v3x3d.itch.io/deep-night)<br><img src="https://img.itch.zone/aW1nLzI5NjUwMzgucG5n/original/v61XRf.png" alt="VEXED Deep Night" width="160"><br><sub>画像の出典： [VEXED Deep Night](https://v3x3d.itch.io/deep-night)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://v3x3d.itch.io/deep-night))</sub> | 8×8 ダークファンタジー向けプラットフォーマーパック。タイル 400 点以上、アニメ付きプレイヤーと敵あり。itch Asset license は Creative Commons Zero v1.0 Universal。商用利用可。生成 AI 不使用。 |
+| [Horrd Chairs](https://horrd.com/packs/cc0-chairs/)<br><img src="https://horrd.com/packs/cc0-chairs/chairs.jpg" alt="Horrd Chairs" width="160"><br><sub>画像の出典： [Horrd Chairs](https://horrd.com/packs/cc0-chairs/)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://horrd.com/packs/cc0-chairs/))</sub> | 室内シーン向けの椅子20点を幅と三角形数で比較できます。GLB はまとめてダウンロードでき、編集用の Blender ファイルは各モデルのページから入手できます。 |
 
 </details>
 

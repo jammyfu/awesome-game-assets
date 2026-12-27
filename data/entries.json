@@ -15101,6 +15101,33 @@
         "source": "https://github.com/KenneyNL/Starter-Kit-FPS",
         "observed_at": "2026-12-19T12:00:00+00:00"
       }
+    },
+    {
+      "id": "horrd-chairs",
+      "category": "models",
+      "name": "Horrd Chairs",
+      "url": "https://horrd.com/packs/cc0-chairs/",
+      "license": "CC0-1.0",
+      "license_source": "https://horrd.com/packs/cc0-chairs/",
+      "en": "Compare 20 chairs by width and triangle count for an interior scene. Download the GLB pack or open individual listings for editable Blender files.",
+      "zh": "为室内场景挑选椅子时，可按宽度和三角面数对比 20 款模型。可打包下载 GLB，也可在各模型页面获取可编辑的 Blender 文件。",
+      "image": {
+        "type": "original",
+        "src": "https://horrd.com/packs/cc0-chairs/chairs.jpg",
+        "source": "https://horrd.com/packs/cc0-chairs/",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-27",
+        "provenance": "Horrd chair pack preview. Verified the 1200 × 800 JPEG and inspected all four rows on 2026-12-27. The linked preview has no separate license claim."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "observed_at": "2026-12-27",
+        "status": "no_comparable_metric",
+        "source": "https://horrd.com/packs/cc0-chairs/"
+      },
+      "license_zh": "CC0-1.0"
     }
   ],
   "credits": [

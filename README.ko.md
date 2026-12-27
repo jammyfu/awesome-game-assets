@@ -6,11 +6,11 @@
 
 자체 제작 일러스트: 시작은 나무 검 한 자루, 에셋은 전리품으로!
 
-**리소스 570개 · 분류 15개 · 5개 언어.** 인디 게임 개발에 필요한 원본 프로젝트 미리보기, 실제 이용 조건, 출처를 비교하세요. 에셋 팩, 도구, 코드 예제가 포함되며 모든 항목이 바로 다운로드 가능하거나 무료 상업 이용 가능한 것은 아닙니다.
+**리소스 571개 · 분류 15개 · 5개 언어.** 인디 게임 개발에 필요한 원본 프로젝트 미리보기, 실제 이용 조건, 출처를 비교하세요. 에셋 팩, 도구, 코드 예제가 포함되며 모든 항목이 바로 다운로드 가능하거나 무료 상업 이용 가능한 것은 아닙니다.
 
 ## 개발 목적에 맞는 에셋 찾기
 
-[2D 스프라이트·픽셀 아트·3D 모델 (213)](#3d-모델과-2d-스프라이트) · [게임 UI·아이콘·HUD (39)](#ui아이콘hud) · [PBR 텍스처·머티리얼 (19)](#텍스처와-머티리얼) · [효과음·게임 오디오 (30)](#효과음과-오디오) · [VFX·파티클·셰이더 (32)](#vfx파티클셰이더) · [리깅·애니메이션·모션 캡처 (37)](#애니메이션과-모션-캡처)
+[2D 스프라이트·픽셀 아트·3D 모델 (214)](#3d-모델과-2d-스프라이트) · [게임 UI·아이콘·HUD (39)](#ui아이콘hud) · [PBR 텍스처·머티리얼 (19)](#텍스처와-머티리얼) · [효과음·게임 오디오 (30)](#효과음과-오디오) · [VFX·파티클·셰이더 (32)](#vfx파티클셰이더) · [리깅·애니메이션·모션 캡처 (37)](#애니메이션과-모션-캡처)
 
 > ⚠️ 불법 복제, 크랙, 유료 에셋 재배포, 스타 조작, 악성 코드가 의심되는 저장소는 피해를 피할 수 있도록 [주의 목록](WARNING.md)에 따로 정리했습니다. 사용하지 마세요.
 
@@ -18,11 +18,11 @@
 
 **[에셋 표 둘러보기](#3d-모델과-2d-스프라이트)** · [기여하기](CONTRIBUTING.md)
 
-분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-19까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](docs/discovery.md).
+분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-27까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](docs/discovery.md).
 
 휴대폰에서는 표를 좌우로 밀어 프로젝트, 사용 조건, 용도를 비교하세요.
 
-- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (213)
+- [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (214)
 - [UI·아이콘·HUD](#ui아이콘hud) (39)
 - [텍스처와 머티리얼](#텍스처와-머티리얼) (19)
 - [효과음과 오디오](#효과음과-오디오) (30)
@@ -68,7 +68,7 @@
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 장비와 의상을 갖춘 16x16 픽셀 로그라이크 캐릭터 스프라이트입니다. |
 
 <details>
-<summary>나머지 198개 펼치기</summary>
+<summary>나머지 199개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -270,6 +270,7 @@
 | [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)<br><img src="https://img.itch.zone/aW1nLzc4NTgwNTMucG5n/original/JX0UcB.png" alt="GrafxKid Mini Pixel Pack 3" width="160"><br><sub>이미지 출처: 프로젝트 [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-pixel-pack-3))</sub> | 플레이어 함선·적 3종·탄체·픽업·HUD·루프 우주 배경이 든 미니 슈팅 키트. itch Asset license는 Creative Commons Zero v1.0 Universal. 크레딧은 선택. 생성형 AI 미사용. Mini Pixel Pack 1·2와는 별개입니다. |
 | [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)<br><img src="https://img.itch.zone/aW1nLzE5ODAxMDQ0LnBuZw==/original/ONTanw.png" alt="VEXED Retro Lines (free)" width="160"><br><sub>이미지 출처: 프로젝트 [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://v3x3d.itch.io/retro-lines))</sub> | 무료 16×16 네온 선화 플랫폼 타일. 애니메이션 플레이어와 적 포함. itch Asset license는 Creative Commons Zero v1.0 Universal. 이 항목은 무료 zip만 수록하며 Premium은 유료입니다. 생성형 AI 미사용. |
 | [VEXED Deep Night](https://v3x3d.itch.io/deep-night)<br><img src="https://img.itch.zone/aW1nLzI5NjUwMzgucG5n/original/v61XRf.png" alt="VEXED Deep Night" width="160"><br><sub>이미지 출처: 프로젝트 [VEXED Deep Night](https://v3x3d.itch.io/deep-night)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://v3x3d.itch.io/deep-night))</sub> | 8×8 다크 판타지 플랫폼 팩. 타일 400개 이상, 애니메이션 플레이어와 적 포함. itch Asset license는 Creative Commons Zero v1.0 Universal. 상업 이용 가능. 생성형 AI 미사용. |
+| [Horrd Chairs](https://horrd.com/packs/cc0-chairs/)<br><img src="https://horrd.com/packs/cc0-chairs/chairs.jpg" alt="Horrd Chairs" width="160"><br><sub>이미지 출처: 프로젝트 [Horrd Chairs](https://horrd.com/packs/cc0-chairs/)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://horrd.com/packs/cc0-chairs/))</sub> | 실내 장면에 쓸 의자 20종의 폭과 삼각형 수를 비교할 수 있습니다. GLB 파일은 한 번에 내려받고, 편집 가능한 Blender 파일은 각 모델 페이지에서 받을 수 있습니다. |
 
 </details>
 

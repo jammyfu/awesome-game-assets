@@ -6,11 +6,11 @@
 
 Original illustration: starter sword equipped. Asset loot unlocked.
 
-**570 resources · 15 categories · 5 languages.** Compare original project previews, practical use conditions and source links for indie game development. Includes asset packs, tools and code examples; not every entry is a downloadable asset or free for commercial use.
+**571 resources · 15 categories · 5 languages.** Compare original project previews, practical use conditions and source links for indie game development. Includes asset packs, tools and code examples; not every entry is a downloadable asset or free for commercial use.
 
 ## Find assets for your next game
 
-[2D sprites, pixel art & 3D models (213)](#3d-models--2d-sprites) · [Game UI, icons & HUD (39)](#ui-icons--hud) · [PBR textures & materials (19)](#textures--materials) · [Sound effects & game audio (30)](#sound-effects--audio) · [VFX, particles & shaders (32)](#vfx-particles--shaders) · [Rigging, animation & motion capture (37)](#animation--motion-capture)
+[2D sprites, pixel art & 3D models (214)](#3d-models--2d-sprites) · [Game UI, icons & HUD (39)](#ui-icons--hud) · [PBR textures & materials (19)](#textures--materials) · [Sound effects & game audio (30)](#sound-effects--audio) · [VFX, particles & shaders (32)](#vfx-particles--shaders) · [Rigging, animation & motion capture (37)](#animation--motion-capture)
 
 > ⚠️ Repositories we found that look like piracy, cracks, paid-asset redistribution, star farming or malware are listed separately in [WARNING.md](WARNING.md) so you can avoid them. Do not use them.
 
@@ -18,11 +18,11 @@ Original illustration: starter sword equipped. Asset loot unlocked.
 
 **[Browse the asset tables](#3d-models--2d-sprites)** · [Contribute](CONTRIBUTING.md)
 
-First 15 resources per category; expand for the rest. GitHub repos sort by total stars (dated snapshots; most from 2026-11-12, later additions keep their own date through 2026-12-19); sites without comparable data follow. This is not recent growth. [Ordering notes](docs/discovery.md).
+First 15 resources per category; expand for the rest. GitHub repos sort by total stars (dated snapshots; most from 2026-11-12, later additions keep their own date through 2026-12-27); sites without comparable data follow. This is not recent growth. [Ordering notes](docs/discovery.md).
 
 On phones, swipe tables sideways to compare projects, licenses and uses.
 
-- [3D Models & 2D Sprites](#3d-models--2d-sprites) (213)
+- [3D Models & 2D Sprites](#3d-models--2d-sprites) (214)
 - [UI, Icons & HUD](#ui-icons--hud) (39)
 - [Textures & Materials](#textures--materials) (19)
 - [Sound Effects & Audio](#sound-effects--audio) (30)
@@ -68,7 +68,7 @@ On phones, swipe tables sideways to compare projects, licenses and uses.
 | [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)<br><img src="https://kenney.nl/media/pages/assets/roguelike-characters/da661e4fb3-1677694932/sample.png" alt="Kenney Roguelike Characters" width="160"><br><sub>image: project [Kenney Roguelike Characters](https://kenney.nl/assets/roguelike-characters)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://kenney.nl/assets/roguelike-characters))</sub> | 16x16 pixel roguelike character sprites with gear and outfits. |
 
 <details>
-<summary>Show remaining 198 resources</summary>
+<summary>Show remaining 199 resources</summary>
 
 | Project / Preview | License | Good for |
 | --- | --- | --- |
@@ -270,6 +270,7 @@ On phones, swipe tables sideways to compare projects, licenses and uses.
 | [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)<br><img src="https://img.itch.zone/aW1nLzc4NTgwNTMucG5n/original/JX0UcB.png" alt="GrafxKid Mini Pixel Pack 3" width="160"><br><sub>image: project [GrafxKid Mini Pixel Pack 3](https://grafxkid.itch.io/mini-pixel-pack-3)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://grafxkid.itch.io/mini-pixel-pack-3))</sub> | Tiny shmup kit: player ship, three enemies, projectiles, pickups, HUD bits and a looping space background. itch Asset license Creative Commons Zero v1.0 Universal; crediting optional. No generative AI. Distinct from Mini Pixel Packs 1 and 2. |
 | [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)<br><img src="https://img.itch.zone/aW1nLzE5ODAxMDQ0LnBuZw==/original/ONTanw.png" alt="VEXED Retro Lines (free)" width="160"><br><sub>image: project [VEXED Retro Lines (free)](https://v3x3d.itch.io/retro-lines)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://v3x3d.itch.io/retro-lines))</sub> | Free 16x16 neon line-art platformer tiles with an animated player and enemies. itch Asset license Creative Commons Zero v1.0 Universal. This row is the free zip only; Premium is paid. No generative AI. |
 | [VEXED Deep Night](https://v3x3d.itch.io/deep-night)<br><img src="https://img.itch.zone/aW1nLzI5NjUwMzgucG5n/original/v61XRf.png" alt="VEXED Deep Night" width="160"><br><sub>image: project [VEXED Deep Night](https://v3x3d.itch.io/deep-night)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://v3x3d.itch.io/deep-night))</sub> | 8x8 dark-fantasy platformer pack with 400+ tiles, an animated player and enemies. itch Asset license Creative Commons Zero v1.0 Universal; commercial use allowed. No generative AI. |
+| [Horrd Chairs](https://horrd.com/packs/cc0-chairs/)<br><img src="https://horrd.com/packs/cc0-chairs/chairs.jpg" alt="Horrd Chairs" width="160"><br><sub>image: project [Horrd Chairs](https://horrd.com/packs/cc0-chairs/)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://horrd.com/packs/cc0-chairs/))</sub> | Compare 20 chairs by width and triangle count for an interior scene. Download the GLB pack or open individual listings for editable Blender files. |
 
 </details>
 
