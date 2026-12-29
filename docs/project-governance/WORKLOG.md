@@ -1,5 +1,16 @@
 # WORKLOG.md
 
+## 2026-12-29（日更目录采集）
+
+- 基线：main `af62979`（570 条）。新开 `cursor/daily-catalog-2026-12-29-010f`。不改、不关、不评论、不合外部 PR #22 / #24 / #26 / #28，也不收录其已提报资源（Horrd CC0 Chairs、JadeRealms / 3dmodelhub.io、Seamless Texture CC0 Pack、Réussite / 法式扑克牌）。对 PR #27（2026-12-25 待合）已列 GDQuest TPS／舰内战斗、KenneyNL City-Builder／Racing／Match-3、Kenney Coaster／Prototype／Pico-8／Mini Arcade／Building／Sketch Desert／Mini Arena／Pattern Pack Pixel、Foozle Void Pickups／Spire Tower／Lucifer Effects、LuizMelo Martial Hero 3／Medieval Warrior Pack 3 去重，未再添加。
+- 既有行：Kenney Mini Characters 官方预览 media 哈希过期：`…1794046878/preview.png` 与总览行 `preview-400x.png` 均 404（preview.png 虽会跳转到新哈希，preview-400x.png 仍 404）。改为包页现行 `…1797791697/preview.png` 与 `preview-400x.png`（HTTP 206、PNG 魔数、3D Mini 角色实图）。与 PR #27 相同修复。
+- 新增 19 条（核验日 2026-12-29）：Kenney Pixel Vehicle／Game Icons Expansion／Simplified Platformer／Racing Pack／RPG Urban／Block Pack／Hexagon Kit／Voxel Pack／Animal Pack／Generic Items／Platformer Art Deluxe／Sketch Town；LuizMelo Medieval Warrior／Ghost Warrior／Fantasy Creatures；GrafxKid Sprite Pack 2；KenneyNL Starter-Kit-Basic-Scene；GDQuest Make Pro 2D Games／godot-2d-builder。清单 **589** 条、仍 15 类。
+- 许可证：Kenney 各包页可见 CC0 License。itch 各页 Asset license 为 Creative Commons Zero v1.0 Universal，且写明未使用生成式 AI。GitHub：Starter-Kit-Basic-Scene、godot-make-pro-2d-games、godot-2d-builder 的 API `license` 为 MIT；起步模板附带 Mini Arena 素材为 CC0，记 `CC0-1.0 (assets) / MIT (code)`。未把限制性许可证写成 CC0。
+- 配图：Kenney 热链 kenney.nl/media sample/preview（HTTP 206、PNG 魔数）；itch 热链 itch.zone 官方 GIF/PNG；Starter-Kit 与 2d-builder 热链 GitHub raw 截图；Make Pro 2D Games 热链 README 官方 imgur 横幅。不复制进仓。展示不等于再分发授权。
+- 未收：PR #22/#24/#26/#27/#28 已列条目；Kenney Input Prompts／Flag Pack（主机商标／国旗）；Pirate Kit／Pack／Monochrome Pirates（`pirat` 禁用词）；Abstract Platformer／Tappy Plane（与既有平台／飞机行重叠）；Casino Audio（封面仅为喇叭图标）；Ansimuz Gothicvania Swamp（无 Asset license 字段）；KenneyNL Godot-SplashScreens（API license 为空）；gdquest-demos 若干 NOASSERTION 仓库；控制台商标素材；生成式 AI 图形包。
+- 五语描述写入 `data/locales/` 后按 `tools/check_locales.py` 审阅并刷新 `source_sha256`。生成 README/catalog/`llms.txt`，不手改。
+- 验证：`python3 tools/verify.py` 绿（43 tests）；`python3 tools/check_locales.py` 通过；`python3 tools/check_links.py`（`GITHUB_TOKEN`）1203 URLs、**0 errors**、32 warnings（既有 pixabay/blender 403、旧 KayKit itch.zone 403、GitHub 未识别许可证条目）。本轮新增链接无 404。未推 main、未合并。外部 PR 未触碰。
+
 ## 2026-12-20（合入全部未合并 origin 分支）
 
 - 基线：main `d47cb91`（412 条，已合 PR #11）。新开 `cursor/merge-all-branches-to-main-9773`，单 PR 对 main。不改、不关、不合外部 fork PR #22（jackyroben）与 #24（rebill）。

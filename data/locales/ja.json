@@ -625,7 +625,26 @@
     "grafxkid-sprite-pack-1": "ヒーロー、姫、ロボット、敵、スライム一家など横スクロール用アニメキャラ 13 体。itch Asset license は Creative Commons Zero v1.0 Universal。クレジット任意。生成 AI 不使用。",
     "gdquest-steering-ai": "Godot 向け 2D／3D ステアリング行動ライブラリ。接近、逃走、追跡、経路追従、群れの分離、合成エージェント。GitHub API のライセンスは MIT。",
     "kenney-starter-3d-platformer": "Godot 4.6 の 3D プラットフォーマー雛形。二段ジャンプ、コイン、落下足場、カメラ周回、ゲームパッド。GitHub API のライセンスは MIT。同梱スプライト、モデル、効果音は CC0。",
-    "kenney-starter-fps": "Godot 4.6 の一人称シューター雛形。移動、武器切替、敵、CC0 スプライトとモデル。GitHub API のライセンスは MIT。"
+    "kenney-starter-fps": "Godot 4.6 の一人称シューター雛形。移動、武器切替、敵、CC0 スプライトとモデル。GitHub API のライセンスは MIT。",
+    "kenney-pixel-vehicle-pack": "ピクセルアートの乗物 50 点（乗用車、バス、トラック、バイク）に歩行者と道路小物。パックページに CC0 License と明記。3D Car Kit および Toy Car Kit とは別。",
+    "kenney-game-icons-expansion": "基本の Game Icons を拡充する 2D ゲームアイコン 60 点。パックページに CC0 License と明記。収録済みの Kenney Game Icons とは別。",
+    "kenney-simplified-platformer-pack": "簡略スタイルの 2D プラットフォーマースプライト 90 点（タイル、キャラ、拾得物）。パックページに CC0 License と明記。Pixel Platformer および New Platformer Pack とは別。",
+    "kenney-racing-pack": "2D トップダウン競走スプライト 420 点。コースタイル、車、ピット、コース脇小物。パックページに CC0 License と明記。3D Racing Kit とは別。",
+    "kenney-rpg-urban-pack": "街路、室内、都市マップ向け 2D アーバン RPG タイル 480 点。パックページに CC0 License と明記。Roguelike Modern City とは別。",
+    "kenney-block-pack": "家、城壁、地形を含む 2D ブロック風アイソメ村／城タイル 100 点。パックページに CC0 License と明記。Isometric Blocks とは別。",
+    "kenney-hexagon-kit": "家、城、木、川、地形ピースの 3D 六角島キット 70 点。パックページに CC0 License と明記。2D Hexagon Pack および KayKit Medieval Hexagon とは別。",
+    "kenney-voxel-pack": "土、草、木、溶岩、洞窟のボクセル風 2D／3D 自然タイル 190 点。パックページに CC0 License と明記。",
+    "kenney-animal-pack": "オリジナルの 2D 動物スプライト 80 点。パックページに CC0 License と明記。Animal Pack Remastered（リマスター顔／トークン 240 点）とは別。",
+    "kenney-generic-items": "工具、電子機器、厨房用品、バッグ、医療小物など日常品の 2D スプライト 160 点。パックページに CC0 License と明記。Kenney Game Icons とは別。",
+    "kenney-platformer-art-deluxe": "草地、氷、キャンディ、工業バイオームにわたる 2D プラットフォーマー用タイル、キャラ、小物 930 点。パックページに CC0 License と明記。Pixel Platformer および Simplified Platformer Pack とは別。",
+    "kenney-sketch-town": "建物、城壁、道路、地形のスケッチ風アイソメタウンタイル 340 点。パックページに CC0 License と明記。Scribble Dungeons ほか Kenney のスケッチ系パックとは別。",
+    "luizmelo-medieval-warrior": "待機、走り、ジャンプ、落下、攻撃 3 種、被弾、死亡、しゃがみ、ロール、スライドのアニメ付き中世戦士。itch Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。Medieval Warrior Pack 2 とは別。",
+    "luizmelo-ghost-warrior": "140×140 のゴースト戦士。待機、飛行、攻撃、被弾、死亡クリップ。PNG、ASE、PSD。itch Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。Ghost Warrior 2–4 とは別。",
+    "luizmelo-fantasy-creatures": "待機、歩き、攻撃 2 種、被弾、死亡のアニメ付きファンタジー生物 4 体。itch Asset license は Creative Commons Zero v1.0 Universal。生成 AI 不使用。Fantasy Creatures 2 とは別。",
+    "grafxkid-sprite-pack-2": "Onion Lad、Mr. Mochi、Octi、Robo Pumpkin、Daikon、Robo Totem、Rocket Cherry、Comrade Cheese Puff などアニメキャラ 9 体。itch Asset license は Creative Commons Zero v1.0 Universal。クレジット任意。生成 AI 不使用。Sprite Pack 1 とは別。",
+    "kenney-starter-basic-scene": "照明と環境設定付きの Godot スターターシーン。CC0 の Mini Arena パック同梱。GitHub API のライセンスは MIT。LICENSE.md と README に MIT（Copyright 2026 Kenney）と記載。",
+    "gdquest-make-pro-2d-games": "Godot のアクション RPG デモ。プレイヤー戦闘、インベントリ、使用アイテム、イノシシのボス、Make Pro 2D Games 講座の連動システム。GitHub API のライセンスは MIT。",
+    "gdquest-2d-builder": "Godot のアイソメ工場建設シミュレーションデモ。資源採取、機械とパイプの配置。README は Factorio に着想と明記。GitHub API のライセンスは MIT。"
   },
   "license_summaries": {
     "CC0-1.0": "商用利用・改変可。クレジット不要",
@@ -694,5 +713,5 @@
     "pixabay-sfx": "自動チェックではサイトが 403 を返します。ライセンスは手動で確認済み",
     "blender": "自動チェックでは公式サイトが 403 を返します。ライセンスは手動で確認済み"
   },
-  "source_sha256": "01cb2de53e027903e3fe99c2571986ece58745b4f3c56ab05b95e16a7d3219a2"
+  "source_sha256": "54c7772113e173c1a8defbaa9208aa74c1d8060747e4ce48af7ae47b84e830b8"
 }

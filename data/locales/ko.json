@@ -625,7 +625,26 @@
     "grafxkid-sprite-pack-1": "히어로·공주·로봇·적·슬라임 가족 등 사이드스크롤 애니메이션 캐릭터 13개. itch Asset license는 Creative Commons Zero v1.0 Universal. 크레딧은 선택. 생성형 AI 미사용.",
     "gdquest-steering-ai": "Godot 2D/3D 스티어링 행동 라이브러리. 추적·도주·추격·경로 따라가기·군집 분리·혼합 에이전트. GitHub API 라이선스는 MIT.",
     "kenney-starter-3d-platformer": "Godot 4.6 3D 플랫폼 템플릿. 더블 점프·코인·낙하 발판·카메라 궤도·게임패드. GitHub API 라이선스는 MIT. 동봉 스프라이트·모델·효과음은 CC0.",
-    "kenney-starter-fps": "Godot 4.6 1인칭 슈터 템플릿. 이동·무기 전환·적, CC0 스프라이트와 모델 포함. GitHub API 라이선스는 MIT."
+    "kenney-starter-fps": "Godot 4.6 1인칭 슈터 템플릿. 이동·무기 전환·적, CC0 스프라이트와 모델 포함. GitHub API 라이선스는 MIT.",
+    "kenney-pixel-vehicle-pack": "픽셀 아트 탈것 50점(승용차, 버스, 트럭, 오토바이)과 보행자·도로 소품. 팩 페이지에 CC0 License 표기. 3D Car Kit 및 Toy Car Kit와 별개.",
+    "kenney-game-icons-expansion": "기본 Game Icons를 확장하는 2D 게임 아이콘 60점. 팩 페이지에 CC0 License 표기. 이미 수록된 Kenney Game Icons와 별개.",
+    "kenney-simplified-platformer-pack": "단순화한 2D 플랫포머 스프라이트 90점(타일, 캐릭터, 획득 아이템). 팩 페이지에 CC0 License 표기. Pixel Platformer 및 New Platformer Pack과 별개.",
+    "kenney-racing-pack": "2D 탑다운 레이싱 스프라이트 420점: 트랙 타일, 차량, 피트, 트랙변 소품. 팩 페이지에 CC0 License 표기. 3D Racing Kit와 별개.",
+    "kenney-rpg-urban-pack": "거리, 실내, 도시 맵용 2D 도시 RPG 타일 480점. 팩 페이지에 CC0 License 표기. Roguelike Modern City와 별개.",
+    "kenney-block-pack": "집, 성벽, 지형을 담은 2D 블록형 등각 마을·성 타일 100점. 팩 페이지에 CC0 License 표기. Isometric Blocks와 별개.",
+    "kenney-hexagon-kit": "집, 성, 나무, 강, 지형 조각이 있는 3D 육각 섬 키트 70점. 팩 페이지에 CC0 License 표기. 2D Hexagon Pack 및 KayKit Medieval Hexagon과 별개.",
+    "kenney-voxel-pack": "흙, 잔디, 나무, 용암, 동굴의 복셀 스타일 2D/3D 자연 타일 190점. 팩 페이지에 CC0 License 표기.",
+    "kenney-animal-pack": "원본 2D 동물 스프라이트 80점. 팩 페이지에 CC0 License 표기. Animal Pack Remastered(리마스터 얼굴/토큰 240점)와 별개.",
+    "kenney-generic-items": "공구, 전자기기, 주방용품, 가방, 의료 소품 등 일상 물건 2D 스프라이트 160점. 팩 페이지에 CC0 License 표기. Kenney Game Icons와 별개.",
+    "kenney-platformer-art-deluxe": "잔디, 얼음, 사탕, 산업 바이오움을 아우르는 2D 플랫포머 타일·캐릭터·소품 930점. 팩 페이지에 CC0 License 표기. Pixel Platformer 및 Simplified Platformer Pack과 별개.",
+    "kenney-sketch-town": "건물, 성벽, 도로, 지형의 스케치풍 등각 마을 타일 340점. 팩 페이지에 CC0 License 표기. Scribble Dungeons 등 다른 Kenney 스케치 팩과 별개.",
+    "luizmelo-medieval-warrior": "대기, 달리기, 점프, 낙하, 공격 3종, 피격, 사망, 앉기, 구르기, 슬라이드 애니메이션이 있는 중세 전사. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. Medieval Warrior Pack 2와 별개.",
+    "luizmelo-ghost-warrior": "140×140 유령 전사. 대기, 비행, 공격, 피격, 사망 클립. PNG, ASE, PSD. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. Ghost Warrior 2–4와 별개.",
+    "luizmelo-fantasy-creatures": "대기, 걷기, 공격 2종, 피격, 사망 애니메이션이 있는 판타지 생물 4종. itch Asset license는 Creative Commons Zero v1.0 Universal. 생성형 AI 미사용. Fantasy Creatures 2와 별개.",
+    "grafxkid-sprite-pack-2": "Onion Lad, Mr. Mochi, Octi, Robo Pumpkin, Daikon, Robo Totem, Rocket Cherry, Comrade Cheese Puff 등 애니메이션 캐릭터 9명. itch Asset license는 Creative Commons Zero v1.0 Universal. 크레딧 선택. 생성형 AI 미사용. Sprite Pack 1과 별개.",
+    "kenney-starter-basic-scene": "조명과 환경 설정이 있는 Godot 스타터 씬. CC0 Mini Arena 팩 포함. GitHub API 라이선스는 MIT. LICENSE.md와 README에 MIT(Copyright 2026 Kenney) 명시.",
+    "gdquest-make-pro-2d-games": "Godot 액션 RPG 데모: 플레이어 전투, 인벤토리, 사용 아이템, 멧돼지 보스, Make Pro 2D Games 강의의 연동 시스템. GitHub API 라이선스는 MIT.",
+    "gdquest-2d-builder": "Godot 등각 공장 건설 시뮬레이션 데모: 자원 채집, 기계와 파이프 배치. README에 Factorio에서 영감을 받았다고 명시. GitHub API 라이선스는 MIT."
   },
   "license_summaries": {
     "CC0-1.0": "상업적 이용·수정 가능, 출처 표기 불필요",
@@ -694,5 +713,5 @@
     "pixabay-sfx": "자동 검사에 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다.",
     "blender": "자동 검사에 공식 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다."
   },
-  "source_sha256": "01cb2de53e027903e3fe99c2571986ece58745b4f3c56ab05b95e16a7d3219a2"
+  "source_sha256": "54c7772113e173c1a8defbaa9208aa74c1d8060747e4ce48af7ae47b84e830b8"
 }

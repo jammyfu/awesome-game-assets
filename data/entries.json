@@ -1,6 +1,6 @@
 {
   "verified_on": "2026-11-12",
-  "additions_verified_on": "2026-12-19",
+  "additions_verified_on": "2026-12-29",
   "categories": [
     {
       "id": "models",
@@ -105,12 +105,12 @@
       "zh": "上千套风格统一的 2D 精灵、UI、3D 模型和音效包，适合做原型和 Game Jam。",
       "image": {
         "type": "original",
-        "src": "https://kenney.nl/media/pages/assets/mini-characters/357d1a9452-1794046878/preview-400x.png",
+        "src": "https://kenney.nl/media/pages/assets/mini-characters/357d1a9452-1797791697/preview-400x.png",
         "source": "https://kenney.nl/assets",
         "kind": "asset-preview",
         "display_status": "verified",
-        "checked_on": "2026-11-12",
-        "provenance": "official-site-or-readme"
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-29. Replaced expired media hash 1794046878 (HTTP 404 on preview-400x.png). Display is a hotlinked reference, not a license grant."
       },
       "license_zh": "CC0-1.0",
       "popularity": {
@@ -8834,12 +8834,12 @@
       "zh": "40 件带动画的 3D Mini 系列角色（人物，含残障形象）。2024-07-17 发布，2.0 更新于 2026-11-07。",
       "image": {
         "type": "original",
-        "src": "https://kenney.nl/media/pages/assets/mini-characters/357d1a9452-1794046878/preview.png",
+        "src": "https://kenney.nl/media/pages/assets/mini-characters/357d1a9452-1797791697/preview.png",
         "source": "https://kenney.nl/assets/mini-characters",
         "kind": "preview",
         "display_status": "verified",
-        "checked_on": "2026-12-07",
-        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-07. Display is a hotlinked reference, not a license grant."
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink from the Kenney pack page; URL and image bytes reviewed 2026-12-29. Replaced expired media hash 1794046878 (HTTP 404 on preview-400x.png). Display is a hotlinked reference, not a license grant."
       },
       "popularity": {
         "metric": null,
@@ -15100,6 +15100,516 @@
         "value": 1034,
         "source": "https://github.com/KenneyNL/Starter-Kit-FPS",
         "observed_at": "2026-12-19T12:00:00+00:00"
+      }
+    },
+    {
+      "id": "kenney-pixel-vehicle-pack",
+      "category": "models",
+      "name": "Kenney Pixel Vehicle Pack",
+      "url": "https://kenney.nl/assets/pixel-vehicle-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/pixel-vehicle-pack",
+      "en": "50 pixel-art vehicles (cars, buses, trucks, bikes) plus pedestrians and road props. Pack page shows CC0 License. Distinct from 3D Car Kit and Toy Car Kit.",
+      "zh": "50 张像素载具（轿车、公交、卡车、摩托）以及行人与道路道具。包页标明 CC0 License。有别于 3D Car Kit 与 Toy Car Kit。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/pixel-vehicle-pack/f3918c8717-1797791946/preview.png",
+        "source": "https://kenney.nl/assets/pixel-vehicle-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/pixel-vehicle-pack",
+        "observed_at": "2026-12-29",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-game-icons-expansion",
+      "category": "ui",
+      "name": "Kenney Game Icons (Expansion)",
+      "url": "https://kenney.nl/assets/game-icons-expansion",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/game-icons-expansion",
+      "en": "60 extra 2D game icons expanding the base Game Icons pack. Pack page shows CC0 License. Distinct from Kenney Game Icons.",
+      "zh": "60 个补充用 2D 游戏图标，扩展基础 Game Icons 包。包页标明 CC0 License。有别于已收录的 Kenney Game Icons。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/game-icons-expansion/d4501d46fe-1797792094/preview.png",
+        "source": "https://kenney.nl/assets/game-icons-expansion",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/game-icons-expansion",
+        "observed_at": "2026-12-29",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-simplified-platformer-pack",
+      "category": "models",
+      "name": "Kenney Simplified Platformer Pack",
+      "url": "https://kenney.nl/assets/simplified-platformer-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/simplified-platformer-pack",
+      "en": "90 simplified 2D platformer sprites (tiles, characters, pickups). Pack page shows CC0 License. Distinct from Pixel Platformer and New Platformer Pack.",
+      "zh": "90 张简化风格 2D 平台精灵（图块、角色、拾取物）。包页标明 CC0 License。有别于 Pixel Platformer 与 New Platformer Pack。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/simplified-platformer-pack/241001fae8-1797791512/preview.png",
+        "source": "https://kenney.nl/assets/simplified-platformer-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/simplified-platformer-pack",
+        "observed_at": "2026-12-29",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-racing-pack",
+      "category": "models",
+      "name": "Kenney Racing Pack",
+      "url": "https://kenney.nl/assets/racing-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/racing-pack",
+      "en": "420 2D top-down racing sprites: track tiles, cars, pit lane and trackside props. Pack page shows CC0 License. Distinct from 3D Racing Kit.",
+      "zh": "420 张 2D 俯视竞速精灵：赛道图块、赛车、维修道与赛道边道具。包页标明 CC0 License。有别于 3D Racing Kit。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/racing-pack/a747dc19d4-1797791413/sample.png",
+        "source": "https://kenney.nl/assets/racing-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/racing-pack",
+        "observed_at": "2026-12-29",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-rpg-urban-pack",
+      "category": "models",
+      "name": "Kenney RPG Urban Pack",
+      "url": "https://kenney.nl/assets/rpg-urban-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/rpg-urban-pack",
+      "en": "480 2D urban RPG tiles for streets, interiors and city maps. Pack page shows CC0 License. Distinct from Roguelike Modern City.",
+      "zh": "480 张 2D 都市 RPG 图块，适合街道、室内与城市地图。包页标明 CC0 License。有别于 Roguelike Modern City。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/rpg-urban-pack/ddc38bb8e5-1797791944/sample.png",
+        "source": "https://kenney.nl/assets/rpg-urban-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/rpg-urban-pack",
+        "observed_at": "2026-12-29",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-block-pack",
+      "category": "models",
+      "name": "Kenney Block Pack",
+      "url": "https://kenney.nl/assets/block-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/block-pack",
+      "en": "100 2D blocky isometric village and castle tiles (houses, walls, terrain). Pack page shows CC0 License. Distinct from Isometric Blocks.",
+      "zh": "100 张 2D 方块等距村庄与城堡图块（房屋、城墙、地形）。包页标明 CC0 License。有别于 Isometric Blocks。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/block-pack/375988cd55-1797791627/sample.png",
+        "source": "https://kenney.nl/assets/block-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/block-pack",
+        "observed_at": "2026-12-29",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-hexagon-kit",
+      "category": "models",
+      "name": "Kenney Hexagon Kit",
+      "url": "https://kenney.nl/assets/hexagon-kit",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/hexagon-kit",
+      "en": "70-asset 3D hex island kit: houses, castles, trees, rivers and terrain pieces. Pack page shows CC0 License. Distinct from 2D Hexagon Pack and KayKit Medieval Hexagon.",
+      "zh": "70 件 3D 六边形岛屿套件：房屋、城堡、树木、河流与地形块。包页标明 CC0 License。有别于 2D Hexagon Pack 与 KayKit 中世纪六边形。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/hexagon-kit/3920b0463b-1797791630/sample.png",
+        "source": "https://kenney.nl/assets/hexagon-kit",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/hexagon-kit",
+        "observed_at": "2026-12-29",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-voxel-pack",
+      "category": "models",
+      "name": "Kenney Voxel Pack",
+      "url": "https://kenney.nl/assets/voxel-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/voxel-pack",
+      "en": "190 voxel-style 2D/3D nature tiles: dirt, grass, trees, lava and caves. Pack page shows CC0 License.",
+      "zh": "190 件体素风格 2D/3D 自然图块：泥土、草地、树木、熔岩与洞穴。包页标明 CC0 License。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/voxel-pack/4d978bf173-1797791416/sample_3d.png",
+        "source": "https://kenney.nl/assets/voxel-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/voxel-pack",
+        "observed_at": "2026-12-29",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-animal-pack",
+      "category": "models",
+      "name": "Kenney Animal Pack",
+      "url": "https://kenney.nl/assets/animal-pack",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/animal-pack",
+      "en": "80 original 2D animal sprites. Pack page shows CC0 License. Distinct from Animal Pack Remastered (240 remastered faces/tokens).",
+      "zh": "80 张原版 2D 动物精灵。包页标明 CC0 License。有别于 Animal Pack Remastered（240 个重制头像/棋子）。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/animal-pack/3562615d13-1797791483/preview.png",
+        "source": "https://kenney.nl/assets/animal-pack",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/animal-pack",
+        "observed_at": "2026-12-29",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-generic-items",
+      "category": "models",
+      "name": "Kenney Generic Items",
+      "url": "https://kenney.nl/assets/generic-items",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/generic-items",
+      "en": "160 2D everyday-object sprites: tools, electronics, kitchenware, bags and medical props. Pack page shows CC0 License. Distinct from Kenney Game Icons.",
+      "zh": "160 张 2D 日常物品精灵：工具、电子设备、厨具、包袋与医疗道具。包页标明 CC0 License。有别于 Kenney Game Icons。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/generic-items/3f9e6f7baf-1797791434/preview.png",
+        "source": "https://kenney.nl/assets/generic-items",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/generic-items",
+        "observed_at": "2026-12-29",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-platformer-art-deluxe",
+      "category": "models",
+      "name": "Kenney Platformer Art Deluxe",
+      "url": "https://kenney.nl/assets/platformer-art-deluxe",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/platformer-art-deluxe",
+      "en": "930 2D platformer tiles, characters and props across grass, ice, candy and industrial biomes. Pack page shows CC0 License. Distinct from Pixel Platformer and Simplified Platformer Pack.",
+      "zh": "930 张 2D 平台图块、角色与道具，覆盖草地、冰雪、糖果与工业场景。包页标明 CC0 License。有别于 Pixel Platformer 与 Simplified Platformer Pack。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/platformer-art-deluxe/9566833099-1797791596/sample.png",
+        "source": "https://kenney.nl/assets/platformer-art-deluxe",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/platformer-art-deluxe",
+        "observed_at": "2026-12-29",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-sketch-town",
+      "category": "models",
+      "name": "Kenney Sketch Town",
+      "url": "https://kenney.nl/assets/sketch-town",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://kenney.nl/assets/sketch-town",
+      "en": "340 sketch-style isometric town tiles: buildings, walls, roads and terrain. Pack page shows CC0 License. Distinct from Scribble Dungeons and other Kenney sketch packs.",
+      "zh": "340 张速写风格等距城镇图块：建筑、城墙、道路与地形。包页标明 CC0 License。有别于 Scribble Dungeons 及其他 Kenney 速写包。",
+      "image": {
+        "type": "original",
+        "src": "https://kenney.nl/media/pages/assets/sketch-town/98a86a4e69-1797791872/sample.png",
+        "source": "https://kenney.nl/assets/sketch-town",
+        "kind": "preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://kenney.nl/assets/sketch-town",
+        "observed_at": "2026-12-29",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "luizmelo-medieval-warrior",
+      "category": "models",
+      "name": "LuizMelo Medieval Warrior Pack",
+      "url": "https://luizmelo.itch.io/medieval-warrior",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/medieval-warrior",
+      "en": "Animated medieval warrior: idle, run, jump, fall, three attacks, hit, death, crouch, roll and slide. itch Asset license Creative Commons Zero v1.0 Universal. No generative AI. Distinct from Medieval Warrior Pack 2.",
+      "zh": "带动画的中世纪战士：待机、跑、跳、下落、三种攻击、受击、死亡、下蹲、翻滚与滑铲。itch 素材许可为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有别于 Medieval Warrior Pack 2。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzI2NDY0NDkuZ2lm/original/cAc718.gif",
+        "source": "https://luizmelo.itch.io/medieval-warrior",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://luizmelo.itch.io/medieval-warrior",
+        "observed_at": "2026-12-29",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "luizmelo-ghost-warrior",
+      "category": "models",
+      "name": "LuizMelo Ghost Warrior",
+      "url": "https://luizmelo.itch.io/ghost-warrior",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/ghost-warrior",
+      "en": "140x140 ghost warrior with idle, fly, attack, hit and death clips; PNG, ASE and PSD. itch Asset license Creative Commons Zero v1.0 Universal. No generative AI. Distinct from Ghost Warrior 2–4.",
+      "zh": "140×140 幽灵战士，含待机、飞行、攻击、受击与死亡动画；PNG、ASE 与 PSD。itch 素材许可为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有别于 Ghost Warrior 2–4。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzM5MzUwNTMuZ2lm/original/gqGIiD.gif",
+        "source": "https://luizmelo.itch.io/ghost-warrior",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://luizmelo.itch.io/ghost-warrior",
+        "observed_at": "2026-12-29",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "luizmelo-fantasy-creatures",
+      "category": "models",
+      "name": "LuizMelo Fantasy Creatures",
+      "url": "https://luizmelo.itch.io/fantasy-creatures",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://luizmelo.itch.io/fantasy-creatures",
+      "en": "Four animated fantasy creatures with idle, walk, two attacks, hit and death. itch Asset license Creative Commons Zero v1.0 Universal. No generative AI. Distinct from Fantasy Creatures 2.",
+      "zh": "4 个带动画的奇幻生物，含待机、走、两种攻击、受击与死亡。itch 素材许可为 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有别于 Fantasy Creatures 2。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzQyODUwNzAuZ2lm/original/aHnwjO.gif",
+        "source": "https://luizmelo.itch.io/fantasy-creatures",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://luizmelo.itch.io/fantasy-creatures",
+        "observed_at": "2026-12-29",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "grafxkid-sprite-pack-2",
+      "category": "animation",
+      "name": "GrafxKid Sprite Pack 2",
+      "url": "https://grafxkid.itch.io/sprite-pack-2",
+      "license": "CC0-1.0",
+      "license_zh": "CC0-1.0",
+      "license_source": "https://grafxkid.itch.io/sprite-pack-2",
+      "en": "Nine animated characters (Onion Lad, Mr. Mochi, Octi, Robo Pumpkin, Daikon, Robo Totem, Rocket Cherry, Comrade Cheese Puff). itch Asset license Creative Commons Zero v1.0 Universal; crediting optional. No generative AI. Distinct from Sprite Pack 1.",
+      "zh": "9 个带动画的角色（Onion Lad、Mr. Mochi、Octi、Robo Pumpkin、Daikon、Robo Totem、Rocket Cherry、Comrade Cheese Puff）。itch Asset license 为 Creative Commons Zero v1.0 Universal；署名可选。未使用生成式 AI。有别于 Sprite Pack 1。",
+      "image": {
+        "type": "original",
+        "src": "https://img.itch.zone/aW1nLzM3OTA3MDcucG5n/original/JjQp07.png",
+        "source": "https://grafxkid.itch.io/sprite-pack-2",
+        "kind": "asset-preview",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": null,
+        "value": null,
+        "source": "https://grafxkid.itch.io/sprite-pack-2",
+        "observed_at": "2026-12-29",
+        "status": "no_comparable_metric"
+      }
+    },
+    {
+      "id": "kenney-starter-basic-scene",
+      "category": "engines",
+      "name": "KenneyNL/Starter-Kit-Basic-Scene",
+      "url": "https://github.com/KenneyNL/Starter-Kit-Basic-Scene",
+      "license": "CC0-1.0 (assets) / MIT (code)",
+      "license_zh": "CC0-1.0（素材）/ MIT（代码）",
+      "license_source": "https://github.com/KenneyNL/Starter-Kit-Basic-Scene",
+      "en": "Godot starter scene with lighting and environment setup, bundled with the CC0 Mini Arena pack. GitHub API license MIT; LICENSE.md and README state MIT (Copyright 2026 Kenney).",
+      "zh": "Godot 起步场景，含光照与环境设置，附带 CC0 Mini Arena 包。GitHub API 许可证为 MIT；LICENSE.md 与 README 写明 MIT（Copyright 2026 Kenney）。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/KenneyNL/Starter-Kit-Basic-Scene/main/screenshots/screenshot.png",
+        "source": "https://github.com/KenneyNL/Starter-Kit-Basic-Scene",
+        "kind": "demo-screenshot",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 476,
+        "source": "https://github.com/KenneyNL/Starter-Kit-Basic-Scene",
+        "observed_at": "2026-12-29T12:00:00+00:00"
+      }
+    },
+    {
+      "id": "gdquest-make-pro-2d-games",
+      "category": "abilities",
+      "name": "gdquest-demos/godot-make-pro-2d-games",
+      "url": "https://github.com/gdquest-demos/godot-make-pro-2d-games",
+      "license": "MIT",
+      "license_zh": "MIT",
+      "license_source": "https://github.com/gdquest-demos/godot-make-pro-2d-games",
+      "en": "Godot action-RPG demo: player combat, inventory, usable items, a wild-boar boss and interlocking systems from the Make Pro 2D Games course. GitHub API license MIT.",
+      "zh": "Godot 动作 RPG 示例：玩家战斗、背包、可用道具、野猪 Boss，以及 Make Pro 2D Games 课程中的互锁系统。GitHub API 许可证为 MIT。",
+      "image": {
+        "type": "original",
+        "src": "https://i.imgur.com/zW56qs0.png",
+        "source": "https://github.com/gdquest-demos/godot-make-pro-2d-games",
+        "kind": "demo-screenshot",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 1298,
+        "source": "https://github.com/gdquest-demos/godot-make-pro-2d-games",
+        "observed_at": "2026-12-29T12:00:00+00:00"
+      }
+    },
+    {
+      "id": "gdquest-2d-builder",
+      "category": "engines",
+      "name": "gdquest-demos/godot-2d-builder",
+      "url": "https://github.com/gdquest-demos/godot-2d-builder",
+      "license": "MIT",
+      "license_zh": "MIT",
+      "license_source": "https://github.com/gdquest-demos/godot-2d-builder",
+      "en": "Isometric factory-builder simulation demo in Godot: gather resources, place machines and pipes. README describes it as inspired by Factorio. GitHub API license MIT.",
+      "zh": "Godot 等距工厂建造模拟示例：采集资源、放置机器与管道。README 写明受 Factorio 启发。GitHub API 许可证为 MIT。",
+      "image": {
+        "type": "original",
+        "src": "https://raw.githubusercontent.com/gdquest-demos/godot-2d-builder/master/img/simulation-game-demo.png",
+        "source": "https://github.com/gdquest-demos/godot-2d-builder",
+        "kind": "demo-screenshot",
+        "display_status": "verified",
+        "checked_on": "2026-12-29",
+        "provenance": "Official-site preview hotlink; URL and image bytes reviewed 2026-12-29. Display is a hotlinked reference, not a license grant."
+      },
+      "popularity": {
+        "metric": "github_stars",
+        "value": 579,
+        "source": "https://github.com/gdquest-demos/godot-2d-builder",
+        "observed_at": "2026-12-29T12:00:00+00:00"
       }
     }
   ],
