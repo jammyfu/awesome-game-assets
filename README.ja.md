@@ -6,11 +6,11 @@
 
 オリジナルイラスト：最初の剣を装備。素材のお宝をアンロック。
 
-**570 件のリソース · 15 カテゴリ · 5 言語。** インディーゲーム開発向けに、元プロジェクトのプレビュー、利用条件、出典を比較できます。素材パック、ツール、コード例を含み、すべてが直接ダウンロード可能または無料で商用利用可能とは限りません。
+**571 件のリソース · 15 カテゴリ · 5 言語。** インディーゲーム開発向けに、元プロジェクトのプレビュー、利用条件、出典を比較できます。素材パック、ツール、コード例を含み、すべてが直接ダウンロード可能または無料で商用利用可能とは限りません。
 
 ## 作りたいものから素材を探す
 
-[2Dスプライト・ピクセルアート・3Dモデル (213)](#3d-モデル2d-スプライト) · [ゲームUI・アイコン・HUD (39)](#uiアイコンhud) · [PBRテクスチャ・マテリアル (19)](#テクスチャマテリアル) · [効果音・ゲームオーディオ (30)](#効果音オーディオ) · [VFX・パーティクル・シェーダー (32)](#vfxパーティクルシェーダー) · [リギング・アニメーション・モーションキャプチャ (37)](#アニメーションモーションキャプチャー)
+[2Dスプライト・ピクセルアート・3Dモデル (213)](#3d-モデル2d-スプライト) · [ゲームUI・アイコン・HUD (39)](#uiアイコンhud) · [PBRテクスチャ・マテリアル (20)](#テクスチャマテリアル) · [効果音・ゲームオーディオ (30)](#効果音オーディオ) · [VFX・パーティクル・シェーダー (32)](#vfxパーティクルシェーダー) · [リギング・アニメーション・モーションキャプチャ (37)](#アニメーションモーションキャプチャー)
 
 > ⚠️ 海賊版、クラック、有料素材の無断再配布、スターの不正獲得、マルウェアが疑われるリポジトリは、回避のため [警告一覧（英語）](WARNING.md) に分けて掲載しています。利用しないでください。
 
@@ -18,13 +18,13 @@
 
 **[素材の表を見る](#3d-モデル2d-スプライト)** · [貢献する](CONTRIBUTING.md)
 
-各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-19 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](docs/discovery.md)。
+各分類は最初の 15 件を表示し、残りは展開できます。GitHub リポジトリは累計スター数順（日付付きスナップショット；多くは 2026-11-12、以降の追加は 2026-12-20 までの各自の日付）で、比較可能なデータのないサイトはその後に表示します。最近の伸び率ではありません。[並び順の説明](docs/discovery.md)。
 
 スマートフォンでは表を左右にスワイプして、プロジェクト・利用条件・用途を比較できます。
 
 - [3D モデル・2D スプライト](#3d-モデル2d-スプライト) (213)
 - [UI・アイコン・HUD](#uiアイコンhud) (39)
-- [テクスチャ・マテリアル](#テクスチャマテリアル) (19)
+- [テクスチャ・マテリアル](#テクスチャマテリアル) (20)
 - [効果音・オーディオ](#効果音オーディオ) (30)
 - [フォント](#フォント) (18)
 - [VFX・パーティクル・シェーダー](#vfxパーティクルシェーダー) (32)
@@ -350,7 +350,7 @@
 | [Kenney Skyboxes Space](https://kenney.nl/assets/skyboxes-space)<br><img src="https://kenney.nl/media/pages/assets/skyboxes-space/ca125d51be-1790850365/sample-galaxy.png" alt="Kenney Skyboxes Space" width="160"><br><sub>画像の出典： [Kenney Skyboxes Space](https://kenney.nl/assets/skyboxes-space)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/skyboxes-space))</sub> | 宇宙・銀河・星雲のスカイボックス 5 点。2026-10-01 公開。Kenney Skyboxes とは別パック。 |
 
 <details>
-<summary>残り 4 件を表示</summary>
+<summary>残り 5 件を表示</summary>
 
 | プロジェクト / プレビュー | 利用条件 | 用途 |
 | --- | --- | --- |
@@ -358,6 +358,7 @@
 | [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)<br><img src="https://img.itch.zone/aW1nLzc4NjgyMDcucG5n/original/D8nZsP.png" alt="Tiny Texture Pack 2" width="160"><br><sub>画像の出典： [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://screamingbrainstudios.itch.io/tiny-texture-pack-2))</sub> | Screaming Brain Studios の追加ミニテクスチャ 480 枚。CC0／パブリックドメイン。 |
 | [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)<br><img src="https://img.itch.zone/aW1nLzI4NDI3NTU1LnBuZw==/original/nyCdUT.png" alt="300+ CC0 Low-Res Textures" width="160"><br><sub>画像の出典： [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://luke100000.itch.io/textures))</sub> | Luke100000 のピクセル風 PBR（32／64px）。ambientCG、Poly Haven、cgbookcase 由来。アルベド、法線、AO、ラフネス、メタリック付き。 |
 | [Kenney Pattern Pack](https://kenney.nl/assets/pattern-pack)<br><img src="https://kenney.nl/media/pages/assets/pattern-pack/3b80483303-1677484337/preview.png" alt="Kenney Pattern Pack" width="160"><br><sub>画像の出典： [Kenney Pattern Pack](https://kenney.nl/assets/pattern-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://kenney.nl/assets/pattern-pack))</sub> | VFX、UI 塗り、プロトタイプ用の 256x256 シームレス白黒パターン 80 枚。既存の Pattern Pack Extra とは別。パックページに CC0 License と明記。 |
+| [Seamless Texture CC0 Pack](https://seamlesstexture.com/cc0-seamless-texture-pack)<br><img src="https://img.seamlesstexture.com/s_682q1l09281b51/share.bb94b0b6cb.png" alt="Seamless Texture CC0 Pack" width="160"><br><sub>画像の出典： [Seamless Texture CC0 Pack](https://seamlesstexture.com/cc0-seamless-texture-pack)</sub><br><sub>比較可能な人気指標なし</sub> | 商用利用・改変可。クレジット不要<br><sub>([CC0-1.0](https://seamlesstexture.com/cc0-seamless-texture-pack))</sub> | 38枚の無料CC0シームレスPBRアルベドテクスチャ（1024px WebP）。2×2タイリング確認やBlender・Three.jsのUVスケール参照に対応、登録不要。 |
 
 </details>
 

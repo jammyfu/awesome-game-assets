@@ -625,7 +625,8 @@
     "grafxkid-sprite-pack-1": "히어로·공주·로봇·적·슬라임 가족 등 사이드스크롤 애니메이션 캐릭터 13개. itch Asset license는 Creative Commons Zero v1.0 Universal. 크레딧은 선택. 생성형 AI 미사용.",
     "gdquest-steering-ai": "Godot 2D/3D 스티어링 행동 라이브러리. 추적·도주·추격·경로 따라가기·군집 분리·혼합 에이전트. GitHub API 라이선스는 MIT.",
     "kenney-starter-3d-platformer": "Godot 4.6 3D 플랫폼 템플릿. 더블 점프·코인·낙하 발판·카메라 궤도·게임패드. GitHub API 라이선스는 MIT. 동봉 스프라이트·모델·효과음은 CC0.",
-    "kenney-starter-fps": "Godot 4.6 1인칭 슈터 템플릿. 이동·무기 전환·적, CC0 스프라이트와 모델 포함. GitHub API 라이선스는 MIT."
+    "kenney-starter-fps": "Godot 4.6 1인칭 슈터 템플릿. 이동·무기 전환·적, CC0 스프라이트와 모델 포함. GitHub API 라이선스는 MIT.",
+    "seamless-texture-cc0": "무료 CC0 심리스 PBR 알베도 텍스처 38종(1024px WebP). 2×2 타일링 미리보기와 Blender·Three.js UV 스케일 가이드를 제공하며 가입 없이 다운로드 가능."
   },
   "license_summaries": {
     "CC0-1.0": "상업적 이용·수정 가능, 출처 표기 불필요",
@@ -694,5 +695,5 @@
     "pixabay-sfx": "자동 검사에 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다.",
     "blender": "자동 검사에 공식 사이트가 403을 반환합니다. 라이선스는 수동 확인했습니다."
   },
-  "source_sha256": "01cb2de53e027903e3fe99c2571986ece58745b4f3c56ab05b95e16a7d3219a2"
+  "source_sha256": "4e12f7e11e045eb3a9478c45b3f24aceb1caaa1e16834d6f0d3a2c1b381f352a"
 }

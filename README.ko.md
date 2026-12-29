@@ -6,11 +6,11 @@
 
 자체 제작 일러스트: 시작은 나무 검 한 자루, 에셋은 전리품으로!
 
-**리소스 570개 · 분류 15개 · 5개 언어.** 인디 게임 개발에 필요한 원본 프로젝트 미리보기, 실제 이용 조건, 출처를 비교하세요. 에셋 팩, 도구, 코드 예제가 포함되며 모든 항목이 바로 다운로드 가능하거나 무료 상업 이용 가능한 것은 아닙니다.
+**리소스 571개 · 분류 15개 · 5개 언어.** 인디 게임 개발에 필요한 원본 프로젝트 미리보기, 실제 이용 조건, 출처를 비교하세요. 에셋 팩, 도구, 코드 예제가 포함되며 모든 항목이 바로 다운로드 가능하거나 무료 상업 이용 가능한 것은 아닙니다.
 
 ## 개발 목적에 맞는 에셋 찾기
 
-[2D 스프라이트·픽셀 아트·3D 모델 (213)](#3d-모델과-2d-스프라이트) · [게임 UI·아이콘·HUD (39)](#ui아이콘hud) · [PBR 텍스처·머티리얼 (19)](#텍스처와-머티리얼) · [효과음·게임 오디오 (30)](#효과음과-오디오) · [VFX·파티클·셰이더 (32)](#vfx파티클셰이더) · [리깅·애니메이션·모션 캡처 (37)](#애니메이션과-모션-캡처)
+[2D 스프라이트·픽셀 아트·3D 모델 (213)](#3d-모델과-2d-스프라이트) · [게임 UI·아이콘·HUD (39)](#ui아이콘hud) · [PBR 텍스처·머티리얼 (20)](#텍스처와-머티리얼) · [효과음·게임 오디오 (30)](#효과음과-오디오) · [VFX·파티클·셰이더 (32)](#vfx파티클셰이더) · [리깅·애니메이션·모션 캡처 (37)](#애니메이션과-모션-캡처)
 
 > ⚠️ 불법 복제, 크랙, 유료 에셋 재배포, 스타 조작, 악성 코드가 의심되는 저장소는 피해를 피할 수 있도록 [주의 목록](WARNING.md)에 따로 정리했습니다. 사용하지 마세요.
 
@@ -18,13 +18,13 @@
 
 **[에셋 표 둘러보기](#3d-모델과-2d-스프라이트)** · [기여하기](CONTRIBUTING.md)
 
-분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-19까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](docs/discovery.md).
+분류별 처음 15개를 표시하며 나머지는 펼쳐 볼 수 있습니다. GitHub 저장소는 누적 스타 수순(날짜가 표시된 스냅샷; 대부분은 2026-11-12, 이후 추가는 2026-12-20까지의 항목별 날짜)이며 비교 가능한 데이터가 없는 사이트는 뒤에 표시합니다. 최근 상승세 순위는 아닙니다. [정렬 기준](docs/discovery.md).
 
 휴대폰에서는 표를 좌우로 밀어 프로젝트, 사용 조건, 용도를 비교하세요.
 
 - [3D 모델과 2D 스프라이트](#3d-모델과-2d-스프라이트) (213)
 - [UI·아이콘·HUD](#ui아이콘hud) (39)
-- [텍스처와 머티리얼](#텍스처와-머티리얼) (19)
+- [텍스처와 머티리얼](#텍스처와-머티리얼) (20)
 - [효과음과 오디오](#효과음과-오디오) (30)
 - [글꼴](#글꼴) (18)
 - [VFX·파티클·셰이더](#vfx파티클셰이더) (32)
@@ -350,7 +350,7 @@
 | [Kenney Skyboxes Space](https://kenney.nl/assets/skyboxes-space)<br><img src="https://kenney.nl/media/pages/assets/skyboxes-space/ca125d51be-1790850365/sample-galaxy.png" alt="Kenney Skyboxes Space" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Skyboxes Space](https://kenney.nl/assets/skyboxes-space)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/skyboxes-space))</sub> | 우주·은하·성운 스카이박스 5장입니다. 2026-10-01 공개. Kenney Skyboxes와는 다른 팩입니다. |
 
 <details>
-<summary>나머지 4개 펼치기</summary>
+<summary>나머지 5개 펼치기</summary>
 
 | 프로젝트 / 미리보기 | 사용 조건 | 활용 용도 |
 | --- | --- | --- |
@@ -358,6 +358,7 @@
 | [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)<br><img src="https://img.itch.zone/aW1nLzc4NjgyMDcucG5n/original/D8nZsP.png" alt="Tiny Texture Pack 2" width="160"><br><sub>이미지 출처: 프로젝트 [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://screamingbrainstudios.itch.io/tiny-texture-pack-2))</sub> | Screaming Brain Studios의 추가 초소형 저해상도 게임 텍스처 480장. CC0/퍼블릭 도메인. |
 | [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)<br><img src="https://img.itch.zone/aW1nLzI4NDI3NTU1LnBuZw==/original/nyCdUT.png" alt="300+ CC0 Low-Res Textures" width="160"><br><sub>이미지 출처: 프로젝트 [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://luke100000.itch.io/textures))</sub> | Luke100000의 픽셀풍 PBR(32/64px). ambientCG, Poly Haven, cgbookcase 기반. 알베도, 노멀, AO, 거칠기, 메탈릭 맵 포함. |
 | [Kenney Pattern Pack](https://kenney.nl/assets/pattern-pack)<br><img src="https://kenney.nl/media/pages/assets/pattern-pack/3b80483303-1677484337/preview.png" alt="Kenney Pattern Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Kenney Pattern Pack](https://kenney.nl/assets/pattern-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://kenney.nl/assets/pattern-pack))</sub> | VFX, UI 채움, 프로토타입용 256x256 심리스 흑백 패턴 80장. 기존 Pattern Pack Extra와는 다른 팩입니다. 팩 페이지에 CC0 License라고 적혀 있습니다. |
+| [Seamless Texture CC0 Pack](https://seamlesstexture.com/cc0-seamless-texture-pack)<br><img src="https://img.seamlesstexture.com/s_682q1l09281b51/share.bb94b0b6cb.png" alt="Seamless Texture CC0 Pack" width="160"><br><sub>이미지 출처: 프로젝트 [Seamless Texture CC0 Pack](https://seamlesstexture.com/cc0-seamless-texture-pack)</sub><br><sub>비교 가능한 인기 데이터 없음</sub> | 상업적 이용·수정 가능, 출처 표기 불필요<br><sub>([CC0-1.0](https://seamlesstexture.com/cc0-seamless-texture-pack))</sub> | 무료 CC0 심리스 PBR 알베도 텍스처 38종(1024px WebP). 2×2 타일링 미리보기와 Blender·Three.js UV 스케일 가이드를 제공하며 가입 없이 다운로드 가능. |
 
 </details>
 

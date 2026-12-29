@@ -12,13 +12,13 @@
 
 **[开始浏览素材](#3d-模型与-2d-素材)** · [参与贡献](../CONTRIBUTING.md)
 
-每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-19 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](discovery.md)。
+每类默认显示前 15 项，其他可展开。GitHub 项目按累计星标排序（标明日期的快照；多数为 2026-11-12，后续新增保留至 2026-12-20 的各自日期）；无可比数据的网站随后展示，不代表近期趋势。[排序说明](discovery.md)。
 
 手机浏览：表格可左右滑动，保留项目、许可与用途对照。
 
 - [3D 模型与 2D 素材](#3d-模型与-2d-素材) (213)
 - [UI、图标与 HUD](#ui图标与-hud) (39)
-- [贴图与材质](#贴图与材质) (19)
+- [贴图与材质](#贴图与材质) (20)
 - [音效与音频](#音效与音频) (30)
 - [字体](#字体) (18)
 - [特效、粒子与着色器](#特效粒子与着色器) (32)
@@ -344,7 +344,7 @@
 | [Kenney Skyboxes Space](https://kenney.nl/assets/skyboxes-space)<br><img src="https://kenney.nl/media/pages/assets/skyboxes-space/ca125d51be-1790850365/sample-galaxy.png" alt="Kenney Skyboxes Space" width="160"><br><sub>图片来源：项目 [Kenney Skyboxes Space](https://kenney.nl/assets/skyboxes-space)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/skyboxes-space))</sub> | 5 套太空、星系与星云天空盒，2026-10-01 发布。与 Kenney Skyboxes 不是同一包。 |
 
 <details>
-<summary>展开其余 4 项</summary>
+<summary>展开其余 5 项</summary>
 
 | 项目 / 预览 | 许可证 | 适合做什么 |
 | --- | --- | --- |
@@ -352,6 +352,7 @@
 | [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)<br><img src="https://img.itch.zone/aW1nLzc4NjgyMDcucG5n/original/D8nZsP.png" alt="Tiny Texture Pack 2" width="160"><br><sub>图片来源：项目 [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://screamingbrainstudios.itch.io/tiny-texture-pack-2))</sub> | Screaming Brain Studios 另 480 张微型低分辨率游戏贴图，以 CC0／公有领域发布。 |
 | [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)<br><img src="https://img.itch.zone/aW1nLzI4NDI3NTU1LnBuZw==/original/nyCdUT.png" alt="300+ CC0 Low-Res Textures" width="160"><br><sub>图片来源：项目 [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://luke100000.itch.io/textures))</sub> | Luke100000 的像素风 PBR 贴图（32/64px），源自 ambientCG、Poly Haven 与 cgbookcase，含反照率、法线、AO、粗糙度与金属度。 |
 | [Kenney Pattern Pack](https://kenney.nl/assets/pattern-pack)<br><img src="https://kenney.nl/media/pages/assets/pattern-pack/3b80483303-1677484337/preview.png" alt="Kenney Pattern Pack" width="160"><br><sub>图片来源：项目 [Kenney Pattern Pack](https://kenney.nl/assets/pattern-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://kenney.nl/assets/pattern-pack))</sub> | 80 张 256x256 无缝黑白图案，适合特效、界面填充与原型贴图；有别于已收录的 Pattern Pack Extra。素材页写明 CC0 License。 |
+| [Seamless Texture CC0 Pack](https://seamlesstexture.com/cc0-seamless-texture-pack)<br><img src="https://img.seamlesstexture.com/s_682q1l09281b51/share.bb94b0b6cb.png" alt="Seamless Texture CC0 Pack" width="160"><br><sub>图片来源：项目 [Seamless Texture CC0 Pack](https://seamlesstexture.com/cc0-seamless-texture-pack)</sub><br><sub>热度暂无可比数据</sub> | 可商用、可修改，免署名<br><sub>([CC0-1.0](https://seamlesstexture.com/cc0-seamless-texture-pack))</sub> | 38 张免费 CC0 无缝 PBR 反照率贴图（1024px WebP），支持在线 2×2 拼缝预览与 Blender/Three.js UV 比例参考，免注册下载。 |
 
 </details>
 
