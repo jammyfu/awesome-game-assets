@@ -625,7 +625,26 @@
     "grafxkid-sprite-pack-1": "13 個帶動畫的橫版角色（英雄、公主、機器人、敵人與史萊姆一家）。itch Asset license 為 Creative Commons Zero v1.0 Universal；署名可選。未使用生成式 AI。",
     "gdquest-steering-ai": "Godot 2D／3D 轉向行為函式庫：靠近、逃離、追擊、沿路徑、群體分離與混合智能體。GitHub API 授權為 MIT。",
     "kenney-starter-3d-platformer": "Godot 4.6 三維平台範本：二段跳、金幣、下落平台、相機環繞與手把。GitHub API 授權為 MIT；附帶精靈、模型與音效為 CC0。",
-    "kenney-starter-fps": "Godot 4.6 第一人稱射擊範本：移動、切槍、敵人，以及 CC0 精靈與模型。GitHub API 授權為 MIT。"
+    "kenney-starter-fps": "Godot 4.6 第一人稱射擊範本：移動、切槍、敵人，以及 CC0 精靈與模型。GitHub API 授權為 MIT。",
+    "kenney-pixel-vehicle-pack": "50 張像素載具（轎車、公車、卡車、機車）以及行人與道路道具。包頁標明 CC0 License。有別於 3D Car Kit 與 Toy Car Kit。",
+    "kenney-game-icons-expansion": "60 個補充用 2D 遊戲圖示，擴充基礎 Game Icons 包。包頁標明 CC0 License。有別於已收錄的 Kenney Game Icons。",
+    "kenney-simplified-platformer-pack": "90 張簡化風格 2D 平台精靈圖（圖塊、角色、拾取物）。包頁標明 CC0 License。有別於 Pixel Platformer 與 New Platformer Pack。",
+    "kenney-racing-pack": "420 張 2D 俯視競速精靈圖：賽道圖塊、賽車、維修道與賽道邊道具。包頁標明 CC0 License。有別於 3D Racing Kit。",
+    "kenney-rpg-urban-pack": "480 張 2D 都市 RPG 圖塊，適合街道、室內與城市地圖。包頁標明 CC0 License。有別於 Roguelike Modern City。",
+    "kenney-block-pack": "100 張 2D 方塊等距村莊與城堡圖塊（房屋、城牆、地形）。包頁標明 CC0 License。有別於 Isometric Blocks。",
+    "kenney-hexagon-kit": "70 件 3D 六邊形島嶼套件：房屋、城堡、樹木、河流與地形塊。包頁標明 CC0 License。有別於 2D Hexagon Pack 與 KayKit 中世紀六邊形。",
+    "kenney-voxel-pack": "190 件體素風格 2D／3D 自然圖塊：泥土、草地、樹木、熔岩與洞穴。包頁標明 CC0 License。",
+    "kenney-animal-pack": "80 張原版 2D 動物精靈圖。包頁標明 CC0 License。有別於 Animal Pack Remastered（240 個重製頭像／棋子）。",
+    "kenney-generic-items": "160 張 2D 日常物品精靈圖：工具、電子設備、廚具、包袋與醫療道具。包頁標明 CC0 License。有別於 Kenney Game Icons。",
+    "kenney-platformer-art-deluxe": "930 張 2D 平台圖塊、角色與道具，涵蓋草地、冰雪、糖果與工業場景。包頁標明 CC0 License。有別於 Pixel Platformer 與 Simplified Platformer Pack。",
+    "kenney-sketch-town": "340 張速寫風格等距城鎮圖塊：建築、城牆、道路與地形。包頁標明 CC0 License。有別於 Scribble Dungeons 及其他 Kenney 速寫包。",
+    "luizmelo-medieval-warrior": "帶動畫的中世紀戰士：待機、跑、跳、下落、三種攻擊、受擊、死亡、蹲下、翻滾與滑鏟。itch 素材授權為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有別於 Medieval Warrior Pack 2。",
+    "luizmelo-ghost-warrior": "140×140 幽靈戰士，含待機、飛行、攻擊、受擊與死亡動畫；PNG、ASE 與 PSD。itch 素材授權為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有別於 Ghost Warrior 2–4。",
+    "luizmelo-fantasy-creatures": "4 個帶動畫的奇幻生物，含待機、走、兩種攻擊、受擊與死亡。itch 素材授權為 Creative Commons Zero v1.0 Universal。未使用生成式 AI。有別於 Fantasy Creatures 2。",
+    "grafxkid-sprite-pack-2": "9 個帶動畫的角色（Onion Lad、Mr. Mochi、Octi、Robo Pumpkin、Daikon、Robo Totem、Rocket Cherry、Comrade Cheese Puff）。itch Asset license 為 Creative Commons Zero v1.0 Universal；署名可選。未使用生成式 AI。有別於 Sprite Pack 1。",
+    "kenney-starter-basic-scene": "Godot 起步場景，含光照與環境設定，附帶 CC0 Mini Arena 包。GitHub API 授權為 MIT；LICENSE.md 與 README 寫明 MIT（Copyright 2026 Kenney）。",
+    "gdquest-make-pro-2d-games": "Godot 動作 RPG 範例：玩家戰鬥、背包、可用道具、野豬 Boss，以及 Make Pro 2D Games 課程中的互鎖系統。GitHub API 授權為 MIT。",
+    "gdquest-2d-builder": "Godot 等距工廠建造模擬範例：採集資源、放置機器與管道。README 寫明受 Factorio 啟發。GitHub API 授權為 MIT。"
   },
   "license_summaries": {
     "CC0-1.0": "可商用、可修改，免署名",
@@ -694,5 +713,5 @@
     "pixabay-sfx": "網站對自動檢查回傳 403；授權已人工核對",
     "blender": "官方網站對自動檢查回傳 403；授權已人工核對"
   },
-  "source_sha256": "01cb2de53e027903e3fe99c2571986ece58745b4f3c56ab05b95e16a7d3219a2"
+  "source_sha256": "54c7772113e173c1a8defbaa9208aa74c1d8060747e4ce48af7ae47b84e830b8"
 }
