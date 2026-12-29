@@ -6,11 +6,11 @@
 
 Original illustration: starter sword equipped. Asset loot unlocked.
 
-**570 resources · 15 categories · 5 languages.** Compare original project previews, practical use conditions and source links for indie game development. Includes asset packs, tools and code examples; not every entry is a downloadable asset or free for commercial use.
+**571 resources · 15 categories · 5 languages.** Compare original project previews, practical use conditions and source links for indie game development. Includes asset packs, tools and code examples; not every entry is a downloadable asset or free for commercial use.
 
 ## Find assets for your next game
 
-[2D sprites, pixel art & 3D models (213)](#3d-models--2d-sprites) · [Game UI, icons & HUD (39)](#ui-icons--hud) · [PBR textures & materials (19)](#textures--materials) · [Sound effects & game audio (30)](#sound-effects--audio) · [VFX, particles & shaders (32)](#vfx-particles--shaders) · [Rigging, animation & motion capture (37)](#animation--motion-capture)
+[2D sprites, pixel art & 3D models (213)](#3d-models--2d-sprites) · [Game UI, icons & HUD (39)](#ui-icons--hud) · [PBR textures & materials (20)](#textures--materials) · [Sound effects & game audio (30)](#sound-effects--audio) · [VFX, particles & shaders (32)](#vfx-particles--shaders) · [Rigging, animation & motion capture (37)](#animation--motion-capture)
 
 > ⚠️ Repositories we found that look like piracy, cracks, paid-asset redistribution, star farming or malware are listed separately in [WARNING.md](WARNING.md) so you can avoid them. Do not use them.
 
@@ -18,13 +18,13 @@ Original illustration: starter sword equipped. Asset loot unlocked.
 
 **[Browse the asset tables](#3d-models--2d-sprites)** · [Contribute](CONTRIBUTING.md)
 
-First 15 resources per category; expand for the rest. GitHub repos sort by total stars (dated snapshots; most from 2026-11-12, later additions keep their own date through 2026-12-19); sites without comparable data follow. This is not recent growth. [Ordering notes](docs/discovery.md).
+First 15 resources per category; expand for the rest. GitHub repos sort by total stars (dated snapshots; most from 2026-11-12, later additions keep their own date through 2026-12-20); sites without comparable data follow. This is not recent growth. [Ordering notes](docs/discovery.md).
 
 On phones, swipe tables sideways to compare projects, licenses and uses.
 
 - [3D Models & 2D Sprites](#3d-models--2d-sprites) (213)
 - [UI, Icons & HUD](#ui-icons--hud) (39)
-- [Textures & Materials](#textures--materials) (19)
+- [Textures & Materials](#textures--materials) (20)
 - [Sound Effects & Audio](#sound-effects--audio) (30)
 - [Fonts](#fonts) (18)
 - [VFX, Particles & Shaders](#vfx-particles--shaders) (32)
@@ -350,7 +350,7 @@ On phones, swipe tables sideways to compare projects, licenses and uses.
 | [Kenney Skyboxes Space](https://kenney.nl/assets/skyboxes-space)<br><img src="https://kenney.nl/media/pages/assets/skyboxes-space/ca125d51be-1790850365/sample-galaxy.png" alt="Kenney Skyboxes Space" width="160"><br><sub>image: project [Kenney Skyboxes Space](https://kenney.nl/assets/skyboxes-space)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://kenney.nl/assets/skyboxes-space))</sub> | 5 space, galaxy and nebula skyboxes, released 2026-10-01. Distinct from Kenney Skyboxes. |
 
 <details>
-<summary>Show remaining 4 resources</summary>
+<summary>Show remaining 5 resources</summary>
 
 | Project / Preview | License | Good for |
 | --- | --- | --- |
@@ -358,6 +358,7 @@ On phones, swipe tables sideways to compare projects, licenses and uses.
 | [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)<br><img src="https://img.itch.zone/aW1nLzc4NjgyMDcucG5n/original/D8nZsP.png" alt="Tiny Texture Pack 2" width="160"><br><sub>image: project [Tiny Texture Pack 2](https://screamingbrainstudios.itch.io/tiny-texture-pack-2)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://screamingbrainstudios.itch.io/tiny-texture-pack-2))</sub> | 480 additional tiny low-res game textures from Screaming Brain Studios, released CC0/public domain. |
 | [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)<br><img src="https://img.itch.zone/aW1nLzI4NDI3NTU1LnBuZw==/original/nyCdUT.png" alt="300+ CC0 Low-Res Textures" width="160"><br><sub>image: project [300+ CC0 Low-Res Textures](https://luke100000.itch.io/textures)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://luke100000.itch.io/textures))</sub> | Luke100000 pixel-art PBR sets (32/64px) derived from ambientCG, Poly Haven and cgbookcase, with albedo, normals, AO, roughness and metallic maps. |
 | [Kenney Pattern Pack](https://kenney.nl/assets/pattern-pack)<br><img src="https://kenney.nl/media/pages/assets/pattern-pack/3b80483303-1677484337/preview.png" alt="Kenney Pattern Pack" width="160"><br><sub>image: project [Kenney Pattern Pack](https://kenney.nl/assets/pattern-pack)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://kenney.nl/assets/pattern-pack))</sub> | 80 seamless 256x256 black-and-white patterns for VFX, UI fills and prototype textures; distinct from Kenney Pattern Pack Extra. Pack page shows CC0 License. |
+| [Seamless Texture CC0 Pack](https://seamlesstexture.com/cc0-seamless-texture-pack)<br><img src="https://img.seamlesstexture.com/s_682q1l09281b51/share.bb94b0b6cb.png" alt="Seamless Texture CC0 Pack" width="160"><br><sub>image: project [Seamless Texture CC0 Pack](https://seamlesstexture.com/cc0-seamless-texture-pack)</sub><br><sub>No comparable popularity data</sub> | Commercial use and modification; no credit required<br><sub>([CC0-1.0](https://seamlesstexture.com/cc0-seamless-texture-pack))</sub> | 38 free CC0 seamless PBR albedo textures (1024px WebP) with live 2x2 tileability checks and Blender/Three.js UV scale references, no sign-up required. |
 
 </details>
 
